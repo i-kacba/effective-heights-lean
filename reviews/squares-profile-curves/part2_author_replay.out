@@ -1,0 +1,106 @@
+== python -B squares/profile-curves/part2_five_rank.py
+S-unit dimension 12, constraint rank 7, kernel dimension 5, scalar -1 leaves 4
+real dimension incl. scalars 4; dyadic scalar dimension 2; dyadic image modulo scalars 6
+binary constraint columns [0, 4111, 134159, 138240, 138240, 67599, 4111, 464901, 67599, 331786, 68364, 33800]
+peak RSS MiB 28
+exit 0 (1 s)
+== python -B squares/profile-curves/part2_rr.py
+(0, 7) [15, 24, 9, 18, 6]
+(1, 64) [21, 9, 24, 6, 6]
+(4, 23183) [0, 3, 15, 15, 6]
+(-1, 512) [18, 0, 12, 21, 9]
+order 1564 signed maximal minors of the normalized rows modulo 9 [6, 6, 6, 3, 6]
+peak RSS MiB 155
+exit 0 (10 s)
+== python -B squares/profile-curves/part2_saturation.py
+47 295588428 25 [0, 0, 1, 0]
+79 3664086162 75 [0, 1, 0, 2]
+137 44224726704 87 [0, 1, 0, 0]
+199 310657547352 44 [1, 0, 2, 1]
+rank of specialization tests modulo 3: 4
+peak RSS MiB 87
+exit 0 (5 s)
+== python -B squares/profile-curves/part2_quotients.py
+subgroups by index [(1, 1), (2, 15), (4, 83), (8, 235), (16, 195), (32, 39), (64, 1)]
+q 3 minimum positive genus 1
+q 5 minimum positive genus 5
+q 7 minimum positive genus 11
+q 29 minimum positive genus 209
+peak RSS MiB 11
+exit 0 (0 s)
+== python -B squares/profile-curves/part2_triangles.py
+profile (2, 3, 5)
+7 5 5 1 11 [(0, 0), (0, 1), (0, 6), (1, 0), (6, 0)]
+11 3 3 3 33 [(0, 8), (3, 0), (8, 0)]
+19 5 5 5 95 [(0, 16), (3, 0), (4, 0), (15, 0), (16, 0)]
+23 8 8 4 96 
+31 9 9 5 159 
+43 1 1 1 43 [(0, 3)]
+47 11 11 7 333 
+59 8 8 6 7316 
+67 5 5 5 335 [(0, 14), (0, 21), (0, 59), (32, 35), (35, 35)]
+71 13 13 5 643 
+79 16 16 10 952 
+83 10 10 10 830 
+103 15 15 7 1137 
+107 10 10 10 1070 
+127 20 20 12 2036 
+131 13 13 11 35763 
+139 8 8 8 1112 
+151 16 16 10 1816 
+163 6 6 6 978 [(13, 130), (45, 118), (46, 14), (117, 14), (118, 118), (150, 130)]
+167 12 12 8 1340 
+179 8 8 8 1432 
+191 19 19 9 75449 
+199 14 14 10 1994 
+211 9 9 9 1899 
+223 23 23 15 4241 
+227 23 23 23 5221 
+239 28 28 22 5740 
+251 6 6 6 1506 [(20, 0), (78, 217), (91, 72), (160, 72), (173, 217), (231, 0)]
+263 31 31 21 144917 
+271 19 19 15 4069 
+283 19 19 19 5377 
+profile (2, 5, 3)
+7 4 4 0 4 [(0, 1), (0, 6), (1, 0), (6, 0)]
+11 2 2 2 22 [(3, 0), (8, 0)]
+19 5 5 5 95 [(0, 3), (3, 0), (4, 0), (15, 0), (16, 0)]
+23 8 8 4 96 
+31 6 6 2 66 [(0, 1), (0, 30), (1, 0), (7, 0), (24, 0), (30, 0)]
+43 2 2 2 86 [(20, 20), (23, 20)]
+47 12 12 6 380 
+59 11 11 11 649 
+67 2 2 2 134 [(14, 14), (53, 14)]
+71 11 11 5 501 
+79 21 21 11 25995 
+83 9 9 9 747 
+103 17 17 11 1343 
+107 6 6 2 46010 [(8, 60), (32, 29), (51, 0), (56, 0), (75, 29), (99, 60)]
+127 18 18 10 1782 
+131 9 9 9 1179 
+139 5 5 5 695 [(0, 44), (3, 0), (51, 0), (88, 0), (136, 0)]
+151 16 16 10 1816 
+163 7 7 7 1141 
+167 13 13 9 1507 
+179 10 10 10 1790 
+191 19 19 11 2869 
+199 21 21 13 160995 
+211 9 9 9 1899 
+223 21 21 15 3795 
+227 31 31 31 7037 
+239 35 35 29 7413 
+251 19 19 17 130269 
+263 23 23 17 5001 
+271 16 16 12 3256 
+283 2 2 2 566 [(77, 150), (206, 150)]
+peak RSS MiB 82
+exit 0 (43 s)
+== gp -fq -s 256M squares/profile-curves/part2_rank_check.gp
+independent S-unit word counts after real, 2-norm, Hilbert conditions: [256, 256, 32]
+exit 0 (13 s)
+== gp -fq -s 128M squares/profile-curves/part2_tiny.gp
+point [0, 7] logarithm mod 19683: [12246, 7908, 3195, 10332, 18690]
+point [1, 64] logarithm mod 19683: [7176, 3195, 2805, 3381, 18069]
+point [4, 23183] logarithm mod 19683: [17253, 13206, 1392, 6873, 13182]
+point [-1, 512] logarithm mod 19683: [2448, 14040, 15888, 2937, 7785]
+exit 0 (1 s)

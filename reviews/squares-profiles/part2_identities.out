@@ -1,0 +1,173 @@
+OK   n=1: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=1: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=1 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=1 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=1 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=1 j=-1: homogeneous value at d = infinity
+OK   n=1 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=1 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=1 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=1 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=1 j=0: homogeneous value at d = infinity
+OK   n=1 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=1 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=1 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=1 j=1: homogeneous value at d = infinity
+OK   n=1 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=1: middle-column ratio n at d = infinity
+OK   n=3: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=3: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=3 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=3 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=3 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=3 j=-1: homogeneous value at d = infinity
+OK   n=3 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=3 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=3 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=3 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=3 j=0: homogeneous value at d = infinity
+OK   n=3 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=3 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=3 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=3 j=1: homogeneous value at d = infinity
+OK   n=3 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=3: middle-column ratio n at d = infinity
+OK   n=5: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=5: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=5 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=5 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=5 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=5 j=-1: homogeneous value at d = infinity
+OK   n=5 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=5 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=5 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=5 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=5 j=0: homogeneous value at d = infinity
+OK   n=5 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=5 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=5 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=5 j=1: homogeneous value at d = infinity
+OK   n=5 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=5: middle-column ratio n at d = infinity
+OK   n=7: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=7: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=7 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=7 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=7 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=7 j=-1: homogeneous value at d = infinity
+OK   n=7 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=7 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=7 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=7 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=7 j=0: homogeneous value at d = infinity
+OK   n=7 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=7 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=7 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=7 j=1: homogeneous value at d = infinity
+OK   n=7 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=7: middle-column ratio n at d = infinity
+OK   n=9: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=9: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=9 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=9 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=9 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=9 j=-1: homogeneous value at d = infinity
+OK   n=9 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=9 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=9 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=9 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=9 j=0: homogeneous value at d = infinity
+OK   n=9 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=9 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=9 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=9 j=1: homogeneous value at d = infinity
+OK   n=9 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=9: middle-column ratio n at d = infinity
+OK   n=11: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=11: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=11 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=11 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=11 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=11 j=-1: homogeneous value at d = infinity
+OK   n=11 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=11 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=11 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=11 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=11 j=0: homogeneous value at d = infinity
+OK   n=11 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=11 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=11 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=11 j=1: homogeneous value at d = infinity
+OK   n=11 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=11: middle-column ratio n at d = infinity
+OK   n=13: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=13: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=13 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=13 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=13 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=13 j=-1: homogeneous value at d = infinity
+OK   n=13 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=13 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=13 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=13 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=13 j=0: homogeneous value at d = infinity
+OK   n=13 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=13 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=13 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=13 j=1: homogeneous value at d = infinity
+OK   n=13 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=13: middle-column ratio n at d = infinity
+OK   n=15: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=15: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=15 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=15 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=15 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=15 j=-1: homogeneous value at d = infinity
+OK   n=15 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=15 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=15 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=15 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=15 j=0: homogeneous value at d = infinity
+OK   n=15 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=15 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=15 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=15 j=1: homogeneous value at d = infinity
+OK   n=15 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=15: middle-column ratio n at d = infinity
+OK   n=17: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=17: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=17 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=17 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=17 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=17 j=-1: homogeneous value at d = infinity
+OK   n=17 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=17 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=17 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=17 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=17 j=0: homogeneous value at d = infinity
+OK   n=17 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=17 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=17 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=17 j=1: homogeneous value at d = infinity
+OK   n=17 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=17: middle-column ratio n at d = infinity
+OK   n=19: B_n in Z[d], degree s, B(0) = n, d^s-coefficient delta_n
+OK   n=19: x_n = F_n/B_n^2 with F_n in Z[d], F(0) = 1
+OK   n=19 j=-1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=19 j=-1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=19 j=-1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=19 j=-1: homogeneous value at d = infinity
+OK   n=19 j=-1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=19 j=0: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=19 j=0: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=19 j=0: x_n + j d = (1 + j d) (A/B)^2
+OK   n=19 j=0: homogeneous value at d = infinity
+OK   n=19 j=1: psi_n(e_j) = delta_n (3e_j^2-1)^((n^2-1)/4)
+OK   n=19 j=1: A_{n,j} is an integral polynomial of degree <= s with A(0) = 1
+OK   n=19 j=1: x_n + j d = (1 + j d) (A/B)^2
+OK   n=19 j=1: homogeneous value at d = infinity
+OK   n=19 j=1: ratio A/B = n at the 2-torsion section d = e_j
+OK   n=19: middle-column ratio n at d = infinity
+OK   Res(A_o,A_c), Res(A_o,B_o), Res(B_c,A_c), Res(B_c,B_o) are +-2^k for 39 (pair, column) cases
+OK   Res(A_{n,j}, B_n) = +-2^k for n = 5, 7, 25 (good reduction of [n] at every odd prime, also p | n)
+part2_identities.gp: all checks passed

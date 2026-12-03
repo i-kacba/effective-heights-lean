@@ -1,0 +1,7 @@
+p=7: (2,3,5) mod p 5, mod p^2 11; (2,5,3) mod p 4, mod p^2 4; report: (5, 11, 4, 4); equal: True
+p=11: (2,3,5) mod p 3, mod p^2 33; (2,5,3) mod p 2, mod p^2 22; report: (3, 33, 2, 22); equal: True
+p=43: (2,3,5) mod p 1, mod p^2 43; (2,5,3) mod p 2, mod p^2 86; report: (1, 43, 2, 86); equal: True
+
+real	0m9.288s
+user	0m6.407s
+sys	0m0.060s

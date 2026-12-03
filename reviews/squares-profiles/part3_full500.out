@@ -1,0 +1,16 @@
+placed pairs replayed: 76050
+first obstructing place through 307 (0 = passes): [(0, 260), (2, 44403), (3, 15849), (5, 6363), (7, 4184), (13, 610), (17, 1668), (19, 497), (23, 308), (29, 3), (31, 536), (43, 390), (47, 20), (61, 29), (67, 315), (71, 23), (73, 85), (79, 33), (89, 84), (97, 45), (101, 1), (103, 160), (109, 10), (127, 30), (149, 16), (151, 60), (163, 23), (167, 1), (199, 4), (211, 1), (223, 5), (233, 1), (241, 13), (263, 1), (269, 1), (271, 1), (281, 16), (283, 1)]
+survivors through 307: 260; equal to two-support-500.csv: True
+extension (311..5000) first obstructions compared on 56 survivors without a direct square: 0 differences []
+categories through 307: [(('adjacent', 'direct'), 142), (('adjacent', 'neither'), 31), (('adjacent', 'reversed-only'), 23), (('endpoints', 'direct'), 62), (('endpoints', 'neither'), 2)]
+categories through 5000: [('direct', 204), ('neither', 8), ('reversed-only', 21)]
+neither, through 5000: [(31, 479), (49, 241), (271, 359), (289, 319), (359, 439), (359, 449), (361, 241), (361, 311)]
+max norm | placed | pass 307 | pass 5000 | unordered with a passing placement through 5000
+  25 | 204 | 11 | 11 | 9
+  50 | 765 | 23 | 23 | 20
+  74 | 1686 | 33 | 33 | 29
+  100 | 3009 | 46 | 44 | 39
+  200 | 12225 | 95 | 90 | 81
+  300 | 27348 | 149 | 138 | 123
+  400 | 48546 | 203 | 186 | 167
+  500 | 76050 | 260 | 233 | 210

@@ -1,0 +1,6 @@
+point counts N_k = [8, 20, 20, 116, 208];  #J(F_3) = L(1) = 1564
+valuations of the tiny integrals: [1, 1, 1, 1, 1]
+2n*log(c1)/3 mod 27 = [16, 13, 22, 16, 22]
+author's row(D_1)+row(D_4) mod 9 = [7, 4, 4, 7, 4]
+tiny-integral check of rows D_1 + D_4 of the author's matrix: agrees mod 9
+2n*log(c1) mod 3^10 = [4746, 55767, 4197, 10254, 11568]

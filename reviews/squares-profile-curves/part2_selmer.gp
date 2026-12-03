@@ -32,7 +32,7 @@ check(#gens==12,"12 generators");
 \\ At P in {P2[1],P2[2]}: parity of valuation, then the unit part modulo squares via the
 \\ finite group (O/P^(2e+1))^*, whose kernel 1+P^(2e+1) consists of squares (Hensel).
 unif=vector(2,i,my(c=P2[i].gen[2]);if(idealval(K,c,P2[i])!=1,c=pi[i]);check(idealval(K,c,P2[i])==1,"unif");c);
-bid=vector(2,i,idealstar(K,idealpow(K,P2[i],2*P2[i].e+1),2));
+bid=vector(2,i,idealstar(K,idealpow(K,P2[i],2*(P2[i].e)+1),2));
 evenpos=vector(2,i,select(j->bid[i].cyc[j]%2==0,[1..#bid[i].cyc]));
 loccoord(a,i)={my(v=idealval(K,a,P2[i]),u=nfeltdiv(K,a,nfeltpow(K,unif[i],v)),l=ideallog(K,u,bid[i]));
   concat([v%2],vector(#evenpos[i],j,l[evenpos[i][j]]%2))};
@@ -108,8 +108,7 @@ cnt=[0,0,0];
    if(inspan(S,v[9..24]),cnt[3]++))};
 print("S-unit words (of 4096) after real / norm-parity / dyadic conditions: ",cnt);
 check(cnt[3]==32,"Selmer count");
-print("=> fake Selmer group (mod Q^* = <-1>) has dimension ",valuation(cnt[3],2)-1,
-      "; rank J(Q) <= 4 + 1 (kernel) - 1 (rational 2-torsion) = 4");
+print("=> fake Selmer group (mod Q^* = <-1>) has dimension ",valuation(cnt[3],2)-1,"; rank J(Q) <= 4 + 1 (kernel) - 1 (rational 2-torsion) = 4");
 
 \\ ---------- consistency: images of the known rational points lie in it ----------
 \\ write x = q * (S-unit) * square with q rational, then read the S-unit word
@@ -134,8 +133,13 @@ inSel(a)={my(v=concat(concat(sg(a),dy(a)),[idealval(K,a,P2[1])%2]));
   inspan(R,v[1..8]) && inspan(S,v[9..24]) && v[25]==0};
 ims=apply(t->img(t),[1,4,-1]);
 {for(k=1,3,check(inSel(ims[k]),"known point image fails a local condition"))};
-check(rk(Mat(apply(a->concat(concat(sg(a),dy(a)),[idealval(K,a,P2[1])%2]),concat(ims,[Mod(-1,K.pol)]))~)~)==4,
-      "known images and -1 not independent");
-\\ (the column test above uses the same local coordinates; odd-prime support is checked by word())
-{for(k=1,3,word(ims[k]))};
-print("images of P1-P0, P4-P0, P(-1)-P0 pass every local test, have S-unit representatives, and with -1 span dimension 4: the three are independent in the Selmer group");
+\\ global independence: exponent vectors of the S-unit representatives modulo squares
+SU=bnfsunit(K,P2);
+gw(a)={my(e=bnfissunit(K,SU,word(a))); check(type(e)=="t_COL","bnfissunit"); e%2};
+W=Mat(concat(apply(gw,ims),[gw(Mod(-1,K.pol))]));
+print("S-unit exponent words mod 2 of the three point images and of -1 (columns):");print(W~);
+print("rank over F_2: ",rk(W));
+\\ the coincidence behind rank 3 above: (1-theta)(4-theta) is a square in L, so delta(P1-P4) = 1
+g2=subst(pr[1],x,t); K2=nfinit(g2); th2=Mod(subst(lift(pr[2]),x,t),g2);
+check(poldegree(nffactor(K2,y^2-lift((1-th2)*(4-th2)))[1,1],y)==1,"(1-theta)(4-theta) square");
+print("(1-theta)(4-theta) is a square in L: P1-P4 lies in the kernel of delta");

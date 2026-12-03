@@ -1,0 +1,5 @@
+norm <= 60: 1092 placed pairs, 24 pass through 307 (63s)
+survivor set equal to two-support-500.csv restricted: True
+per-pair first failure (2, 3, ..., 307 or 0) compared with the author's residue_sieve: 0 differences
+referee first-failure histogram: [(0, 24), (2, 639), (3, 231), (5, 91), (7, 59), (13, 6), (17, 17), (19, 8), (23, 1), (31, 5), (43, 6), (67, 3), (73, 1), (103, 1)]
+total 63s

@@ -1,0 +1,6 @@
+odd coprime a < b <= 500: 25350; placed = 3x = 76050; 3N^2/pi^2 = 75991
+rates: 260/76050 = 0.34188%, 233/76050 = 0.30638%, 210/25350 = 0.82840%
+direct square-boundary placed pairs of norm <= 500: 204 (asymptotic (A+2B)N = 205.9)
+reversed-only adjacent pairs (before the dyadic test): 142; asymptotic bound after halving (A+B)N/2 = 71.4
+conditional proportion at N = 500: between 0.27091% and 0.36482%
+integral_0^(pi/4) dtheta/(cos 2theta + sin 2theta) = 0.62322524; log(1+sqrt2)/sqrt2 = 0.62322524

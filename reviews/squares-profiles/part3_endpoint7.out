@@ -1,0 +1,26 @@
+OK   B_7 is an integral polynomial with B(0) = 7
+OK   F_7 = x_7 B_7^2 is an integral polynomial with F(0) = 1
+OK   F_7 is a square in Q[d]
+OK   A(0) = 1, A^2 = F_7, A in Z[d]
+OK   A and B are even in d
+OK   degrees in T: A <= 12, B = 12
+OK   dyadic class: (A+iB)/(1+i) is i times a square mod 8, not a square: eps = 1
+OK   (A + iB)/(-1 + i) = -F1 F2 F3 F4 exactly
+OK   nffactor over Q(i): irreducible factors of degrees [1, 1, 5, 5] (so F3, F4 are irreducible)
+OK   F2(pi), F3(pi), F4(pi) = [4, 1024, 1024 + 2048*I]
+OK   their norms are supported on [2, 5]
+     pairwise resultant norms, prime supports: [[1, 2, [2]], [1, 3, [2]], [1, 4, [2, 5]], [2, 3, [2, 5]], [2, 4, [2]], [3, 4, [2]]]
+OK   mod 5 the only finite residue with 1 +- d both squares (or zero with the other square) is 0
+OK   -pi mod 8 is neither an odd-norm square nor i times one (rules out j = 0)
+OK   -1 mod 8 is an odd-norm square and not i times one (forces eps = 0)
+OK   N(d^2 - pi) = d^4 - 2d^2 + 5 and 125 d^2 (d^4 - 2d^2 + 5) = X(X^2-10X+125) at X = 5d^2
+OK   boundary d = 0: (d^2 - pi)/pi = -1 = i^2 is a Gaussian square
+     conductor 100, discriminant [-1, 1; 2, 8; 5, 8]
+OK   torsion subgroup has order 2 (PARI elltors)
+OK   #E(F_3) = 2 and #E(F_7) = 10 (good reduction), so |E(Q)_tors| divides 2
+OK   ellrank (2-descent) bounds: [0, 0]
+OK   analytic rank 0, L(E,1) = 1.2630989622762394010139726420411036931
+OK   locally soluble classes for E: [1, 5] (contain the images 1 and 5 of O and (0,0))
+OK   locally soluble classes for E': [1, -1] (contain 1 and -1 = class of (0,0))
+     2^rank = |S(phi)| |S(phi')| / 4 = 1 with both Selmer groups attained: rank 0, unconditional
+part3_endpoint7.gp: all checks passed

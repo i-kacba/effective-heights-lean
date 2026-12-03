@@ -1,0 +1,28 @@
+    log(n D_t) mod 3^9: [12246, 7908, 3195, 10332, 18690]
+P=(0,7): z-part vanishes mod 3^12; valuations [1, 1, 2, 2, 1]; log/3 mod 27: [5, 17, 12, 15, 20]
+    log(n D_t) mod 3^9: [7176, 3195, 2805, 3381, 18069]
+P=(1,64): z-part vanishes mod 3^12; valuations [1, 2, 1, 1, 1]; log/3 mod 27: [16, 12, 17, 20, 2]
+    log(n D_t) mod 3^9: [17253, 13206, 1392, 6873, 13182]
+P=(4,23183): z-part vanishes mod 3^12; valuations [5, 1, 1, 1, 1]; log/3 mod 27: [0, 1, 5, 23, 20]
+    log(n D_t) mod 3^9: [2448, 14040, 15888, 2937, 7785]
+P=(-1,512): z-part vanishes mod 3^12; valuations [2, 3, 1, 1, 2]; log/3 mod 27: [6, 9, 4, 7, 3]
+log(n D_1) + log(n D_4) mod 3^10: [4746, 55767, 4197, 10254, 11568]
+referee matrix (logs of n D_t divided by 3, mod 9): [[5, 8, 3, 6, 2], [7, 3, 8, 2, 2], [0, 1, 5, 5, 2], [6, 0, 4, 7, 3]]
+equal to the author's matrix: True
+alternating maximal minors mod 3^11: [124881, 86523, 70476, 95916, 100266] valuations [1, 1, 1, 1, 1]
+annihilator (cofactors / 3) mod 3: [2, 2, 2, 1, 2] constant coefficient unit: True
+base divisor rejected: division by a polynomial with non-unit leading coefficient
+base divisor rejected: division by a polynomial with non-unit leading coefficient
+    log(n D_t) mod 3^9: [12246, 7908, 3195, 10332, 18690]
+P=(0,7): z-part vanishes mod 3^10; valuations [1, 1, 2, 2, 1]; log/3 mod 27: [5, 17, 12, 15, 20]
+    log(n D_t) mod 3^9: [7176, 3195, 2805, 3381, 18069]
+P=(1,64): z-part vanishes mod 3^10; valuations [1, 2, 1, 1, 1]; log/3 mod 27: [16, 12, 17, 20, 2]
+    log(n D_t) mod 3^9: [17253, 13206, 1392, 6873, 13182]
+P=(4,23183): z-part vanishes mod 3^10; valuations [5, 1, 1, 1, 1]; log/3 mod 27: [0, 1, 5, 23, 20]
+    log(n D_t) mod 3^9: [2448, 14040, 15888, 2937, 7785]
+P=(-1,512): z-part vanishes mod 3^10; valuations [2, 3, 1, 1, 2]; log/3 mod 27: [6, 9, 4, 7, 3]
+log(n D_1) + log(n D_4) mod 3^10: [4746, 55767, 4197, 10254, 11568]
+referee matrix (logs of n D_t divided by 3, mod 9): [[5, 8, 3, 6, 2], [7, 3, 8, 2, 2], [0, 1, 5, 5, 2], [6, 0, 4, 7, 3]]
+equal to the author's matrix: True
+alternating maximal minors mod 3^9: [6783, 7791, 11427, 17184, 1851] valuations [1, 1, 1, 1, 1]
+annihilator (cofactors / 3) mod 3: [2, 2, 2, 1, 2] constant coefficient unit: True

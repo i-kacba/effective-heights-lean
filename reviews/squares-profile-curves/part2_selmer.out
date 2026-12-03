@@ -1,0 +1,13 @@
+bnfcertify = 1 (762 ms)
+dyadic coordinates validated against nfislocalpower on 60 random elements
+independent dyadic images from Q_2-points: 3 at T = [-397, -395, -393]
+further independent images from quadratic divisors: [x^2 - 18*x - 11, x^2 - 18*x + 5, x^2 - 14*x - 7]
+dyadic image dimension found (modulo scalars): 6
+nonsquare scalars of Q_2 that become squares in both factors: [2]
+real points used: T = [-1598/353, -73/998, 78/229, 4286/229]; real image incl. -1 has dimension 4
+S-unit words (of 4096) after real / norm-parity / dyadic conditions: [256, 256, 32]
+=> fake Selmer group (mod Q^* = <-1>) has dimension 4; rank J(Q) <= 4 + 1 (kernel) - 1 (rational 2-torsion) = 4
+S-unit exponent words mod 2 of the three point images and of -1 (columns):
+[1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0; 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0; 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0; 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+rank over F_2: 3
+(1-theta)(4-theta) is a square in L: P1-P4 lies in the kernel of delta

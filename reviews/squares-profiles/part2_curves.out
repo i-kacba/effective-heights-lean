@@ -1,0 +1,27 @@
+first ten profiles: [(0, 5, 1), (0, 5, 7), (1, 0, 7), (0, 13, 7), (0, 7, 17), (0, 13, 17), (0, 17, 7), (7, 0, 17), (0, 11, 19), (0, 13, 23)]
+(0, 5, 1): J=24 degrees (24, 25, 25, 24) certificate OK genus 569
+(0, 5, 7): J=72 degrees (72, 73, 73, 72) certificate OK genus 1721
+(1, 0, 7): J=48 degrees (48, 49, 49, 48) certificate OK genus 1145
+(0, 13, 7): J=216 degrees (216, 217, 217, 216) certificate OK genus 5177
+(0, 7, 17): J=336 degrees (336, 337, 337, 336) certificate OK genus 8057
+(0, 13, 17): J=456 degrees (456, 457, 457, 456) certificate OK genus 10937
+(0, 17, 7): J=336 degrees (336, 337, 337, 336) certificate OK genus 8057
+(7, 0, 17): J=336 degrees (336, 337, 337, 336) certificate OK genus 8057
+(0, 11, 19): J=480 degrees (480, 481, 481, 480) certificate OK genus 11513
+(0, 13, 23): J=696 degrees (696, 697, 697, 696) certificate OK genus 16697
+genus column = 24(n1^2+n2^2) - 55 for all 103 rows: True
+search (0, 5, 1): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (1s)
+search (0, 5, 7): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (2s)
+search (1, 0, 7): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (1s)
+search (0, 13, 7): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (6s)
+search (0, 7, 17): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (12s)
+search (0, 13, 17): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (16s)
+search (0, 17, 7): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (11s)
+search (7, 0, 17): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (13s)
+search (0, 11, 19): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (25s)
+search (0, 13, 23): 5036 finite nonsingular parameters with H(t) <= 64; points with Z, Z+-d squares: [] (52s)
+Z(0) a rational square: 30; all of them survive the three columns: True
+only Z(infinity) square: [(0, 1, 29), (0, 7, 17), (0, 23, 65), (0, 47, 37), (0, 49, 41)]; of these surviving: [(0, 7, 17), (0, 23, 65), (0, 49, 41)]; failing (first prime): [((0, 1, 29), '2'), ((0, 47, 37), '2')]
+every survivor has a square boundary expression: True
+size floors 4 e^4 > A^(N^2): recomputed for all 103, mismatches with new_floor_power_10: 0
+total 140s

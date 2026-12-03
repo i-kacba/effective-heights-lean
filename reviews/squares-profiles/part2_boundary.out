@@ -1,0 +1,7 @@
+OK   (0,5,1): Z = 2x_1 - x_5: d^2 coefficient 14400/16807 = formula, nonzero
+OK   (0,5,7): Z = 2x_7 - x_5: d^2 coefficient 4939200 = formula, nonzero
+OK   (1,0,7): Z = (x_7 + x_1)/2: d^2 coefficient -98784/15625 = formula, nonzero
+OK   (0,13,7): Z = 2x_7 - x_13: d^2 coefficient 2170284480/1419857 = formula, nonzero
+OK   (0,29,1): Z = 2x_1 - x_29: d^2 coefficient 3441775680/115856201 = formula, nonzero
+OK   (7,0,17): Z = (x_17 + x_7)/2: d^2 coefficient -2426628960/371293 = formula, nonzero
+part2_boundary.gp: all checks passed
