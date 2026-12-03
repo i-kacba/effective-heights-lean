@@ -139,10 +139,10 @@ def exponential_bounds(x):
     return acc,acc-term*x/72
 
 
-def nonzero_central_value(k,gp):
+def nonzero_central_value(k,gp,m=32768):
     """Prove L(E,1) != 0 for root number +1 using outward rational bounds."""
-    m=32768
-    source=f"E=ellinit([0,0,0,0,{k}]);print([ellglobalred(E)[1],ellan(E,{m})]);\nquit;\n"
+    source=("default(nbthreads,1);default(parisizemax,256000000);\n"
+            f"E=ellinit([0,0,0,0,{k}]);print([ellglobalred(E)[1],ellan(E,{m})]);\nquit;\n")
     run=subprocess.run([gp,"-fq"],input=source,capture_output=True,text=True,timeout=60,check=True)
     conductor,coefficients=json.loads(run.stdout)
     if len(coefficients)!=m or coefficients[0]!=1:
@@ -190,10 +190,10 @@ def indices_for(factors, h0, proxy_limit):
     return found if recurse(r-1,Q(h0)) else None
 
 
-def choose_height(factors, torsion_order, target):
-    # Keep height 32 (beyond the historic root-box scale) even if it exceeds
+def choose_height(factors, torsion_order, target, minimum=32):
+    # Keep the starting height even if it exceeds
     # the soft point budget, unless it exceeds the hard resource limit.
-    h0=32
+    h0=minimum
     hard=max(4*target,6000)//torsion_order
     indices=indices_for(factors,h0,hard)
     while indices is None:
@@ -201,8 +201,8 @@ def choose_height(factors, torsion_order, target):
         if h0==0:
             raise ValueError("height point budget exhausted")
         indices=indices_for(factors,h0,hard)
-    if h0==32:
-        for h in HEIGHTS[1:]:
+    if h0==minimum:
+        for h in (h for h in HEIGHTS if h>minimum):
             expanded=indices_for(factors,h,target//torsion_order)
             if expanded is None:
                 break
@@ -235,7 +235,7 @@ def finite_adder(p):
     return plus
 
 
-def finite_candidates(indices,basis,torsion,p,root):
+def finite_candidates(indices,basis,torsion,p,root,helper=None,diagnostics=None):
     plus=finite_adder(p)
     basis_mod=[reduce_point(P,p) for P in basis]
     tors_mod=[reduce_point(P,p) for P in torsion]
@@ -265,6 +265,12 @@ def finite_candidates(indices,basis,torsion,p,root):
             values.setdefault(u,[]).append((j,vector))
     inverses=[pow(u,-1,p) for u in values]
     keys=list(values)
+    if diagnostics is not None:
+        diagnostics["modular_pairs"]=len(keys)*(len(keys)+1)//2
+    if helper is not None:
+        request = f"{p} {len(keys)}\n" + "".join(f"{u} {v}\n" for u,v in zip(keys,inverses))
+        answer = subprocess.run([helper],input=request,capture_output=True,text=True,check=True)
+        return {entry for i in map(int,answer.stdout.split()) for entry in values[keys[i]]}
     active=set()
     for i,u in enumerate(inverses):
         for j in range(i,len(inverses)):
@@ -290,6 +296,23 @@ def exact_points(active,basis,torsion):
             yield point
 
 
+def certify_basis(k,basis,torsion,gp):
+    factors,det_upper=prepare_forms(k,basis)
+    r=len(basis)
+    floor=Q(74,1000) if r==1 else lower_floor(k,torsion,Q(1,2))
+    gamma=GAMMA_POWERS[r] if r<len(GAMMA_POWERS) else r**r
+    index=isqrt((det_upper*gamma/floor**r)//1)
+    if index>=53:
+        floor=lower_floor(k,torsion,Q(4,5))
+        index=isqrt((det_upper*gamma/floor**r)//1)
+    if index>=53:
+        if index>2000:
+            raise ValueError(f"saturation budget (index upper bound {index})")
+        basis=saturate(k,basis,index+1,gp)
+        factors,det_upper=prepare_forms(k,basis)
+    return basis,factors,det_upper,index
+
+
 def class_result(data,target,gp,reuse):
     started=perf_counter()
     d=data[0]
@@ -308,13 +331,18 @@ def class_result(data,target,gp,reuse):
         if not cert:
             return row
         if r==0<s and w==1 and nonzero_central_value(k=16*d,gp=gp):
+            r=s=0
             row.update(rank=0,rank_lower=0,rank_upper=0,
-                       rank_certificate="rigorous_modular_L1_and_Kolyvagin",
-                       status="excluded_by_rank_floor_Prior",survivors=0)
-            return row
+                       rank_certificate="rigorous_modular_L1_and_Coates_Wiles")
         if r!=s:
             return row
-        if r<=1:
+        if r==0:
+            torsion=torsion_points(order,invariants,generators)
+            if len({P[0] for P in torsion if P is not None and P[0]>0})>=3:
+                raise ValueError("positive torsion abscissa count insufficient")
+            row.update(status="excluded_rank_zero_torsion",survivors=0)
+            return row
+        if r==1:
             row.update(status="excluded_by_rank_floor_Prior",survivors=0)
             return row
         if reuse and d in PART2:
@@ -332,20 +360,7 @@ def class_result(data,target,gp,reuse):
         for P in basis+[P for P in torsion if P is not None]:
             if P[1]**2!=P[0]**3+k:
                 raise ValueError("listed point off curve")
-        factors,det_upper=prepare_forms(k,basis)
-        floor=lower_floor(k,torsion,Q(1,2))
-        gamma=GAMMA_POWERS[r] if r<len(GAMMA_POWERS) else r**r
-        index=isqrt((det_upper*gamma/floor**r)//1)
-        if index>=53:
-            floor=lower_floor(k,torsion,Q(4,5))
-            index=isqrt((det_upper*gamma/floor**r)//1)
-        if index>=53:
-            if index>2000:
-                row["basis_certificate"]="saturation_budget"
-                row["index_bound"]=index
-                return row
-            basis=saturate(k,basis,index+1,gp)
-            factors,_=prepare_forms(k,basis)
+        basis,factors,_,index=certify_basis(k,basis,torsion,gp)
         row.update(basis_certificate="exact_height_index_and_PARIsaturation",index_bound=index)
         h0,vertices=choose_height(factors,order,target)
         for p,root in primes:

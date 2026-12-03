@@ -1,4 +1,5 @@
 \\ PARI/GP 2.17. Magnitude range supplied by CUBE_D_LO and CUBE_D_HI.
+\\ Set CUBE_MIN_RANK=1 to supply generators also on certified rank-one curves.
 default(nbthreads,1);
 default(parisizemax,384000000);
 default(factor_proven,1);
@@ -39,11 +40,19 @@ descent(d) = {
   my(start=getwalltime(), k=16*d, E=ellinit([0,0,0,0,k]));
   my(w=ellrootno(E), tors=elltors(E), state=ellrankinit(E));
   my(fields=certify_rank_fields(state), result=ellrank(state), basis=[], primers=[]);
-  if(result[2]>=2 && (result[1]!=result[2] || #result[4]<result[1]),
-    my(trial=alarm(4,ellrank(state,3,result[4])));
+  my(minrank=val_or("CUBE_MIN_RANK",2));
+  if(result[2]>=minrank && (result[1]!=result[2] || #result[4]<result[1]),
+    my(trial=alarm(val_or("CUBE_RETRY_SECONDS",4),ellrank(state,val_or("CUBE_RETRY_EFFORT",3),result[4])));
     if(type(trial)!="t_ERROR",result=trial);
   );
-  if(result[1]>=2 && result[1]==result[2] && #result[4]==result[1],
+  my(heegner_seconds=val_or("CUBE_HEEGNER_SECONDS",0));
+  if(heegner_seconds>0 && result[1]==1 && result[2]==1 && !#result[4],
+    my(point=alarm(heegner_seconds,ellheegner(E)));
+    if(type(point)=="t_VEC" && #point==2 && ellisoncurve(E,point) && !ellorder(E,point),
+      result[4]=[point]
+    );
+  );
+  if(result[1]>=minrank && result[1]==result[2] && #result[4]==result[1],
     basis=ellsaturation(E,result[4],53);
     primers=good_primes(k);
   );
@@ -53,11 +62,16 @@ descent(d) = {
          primers,getwalltime()-start]);
 };
 
+rank_or_error(d) = iferr(descent(d),err,print([d,"error",Str(errname(err))]));
+
 {
-for(m=val_or("CUBE_D_LO",1),val_or("CUBE_D_HI",300),
-  if(m>1 && vecmax(factor(m)[,2])>=6,next);
-  forstep(sign=-1,1,2,
-    iferr(descent(sign*m),err,print([sign*m,"error",Str(errname(err))]));
+my(selected=val_or("CUBE_D_LIST",[]));
+if(#selected,
+  foreach(selected,d,rank_or_error(d));
+,
+  for(m=val_or("CUBE_D_LO",1),val_or("CUBE_D_HI",300),
+    if(m>1 && vecmax(factor(m)[,2])>=6,next);
+    forstep(sign=-1,1,2,rank_or_error(sign*m));
   );
 );
 }
