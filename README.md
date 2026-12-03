@@ -103,7 +103,8 @@ recomputed here.
 | III | The general theorem for bases of dimension ≥ 2: in the class-dominant region (twist class large relative to the height of the base point) all rational points at which the sections become dependent lie on finitely many explicit relation loci. The complementary small-class set is NOT thin in general (counterexample on `P¹×P¹`, where the class is constant along one ruling), so the statement is a dichotomy by regions, not a density statement | Open (in progress) | no | `general/theorem/` |
 | I | Magic squares of squares: each axis has marked rank 2 or 3 (Heard); the three marks of an axis are independent when `2e² ≤ K_n^7`; relations of coefficient sizes `(1,2,3)`, `(1,2,5)`, `(3,4,5)` are excluded at every height | Prior (written, with kernel-checked inputs there) | no | [`docs/prior-work-squares.md`](docs/prior-work-squares.md) |
 | I | Magic squares of squares: Gram formula for the axis marks; at an odd prime the off-diagonal term of `2⟨P_i,P_j⟩` on one axis has absolute value exactly the common pole depth on the opposite axis, with explicit signs, dyadic and real terms | Written here; validated numerically on 2,868 pairs (residual below `3.2·10^-69`); referee in progress | no | [`squares/`](squares/REPORT.md) |
-| I | Magic squares of squares, both axes of rank two: explicit height bound and the anomalous curves through physical points | Open | index 2: refereed | `squares/`, `squares/exceptional/` |
+| I | Magic squares of squares, anomalous curves: every anomalous curve of the six-mark surface satisfies `[C:B]·deg B ≤ 160` and is detected by two Gaussian relations with coefficients of modulus ≤ `80⁴`; two anomalous quartics found so far, one through the positive real locus (`3r⁴ − 6r²(t²+1) − (t²−1)² = 0`) on which a parity argument excludes primitive rational boards; the eight-mark model also has index 2 (joint Gaussian rank ≤ 6) | Written here; exact computations with script; referee in progress | index 2: refereed | [`squares/exceptional/`](squares/exceptional/REPORT.md), `reviews/squares-exceptional/` |
+| I | Magic squares of squares, both axes of rank two: a finite algorithm producing a uniform bound `log e ≤ B` off the anomalous curves (28,561 approximating Gaussian matrices, explicit intersection numbers from character orthogonality, Riemann–Roch on the surface, Viada's explicit bound on the support curves in `E⁵`); `B` not yet evaluated. Complete list of anomalous curves: open | Written here (algorithm, not a number); referee in progress | index 2: refereed | [`squares/exceptional/`](squares/exceptional/REPORT.md), `squares/effective/` |
 
 Nothing in this repository is claimed as proven by this attack yet.
 
@@ -130,5 +131,6 @@ Two earlier attacks by the same owner (semi-magic squares of cubes; magic square
 unpublished. Their results are used here as inputs, credited as such, and carry the level **Prior** until
 they have been re-checked by this attack. Statement-level summaries:
 [`docs/prior-work-cubes.md`](docs/prior-work-cubes.md),
-[`docs/prior-work-squares.md`](docs/prior-work-squares.md). A detailed review of the cube attack is in
-[`reviews/prior-cubes/REVIEW.md`](reviews/prior-cubes/REVIEW.md).
+[`docs/prior-work-squares.md`](docs/prior-work-squares.md). Detailed reviews:
+[`reviews/prior-cubes/REVIEW.md`](reviews/prior-cubes/REVIEW.md),
+[`reviews/prior-squares/REVIEW.md`](reviews/prior-squares/REVIEW.md).

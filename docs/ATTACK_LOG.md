@@ -97,6 +97,11 @@ Dead ends get one sentence and stay in the log.
   every `δ > 0` already on `P¹×P¹` with the class constant along one ruling (positive lower density). Next
   attempt: state the general theorem on the class-dominant region only, and treat fibrations of constant
   class separately (`general/theorem/`).
+- Squares, exceptional locus (`squares/exceptional/`, referee assigned): a uniform degree bound for anomalous
+  curves, two anomalous quartics, the eight-mark model, and a finite algorithm for an explicit height bound
+  in the sector of two rank-two axes via character orthogonality and Riemann–Roch. Dead end: Viada's
+  Proposition 5.1 directly on the surface (`6 < 4·2`); it is used on the support curves in `E⁵` instead.
+  Next: evaluate the bound; complete the list of anomalous curves.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
