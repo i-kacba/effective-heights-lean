@@ -30,3 +30,5 @@ import EffectiveHeights.SquaresRankTwo.Assembly
 import EffectiveHeights.SquaresRankTwo.Schur
 import EffectiveHeights.SquaresRankTwo.SmallCover
 import EffectiveHeights.SquaresRankTwo.SmallCenterFloor
+import EffectiveHeights.SquaresRankTwo.AssemblyKernel
+import EffectiveHeights.SquaresRankTwo.AssemblyShortKernel

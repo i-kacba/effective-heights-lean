@@ -1,7 +1,13 @@
-import EffectiveHeights.SquaresRankTwo.CenterFloor
+module
+
+public import EffectiveHeights.SquaresRankTwo.CenterFloor
+import all Init.Data.Array.Basic
+
+public section
 
 namespace EffectiveHeights.Squares22
 
+set_option maxRecDepth 8192 in
 set_option maxHeartbeats 0 in
 theorem center_check_64 : centerCheck 64 = true := by decide +kernel
 

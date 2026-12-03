@@ -156,3 +156,47 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.Squares22.cover4` | The norm-four run yields the finite profile-pair cover at its checked stages. | Lean-verified | — |
 | `EffectiveHeights.Squares22.center_check_64` | The kernel verifies the finite centre check through 64. | Lean-verified | — |
 | `EffectiveHeights.Squares22.center_floor_64` | Every square board in the stated normalized form has central root greater than 64. | Lean-verified | — |
+| `EffectiveHeights.Squares22.checked19` | Kernel checks the square-root table and the unit-square chart normalization at 19. | Lean-verified | — |
+| `EffectiveHeights.Squares22.normalize_chart` | Square residues from a primitive board give a genuine lifted chart given successful root and chart checks. | Lean-verified modulo named hypotheses | `checked`, discharged at 19 by `checked19`. |
+| `EffectiveHeights.Squares22.charts19_smooth` | No chart at 19 has a singular middle and the chart table is closed under interchanging steps. | Lean-verified | — |
+| `EffectiveHeights.Squares22.run4_empty_at19` | The kernel checks that the norm-four profile-pair sieve is already empty at 19 alone. | Lean-verified | — |
+| `EffectiveHeights.Squares22.cover4_at19` | Two norm-four profiles passing the preliminary filters are incompatible on every chart at 19. | Lean-verified | — |
+| `EffectiveHeights.Squares22.unit_pair_shape_of_profile` | Both endpoint-ordered unit-pair profiles correspond to permutations of magnitudes (0,1,1). | Lean-verified | — |
+| `EffectiveHeights.Squares22.val_three_of_square_neighbors` | A nonconstant rational square progression centred at 1 has step of positive 3-adic valuation. | Lean-verified | — |
+| `EffectiveHeights.Squares22.midpoint_residual_excluded` | The midpoint residual equation contradicts the even valuation of a nonzero square. | Lean-verified | — |
+| `EffectiveHeights.Squares22.endpoint_residual_excluded` | The endpoint residual equation contradicts the possible 3-adic valuations of its two sides. | Lean-verified | — |
+| `EffectiveHeights.Squares22.finite_double_squares` | The abscissa of a finite rational double on the congruent-number curve is a nonzero square, and both step shifts are squares. | Lean-verified | — |
+| `EffectiveHeights.Squares22.double_of_positive_split` | Every point above three positive squares in arithmetic progression is a rational double on the congruent-number curve. | Lean-verified | — |
+| `EffectiveHeights.Squares22.no_group_progression` | A group progression of finite doubles cannot have three distinct abscissae in arithmetic progression in any order. | Lean-verified | — |
+| `EffectiveHeights.Squares22.norm_two_shapes` | A primitive row of norm at most two with even coefficient sum has magnitude shape (0,1,1) or (1,1,2). | Lean-verified | — |
+| `EffectiveHeights.Squares22.no_unit_pair_axis` | Distinct abscissae exclude every signed relation of magnitude shape (0,1,1) on an axis. | Lean-verified | — |
+| `EffectiveHeights.Squares22.no_progression_axis` | The 3-adic obstruction excludes every signed relation of magnitude shape (1,1,2) on an axis. | Lean-verified | — |
+| `EffectiveHeights.Squares22.HeightInputs22'.preliminary` | A primitive exact row of norm at most four passes the preliminary profile filters. | Lean-verified modulo named hypotheses | `HeightInputs22'.signedSums`. |
+| `EffectiveHeights.Squares22.no_board_22_kernel` | The finite norm-four cover at 19 excludes primitive boards with both marked ranks equal to two. | Lean-verified modulo named hypotheses | `HeightInputs22'.shortRows` (an exact primitive row of norm at most four on each axis), `HeightInputs22'.signedSums` (the row profile passes the signed-sum tests modulo 4 and 3), and `HeightInputs22'.reduction19` (the row passes `Allowed 4 19` in its genuine lifted chart). |
+| `EffectiveHeights.Squares22.no_board_22_short_of_floor` | The norm-two argument excludes primitive boards with both marked ranks equal to two given the centre threshold. | Lean-verified modulo named hypotheses | `HeightInputs22Short.shortRow`, `HeightInputs22Short.parity`, and `floor`, discharged by `center_floor_64` in the kernel assembly. |
+| `EffectiveHeights.Squares22.no_board_22_short_kernel` | The centre floor through 64 and the norm-two obstruction exclude primitive boards with both marked ranks equal to two. | Lean-verified modulo named hypotheses | `HeightInputs22Short.shortRow` (one exact primitive row of norm at most two on the first axis when the central root is at least 24) and `HeightInputs22Short.parity` (every exact relation on a primitive board has even coefficient sum). |
+
+## Scope of the squares exclusion
+
+The two kernel assemblies start with a primitive oriented board and both marked
+subgroups of rank exactly two. The [written theorem](../squares/THEOREM.md)
+treats ranks at most two on both axes, including a separate rank-one
+contradiction using the height lower bound for a generator and distinct
+abscissae. The norm-two assembly uses the written threshold of 24 via the
+kernel centre floor through 64. The independent kernel search through 8192
+remains in [the standalone formalisation](../squares/lean/README.md). Its
+reported 640 seconds of CPU would take the single-threaded CI check beyond
+15 minutes.
+
+The affine group law and rational valuations in Mathlib suffice to prove the
+3-adic progression obstruction. Dyadic parity requires an additional bridge
+from the integral model to its group of points near infinity. After scaling
+by `(x,y) = (4x',8y')`, the parameter `-x'/y'` must add modulo four on
+points of positive depth, giving the same nonzero class modulo the next
+filtration level for all three marks. Mathlib's reduction module handles the
+coefficients of integral models and their reduction types. The needed
+point-reduction homomorphism and first formal filtration quotient are still
+missing. The short-row deduction requires elliptic-curve canonical heights,
+their quantitative comparison with abscissa heights and common local pole
+depths, and the rank-two lattice bound applied to the resulting height pairing.
+The pinned Mathlib lacks those canonical-height results.
