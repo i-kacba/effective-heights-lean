@@ -1,0 +1,6 @@
+== 1. Discriminant bound over the sextic fields ==
+checked 340 subfields of Q(d^(1/6)), |d| <= 60 sixth-power-free; max ratio to (6log6+5log|d|)/6 = 1.0000
+== 2. Rational floor versus (1+x)/200 ==
+crossover x* = 3051/250; margin at x*: 0.00798; ratio bound 200C uses M_d >= (1+log|d|)/200
+== 3. Packet identities ==
+PASS

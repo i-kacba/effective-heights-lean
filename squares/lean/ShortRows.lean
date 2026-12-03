@@ -88,28 +88,8 @@ theorem no_unit_pair_axis (B : Board) (r : RelationRow) (h : UnitPairShape r) :
   · exact marks_ne_of_unit_pair B (by decide : (0 : Fin 3) ≠ 1) ha hb
       (by simpa [relationSum,hz] using hr)
 
-/-- The sharper written bound gives a second assembly needing just one axis,
-dyadic parity and the 3-adic group-progression obstruction. -/
-structure HeightInputs22Short : Prop where
-  shortRow : ∀ B : Board, Primitive B.m B.D B.S → B.Rank22 → 24 ≤ B.e.natAbs →
-    ∃ r : RelationRow, relationSum B.mark r = 0 ∧ PrimitiveRow r ∧ ∀ i, (r i).natAbs ≤ 2
-  parity : ∀ (B : Board) (r : RelationRow), Primitive B.m B.D B.S →
-    relationSum B.mark r = 0 → (r 0+r 1+r 2) % 2 = 0
-  progression : ∀ (B : Board) (r : RelationRow), Primitive B.m B.D B.S →
-    GroupProgressionShape r → relationSum B.mark r ≠ 0
-
-theorem no_board_22_short_of_floor (H : HeightInputs22Short)
-    (floor : ∀ B : Board, 24 ≤ B.e.natAbs) :
-    ¬ ∃ B : Board, Primitive B.m B.D B.S ∧ B.Rank22 := by
-  rintro ⟨B,hB,hRank⟩
-  obtain ⟨r,hr,hp,hb⟩ := H.shortRow B hB hRank (floor B)
-  rcases norm_two_shapes r hb hp (H.parity B r hB hr) with hu | hg
-  · exact no_unit_pair_axis B r hu hr
-  · exact H.progression B r hB hg hr
-
 #print axioms unit_pair_shape_of_profile
 #print axioms norm_two_shapes
 #print axioms no_unit_pair_axis
-#print axioms no_board_22_short_of_floor
 
 end Squares22
