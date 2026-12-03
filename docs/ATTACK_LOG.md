@@ -15,6 +15,13 @@ Dead ends get one sentence and stay in the log.
   published here, labelled as prior work.
 - Second wave of tracks: anomalous index of the gap embedding; referees for three unrefereed prior
   reports (count of marks, same-axis pairings, rank 2 by the Gram route); programmes A and B.
+- Review of the earlier cube attack's manuscript finished (summary in `docs/prior-work-cubes.md`). It
+  already contains qualitative finiteness of marked rank two and an effective but astronomically large
+  bound at rank one (`log Z < 1,629,000`). Its five walls, in order: explicit bounds at rank two; the
+  exceptional curves and moving parameters at rank three; ranks four to six, where a frozen-cross curve
+  removes every physical point from the open sets; the gap-curve product at rank nine and above; the
+  generic sector. Next: an effective version of rank two along the manuscript's own architecture
+  (`classical/rank2-effective/`).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

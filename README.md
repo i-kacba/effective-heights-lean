@@ -77,7 +77,9 @@ recomputed here.
 | I | Transversal Gram formula: Néron–Tate pairings of the three marks of a line as sums of local terms with uniform error | Prior (refereed there) | no | — |
 | I | Same-axis pairings, completing the 9×9 Gram matrix | Prior, unrefereed; referee in progress | no | `reviews/sameaxis/` |
 | I | Rank 1: no scalene packet is cyclic except `(1,−2,−3)`, hence rank ≥ 2 for every square of distinct positive cubes | Prior (refereed there) | no | — |
-| I | Rank 2: explicit height bound for squares | Open (the Gram route of the earlier attack did not close; referee in progress) | index 6: not yet recomputed | `classical/gram-cone/`, `reviews/gramrank2/` |
+| I | Two parallel packets of rank ≤ 1 (in particular marked rank ≤ 1): `log Z < 1,629,000` for the largest primitive root `Z` (Chow-height route; effective, far above any search range) | Prior | no | [`docs/prior-work-cubes.md`](docs/prior-work-cubes.md) |
+| I | Squares of marked rank exactly two form a finite set (qualitative: Habegger, offset descent, Faltings) | Prior (written; geometric steps refereed there, sublemmas kernel-checked there) | index 6 and 7: replayed by our reviewer, independent recomputation in progress | [`docs/prior-work-cubes.md`](docs/prior-work-cubes.md) |
+| I | Rank 2: explicit height bound for squares | Open (the Gram route of the earlier attack did not close; referee in progress) | index 6: not yet recomputed | `classical/gram-cone/`, `classical/rank2-effective/`, `reviews/gramrank2/` |
 | I | Rank 3: explicit height bound for squares | Open | index 6: not yet recomputed | `classical/gram-cone/` |
 | I | Rank-2 packets: the curves of lines with a given relation among the three marks | In progress | no | `classical/packet-rank2/` |
 | II | Programme A: components of the relation loci for ranks 4–6 | Open | — | `barrier/programme-a/` |
@@ -109,4 +111,5 @@ Each track folder has a `REPORT.md` and the scripts that reproduce its computati
 
 Two earlier attacks by the same owner (semi-magic squares of cubes; magic squares of squares) are
 unpublished. Their results are used here as inputs, credited as such, and carry the level **Prior** until
-they have been re-checked by this attack.
+they have been re-checked by this attack. Statement-level summary of the cube attack:
+[`docs/prior-work-cubes.md`](docs/prior-work-cubes.md).
