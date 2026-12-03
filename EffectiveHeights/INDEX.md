@@ -54,7 +54,27 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.RankOne.word_certificate_size` | The checked list contains 457 words. | Lean-verified | — |
 | `EffectiveHeights.RankOne.word_certificate_stats` | Checks the class counts and coefficient cutoffs for the 457 words. | Lean-verified | — |
 | `EffectiveHeights.RankOne.cyclicSpan_presentation` | Constructs an ordered integral word and torsion offsets from a cyclic span. | Lean-verified | — |
-| `EffectiveHeights.RankOne.rankOne_scalene_line` | The scalene cyclic-packet classification on the stated smooth locus. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` (height inputs) and `RankOneEliminationInputs` (the remaining unproved elementary eliminations `equalOrbit`, `pureWords`, `smallShifted`, `largeShifted`). |
+| `EffectiveHeights.RankOne.presentation_in_certificate` | A cyclic presentation has three equal indices or belongs to the certified word list. | Lean-verified modulo named hypotheses | `RankOneDeepInputs.height`, `.floor`, `.cyclicHeight`, `.cyclicPair` and `.gram`. |
+| `EffectiveHeights.RankOne.presentation_height_cap` | A certified word of index at least seven gives generator height at most 0.385382. | Lean-verified modulo named hypotheses | `RankOneDeepInputs.height`, `.floor`, `.cyclicHeight`, `.cyclicPair` and `.gram`. |
+| `EffectiveHeights.RankOne.packet_height_exp_cap` | The rational height comparison factor is below 729 at the certified generator height cap. | Lean-verified | — |
+| `EffectiveHeights.RankOne.PureFactors.Trace.normalizedTrace_complete` | The verified pure-word trace constraints leave only the normalized exceptional cases. | Lean-verified | — |
+| `EffectiveHeights.RankOne.pureWords_proved` | A certified word with vanishing offsets forces the exceptional ordinates. | Lean-verified | — |
+| `EffectiveHeights.RankOne.SmallShifted.covers_two` | The complete small-word certificate covers the order-two offset cases. | Lean-verified | — |
+| `EffectiveHeights.RankOne.SmallShifted.covers_three` | The complete small-word certificate covers the order-three offset cases. | Lean-verified | — |
+| `EffectiveHeights.RankOne.SmallShifted.ordinate_specializes` | For the certified fractions, the small sieve's ordinates specialize to the stated prime fields. | Lean-verified | — |
+| `EffectiveHeights.RankOne.SmallShifted.smallShifted_proved` | Every small certified shifted presentation is excluded. | Lean-verified modulo named hypotheses | `hfam : OffsetFamily L P`. |
+| `EffectiveHeights.ClearedReduction.affine_three_relation_specializes` | Specialization preserves the three-point relation under the stated affine-anchor and chart conditions. | Lean-verified | — |
+| `EffectiveHeights.RankOne.Sieve.direct_mask_row_from_parts` | Assembles a direct mask row from the checked coverage and bit identities. | Lean-verified | — |
+| `EffectiveHeights.RankOne.Sieve.direct_mask_bit` | A surviving bit of the direct mask agrees with the trace test at its case index. | Lean-verified | — |
+| `EffectiveHeights.RankOne.Sieve.order_two_masks_proved` | The kernel verifies every stored order-two mask row. | Lean-verified | — |
+| `EffectiveHeights.RankOne.Sieve.order_three_masks_proved` | The kernel verifies every stored order-three mask row. | Lean-verified | — |
+| `EffectiveHeights.RankOne.Sieve.normalized_rational_ordinate` | The normalized rational word ordinate agrees with the affine point-group operations. | Lean-verified | — |
+| `EffectiveHeights.RankOne.Sieve.shifted_ordinates_specialize` | The selected rational word ordinates specialize to the finite sieve ordinates under the stated residue conditions. | Lean-verified | — |
+| `EffectiveHeights.RankOne.Sieve.large_two_by_sieve` | The order-two mask sieve excludes every candidate in its large-word parameter box. | Lean-verified modulo named hypotheses | `maskChecks : MaskChecks 2 packedTwo`, discharged by `order_two_masks_proved`. |
+| `EffectiveHeights.RankOne.Sieve.large_three_by_sieve` | The order-three mask sieve excludes every candidate in its large-word parameter box. | Lean-verified modulo named hypotheses | `maskChecks : MaskChecks 3 packedThree`, discharged by `order_three_masks_proved`. |
+| `EffectiveHeights.RankOne.largeShifted_proved` | Every large certified shifted presentation is excluded. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `hfam : OffsetFamily L P`. |
+| `EffectiveHeights.RankOne.rankOne_scalene` | A cyclic presentation of a primitive, nonzero, scalene smooth packet forces the signed exceptional triple. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `MordellTorsionFamily`. |
+| `EffectiveHeights.RankOne.rankOne_scalene_line` | A primitive, nonzero, scalene smooth packet with nontorsion marks in a cyclic span modulo torsion is a permutation of `(1, −2, −3)` up to common sign. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `MordellTorsionFamily`. |
 | `EffectiveHeights.ProgrammeA.cross_products` | Frozen-cross product identity. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.cross_parameter` | Frozen-cross parameter identity. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.cross_centre` | Frozen-cross centre identity. | Lean-verified | — |
@@ -191,6 +211,45 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.CubeGrid.equal_marks_off_axes` | With injective row and column labels, equal marks at different cells share neither axis. | Lean-verified | — |
 | `EffectiveHeights.CubeGrid.equal_marks_iff_matched_readings` | Equal off-axis marks are equivalent to proportional Fermat readings on the remaining row and column. The gap multiplier is the cube of the reading scale. | Lean-verified | — |
 | `EffectiveHeights.CubeGrid.cellX_injective_of_disjoint_gap_classes` | With injective labels and disjoint row and column gap classes modulo rational cubes, all nine cell abscissae differ. | Lean-verified | — |
+
+## Uniform rank-one theorem for cubes
+
+The Lake library contains the full rank-one proof chain and its certificate
+data, mirrored from the standalone development at revision `a9f9086`.
+The main CI job builds it as part of `EffectiveHeights`. The finite checks
+use `decide +kernel` on the word, factor, identity, coverage and mask
+certificates. Small closed propositions also use `decide`. Arithmetic
+identities and inequalities use checked tactics including `ring`,
+`norm_num`, `linarith`, `nlinarith` and `omega`. The data elaborators
+load certificate values for these proofs. The independent enumeration
+and small-range cross-check remain in the [standalone replay](../classical/rank-one/PROOF.md#replay).
+
+`RankOneDeepInputs` supplies the following fields.
+
+- `height` gives the real-valued height function on each rational Mordell
+  model. Use the canonical height in half-abscissa normalization.
+- `floor` gives the uniform bound `37/500` for nontorsion points on the
+  smooth rational Mordell models. It needs the quantitative Mordell
+  height lower bound, including the small-range estimates.
+- `cyclicHeight` gives quadraticity under multiplication and invariance
+  under torsion translation. These are canonical-height properties.
+- `cyclicPair` gives the polarized pairing of two multiples with torsion
+  offsets. It follows from bilinearity and the vanishing on torsion.
+- `gram` gives the diagonal and off-diagonal bounds in each packet ordering.
+  It needs the local height decomposition and the packet-specific bounds
+  for the finite places and real place.
+- `naiveComparison` gives the parameter bound
+  `H(x(G)^3 / k) ≤ 72 * exp (6 * height k G)`. It needs the quantitative
+  Mordell comparison of naive and canonical height for that parameter.
+
+`MordellTorsionFamily` asks that on every such line with a cyclic
+presentation the three offsets are either all zero, all in
+`{O, (e, 0)}` with `e^3 = -k`, or all in
+`{O, (0, m), (0, -m)}` with `m^2 = k`. One route is the
+pointwise order bound from good reduction, followed by the two- and
+three-torsion equations and exclusion of nontorsion generators on
+the rank-zero classes `E_1` and `E_{-432}`.
+[Proof and exact dependencies](../classical/rank-one/PROOF.md#classification-dependencies)
 
 ## Scope of the squares exclusion
 

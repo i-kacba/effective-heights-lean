@@ -13,7 +13,8 @@ import EffectiveHeights.GramRankSpec
 import EffectiveHeights.LatticeLemma
 import EffectiveHeights.RankOne.HeightFloor
 import EffectiveHeights.RankOne.SieveCertificates
-import EffectiveHeights.RankOne.Classification
+import EffectiveHeights.RankOne.PureWord123
+import EffectiveHeights.RankOne.RankOne
 import EffectiveHeights.ProgrammeA
 import EffectiveHeights.Squares
 import EffectiveHeights.SquaresDuplication
