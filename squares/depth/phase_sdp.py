@@ -15,11 +15,18 @@ The last family contains the mark multiples a = C_eps e_i, the pair differences,
 every phase sublattice (so the Hermite form is implied).  It is imposed by cutting planes: solve,
 enumerate all short vectors of Z^3/Zc for the solution, add the violated ones, repeat.
 
+The enumeration of short vectors is complete: the basis of Z^3/Zc is first Lagrange-reduced for the
+solution's form, so that every vector with a^T G a <= K_D + 2 K_S (the largest possible right side)
+has coordinates of absolute value at most R = floor(sqrt(4 bound / (3 lambda_1))) + 1 <= BOXCAP.
+If R exceeds BOXCAP the box is truncated; this is counted and reported, and the verdict is then
+"feasible-truncated" (all vectors inside the box satisfy the inequality, vectors outside are unchecked).
+
 A profile is reported
-    feasible     a solution satisfies all lattice vectors up to the numerical tolerance TOL;
-    infeasible   the conic solver certifies infeasibility for all four real sign patterns
-                 (floating point: a numerical exclusion at leading order, not a proof);
-    undecided    neither within the iteration cap.
+    feasible            a solution satisfies ALL lattice vectors up to the numerical tolerance TOL;
+    feasible-truncated  as above, but only inside the truncated box;
+    infeasible          the conic solver certifies infeasibility for all four real sign patterns
+                        (floating point: a numerical exclusion at leading order, not a proof);
+    undecided           neither within the iteration cap.
 
 Usage:  phase_sdp.py [--workers 4] [--limit N] [--only-small] [--out FILE]
 """
@@ -113,14 +120,36 @@ def solve(q, sign, work):
     return "ok", (np.array(G.value), np.array(k.value), float(KD.value), np.array(r.value), float(sg.value))
 
 
+def reduce_basis(B, u, v):
+    """Lagrange reduction of the basis (u, v) for the positive definite binary form B."""
+    u, v = u.copy(), v.copy()
+    a, b, c = B[0, 0], B[0, 1], B[1, 1]
+    for _ in range(200):
+        if c < a:
+            u, v, a, c = v, u, c, a
+        k = int(round(b / a)) if a > 0 else 0
+        if k == 0:
+            break
+        v = v - k * u
+        c = c - 2 * k * b + k * k * a
+        b = b - k * a
+    return u, v, np.array([[a, b], [b, c]])
+
+
 def violated(q, sol, u, v):
-    """All classes a = x u + y v violating the depth-lattice inequality, most violated first."""
+    """All classes a = x u + y v violating the depth-lattice inequality, most violated first.
+
+    Returns (list, R, truncated).  With a reduced basis (|2b| <= a <= c) one has
+    a x^2 + 2 b x y + c y^2 >= (3/4) a max(x, y)^2, so the box below is complete unless truncated.
+    """
     Gm, k, KD = sol[0], sol[1], sol[2]
     Cs = signed_sums(q)
-    B = np.array([[u @ Gm @ u, u @ Gm @ v], [u @ Gm @ v, v @ Gm @ v]])
-    lam = max(np.linalg.eigvalsh(B)[0], 1e-9)
+    B0 = np.array([[u @ Gm @ u, u @ Gm @ v], [u @ Gm @ v, v @ Gm @ v]])
+    u, v, B = reduce_basis(B0, u, v)
+    lam = max(B[0, 0], 1e-12)
     bound = KD + 2 * float(np.sum(k)) + 1e-9
-    R = min(BOXCAP, int(ceil(sqrt(bound / lam))) + 1)
+    Rfull = int(sqrt(4 * bound / (3 * lam))) + 1
+    R = min(BOXCAP, Rfull)
     bad = []
     for x in range(0, R + 1):
         for y in range(-R, R + 1):
@@ -134,7 +163,7 @@ def violated(q, sol, u, v):
             if val < need - TOL:
                 bad.append((val - need, tuple(int(t) for t in a)))
     bad.sort()
-    return [a for _, a in bad], R
+    return [a for _, a in bad], Rfull, Rfull > BOXCAP
 
 
 def decide(q):
@@ -158,10 +187,9 @@ def decide(q):
                 verdict = "infeasible"; break
             if st != "ok":
                 verdict = "undecided"; break
-            bad, R = violated(q, sol, u, v)
+            bad, R, truncated = violated(q, sol, u, v)
             if not bad:
-                verdict = "feasible"
-                return q, "feasible", (sign, sol, len(work), R)
+                return q, ("feasible-truncated" if truncated else "feasible"), (sign, sol, len(work), R)
             work += [a for a in bad[:12] if a not in work]
         verdicts.append(verdict)
     if all(x == "infeasible" for x in verdicts):
@@ -189,7 +217,8 @@ def main():
                 Gm, k, KD, r, sg = sol
                 print("  heights", np.diag(Gm), " K_D", round(KD, 4), " sigma", round(sg, 4), " K_S", round(float(np.sum(k)), 4))
                 print("  phase masses (order ++, -+, +-, --):", k, " real terms", r, " real signs", sign)
-                print("  off-diagonal G_-0, G_-+, G_0+:", Gm[0, 1], Gm[0, 2], Gm[1, 2], "  lattice vectors imposed:", nw)
+                print("  off-diagonal G_-0, G_-+, G_0+:", Gm[0, 1], Gm[0, 2], Gm[1, 2], "  lattice vectors imposed:", nw,
+                      " short-vector box:", R, "(cap", str(BOXCAP) + ")")
         return 0
     with gzip.open(args.table, "rt") as fh:
         surv = [(int(r["left"]), int(r["middle"]), int(r["right"])) for r in csv.DictReader(fh) if r["first_prime"] == ""]
@@ -199,14 +228,19 @@ def main():
         step = max(1, len(surv) // args.limit)
         surv = surv[::step]
     print(f"profiles tested: {len(surv)}", flush=True)
-    tally = {"feasible": 0, "infeasible": 0, "undecided": 0}
+    tally = {"feasible": 0, "feasible-truncated": 0, "infeasible": 0, "undecided": 0}
     rows = []
+    largest = 0
     with Pool(args.workers) as pool:
         for q, verdict, info in pool.imap(decide, surv, chunksize=16):
             tally[verdict] += 1
             rows.append((q, verdict))
+            if info:
+                largest = max(largest, info[3])
     print("exact leading-order model with all lattice vectors:", tally)
-    for name in ("infeasible", "undecided"):
+    print(f"short-vector box: cap {BOXCAP}; largest box needed {largest}; "
+          f"profiles whose box was truncated: {tally['feasible-truncated']}")
+    for name in ("feasible-truncated", "infeasible", "undecided"):
         lst = [q for q, vd in rows if vd == name]
         print(f"{name} ({len(lst)}):", lst[:40])
     if args.out:

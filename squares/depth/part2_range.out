@@ -1,0 +1,8 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+part 1: boards over Z_p: 888; sum, difference and 106560 combinations agree with the fifth-order formula modulo p^(5s)
+part 2: p = 59, D = 153732358, v(f') = 5, order of the central mark modulo p: 15, depth of [C]P_0: 4
+        word (1, C - 2 - 59^4, 1 + 59^4): exact local relation at S = 59 u, u = 1 mod 59; nine cells squares: 1; gcd of the word: 1
+          v(Delta) = 4, v(Sigma) = 0;  depth of [C]P_0 = 4;  s + v(Delta) = 5;  2s + v(Sigma f') = 7;  first version of the report predicted 5
+        word (1, C - 2, 1): exact local relation at S = 59 u, u = 1 mod 59; nine cells squares: 1; gcd of the word: 1
+          v(Delta) = oo, v(Sigma) = 0;  depth of [C]P_0 = 4;  s + v(Delta) = oo;  2s + v(Sigma f') = 7;  first version of the report predicted 7
+failures: 0

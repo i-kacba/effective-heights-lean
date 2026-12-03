@@ -1,0 +1,6 @@
+profiles tested: 20349
+exact leading-order model with all lattice vectors: {'feasible': 20349, 'feasible-truncated': 0, 'infeasible': 0, 'undecided': 0}
+short-vector box: cap 400; largest box needed 167; profiles whose box was truncated: 0
+feasible-truncated (0): []
+infeasible (0): []
+undecided (0): []
