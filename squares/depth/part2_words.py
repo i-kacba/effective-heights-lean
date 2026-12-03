@@ -3,16 +3,15 @@
 
 For a magnitude word q = (a, b, c) (left, middle, right) the four phases eps = (eps_-, eps_+) have
     C = b + eps_- a + eps_+ c,   Delta = eps_+ c - eps_- a,   Sigma = eps_+ c + eps_- a.
-The script lists, for each word, what squares/depth/REPORT.md sections 1.2-1.5 and Theorem A allow:
-
-  2-adic   phases that can contain the prime 2, with the admissible s = v_2(S) >= 3:
-             C != 0:  v_2(Delta) <  s-2  and  v_2(C) = s-1+v_2(Delta),   or
-                      v_2(Delta) >= s-2  and  v_2(C) >= 2s-3;
-             C  = 0:  middle = 2 mod 4, endpoints odd, s = v_2(Delta)+1          (profile report, section 2)
-  3-adic   phases that can contain the prime 3, with the admissible s = v_3(S) >= 1:
-             C != 0:  v_3(Delta) <  s  and  v_3(C) = s+v_3(Delta),   or   v_3(Delta) >= s  and  v_3(C) >= 2s;
-             C  = 0:  v_3(Delta) = s+1
-           (only the congruence modulo p^(2s) is used when C != 0, and the cubic one when C = 0)
+The script lists, for each word, what Theorem A (squares/depth/REPORT.md) and the cusp logarithm
+(squares/profiles/REPORT.md, section 2) allow.  At p = 2 and p = 3 the relation reads
+    C L(m) + Delta O + Sigma V = 0,   L(m) a unit,   v_2(O) = s-1, v_2(V) = 2s-3;   v_3(O) = s, v_3(V) = 2s+1,
+so among the three valuations
+    2-adic   v_2(C),  s-1+v_2(Delta),  2s-3+v_2(Sigma)      the minimum occurs exactly twice   (s = v_2(S) >= 3)
+    3-adic   v_3(C),  s+v_3(Delta),    2s+1+v_3(Sigma)      the minimum occurs at least twice  (s = v_3(S) >= 1)
+(three 2-adic units cannot cancel).  For C = 0 this gives s = v_2(Delta)+1 with middle = 2 mod 4, and
+v_3(Delta) = s+1.  The first version of this script used only the congruence modulo p^(2s), which is weaker
+when v_p(Delta) is large; the referee's remark on (3,8,5) is the difference.
   rigidity the chi_12 argument of THEOREM.md section 3: a mark of coefficient magnitude 1 or 3 has
            chi_12(ordinate) = 1, so with rho_i = eps_i(2) eps_i(3):
              middle rigid:      rho_i = 1 for every rigid endpoint;
@@ -30,16 +29,16 @@ from argparse import ArgumentParser
 import csv
 import gzip
 from itertools import product
+from math import inf
 from pathlib import Path
 import sys
 
 PH = [(1, 1), (-1, 1), (1, -1), (-1, -1)]
-INF = 10**9
 
 
 def val(n, p):
     if n == 0:
-        return INF
+        return inf
     n = abs(n)
     v = 0
     while n % p == 0:
@@ -58,29 +57,19 @@ def phases(q):
 
 def two_adic(q, ph, smax=12):
     """Admissible s = v_2(S) >= 3 for the prime 2 in this phase."""
-    a, b, c = q
-    C, D = ph["C"], ph["D"]
-    if C == 0:
-        if b % 4 == 2 and a % 2 == 1 and c % 2 == 1 and val(D, 2) + 1 >= 3:
-            return [val(D, 2) + 1]
-        return []
     out = []
     for s in range(3, smax + 1):
-        vD, vC = val(D, 2), val(C, 2)
-        if (vD < s - 2 and vC == s - 1 + vD) or (vD >= s - 2 and vC >= 2 * s - 3):
+        terms = [val(ph["C"], 2), val(ph["D"], 2) + s - 1, val(ph["S"], 2) + 2 * s - 3]
+        if terms.count(min(terms)) == 2:
             out.append(s)
     return out
 
 
 def three_adic(q, ph, smax=8):
-    C, D = ph["C"], ph["D"]
-    if C == 0:
-        s = val(D, 3) - 1
-        return [s] if s >= 1 else []
     out = []
     for s in range(1, smax + 1):
-        vD, vC = val(D, 3), val(C, 3)
-        if (vD < s and vC == s + vD) or (vD >= s and vC >= 2 * s):
+        terms = [val(ph["C"], 3), val(ph["D"], 3) + s, val(ph["S"], 3) + 2 * s + 1]
+        if terms.count(min(terms)) >= 2:
             out.append(s)
     return out
 
@@ -168,6 +157,7 @@ def main():
           "empty phases | unit phases: C and central orders | sum of C^2 over unit phases |")
     print("|---|---|---|---|---|---:|---|---:|")
     mismatch = 0
+    sharper = set()
     excluded = []
     for r in words:
         q = (int(r["left"]), int(r["middle"]), int(r["right"]))
@@ -180,25 +170,32 @@ def main():
         # cross-check with the caps recorded by the profile report
         if c["s2"] and max(c["s2"]) != int(r["depth_2_cap"]):
             mismatch += 1
+            sharper.add(q)
             print(f"   note: largest v_2(S) here {max(c['s2'])}, profile report cap {r['depth_2_cap']}")
         if c["s3"] and max(c["s3"]) != int(r["depth_3_cap"]):
             mismatch += 1
+            sharper.add(q)
             print(f"   note: largest v_3(S) here {max(c['s3'])}, profile report cap {r['depth_3_cap']}")
     print(f"words with no consistent phases of 2 and 3 (excluded at every height by these digits): {excluded}")
-    print(f"disagreements with depth_2_cap / depth_3_cap of the profile report: {mismatch}")
+    print(f"largest admissible valuation below depth_2_cap / depth_3_cap of the profile report: "
+          f"{mismatch} fields on {len(sharper)} words: {sorted(sharper, key=lambda t: (max(t), t))}")
 
     # whole residual list: same comparison
     mm = 0
     none = 0
+    above = 0
     for r in rows:
         q = (int(r["left"]), int(r["middle"]), int(r["right"]))
         c = card(q)
         if not c["n_joint"]:
             none += 1
             continue
+        if max(c["s2"]) > int(r["depth_2_cap"]) or max(c["s3"]) > int(r["depth_3_cap"]):
+            above += 1
         if max(c["s2"]) != int(r["depth_2_cap"]) or max(c["s3"]) != int(r["depth_3_cap"]):
             mm += 1
-    print(f"all {len(rows)} residual words: excluded by these digits {none}; cap disagreements {mm}")
+    print(f"all {len(rows)} residual words: excluded by these digits {none}; "
+          f"words with a largest valuation below the cap {mm}, above the cap {above}")
 
     if args.all:
         with gzip.open(args.table, "rt") as fh:

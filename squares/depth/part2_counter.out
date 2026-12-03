@@ -1,0 +1,36 @@
+k = 1:
+t = 1/1   log H(t) = 0.E-38   n = 6   log n = 1.7917594692280550008
+   hhat(U1) + hhat(U2) = 3.554503499358476959   log g = 0.E-38   log|uv| = 1.0986122886681096914   regulator = 0.E-57
+   log g / (hhat+hhat) = 0.E-38   log g / log n = 0.E-38   defect(1/160, 1/2) = -0.9180953814850179814   defect(1/160, 0.99) = -1.7960575214067649318
+   dependent pair (rank one): not a member of the counter-family
+k = 3:
+t = 167/13   log H(t) = 5.117993812416755108   n = 54426   log n = 10.904597259842999139
+   hhat(U1) + hhat(U2) = 38.39514229655806576   log g = 7.519149957669823282   log|uv| = 9.716374535006042665   regulator = 367.0451817887183203
+   log g / (hhat+hhat) = 0.19583597059214123073   log g / log n = 0.6895394463910794234   defect(1/160, 1/2) = 1.8268816883948358014   defect(1/160, 0.99) = -3.516370968928233777
+   v_2(x(U_1)/n) = -3   v_2(x(U_2)/n) = -3   (a board pair has at most -5)
+   B1: completions that are abscissae of rational points: 0 (doubles: 0)    B2: rational P with x(P+U1) + x(P+-U2) = 2x(P) (eliminant degree 10): 0, of which three doubles: 0;  the same for (2U1, 2U2): 0, three doubles: 0
+k = 5:
+t = 664777/330443   log H(t) = 13.407206925053650463   n = 10316309466   log n = 23.056991923158444052
+   hhat(U1) + hhat(U2) = 106.54823117779561356   log g = 25.912679144055775152   log|uv| = 27.011291432723884844   regulator = 2838.008542671350181
+   log g / (hhat+hhat) = 0.24320140144622047044   log g / log n = 1.1238534163699419389   defect(1/160, 1/2) = 13.718256737615330541   defect(1/160, 0.99) = 2.420330695267692956
+   v_2(x(U_1)/n) = -3   v_2(x(U_2)/n) = -3   (a board pair has at most -5)
+   B1: completions that are abscissae of rational points: 0 (doubles: 0)    B2: rational P with x(P+U1) + x(P+-U2) = 2x(P) (eliminant degree 10): 0, of which three doubles: 0;  the same for (2U1, 2U2): 0, three doubles: 0
+k = 7:
+t = 59381815249/197948239271   log H(t) = 26.011271415642118714   n = 306415643479379795027526   log n = 54.07922944518019672
+   hhat(U1) + hhat(U2) = 211.08169495077484564   log g = 51.78851837282761106   log|uv| = 52.88713066149572075   regulator = 11138.074441671663757
+   log g / (hhat+hhat) = 0.24534822114681671054   log g / log n = 0.9576415733756956305   defect(1/160, 1/2) = 23.429643056795169912   defect(1/160, 0.99) = -3.069179371343126479
+   v_2(x(U_1)/n) = -3   v_2(x(U_2)/n) = -3   (a board pair has at most -5)
+   B1: completions that are abscissae of rational points: 0 (doubles: 0)    B2: rational P with x(P+U1) + x(P+-U2) = 2x(P) (eliminant degree 10): 0, of which three doubles: 0
+k = 9:
+t = 11184319016899263311/2836414255938331991   log H(t) = 43.86104438337832780   n = 185816017093227395541888394226349172794   log n = 88.11782037654902920
+   hhat(U1) + hhat(U2) = 348.9137275047219262   log g = 84.14500144279957920   log|uv| = 87.44083830880390827   regulator = 30431.536439948898280
+   log g / (hhat+hhat) = 0.24116277122304059071   log g / log n = 0.9549146935685356079   defect(1/160, 1/2) = 37.90538045762055256   defect(1/160, 0.99) = -5.272351526888471749
+   v_2(x(U_1)/n) = -3   v_2(x(U_2)/n) = -3   (a board pair has at most -5)
+   B1: completions that are abscissae of rational points: 0 (doubles: 0)    B2: rational P with x(P+U1) + x(P+-U2) = 2x(P) (eliminant degree 10): 0, of which three doubles: 0
+independent members: 4
+   log g = 7.519149957669823282   (hhat+hhat)/4 = 9.598785574139516439   log n = 10.904597259842999139   log g / log n = 0.6895394463910794234
+   log g = 25.912679144055775152   (hhat+hhat)/4 = 26.637057794448903390   log n = 23.056991923158444052   log g / log n = 1.1238534163699419389
+   log g = 51.78851837282761106   (hhat+hhat)/4 = 52.77042373769371141   log n = 54.07922944518019672   log g / log n = 0.9576415733756956305
+   log g = 84.14500144279957920   (hhat+hhat)/4 = 87.22843187618048155   log n = 88.11782037654902920   log g / log n = 0.9549146935685356079
+boards over Z_2: 720;  2880 differences with v_2(x(T)) in {-2, 2 - 2 v_2(S)};  12960 even multiples with v_2(x([M]P_i)) = -2 v_2(M);  hence v_2(xi) <= -5 for every pair used in Theorem C
+failures: 0
