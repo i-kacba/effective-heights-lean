@@ -54,6 +54,11 @@ Dead ends get one sentence and stay in the log.
 - The rank-two witness of the leading-order model was confirmed in exact arithmetic by the referee of the
   prior report, who also identified the missing constraint: a floor for a combination with non-unit
   Eisenstein coefficients, which forces equal marks and contradicts distinct ordinates in a row.
+- Stage 0, cell side (`classical/geometry/`, referee assigned): index 6 for the nine marks and 2 for the
+  packet, proved independently of the earlier attack by a matroid computation on the `K_{3,3}` incidence
+  graph; degrees 18 and 472,392; frozen-cross curve of genus 82. First explicit number from the
+  literature route: rank-one packet points have `ĥ < 2·10^56` (Viada's normalisation). Checcoli–Veneziano–
+  Viada's torsion-anomalous point theorems do not apply directly to rank-one packet points.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
