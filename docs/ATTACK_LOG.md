@@ -414,6 +414,7 @@ Dead ends get one sentence and stay in the log.
 - Lean, rank one for cubes: the last elementary premise (rational points of y^2 = x^3 + 1) is proved by descent; `rankOne_scalene_line` now assumes only the height inputs `RankOneDeepInputs`.
 - Lean, squares theorem: kernel-checked from four height estimates per axis (`TwoAxisHeightBounds`); the coupled depth inequality, the Gram criterion, the board arithmetic and the numerical comparisons are theorems.
 - Cubes, rank two, third uniform report (unrefereed): a global charge from coherent rectangles gives h/mu < 31,000 on a named sector (charged mass at least h/10); one determinant-six record excluded over Q_5.
+- Cubes, rank two, uniform model refereed (no defect; scope repairs): the 1 - omega depth identity holds at places above p >= 5 (not at 2 or 3) and is a correct local ingredient, not a cross-axis identity; the feasible family stands and also passes the rectangle exclusion.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

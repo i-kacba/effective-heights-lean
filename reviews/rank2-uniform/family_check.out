@@ -1,0 +1,25 @@
+Claim (i): exact checks of the family, n = 0 (base point) and moving n
+cone: Gram = sum of singleton generators (comonotone coupling) + signed axis units; exact
+metric/PART4/PART5 homogeneous tests pass; R = 24430050/9250037 (2.6411), C = 63840100/22250089 (2.8692)
+metric/PART4/PART5 homogeneous tests pass; R = 3892050/1480037 (2.6297), C = 10176100/3560089 (2.8584)
+metric/PART4/PART5 homogeneous tests pass; R = 966050/370037 (2.6107), C = 2528100/890089 (2.8403)
+metric/PART4/PART5 homogeneous tests pass; R = 97860050/37000037 (2.6449), C = 255680100/89000089 (2.8728)
+metric/PART4/PART5 homogeneous tests pass; R = 9798600050/3700000037 (2.6483), C = 25596800100/8900000089 (2.8760)
+metric/PART4/PART5 homogeneous tests pass; R = 979986000050/370000000037 (2.6486), C = 2559968000100/890000000089 (2.8764)
+metric/PART4/PART5 homogeneous tests pass; R = 979999986000000050/370000000000000037 (2.6486), C = 2559999968000000100/890000000000000089 (2.8764)
+metric/PART4/PART5 homogeneous tests pass; R = 98/37 (2.6486), C = 256/89 (2.8764)
+       n           mu         R/mu         C/mu    max Delta (12a) eq     |w|^2   demand      g57
+       0   2.3632e-14   1.1208e+14   1.2172e+14 41953721794725        0   0.08647  0.99639  0.99458
+       1   2.3629e-18   1.1048e+18   1.2020e+18 419579171669044725        0   0.06460  0.99639  0.99458
+       2   1.3056e-16   2.0141e+16   2.1893e+16 7593623644845225        0   0.07514  0.99639  0.99458
+       5   9.4526e-20   2.7940e+19   3.0354e+19 10488472402403044725        0   0.08184  0.99639  0.99458
+      10   2.3632e-20   1.1192e+20   1.2157e+20 41953763748446794725        0   0.08414  0.99639  0.99458
+     100   4.0174e-21   6.5920e+20   7.1590e+20 246786601260365987925        0   0.08623  0.99639  0.99458
+    1000   2.3868e-22   1.1097e+22   1.2051e+22 4153833841477264572225        0   0.08644  0.99639  0.99458
+ 1000000   2.3632e-30   1.1208e+30   1.2172e+30 419537217947250041953721794725        0   0.08647  0.99639  0.99458
+base point: hard word |w|^2 = 1930/22321, type-1 demand = 66721/66963
+(12a): rectangles through the moving cell that could close for some n: none
+(12a): rectangles not through the moving cell are fixed and checked unequal above
+min over sampled n of g57 - |w|^2 = 0.90811; claimed lower bound 49/50 - 4/25 = 0.82
+comparison family (Coupled Packets III): violates the transversal upper bound, PART5 (5) and (12a) for N = 1, 2, 5, 50
+three-colour example metric: cross {Fraction(1, 1)}, between columns {Fraction(1, 1)}, between rows [Fraction(3, 2), Fraction(3, 2), Fraction(2, 1)]

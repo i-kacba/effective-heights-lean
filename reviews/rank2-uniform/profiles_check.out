@@ -1,0 +1,5 @@
+equal positive profile, zero-difference patterns (counts over the box):
+  all nine: 5
+  corner + opposite block: 72
+  one axis: 36
+(s+tw)(A+wB) expansion: max error 5.69e-15; eigen-check 1/10, 9/10 (and off-diagonal 0): max error 6.66e-16

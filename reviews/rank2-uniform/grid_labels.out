@@ -1,0 +1,2 @@
+boards 227; G1 label checks 27018, failures 0; G2 balance failures 0; split primes 2641
+G3 places with all nine isogenous depths positive: 473 (of which p >= 11: 407); equal-profile patterns: ["all", 319; "axis", 50; "corner+block", 74]

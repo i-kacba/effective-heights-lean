@@ -1,0 +1,35 @@
+normalisation: ellheight(P) = 1.220367, h(x(2^6 P))/4^6 = 1.220466
+d = 6250: 1 generator(s) used
+d = -12500: 1 generator(s) used
+d = 18750: 1 generator(s) used
+d = 1029: 1 generator(s) used
+d = -1029: 1 generator(s) used
+d = 17: 1 generator(s) used
+d = -11: no points from ellrank, skipped
+d = 10: no points from ellrank, skipped
+d = 75: no points from ellrank, skipped
+d = 750: 1 generator(s) used
+d = 1250: no points from ellrank, skipped
+d = 9375: no points from ellrank, skipped
+d = -10: no points from ellrank, skipped
+d = -175: 1 generator(s) used
+d = 77: 1 generator(s) used
+d = 98: 1 generator(s) used
+d = -7203: 1 generator(s) used
+d = 322102: no points from ellrank, skipped
+d = 325: 1 generator(s) used
+d = 62: 1 generator(s) used
+d = -43: 1 generator(s) used
+d = 3587045: 2 generator(s) used
+d = 7054567: no points from ellrank, skipped
+d = 37: no points from ellrank, skipped
+d = -26: 1 generator(s) used
+curves used 16, rational points 104
+A1 exact isogeny invariant: 104 checks, 0 failures
+A2 depth identity at p>=5: 903 place checks, 0 failures
+   (p = 2: 28 of 104 records violate the p>=5 formula; p = 3: 88 of 104)
+A3 |v(f)| = v(t)^+ at primes of Q(sqrt d): 1430 checks, 0 failures (240 with positive Cayley depth)
+A4 ramified bounds: 132 checks, 0 failures; minimum observed e_p(lambda P) by v_p(16d) mod 6 = 1..5: [1/6, 1/3, 0, 2/3, 5/6]
+A5 max |hhat(lambda P) - 3 hhat(P)| = 3.01 e-36; min of hhat(lambda P) - (F - 0.677) = 0.4640 (must be >= 0)
+A6 p=2, P=1*G on d=17: v_p(t)=5, e_p(lambda P)=2/3 but e_p(P)+v_p(t)^+/3=5/3
+A6 p=3, P=1*G on d=17: v_p(t)=0, e_p(lambda P)=1/2 but e_p(P)+v_p(t)^+/3=0

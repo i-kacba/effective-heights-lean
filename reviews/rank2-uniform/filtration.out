@@ -1,0 +1,3 @@
+configurations 84 (rank-two curves 16d, |d| <= 60, good p in [11, 60]); marks with positive Cayley depth 251
+F2 determinant filtration: 3024 independent pairs, 0 failures
+F3 isogenous floor: 0 failures; min of 3 mu - (F_lambda - 0.677) = 1.3462
