@@ -265,6 +265,9 @@ Dead ends get one sentence and stay in the log.
   `3.6·10^9`; the genus-four Jacobian is simple of rank ≥ 4, so Chabauty does not apply. Unrefereed.
 - Squares of squares, referee's verdict on the Gram formula (`reviews/squares-gram/`): correct, no defect;
   the coupling between the axes is an exact identity at every odd prime.
+- Squares of squares, anomalous curves (`squares/exceptional/PART3.md`): classified up to degree 3 (none
+  through the physical locus); quartic charts timed out; boundary sections bound `log e` by about 211 on
+  393 of 465 orbits. Unrefereed.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

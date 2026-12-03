@@ -1,0 +1,21 @@
+CONTROLS, 15s, 2 GiB
+{"name": "J0", "equation": "3*r^4 - 6*r^2*t^2 - t^4 - 6*r^2 + 2*t^2 - 1", "rank_at_most_4": true, "rank": 4}
+{"name": "J1", "equation": "5*r^4 - 2*r^2*t^2 + t^4 - 2*r^2 - 2*t^2 + 1", "rank_at_most_4": true, "rank": 4}
+{"name": "ordinary cubic A", "equation": "r^3 - r*t^2 + 3*r*t - t^2 - r - t", "rank_at_most_4": false, "rank": 6}
+{"name": "ordinary cubic B", "equation": "r^3 - r*t^2 - r + 2*t", "rank_at_most_4": false, "rank": 6}
+EXIT 0
+SYSTEM degree 4 lead 0, 15s, 2 GiB
+{"stage": "entries", "degree": 4, "lead": 0, "equation": "r^4 + r^3*t*c0 + r^2*t^2*c1 + r*t^3*c2 + t^4*c3 + r^3*c4 + r^2*t*c5 + r*t^2*c6 + t^3*c7 + r^2*c8 + r*t*c9 + t^2*c10 + r*c11 + t*c12 + c13"}
+EXIT 124
+SYSTEM degree 4 lead 1, 15s, 2 GiB
+{"stage": "entries", "degree": 4, "lead": 1, "equation": "r^3*t + r^2*t^2*c0 + r*t^3*c1 + t^4*c2 + r^3*c3 + r^2*t*c4 + r*t^2*c5 + t^3*c6 + r^2*c7 + r*t*c8 + t^2*c9 + r*c10 + t*c11 + c12"}
+EXIT 124
+SYSTEM degree 4 lead 2, 15s, 2 GiB
+{"stage": "entries", "degree": 4, "lead": 2, "equation": "r^2*t^2 + r*t^3*c0 + t^4*c1 + r^3*c2 + r^2*t*c3 + r*t^2*c4 + t^3*c5 + r^2*c6 + r*t*c7 + t^2*c8 + r*c9 + t*c10 + c11"}
+EXIT 124
+SYSTEM degree 4 lead 3, 15s, 2 GiB
+{"stage": "entries", "degree": 4, "lead": 3, "equation": "r*t^3 + t^4*c0 + r^3*c1 + r^2*t*c2 + r*t^2*c3 + t^3*c4 + r^2*c5 + r*t*c6 + t^2*c7 + r*c8 + t*c9 + c10"}
+EXIT 124
+SYSTEM degree 4 lead 4, 15s, 2 GiB
+{"stage": "entries", "degree": 4, "lead": 4, "equation": "t^4 + r^3*c0 + r^2*t*c1 + r*t^2*c2 + t^3*c3 + r^2*c4 + r*t*c5 + t^2*c6 + r*c7 + t*c8 + c9"}
+EXIT 124

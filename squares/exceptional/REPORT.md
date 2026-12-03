@@ -134,7 +134,7 @@ The two squared row norms $u,v$ lie in $[10,23]$ and the entries in $[-4,4]$. Th
  D_\Phi^2=32uv-160(u+v)+480\ge480,\qquad
  D_\Phi\cdot L_\Phi=32uv-80(u+v)>0 .
 \]
-There are 338 eligible rows, or 169 up to sign, giving at most $169^2=28{,}561$ matrices for this sector. Sign reversal preserves $L_\Phi$. One finite menu works regardless of step classes.
+The rounding cubes of 314 rows intersect the sphere of radius four, giving 157 rows up to sign and $157^2=24{,}649$ matrices for this sector before further symmetries. Sign reversal preserves $L_\Phi$. This menu works for distinct or coincident classes. [Exact count and orbit reduction](PART2.md)
 
 For completeness a larger menu also handles all joint Gaussian ranks $\le N-2$. In the complex annihilator take two orthonormal rows, scale by 16 for $N=6$ or 20 for $N=8$, and round real and imaginary parts. The sum of squared errors is at most $N$. The height comparison follows by extending the canonical-height space with the complex structure from $[i]$, which is an isometry. The rounded singular values lie in $[13,19]$ or $[17,23]$, respectively. For $\ell=7$ on $T_6$ or $\ell=9$ on $T_8$, $L_\Phi-\ell M$ has positive square and positive intersection with the nef $L_\Phi$, by the displayed intersection formulas. For instance on $T_8$ the lower bound for $L_\Phi^2$ is $128\cdot17^4$ and the upper bound for $2\ell L_\Phi M$ is $18\cdot448\cdot2\cdot23^2$. The roundings and spectral constraints specify finite Gaussian matrix menus.
 
