@@ -1,0 +1,466 @@
+row,column,height_bound_over_log2,sieve_B,status
+004,004,47/46,0,boundary certificate
+004,014,173/3,13,boundary certificate
+004,023,63,15,boundary certificate
+004,024,241/3,19,boundary certificate
+004,032,63,15,boundary certificate
+004,033,89,21,boundary certificate
+004,040,47/46,0,boundary certificate
+004,041,173/3,13,boundary certificate
+004,042,241/3,19,boundary certificate
+004,104,173/3,13,boundary certificate
+004,113,229/3,18,boundary certificate
+004,114,281/3,22,boundary certificate
+004,123,103,24,boundary certificate
+004,124,129,31,boundary certificate
+004,131,229/3,18,boundary certificate
+004,132,103,24,boundary certificate
+004,133,413/3,33,boundary certificate
+004,141,281/3,22,boundary certificate
+004,142,129,31,boundary certificate
+004,203,63,15,boundary certificate
+004,204,241/3,19,boundary certificate
+004,213,103,24,boundary certificate
+004,214,129,31,boundary certificate
+004,222,335/3,26,boundary certificate
+004,223,439/3,35,boundary certificate
+004,232,439/3,35,boundary certificate
+004,233,569/3,45,boundary certificate
+004,303,89,21,boundary certificate
+004,313,413/3,33,boundary certificate
+004,323,569/3,45,boundary certificate
+014,014,85,20,boundary certificate
+014,023,283/3,22,boundary certificate
+014,024,335/3,26,boundary certificate
+014,032,283/3,22,boundary certificate
+014,033,361/3,29,boundary certificate
+014,040,173/3,13,boundary certificate
+014,041,85,20,boundary certificate
+014,042,335/3,26,boundary certificate
+014,104,85,20,boundary certificate
+014,113,311/3,25,boundary certificate
+014,114,121,29,boundary certificate
+014,123,403/3,32,boundary certificate
+014,124,481/3,38,boundary certificate
+014,131,311/3,25,boundary certificate
+014,132,403/3,32,boundary certificate
+014,133,169,40,boundary certificate
+014,141,121,29,boundary certificate
+014,142,481/3,38,boundary certificate
+014,203,283/3,22,boundary certificate
+014,204,335/3,26,boundary certificate
+014,213,403/3,32,boundary certificate
+014,214,481/3,38,boundary certificate
+014,222,143,34,boundary certificate
+014,223,533/3,42,boundary certificate
+014,232,533/3,42,boundary certificate
+014,233,221,53,boundary certificate
+014,303,361/3,29,boundary certificate
+014,313,169,40,boundary certificate
+014,323,221,53,boundary certificate
+023,023,335/3,26,boundary certificate
+023,024,129,31,boundary certificate
+023,032,335/3,26,boundary certificate
+023,033,413/3,33,boundary certificate
+023,040,63,15,boundary certificate
+023,041,283/3,22,boundary certificate
+023,042,129,31,boundary certificate
+023,104,283/3,22,boundary certificate
+023,113,117,28,boundary certificate
+023,114,403/3,32,boundary certificate
+023,123,455/3,36,boundary certificate
+023,124,,,boundary test fails
+023,131,117,28,boundary certificate
+023,132,455/3,36,boundary certificate
+023,133,559/3,44,boundary certificate
+023,141,403/3,32,boundary certificate
+023,142,,,boundary test fails
+023,203,335/3,26,boundary certificate
+023,204,129,31,boundary certificate
+023,213,455/3,36,boundary certificate
+023,214,,,boundary test fails
+023,222,481/3,38,boundary certificate
+023,223,195,47,boundary certificate
+023,232,195,47,boundary certificate
+023,233,715/3,57,boundary certificate
+023,303,413/3,33,boundary certificate
+023,313,559/3,44,boundary certificate
+023,323,715/3,57,boundary certificate
+024,024,439/3,35,boundary certificate
+024,032,129,31,boundary certificate
+024,033,155,37,boundary certificate
+024,040,241/3,19,boundary certificate
+024,041,335/3,26,boundary certificate
+024,042,439/3,35,boundary certificate
+024,104,335/3,26,boundary certificate
+024,113,403/3,32,boundary certificate
+024,114,455/3,36,boundary certificate
+024,123,169,40,boundary certificate
+024,124,195,47,boundary certificate
+024,131,403/3,32,boundary certificate
+024,132,169,40,boundary certificate
+024,133,611/3,49,boundary certificate
+024,141,455/3,36,boundary certificate
+024,142,195,47,boundary certificate
+024,203,129,31,boundary certificate
+024,204,439/3,35,boundary certificate
+024,213,169,40,boundary certificate
+024,214,195,47,boundary certificate
+024,222,533/3,42,boundary certificate
+024,223,637/3,51,boundary certificate
+024,232,637/3,51,boundary certificate
+024,233,767/3,61,boundary certificate
+024,303,155,37,boundary certificate
+024,313,611/3,49,boundary certificate
+024,323,767/3,61,boundary certificate
+032,032,335/3,26,boundary certificate
+032,033,413/3,33,boundary certificate
+032,040,63,15,boundary certificate
+032,041,283/3,22,boundary certificate
+032,042,129,31,boundary certificate
+032,104,283/3,22,boundary certificate
+032,113,117,28,boundary certificate
+032,114,403/3,32,boundary certificate
+032,123,455/3,36,boundary certificate
+032,124,,,boundary test fails
+032,131,117,28,boundary certificate
+032,132,455/3,36,boundary certificate
+032,133,559/3,44,boundary certificate
+032,141,403/3,32,boundary certificate
+032,142,,,boundary test fails
+032,203,335/3,26,boundary certificate
+032,204,129,31,boundary certificate
+032,213,455/3,36,boundary certificate
+032,214,,,boundary test fails
+032,222,481/3,38,boundary certificate
+032,223,195,47,boundary certificate
+032,232,195,47,boundary certificate
+032,233,715/3,57,boundary certificate
+032,303,413/3,33,boundary certificate
+032,313,559/3,44,boundary certificate
+032,323,715/3,57,boundary certificate
+033,033,491/3,39,boundary certificate
+033,040,89,21,boundary certificate
+033,041,361/3,29,boundary certificate
+033,042,155,37,boundary certificate
+033,104,361/3,29,boundary certificate
+033,113,143,34,boundary certificate
+033,114,481/3,38,boundary certificate
+033,123,533/3,42,boundary certificate
+033,124,611/3,49,boundary certificate
+033,131,143,34,boundary certificate
+033,132,533/3,42,boundary certificate
+033,133,637/3,51,boundary certificate
+033,141,481/3,38,boundary certificate
+033,142,611/3,49,boundary certificate
+033,203,413/3,33,boundary certificate
+033,204,155,37,boundary certificate
+033,213,533/3,42,boundary certificate
+033,214,611/3,49,boundary certificate
+033,222,559/3,44,boundary certificate
+033,223,221,53,boundary certificate
+033,232,221,53,boundary certificate
+033,233,793/3,63,boundary certificate
+033,303,491/3,39,boundary certificate
+033,313,637/3,51,boundary certificate
+033,323,793/3,63,boundary certificate
+040,040,5750000000000000/6931471805599453,0,boundary certificate
+040,041,173/3,13,boundary certificate
+040,042,241/3,19,boundary certificate
+040,104,173/3,13,boundary certificate
+040,113,229/3,18,boundary certificate
+040,114,281/3,22,boundary certificate
+040,123,103,24,boundary certificate
+040,124,129,31,boundary certificate
+040,131,229/3,18,boundary certificate
+040,132,103,24,boundary certificate
+040,133,413/3,33,boundary certificate
+040,141,281/3,22,boundary certificate
+040,142,129,31,boundary certificate
+040,203,63,15,boundary certificate
+040,204,241/3,19,boundary certificate
+040,213,103,24,boundary certificate
+040,214,129,31,boundary certificate
+040,222,335/3,26,boundary certificate
+040,223,439/3,35,boundary certificate
+040,232,439/3,35,boundary certificate
+040,233,569/3,45,boundary certificate
+040,303,89,21,boundary certificate
+040,313,413/3,33,boundary certificate
+040,323,569/3,45,boundary certificate
+041,041,85,20,boundary certificate
+041,042,335/3,26,boundary certificate
+041,104,85,20,boundary certificate
+041,113,311/3,25,boundary certificate
+041,114,121,29,boundary certificate
+041,123,403/3,32,boundary certificate
+041,124,481/3,38,boundary certificate
+041,131,311/3,25,boundary certificate
+041,132,403/3,32,boundary certificate
+041,133,169,40,boundary certificate
+041,141,121,29,boundary certificate
+041,142,481/3,38,boundary certificate
+041,203,283/3,22,boundary certificate
+041,204,335/3,26,boundary certificate
+041,213,403/3,32,boundary certificate
+041,214,481/3,38,boundary certificate
+041,222,143,34,boundary certificate
+041,223,533/3,42,boundary certificate
+041,232,533/3,42,boundary certificate
+041,233,221,53,boundary certificate
+041,303,361/3,29,boundary certificate
+041,313,169,40,boundary certificate
+041,323,221,53,boundary certificate
+042,042,439/3,35,boundary certificate
+042,104,335/3,26,boundary certificate
+042,113,403/3,32,boundary certificate
+042,114,455/3,36,boundary certificate
+042,123,169,40,boundary certificate
+042,124,195,47,boundary certificate
+042,131,403/3,32,boundary certificate
+042,132,169,40,boundary certificate
+042,133,611/3,49,boundary certificate
+042,141,455/3,36,boundary certificate
+042,142,195,47,boundary certificate
+042,203,129,31,boundary certificate
+042,204,439/3,35,boundary certificate
+042,213,169,40,boundary certificate
+042,214,195,47,boundary certificate
+042,222,533/3,42,boundary certificate
+042,223,637/3,51,boundary certificate
+042,232,637/3,51,boundary certificate
+042,233,767/3,61,boundary certificate
+042,303,155,37,boundary certificate
+042,313,611/3,49,boundary certificate
+042,323,767/3,61,boundary certificate
+104,104,85,20,boundary certificate
+104,113,311/3,25,boundary certificate
+104,114,121,29,boundary certificate
+104,123,403/3,32,boundary certificate
+104,124,481/3,38,boundary certificate
+104,131,311/3,25,boundary certificate
+104,132,403/3,32,boundary certificate
+104,133,169,40,boundary certificate
+104,141,121,29,boundary certificate
+104,142,481/3,38,boundary certificate
+104,203,283/3,22,boundary certificate
+104,204,335/3,26,boundary certificate
+104,213,403/3,32,boundary certificate
+104,214,481/3,38,boundary certificate
+104,222,143,34,boundary certificate
+104,223,533/3,42,boundary certificate
+104,232,533/3,42,boundary certificate
+104,233,221,53,boundary certificate
+104,303,361/3,29,boundary certificate
+104,313,169,40,boundary certificate
+104,323,221,53,boundary certificate
+113,113,367/3,29,boundary certificate
+113,114,,,boundary test fails
+113,123,157,37,boundary certificate
+113,124,,,boundary test fails
+113,131,367/3,29,boundary certificate
+113,132,157,37,boundary certificate
+113,133,575/3,46,boundary certificate
+113,141,,,boundary test fails
+113,142,,,boundary test fails
+113,203,117,28,boundary certificate
+113,204,403/3,32,boundary certificate
+113,213,157,37,boundary certificate
+113,214,,,boundary test fails
+113,222,,,boundary test fails
+113,223,,,boundary test fails
+113,232,,,boundary test fails
+113,233,,,boundary test fails
+113,303,143,34,boundary certificate
+113,313,575/3,46,boundary certificate
+113,323,,,boundary test fails
+114,114,157,37,boundary certificate
+114,123,523/3,42,boundary certificate
+114,124,601/3,48,boundary certificate
+114,131,,,boundary test fails
+114,132,523/3,42,boundary certificate
+114,133,209,50,boundary certificate
+114,141,157,37,boundary certificate
+114,142,601/3,48,boundary certificate
+114,203,403/3,32,boundary certificate
+114,204,455/3,36,boundary certificate
+114,213,523/3,42,boundary certificate
+114,214,601/3,48,boundary certificate
+114,222,183,44,boundary certificate
+114,223,653/3,52,boundary certificate
+114,232,653/3,52,boundary certificate
+114,233,261,62,boundary certificate
+114,303,481/3,38,boundary certificate
+114,313,209,50,boundary certificate
+114,323,261,62,boundary certificate
+123,123,575/3,46,boundary certificate
+123,124,653/3,52,boundary certificate
+123,131,157,37,boundary certificate
+123,132,575/3,46,boundary certificate
+123,133,679/3,54,boundary certificate
+123,141,523/3,42,boundary certificate
+123,142,653/3,52,boundary certificate
+123,203,455/3,36,boundary certificate
+123,204,169,40,boundary certificate
+123,213,575/3,46,boundary certificate
+123,214,653/3,52,boundary certificate
+123,222,,,boundary test fails
+123,223,,,boundary test fails
+123,232,,,boundary test fails
+123,233,,,boundary test fails
+123,303,533/3,42,boundary certificate
+123,313,679/3,54,boundary certificate
+123,323,,,boundary test fails
+124,124,731/3,58,boundary certificate
+124,131,,,boundary test fails
+124,132,653/3,52,boundary certificate
+124,133,757/3,60,boundary certificate
+124,141,601/3,48,boundary certificate
+124,142,731/3,58,boundary certificate
+124,203,,,boundary test fails
+124,204,195,47,boundary certificate
+124,213,653/3,52,boundary certificate
+124,214,731/3,58,boundary certificate
+124,222,,,boundary test fails
+124,223,261,62,boundary certificate
+124,232,261,62,boundary certificate
+124,233,913/3,73,boundary certificate
+124,303,611/3,49,boundary certificate
+124,313,757/3,60,boundary certificate
+124,323,913/3,73,boundary certificate
+131,131,367/3,29,boundary certificate
+131,132,157,37,boundary certificate
+131,133,575/3,46,boundary certificate
+131,141,,,boundary test fails
+131,142,,,boundary test fails
+131,203,117,28,boundary certificate
+131,204,403/3,32,boundary certificate
+131,213,157,37,boundary certificate
+131,214,,,boundary test fails
+131,222,,,boundary test fails
+131,223,,,boundary test fails
+131,232,,,boundary test fails
+131,233,,,boundary test fails
+131,303,143,34,boundary certificate
+131,313,575/3,46,boundary certificate
+131,323,,,boundary test fails
+132,132,575/3,46,boundary certificate
+132,133,679/3,54,boundary certificate
+132,141,523/3,42,boundary certificate
+132,142,653/3,52,boundary certificate
+132,203,455/3,36,boundary certificate
+132,204,169,40,boundary certificate
+132,213,575/3,46,boundary certificate
+132,214,653/3,52,boundary certificate
+132,222,,,boundary test fails
+132,223,,,boundary test fails
+132,232,,,boundary test fails
+132,233,,,boundary test fails
+132,303,533/3,42,boundary certificate
+132,313,679/3,54,boundary certificate
+132,323,,,boundary test fails
+133,133,261,62,boundary certificate
+133,141,209,50,boundary certificate
+133,142,757/3,60,boundary certificate
+133,203,559/3,44,boundary certificate
+133,204,611/3,49,boundary certificate
+133,213,679/3,54,boundary certificate
+133,214,757/3,60,boundary certificate
+133,222,,,boundary test fails
+133,223,,,boundary test fails
+133,232,,,boundary test fails
+133,233,,,boundary test fails
+133,303,637/3,51,boundary certificate
+133,313,261,62,boundary certificate
+133,323,,,boundary test fails
+141,141,157,37,boundary certificate
+141,142,601/3,48,boundary certificate
+141,203,403/3,32,boundary certificate
+141,204,455/3,36,boundary certificate
+141,213,523/3,42,boundary certificate
+141,214,601/3,48,boundary certificate
+141,222,183,44,boundary certificate
+141,223,653/3,52,boundary certificate
+141,232,653/3,52,boundary certificate
+141,233,261,62,boundary certificate
+141,303,481/3,38,boundary certificate
+141,313,209,50,boundary certificate
+141,323,261,62,boundary certificate
+142,142,731/3,58,boundary certificate
+142,203,,,boundary test fails
+142,204,195,47,boundary certificate
+142,213,653/3,52,boundary certificate
+142,214,731/3,58,boundary certificate
+142,222,,,boundary test fails
+142,223,261,62,boundary certificate
+142,232,261,62,boundary certificate
+142,233,913/3,73,boundary certificate
+142,303,611/3,49,boundary certificate
+142,313,757/3,60,boundary certificate
+142,323,913/3,73,boundary certificate
+203,203,335/3,26,boundary certificate
+203,204,129,31,boundary certificate
+203,213,455/3,36,boundary certificate
+203,214,,,boundary test fails
+203,222,481/3,38,boundary certificate
+203,223,195,47,boundary certificate
+203,232,195,47,boundary certificate
+203,233,715/3,57,boundary certificate
+203,303,413/3,33,boundary certificate
+203,313,559/3,44,boundary certificate
+203,323,715/3,57,boundary certificate
+204,204,439/3,35,boundary certificate
+204,213,169,40,boundary certificate
+204,214,195,47,boundary certificate
+204,222,533/3,42,boundary certificate
+204,223,637/3,51,boundary certificate
+204,232,637/3,51,boundary certificate
+204,233,767/3,61,boundary certificate
+204,303,155,37,boundary certificate
+204,313,611/3,49,boundary certificate
+204,323,767/3,61,boundary certificate
+213,213,575/3,46,boundary certificate
+213,214,653/3,52,boundary certificate
+213,222,,,boundary test fails
+213,223,,,boundary test fails
+213,232,,,boundary test fails
+213,233,,,boundary test fails
+213,303,533/3,42,boundary certificate
+213,313,679/3,54,boundary certificate
+213,323,,,boundary test fails
+214,214,731/3,58,boundary certificate
+214,222,,,boundary test fails
+214,223,261,62,boundary certificate
+214,232,261,62,boundary certificate
+214,233,913/3,73,boundary certificate
+214,303,611/3,49,boundary certificate
+214,313,757/3,60,boundary certificate
+214,323,913/3,73,boundary certificate
+222,222,,,boundary test fails
+222,223,,,boundary test fails
+222,232,,,boundary test fails
+222,233,,,boundary test fails
+222,303,559/3,44,boundary certificate
+222,313,,,boundary test fails
+222,323,,,boundary test fails
+223,223,,,boundary test fails
+223,232,,,boundary test fails
+223,233,,,boundary test fails
+223,303,221,53,boundary certificate
+223,313,,,boundary test fails
+223,323,,,boundary test fails
+232,232,,,boundary test fails
+232,233,,,boundary test fails
+232,303,221,53,boundary certificate
+232,313,,,boundary test fails
+232,323,,,boundary test fails
+233,233,,,boundary test fails
+233,303,793/3,63,boundary certificate
+233,313,,,boundary test fails
+233,323,,,boundary test fails
+303,303,491/3,39,boundary certificate
+303,313,637/3,51,boundary certificate
+303,323,793/3,63,boundary certificate
+313,313,261,62,boundary certificate
+313,323,,,boundary test fails
+323,323,,,boundary test fails

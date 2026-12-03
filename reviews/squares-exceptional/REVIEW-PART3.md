@@ -200,7 +200,7 @@ rows of an orbit have \(R<1\) and \(S=R_a^2+R_b^2<1\), then
 |---|---:|---|---|
 | Both rows dominant, \(S<1\); includes the 3 coordinate pairs; max \(S=0.918\) | 65 | \(\log e\le10.65\) at every height | Nothing; their section bounds (\(91/3\) to \(481/3\)·log 2) are weaker |
 | Both rows dominant, \(S=1.012\), only at rounding ties | 6 | Large height allowed only at the cell boundary | Informative at the boundary |
-| One row dominant (one mark must have height \(\le R^2\max\)) | 284 | Large height allowed, if one mark is relatively small | Informative |
+| At least one row dominant, excluding the cases above: 203 with one dominant row, 81 with two and \(S\ge1.05\) | 284 | Large height allowed, if one or two marks are relatively small | Informative |
 | Both rows admit balanced relations (all marks of equal height) | 38 | Generic large boards allowed | Informative |
 
 So **328 orbits** carry real information: an elementarily admissible board of any height is excluded

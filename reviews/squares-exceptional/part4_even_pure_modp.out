@@ -1,0 +1,5 @@
+rows Wronskian reduced; equations: 27 time 1.5s
+cols Wronskian reduced; equations: 27 time 3.0s
+J0/3 satisfies all equations: True
+J1/5 satisfies all equations: True
+EXIT 124

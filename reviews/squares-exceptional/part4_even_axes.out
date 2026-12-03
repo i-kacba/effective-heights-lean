@@ -1,0 +1,98 @@
+{"stage": "start", "case": "axes", "odd": [], "lead": 0}
+{"status": "reducible family"}
+{"status": "reducible quartic", "plane": "t^4"}
+{"status": "reducible quartic", "plane": "t^4"}
+{"status": "reducible quartic", "plane": "t^4"}
+{"status": "reducible quartic", "plane": "r^4 - 2*r^2 + 1"}
+{"status": "reducible quartic", "plane": "r^2*t^2"}
+{"status": "reducible quartic", "plane": "r^4 - 2*r^2 + 1"}
+{"status": "reducible quartic", "plane": "r^4 - 2*r^2 + 1"}
+{"status": "reducible quartic", "plane": "r^4 - 2*r^2 + 1"}
+{"status": "reducible quartic", "plane": "r^4 - 2*r^2 + 1"}
+{"status": "reducible quartic", "plane": "r^4 - 2*r^2 + 1"}
+{"stage": "complete", "case": "axes", "odd": [], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [], "lead": 1}
+{"status": "reducible family"}
+{"status": "reducible quartic", "plane": "1/4*r^4 - 1/2*r^2*t^2 + 1/4*t^4"}
+{"status": "reducible quartic", "plane": "1/4*r^4 - 1/2*r^2*t^2 + 1/4*t^4"}
+{"status": "rank at least five", "plane": "1/3*r^4 - 2/3*r^2*t^2 + 1/3*t^4 - 2/3*r^2 + 1/3*t^2 + 1/3"}
+{"status": "reducible quartic", "plane": "1/4*r^4 - 1/2*r^2*t^2 + 1/4*t^4"}
+{"status": "reducible quartic", "plane": "1/4*r^4 - 1/2*r^2*t^2 + 1/4*t^4"}
+{"stage": "complete", "case": "axes", "odd": [], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [], "lead": 2}
+{"stage": "complete", "case": "axes", "odd": [], "lead": 2}
+{"stage": "start", "case": "axes", "odd": [0, 1], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [0, 1], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [0, 1], "lead": 1}
+{"stage": "complete", "case": "axes", "odd": [0, 1], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [0, 2], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [0, 2], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [0, 2], "lead": 1}
+{"stage": "complete", "case": "axes", "odd": [0, 2], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [0, 3], "lead": 0}
+{"status": "reducible quartic", "plane": "r^4 - r^2"}
+{"status": "reducible quartic", "plane": "r^2*t^2 - t^2"}
+{"stage": "complete", "case": "axes", "odd": [0, 3], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [0, 3], "lead": 1}
+{"status": "rank at least five", "plane": "r^4 - 2*r^2*t^2 + t^4 - r^2 - 2*t^2"}
+{"stage": "complete", "case": "axes", "odd": [0, 3], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [0, 4], "lead": 0}
+{"status": "rank at least five", "plane": "1/2*r^2*t^2 - 1/2*t^4 + 3/2*t^2"}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2 - r^2 + 1/2*t^2 + 1/2"}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2 - r^2 + 1/2*t^2 + 1/2"}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2 - r^2 + 1/2*t^2 + 1/2"}
+{"stage": "complete", "case": "axes", "odd": [0, 4], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [0, 4], "lead": 1}
+{"stage": "complete", "case": "axes", "odd": [0, 4], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [1, 2], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [1, 2], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [1, 2], "lead": 1}
+{"stage": "complete", "case": "axes", "odd": [1, 2], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [1, 3], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [1, 3], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [1, 3], "lead": 1}
+{"stage": "complete", "case": "axes", "odd": [1, 3], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [1, 4], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [1, 4], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [1, 4], "lead": 1}
+{"stage": "complete", "case": "axes", "odd": [1, 4], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [2, 3], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [2, 3], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [2, 3], "lead": 1}
+{"status": "reducible quartic", "plane": "1/4*r^4 - 1/2*r^2*t^2 + 1/4*t^4 - 1/4*r^2 + 1/4*t^2"}
+{"status": "reducible quartic", "plane": "1/4*r^4 - 1/2*r^2*t^2 + 1/4*t^4 - 1/4*r^2 + 1/4*t^2"}
+{"status": "reducible quartic", "plane": "1/4*r^4 - 1/2*r^2*t^2 + 1/4*t^4 - 1/4*r^2 + 1/4*t^2"}
+{"stage": "complete", "case": "axes", "odd": [2, 3], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [2, 4], "lead": 0}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2"}
+{"status": "reducible quartic", "plane": "1/2*r^2*t^2 - 1/2*t^4"}
+{"status": "rank at least five", "plane": "1/2*r^4 - 1/2*r^2*t^2 - r^2 - t^2 + 1/2"}
+{"stage": "complete", "case": "axes", "odd": [2, 4], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [2, 4], "lead": 1}
+{"stage": "complete", "case": "axes", "odd": [2, 4], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [3, 4], "lead": 0}
+{"status": "reducible quartic", "plane": "1/2*r^2*t^2 - 1/2*t^4 - 1/2*t^2"}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2 - 1/2*r^2"}
+{"status": "rank at least five", "plane": "1/2*r^4 - 1/2*r^2*t^2 - 1/2*r^2 - 4*t^2"}
+{"status": "rank at least five", "plane": "1/2*r^2*t^2 - 1/2*t^4 + (-2*a + 7/2)*r^2 + (2*a - 7/2)"}
+{"status": "rank at least five", "plane": "1/2*r^2*t^2 - 1/2*t^4 + (-2*a + 7/2)*r^2 + (2*a - 7/2)"}
+{"stage": "complete", "case": "axes", "odd": [3, 4], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [3, 4], "lead": 1}
+{"stage": "complete", "case": "axes", "odd": [3, 4], "lead": 1}
+{"stage": "start", "case": "axes", "odd": [0, 1, 2, 3], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [0, 1, 2, 3], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [0, 1, 2, 4], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [0, 1, 2, 4], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [0, 1, 3, 4], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [0, 1, 3, 4], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [0, 2, 3, 4], "lead": 0}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2 - 1/2*r^2 + 1/2*t^2"}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2 - 1/2*r^2 + 1/2*t^2"}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2 - 1/2*r^2 + 1/2*t^2"}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2 - 1/2*r^2 + 1/2*t^2"}
+{"status": "rank at least five", "plane": "1/2*r^2*t^2 - 1/2*t^4 + 1/2*r^2 + 3/2*t^2 - 1/2"}
+{"status": "reducible quartic", "plane": "1/2*r^4 - 1/2*r^2*t^2 - 1/2*r^2 + 1/2*t^2"}
+{"stage": "complete", "case": "axes", "odd": [0, 2, 3, 4], "lead": 0}
+{"stage": "start", "case": "axes", "odd": [1, 2, 3, 4], "lead": 0}
+{"stage": "complete", "case": "axes", "odd": [1, 2, 3, 4], "lead": 0}
+EXIT 0

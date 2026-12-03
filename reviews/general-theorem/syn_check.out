@@ -1,0 +1,14 @@
+== e(Z) from the definition ==
+log Z =       10: worst omega =      12, e(Z) = 35.0717
+log Z =      100: worst omega =      66, e(Z) = 16.3418
+log Z =     1000: worst omega =     438, e(Z) = 10.5395
+log Z =    10000: worst omega =    3269, e(Z) = 7.8303
+log Z =   100000: worst omega =   26072, e(Z) = 6.2414
+log Z =  1000000: worst omega =  216942, e(Z) = 5.1930
+
+== Pair thresholds (from the refereed height constants) ==
+Cor 7, h>=32,  log|d|>=h/2: margin h/8-9L-U at 32 = 0.6498; threshold 26.802
+Cor 7, h>=16,  log|d|>=h  : margin h/8-4L-U at 16 = 0.3827; threshold 12.939
+Cor 6, h>=192, log|d|>=3h/2: margin h/24-9A2-A1 at 192 = 0.2848; threshold 185.165
+
+PASS
