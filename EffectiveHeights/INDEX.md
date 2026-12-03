@@ -27,3 +27,5 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.packet_quartic_order_three` | On `(a² + ab + b²)² = (a+b)c³`, the chord sum has exact order three. | Lean-verified | — |
 | `EffectiveHeights.cube_gap_card` | For `g ≠ 0`, positive integral root pairs with cube difference `g` form a finite type of cardinality at most the number of positive divisors of `\|g\|`. | Lean-verified | — |
 | `EffectiveHeights.common_cube_rows_card` | Two distinct offsets in an additive integer table with injective row levels share at most that many positive cube rows. | Lean-verified | — |
+| `EffectiveHeights.trace_rank_bound` | Squared trace is bounded by the rank times the trace of the square for real symmetric matrices. | Lean-verified | — |
+| `EffectiveHeights.seven_cell_rank_four` | A seven-cell correlation matrix with ten axial pairs and eleven other pairs has rank at least four under the Gram bounds at common depth at least 14. | Lean-verified modulo named hypotheses | `SevenCellGramBounds` supplies the two normalized correlation bounds. |
