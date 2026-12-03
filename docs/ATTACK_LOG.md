@@ -378,6 +378,7 @@ Dead ends get one sentence and stay in the log.
 - Squares, sector (2,3) (`squares/sector23/REPORT.md`, unrefereed): the count of primitive boards with central root at most `H` is `O_η(H^η)` for every `η > 0` with no exceptional curve omitted; emptiness is open.
 - Dead end: bounding the axial Gram entries by the pole depths of the two diagonal marks fails pointwise (an explicit local family at `p = 41`).
 - Lean, canonical heights: an external Apache-2.0 library (Tau Ceti) formalises Néron–Tate heights but needs a newer Lean and Mathlib than this project's pin; the square-specific estimates would still have to be written (`squares/lean/HEIGHTS-FEASIBILITY.md`).
+- REFEREED (adversarial): the Ramanujan line has no affine rational point (`reviews/ramanujan-line/REVIEW.md`): no defect; with the refereed fourth report, the explicit threefold of the first special-loci report carries no positive grid of nine distinct rational cubes.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

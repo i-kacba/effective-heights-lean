@@ -1,0 +1,35 @@
+# certified: 1  class group [3]  torsion units 2  signature [1, 1]  disc -4107  regulator 5.7034490116191142602259181159680420698
+# primes above 2B [p,e,f] and class in Cl(K): [[2, 1, 1, [1]~], [2, 1, 2, [2]~], [7, 1, 3, [0]~], [37, 3, 1, [0]~]]
+# number of S-unit generators modulo torsion: 5
+SUNIT [-14/3, 1/3, 1/3]
+SUNIT [2, 0, 0]
+SUNIT [7, 0, 0]
+SUNIT [0, 1, 0]
+SUNIT [10, -3, 0]
+# norms: [[2; 3], [2; 3], [7; 3], [37; 1], [;]]
+# E' = E/<T> (Velu model) a-invariants: [0, 12321, 0, -19606358016, -2814688756776960]
+# over Q: conductor(E) [2, 3, 5, 7, 13, 37; 1, 2, 1, 1, 1, 2]  torsion E, E': [3][]
+LOCQ 2 E: f=1 kod=28 c=24 v(u)=1   E': f=1 kod=12 c=8 v(u)=1
+LOCQ 3 E: f=2 kod=-1 c=1 v(u)=0   E': f=2 kod=-1 c=1 v(u)=1
+LOCQ 5 E: f=1 kod=5 c=1 v(u)=0   E': f=1 kod=7 c=1 v(u)=0
+LOCQ 7 E: f=1 kod=7 c=3 v(u)=0   E': f=1 kod=5 c=1 v(u)=0
+LOCQ 13 E: f=1 kod=5 c=1 v(u)=0   E': f=1 kod=7 c=3 v(u)=0
+LOCQ 37 E: f=2 kod=-4 c=3 v(u)=0   E': f=2 kod=-4 c=3 v(u)=0
+LOCK [2, 1, 1] E: f=1 kod=28 c=24 v(u)=1   E': f=1 kod=12 c=8 v(u)=1
+LOCK [2, 1, 2] E: f=1 kod=28 c=24 v(u)=1   E': f=1 kod=12 c=8 v(u)=1
+LOCK [3, 2, 1] E: f=0 kod=1 c=1 v(u)=1   E': f=0 kod=1 c=1 v(u)=3
+LOCK [3, 1, 1] E: f=2 kod=-1 c=1 v(u)=0   E': f=2 kod=-1 c=1 v(u)=1
+LOCK [5, 1, 1] E: f=1 kod=5 c=1 v(u)=0   E': f=1 kod=7 c=1 v(u)=0
+LOCK [5, 1, 2] E: f=1 kod=5 c=1 v(u)=0   E': f=1 kod=7 c=3 v(u)=0
+LOCK [7, 1, 3] E: f=1 kod=7 c=3 v(u)=0   E': f=1 kod=5 c=1 v(u)=0
+LOCK [13, 1, 3] E: f=1 kod=5 c=1 v(u)=0   E': f=1 kod=7 c=3 v(u)=0
+LOCK [37, 3, 1] E: f=0 kod=1 c=1 v(u)=2   E': f=0 kod=1 c=1 v(u)=2
+# ellrank(E/Q) = [1, 1]   ellrank(E'/Q) = [1, 1]
+# P = [215488/27*y^2 + 414400/27*y + 613312/27, 183380288/81*y^2 + 352654400/81*y + 2553217856/81]
+# on curve: 1 1
+# height matrix of [P,R] over K: [6.5559351156081840656872692167578147589, 5.642372883946980038 E-37; 5.642372883946980038 E-37, 61.601543928392394332821603871007698283]  regulator 403.85572501582782094445474999571606572
+# torsion of E(K): [3, [3]]
+FPOINT P [1554132608/81, 214659200/81, 111622784/81]
+FPOINT R [2192440158271/804357, 0, 0]
+FPOINT T [-1/19625984, 0, 0]
+# P + P' + P'' (trace to Q) is O: checked 61-adically in referee_checks.py (D6)

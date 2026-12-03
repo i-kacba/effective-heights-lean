@@ -1,0 +1,17 @@
+L: degree 9, signature [1, 4], disc [3, 5, 7, 13, 37; 3, 3, 3, 3, 6], class group [36]  (bnfinit 47 ms)
+S-class group of L: []
+#S_L = 19, S-unit generators (with torsion): 24, expected 24
+auxiliary characters: 112 primes of K, rank on K(S,2) = 11 (full)
+dim of the norm-square part of L(S,2): 13
+place [2, 1, 1]: primes of L above [[1, 1], [1, 1], [1, 1]], #E(K_v)[2] = 4, dim local image = 3, samples used 21, remaining dimension 10
+place [2, 1, 2]: primes of L above [[1, 2], [1, 2], [1, 2]], #E(K_v)[2] = 4, dim local image = 4, samples used 104, remaining dimension 6
+place [3, 2, 1]: primes of L above [[2, 3]], #E(K_v)[2] = 1, dim local image = 0, samples used 0, remaining dimension 6
+place [3, 1, 1]: primes of L above [[1, 3]], #E(K_v)[2] = 1, dim local image = 0, samples used 0, remaining dimension 6
+place [5, 1, 1]: primes of L above [[1, 1], [2, 1]], #E(K_v)[2] = 2, dim local image = 1, samples used 37, remaining dimension 5
+place [5, 1, 2]: primes of L above [[2, 2], [1, 2]], #E(K_v)[2] = 2, dim local image = 1, samples used 19, remaining dimension 4
+place [7, 1, 3]: primes of L above [[2, 3], [1, 3]], #E(K_v)[2] = 2, dim local image = 1, samples used 10, remaining dimension 3
+place [13, 1, 3]: primes of L above [[1, 3], [2, 3]], #E(K_v)[2] = 2, dim local image = 1, samples used 29, remaining dimension 3
+place [37, 3, 1]: primes of L above [[3, 1], [3, 1], [3, 1]], #E(K_v)[2] = 4, dim local image = 2, samples used 5701, remaining dimension 2
+dim Sel^2(E/K) <= 2   (E(K)[2] = 0, so rank E(K) <= 2)
+independent classes of x(P)-theta, x(R)-theta modulo squares (local signatures): 2
+bnfcertify(L) = 1  (1 = unconditional; an alarm error means not finished in 25 minutes: then the bound assumes GRH for L)

@@ -1,0 +1,52 @@
+== A. residue tests ==
+PASS A1 no residue mod 61 makes all four s-a cubes (0 allowed)
+PASS A2 same at 211
+PASS A3 brute-force restatement at 61
+     primes < 1000 with empty residue set: [61, 211]
+PASS A4 three conditions (-999, 0, 47385): s=729 survives mod 61 and mod 211
+PASS A4 three conditions (-999, 0, 46657): s=1 survives mod 61 and mod 211
+PASS A4 three conditions (0, 46657, 47385): s=46656 survives mod 61 and mod 211
+PASS A4 three conditions (-999, 46657, 47385): s=45657 survives mod 61 and mod 211
+PASS A5 modified line {-999,0,728,47385}: residue set at 61 is non-empty and contains 729 mod 61 : [58]
+PASS A6 modified line: no prime < 3000 has an empty residue set : []
+== B. symbolic identities ==
+PASS B1 h^2 = w^6 - 7094 w^3 + 1369 on the image of the s-line
+PASS B2 sextic is squarefree; disc of z^2-7094z+1369 = 7020*7168
+     7020*7168 = {2: 12, 3: 3, 5: 1, 7: 1, 13: 1}  1369 = {37: 2}
+PASS B3 (2s+999)/(27 w^3) -> 2 at s = infinity
+PASS B3' (2s+999)/(27w^3) - 2 = (-95769 s - 999*47385)/(s(s+999))
+PASS B4 s=729 gives w^3=-1 and h=92
+PASS B5 H^2 = X^6 + (7094/37) X^3 + 1 modulo g^3 = 37
+PASS B6 V1^2 = (xi-2)(xi^3-3xi+7094/37)
+PASS B7 xi and V1 are fixed by (X,H) -> (1/X, -H/X^3)
+PASS B8 y^2 = x^3 + (111 x + 9812992)^2 on the image
+PASS B9 x = q^2 lam X/(X-1)^2,  y = q^3 lam H/(X-1)^3
+PASS B10 disc(x^3+(Ax+B)^2) = B^3 (4A^3-27B)
+     B = {2: 10, 7: 1, 37: 2}  4A^3-27B = - {2: 2, 3: 6, 5: 1, 13: 1, 37: 2}  Delta(E)/16 = B^3(4A^3-27B)
+PASS B11 R is on E
+PASS B12 P = image of (w,h)=(-1,92) is on E modulo g^3=37
+== C. the disc of I_+ : series in tau = 1/w ==
+PASS C1 eta = h/w^3 has 61-integral Taylor coefficients (first 40)
+PASS C2 dx/(2y) = (-g/(2q) + O(tau)) dtau : -g/74
+PASS C3 first eight coefficients of dx/(2y) are 61-integral polynomials in g : [1, 74]
+PASS C4 y(0) = B and x(0) = 0 : I_+ maps to T = (0,B)
+PASS C5 j*n - v61(j) >= n+1 for 2 <= j <= 10^5, n = 1 (hence all n)
+== D. 61-adic logarithms, precision 61^9 ==
+PASS D1 #E(F_61) = 54 and 61 is a prime of good reduction : 54
+PASS D2 x^3-37 has the three roots 18, 51, 53 mod 61 (61 splits completely in K)
+PASS D3 M = [l(R), l(P), g] mod 61 equals the printed matrix : [[34, 27, 18], [34, 6, 51], [34, 28, 53]]
+PASS D4 det M = 57 mod 61 (a unit) : 57
+PASS D5 the columns l(R), l(P) have a unit 2x2 minor mod 61 : [18, 34, 16]
+PASS D6 trace relation: sum of the three embeddings of l(P) is 0 to full precision (P has trace O)
+PASS D7 l(R) agrees with exact rational arithmetic for n*R (n = order of R mod 61 = 6)
+PASS D8 log(54 Q(tau))/61^n == -(54/(2q)) (tau/61^n) g_i mod 61 for n=1,2,3, five tau each, three embeddings
+PASS D9 annihilating functional applied to (g_1,g_2,g_3) is a unit
+== E. the annihilating differential on C mod 61; the modified line ==
+PASS E1 phi^*(dx/2y) = (w - g) dw / (2 g^2 h)  modulo g^3 = 37
+PASS E2 omega_ann = (alpha w - beta) dw/(2h) with alpha a unit: it does not vanish at infinity (equivalent to det M != 0) : (51, 20)
+     the only zeros of omega_ann mod 61 lie above w = 59; sextic there is a square mod 61
+PASS E3 omega_ann mod 61 does not vanish in the residue discs of the known rational points (w = infinity, 0, -1): each of those discs contains exactly one rational point of C
+     #C(F_61) = 46 (Chabauty-Coleman: #C(Q) <= #C(F_61) + 2; only the disc of I_+ is needed)
+     modified line: surviving residue discs of C (s, w, h) mod 61: [(58, 14, 31), (58, 48, 31), (58, 60, 31)]
+PASS E4 modified line: the disc of the genuine point (w,h) = (-1,92) survives the residue test, and the Chabauty differential does not vanish on any surviving disc (so the method bounds each by one point and cannot exclude the genuine solution s = 729)
+ALL PASS

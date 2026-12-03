@@ -1,0 +1,42 @@
+PASS S-unit generators read from the certified PARI data : [[Fraction(-14, 3), Fraction(1, 3), Fraction(1, 3)], [Fraction(2, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(7, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)], [Fraction(10, 1), Fraction(-3, 1), Fraction(0, 1)]]
+== local images of the psi-descent map, by exhaustive local solubility ==
+PASS    Q_2: soluble classes form a subgroup : 3
+place [2, 1, 1] Q_2: dim K_v^*/cubes = 1, mu_3 in K_v: 0, dim image = 1, log_3 c_v(psi) = 1   [all 3 classes decided, 22 discs examined]
+PASS    Q_4: soluble classes form a subgroup : 9
+place [2, 1, 2] Q_4: dim K_v^*/cubes = 2, mu_3 in K_v: 1, dim image = 2, log_3 c_v(psi) = 1   [all 9 classes decided, 66 discs examined]
+PASS    Q_3(sqrt-3): soluble classes form a subgroup : 3
+place [3, 2, 1] Q_3(sqrt-3): dim K_v^*/cubes = 4, mu_3 in K_v: 1, dim image = 1, log_3 c_v(psi) = 0   [all 81 classes decided, 493 discs examined]
+      image = [(0, 0, 0, 1), (0, 0, 0, 2)]
+PASS    Q_3: soluble classes form a subgroup : 1
+place [3, 1, 1] Q_3: dim K_v^*/cubes = 2, mu_3 in K_v: 0, dim image = 0, log_3 c_v(psi) = 0   [all 9 classes decided, 49 discs examined]
+PASS    Q_5: soluble classes form a subgroup : 1
+place [5, 1, 1] Q_5: dim K_v^*/cubes = 1, mu_3 in K_v: 0, dim image = 0, log_3 c_v(psi) = 0   [all 3 classes decided, 12 discs examined]
+PASS    Q_25: soluble classes form a subgroup : 1
+place [5, 1, 2] Q_25: dim K_v^*/cubes = 2, mu_3 in K_v: 1, dim image = 0, log_3 c_v(psi) = -1   [all 9 classes decided, 40 discs examined]
+place [7, 1, 3] Q_343: dim K_v^*/cubes = 2, mu_3 in K_v: 1, dim image = 2, log_3 c_v(psi) = 1   [explicit local points (lower bound = whole group)]
+      place above 13, unit class (0, 1): zeros of the reduction of C_c(a,b,1) over F_2197^2: 0
+      place above 13, unit class (0, 2): zeros of the reduction of C_c(a,b,1) over F_2197^2: 0
+place [13, 1, 3] Q_2197: dim K_v^*/cubes = 2, mu_3 in K_v: 1, dim image = 0, log_3 c_v(psi) = -1   [all 9 classes decided: numpy count over F_2197^2 for the unit classes, generic search otherwise]
+PASS    Q_37(g): soluble classes form a subgroup : 3
+place [37, 3, 1] Q_37(g): dim K_v^*/cubes = 2, mu_3 in K_v: 1, dim image = 1, log_3 c_v(psi) = 0   [all 9 classes decided, 66 discs examined]
+      image = [(0, 1), (0, 2)]
+PASS local data (log_3 c_v, dim image) agree with the author's certificate at all nine places : {(2, 1, 1): (1, 1), (2, 1, 2): (1, 2), (3, 2, 1): (0, 1), (3, 1, 1): (0, 0), (5, 1, 1): (0, 0), (5, 1, 2): (-1, 0), (7, 1, 3): (1, 2), (13, 1, 3): (-1, 0), (37, 3, 1): (0, 1)}
+PASS sum of log_3 c_v(psi) over finite places = 1, so with the complex place (-1) and the real place (0) the total is 0 : 1
+== global points must map into every local image ==
+PASS f(P) lies in the local image at all nine places : [(1,), (1, 0), (0, 0, 0, 0), (0, 0), (0,), (0, 0), (2, 0), (0, 0), (0, 2)]
+PASS f(R) lies in the local image at all nine places : [(0,), (0, 0), (0, 0, 0, 0), (0, 0), (0,), (0, 0), (0, 0), (0, 0), (0, 0)]
+PASS f(T) lies in the local image at all nine places : [(1,), (1, 0), (0, 0, 0, 0), (0, 0), (0,), (0, 0), (2, 0), (0, 0), (0, 2)]
+== the author's local generator at the ramified place above 3 ==
+PASS v(Y) = 3, v(Y^2 - f(2)) = 9, v(J) = 0
+PASS the class of J is non-trivial and lies in (hence spans) the image found by exhaustive search : (0, 0, 0, 2)
+PASS the two genuine local points with x = 2 have f-classes J^(+-1) : [(0, 0, 0, 1), (0, 0, 0, 2)]
+== Selmer bound ==
+PASS constraints at the five places used by the author have rank 4 on the 5 S-units: dim Sel_psi <= 1 : 4
+PASS constraints at all nine bad places: same rank 4 : 4
+     Selmer candidates (exponents on the S-units, mod 3): [(0, 1, 2, 0, 0), (0, 2, 1, 0, 0)]
+PASS the class of f(T) = -1/(2B) is in the kernel (it must be: T is a global point) : (0, 1, 2, 0, 0)
+PASS f(P) is, modulo cubes, a unique product of the S-units (cube characters at 93 split primes) and that product lies in the Selmer kernel : [(0, 1, 2, 0, 0)]
+PASS f(R) is, modulo cubes, a unique product of the S-units (cube characters at 93 split primes) and that product lies in the Selmer kernel : [(0, 0, 0, 0, 0)]
+PASS the S-units are independent modulo cubes (characters at split primes have rank 5)
+     => s_psi <= 1;  Cassels: s_psi - s_phi = log_3(#E'[psi](K)/#E[phi](K)) + total = -1 + 0;  rank E(K) <= s_psi + s_phi - 1 <= 2
+ALL PASS

@@ -1,0 +1,12 @@
+pair quotient: (x,y)=(12n/(X-Y),36n(X+Y)/(X-Y)) maps X^3-Y^3=n to y^2=x^3-432n^2 : ok
+cube-free parts of the six differences: [37, 5957, 28, 46657, 65, 91]
+d=5957: ellrank [lower,upper] = [1, 1], witnesses 1, height regulator of the witnesses 1.9391704584149514330, torsion order 1
+d=28: ellrank [lower,upper] = [1, 1], witnesses 1, height regulator of the witnesses 0.7506397288898457657, torsion order 1
+d=125615: ellrank [lower,upper] = [4, 4], witnesses 4, height regulator of the witnesses 233.28326976581929336, torsion order 1
+d=5957, p=61: #E(F_p)=48, order of the witness = 4
+d=5957, p=211: #E(F_p)=183, order of the witness = 183
+d=28, p=61: #E(F_p)=63, order of the witness = 21
+d=28, p=211: #E(F_p)=225, order of the witness = 15
+sextic z^6+-191538z^3+998001: primes < 120 with irreducible Frobenius polynomial: [31, 43, 73, 79, 97]
+sextic z^6+97310z^3+2176875649: primes < 120 with irreducible Frobenius polynomial: [79, 103, 109]
+sextic z^6+188084z^3+529984: primes < 120 with irreducible Frobenius polynomial: [43, 61, 109]
