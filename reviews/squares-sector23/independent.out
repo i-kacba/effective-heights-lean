@@ -1,0 +1,30 @@
+A. F4 != 0 for all 24764 primitive rows of sup-norm <= 15 with support >= 2
+A. 1/x = x^2 - x^6 + x^14 + O(x^15)
+B. row (0,1,b), b=2: Kummer rank 5, branch points 15, root genus 89, components 8
+B. row (0,1,b), b=3: Kummer rank 5, branch points 27, root genus 185, components 8
+B. row (0,1,b), b=4: Kummer rank 5, branch points 51, root genus 377, components 8
+B. row (0,1,b), b=5: Kummer rank 5, branch points 75, root genus 569, components 8
+B. row (0,1,b), b=6: Kummer rank 5, branch points 111, root genus 857, components 8
+B. row (0,1,b), b=7: Kummer rank 5, branch points 147, root genus 1145, components 8
+B. row (0,b,1), b=2: Kummer rank 5, branch points 15, root genus 89, components 8
+B. row (0,b,1), b=3: Kummer rank 5, branch points 27, root genus 185, components 8
+B. row (0,b,1), b=4: Kummer rank 5, branch points 51, root genus 377, components 8
+B. row (0,b,1), b=5: Kummer rank 5, branch points 75, root genus 569, components 8
+B. row (0,b,1), b=6: Kummer rank 5, branch points 111, root genus 857, components 8
+B. row (0,b,1), b=7: Kummer rank 5, branch points 147, root genus 1145, components 8
+B. row (1,0,b), b=2: Kummer rank 5, branch points 15, root genus 89, components 8
+B. row (1,0,b), b=3: Kummer rank 5, branch points 27, root genus 185, components 8
+B. row (1,0,b), b=4: Kummer rank 5, branch points 51, root genus 377, components 8
+B. row (1,0,b), b=5: Kummer rank 5, branch points 75, root genus 569, components 8
+B. row (1,0,b), b=6: Kummer rank 5, branch points 111, root genus 857, components 8
+B. row (1,0,b), b=7: Kummer rank 5, branch points 147, root genus 1145, components 8
+B. minimum root genus over all 18 rational base curves: 89 (PART5 table: 89 for b = 2)
+C. p = 41, m = 1, D = 24, S = 41^k (k = 1..10): nine cells 41-adic squares; diagonal depths 0; S-axis common depth k/2; D-axis |depth difference| = k for all three pairs
+D. eta = 1/100: ||a|| < 4 sqrt3/eta = 692.820
+D. eta = 1/10: ||a|| < 4 sqrt3/eta = 69.282
+D. eta = 1/2: ||a|| < 4 sqrt3/eta = 13.856
+E. y^2 = x^5 - x, (x,y) -> (-x, iy): multipliers [I, -I] (not scalar)
+
+real	0m0.424s
+user	0m0.420s
+sys	0m0.003s

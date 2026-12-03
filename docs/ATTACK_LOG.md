@@ -382,6 +382,7 @@ Dead ends get one sentence and stay in the log.
 - REFEREED: the exceptional locus of the root varieties (`reviews/fibrations/REVIEW-SPECIAL-SET.md`): no significant issue; the geometric statements stand, the arithmetic ones are conditional on the named conjectures. This track is now paused.
 - Coupled packets, part 3 (`classical/coupled-packets/PART3.md`, unrefereed): with no opposite marks as input the exact sieve decides `Δ = 6, 7` (word bound two) and torsion at `Δ ≤ 2`.
 - Dead end for the exact sieve as a route to the uniform rank-two theorem: without a bound on `q/μ` the pair determinant is unbounded (explicit lattice data with `Δ = 8N − 1` satisfy every scalar constraint known), so no finite run can finish; the missing piece is a ratio bound or a structural obstruction.
+- REFEREED (adversarial): the sub-power count in the sector (2,3) of magic squares of squares (`reviews/squares-sector23/REVIEW.md`): no defect. Emptiness of the sector remains the target.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
