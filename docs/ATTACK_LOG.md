@@ -303,6 +303,8 @@ Dead ends get one sentence and stay in the log.
 - Squares of squares, third report on anomalous curves, referee's verdict
   (`reviews/squares-exceptional/REVIEW-PART3.md`): no clear defect; the boundary-section bounds are
   informative on 328 of the 393 orbits and superseded by an elementary argument on 65.
+- General theorem, extensions, referee's verdict (`reviews/general-theorem/REVIEW-EXTENSIONS.md`): no clear
+  defect; explicit constants reproduced; one finite union serves every exponent for squares of squares.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
