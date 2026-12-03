@@ -1,0 +1,9 @@
+classes: 107
+generator source: Counter({'own': 102, 'author': 5})
+found point index^2 (1 = PARI's point already a generator): Counter({1: 106, 9: 1})
+torsion orders: Counter({1: 82, 3: 21, 2: 4})
+author status: Counter({'excluded_rank_one_index74': 107})
+positive scalene packets (must be 0): 0
+classes with exact packets (any sign/abscissa): [(-3, 2, [[[-1, 0], [-1, 0], [-1, 0]], [[1, 0], [1, 0], [1, 0]]]), (5, 2, [[[-2, 0], [-2, 0], [1, 0]], [[-1, 0], [2, 0], [2, 0]]]), (32, 2, [[[-1, 0], [-1, 1], [-1, 1]], [[1, 0], [1, 1], [1, 1]]])]
+max generator height: 25.92522684634522 max saturation bound: 20
+author h0 vs 75^2 * hhat(G) (PARI): [(5, 0.6913801575598252, '409')] 1

@@ -1,0 +1,14 @@
+46 classes; grids: 0 ; positive exact packets: 44
+ranks: [2, 3, 4] ; max crude index bound (0.074 floor): 803.3
+ellipse ratio mine/author: min 0.9766 max 1.0000
+{'d': -107, 'rank': 3, 'h0': 384, 'index_bound': 83.37, 'points': 26585, 'author_ellipse': 26911, 'exact_packets': 4, 'positive_packets': 4, 'grids': 0, 'seconds': 28.03}
+{'d': 229, 'rank': 3, 'h0': 256, 'index_bound': 50.49, 'points': 23895, 'author_ellipse': 24283, 'exact_packets': 6, 'positive_packets': 2, 'grids': 0, 'seconds': 20.74}
+{'d': 257, 'rank': 3, 'h0': 256, 'index_bound': 51.88, 'points': 23243, 'author_ellipse': 23629, 'exact_packets': 6, 'positive_packets': 2, 'grids': 0, 'seconds': 16.79}
+{'d': 452, 'rank': 3, 'h0': 256, 'index_bound': 54.93, 'points': 21959, 'author_ellipse': 22265, 'exact_packets': 4, 'positive_packets': 2, 'grids': 0, 'seconds': 14.72}
+{'d': 473, 'rank': 3, 'h0': 256, 'index_bound': 65.11, 'points': 18563, 'author_ellipse': 18851, 'exact_packets': 4, 'positive_packets': 2, 'grids': 0, 'seconds': 9.57}
+{'d': 697, 'rank': 3, 'h0': 256, 'index_bound': 70.84, 'points': 17059, 'author_ellipse': 17253, 'exact_packets': 4, 'positive_packets': 4, 'grids': 0, 'seconds': 10.17}
+{'d': 733, 'rank': 3, 'h0': 256, 'index_bound': 69.62, 'points': 17319, 'author_ellipse': 17561, 'exact_packets': 4, 'positive_packets': 0, 'grids': 0, 'seconds': 9.21}
+{'d': 761, 'rank': 3, 'h0': 256, 'index_bound': 73.03, 'points': 16521, 'author_ellipse': 16723, 'exact_packets': 6, 'positive_packets': 4, 'grids': 0, 'seconds': 8.24}
+{'d': 985, 'rank': 3, 'h0': 384, 'index_bound': 75.4, 'points': 29369, 'author_ellipse': 29755, 'exact_packets': 4, 'positive_packets': 0, 'grids': 0, 'seconds': 31.99}
+{'d': 1901, 'rank': 4, 'h0': 96, 'index_bound': 731.06, 'points': 22813, 'author_ellipse': 23203, 'exact_packets': 4, 'positive_packets': 2, 'grids': 0, 'seconds': 18.12}
+{'d': 2917, 'rank': 4, 'h0': 96, 'index_bound': 803.3, 'points': 20707, 'author_ellipse': 20977, 'exact_packets': 6, 'positive_packets': 2, 'grids': 0, 'seconds': 14.57}

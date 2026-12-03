@@ -1,0 +1,12 @@
+d = 3: ellrank [1, 1, 0], torsion 1, root number -1, class group certified 1
+   G = [1, 7], hhat(G) = 0.88290166788012919802006442334797614331, index <= sqrt(hhat/0.074) = 3.4541429646153538905477971647094136102, saturation to 5 unchanged: 1
+   all packets with indices in [-74,74]: []
+d = -3: ellrank [1, 1, 0], torsion 1, root number -1, class group certified 1
+   G = [4, 4], hhat(G) = 0.25318367769004947985982506012153873391, index <= sqrt(hhat/0.074) = 1.8497029626038699491617613178989315724, saturation to 3 unchanged: 1
+   all packets with indices in [-74,74]: [[-1, -1, -1], [1, 1, 1]]
+     abscissae: [4, 4, 4]
+     abscissae: [4, 4, 4]
+flex orbit: pairwise product sum of the normalized ordinates = -9 (the packet identity needs -1)
+   chord-law check on y^2 = x^3 + 76^2 at Q = 1*P1: [1, 1]
+   chord-law check on y^2 = x^3 + 76^2 at Q = 2*P1: [1, 1]
+   chord-law check on y^2 = x^3 + 76^2 at Q = 3*P1: [1, 1]

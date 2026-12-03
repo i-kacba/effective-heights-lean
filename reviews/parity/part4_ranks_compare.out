@@ -1,0 +1,6 @@
+sampled classes: 581 ; all fields certified: True
+disagreements with table: []
+my r1<r2 (all resolved by L(E,1) in the table): 32 []
+min L(E,1) among them: 6.4595290774
+differences from the author's raw descent intervals: [] 0
+79 Prior rows: my [r1,r2,#points]: Counter({(1, 1, 0): 79}) ; root numbers Counter({-1: 79})
