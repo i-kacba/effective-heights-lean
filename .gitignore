@@ -1,0 +1,14 @@
+# private working notes (reviews of unpublished prior work, orchestration state)
+/private/
+
+# Lean / Lake
+.lake/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# tooling
+.seszat-source-recording/
