@@ -297,7 +297,9 @@ Dead ends get one sentence and stay in the log.
   the gap curves have rank bounded by the number of prime factors of the class. Unrefereed.
 - Dead end: a finite classification of rank-one gap packets (the gap analogue of the scalene rank-one
   theorem). Every primitive triple of distinct indices occurs, already on one twist
-  (`stage0/gap-index/PART3.md`). What survives is a count: `O(Z^{1/8}√log Z)` grids with joint gap rank ≤ 8.
+  (`stage0/gap-index/PART3.md`). What survives is a count: `O(Z^{1/8}√log Z)` grids with at least four rank-one
+  gap packets, which includes all grids of joint gap rank ≤ 8 with six distinct gap classes (refereed,
+  `reviews/gap-index/REVIEW-PART3.md`; the count is asymptotic).
 - Rank two in the favourable sector (`classical/explicit-habegger/PART4.md`): isolated points have
   `log Z < 8.24·10^17`; the open part is the span-two curves at index 7. Unrefereed.
 - Squares of squares, third report on anomalous curves, referee's verdict

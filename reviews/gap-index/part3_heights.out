@@ -1,0 +1,24 @@
+A. X=12m/(b-a), Y=36m(b+a)/(b-a) maps b^3-a^3=m onto Y^2=X^3-432m^2: identity OK
+B. class 7, (a,b)=(1,2): ellheight/2 = 0.1490459634, (1/2)h(x(2^8 P))/4^8 = 0.1490633740
+B. for every cubefree 7<=m<=133 with a point found: kernel x=0 gives Y^2=X^3+11664m^2 = E^+_m (sixth-power twist), heights multiply by exactly 3
+C. 1956 points: min[q-(log H-log6/3)] = 0.3227, min[log H+log3/3-q] = 0.1040, min[q-ell(m)] = 0.3512 (all must be >= 0)
+   m=  6 rank 1: min hO_F=1.2220 (ell/3=0.0320, PB 0.1489)  image 3min=3.6661 (ell=0.0959, PB 0.4467)  ambient E+ min=0.4073 (ell/9=0.0107, PB 0.2965)
+   m=  7 rank 1: min hO_F=0.1490 (ell/3=0.0320, PB 0.1489)  image 3min=0.4471 (ell=0.0959, PB 0.4467)  ambient E+ min=0.4471 (ell/9=0.0107, PB 0.2965)
+   m=  9 rank 1: min hO_F=0.2532 (ell/3=0.0320, PB 0.1489)  image 3min=0.7596 (ell=0.0959, PB 0.4467)  ambient E+ min=0.7596 (ell/9=0.0107, PB 0.2965)
+   m= 12 rank 1: min hO_F=1.4997 (ell/3=0.0320, PB 0.1489)  image 3min=4.4991 (ell=0.0959, PB 0.4467)  ambient E+ min=0.4999 (ell/9=0.0107, PB 0.2965)
+   m= 13 rank 1: min hO_F=0.6552 (ell/3=0.0320, PB 0.1489)  image 3min=1.9655 (ell=0.0959, PB 0.4467)  ambient E+ min=1.9655 (ell/9=0.0107, PB 0.2965)
+   m= 15 rank 1: min hO_F=2.2062 (ell/3=0.0320, PB 0.1489)  image 3min=6.6185 (ell=0.0959, PB 0.4467)  ambient E+ min=0.7354 (ell/9=0.0107, PB 0.2965)
+   m= 17 rank 1: min hO_F=0.9636 (ell/3=0.0387, PB 0.1489)  image 3min=2.8909 (ell=0.1161, PB 0.4467)  ambient E+ min=2.8909 (ell/9=0.0129, PB 0.2965)
+   m= 19 rank 2: min hO_F=0.3795 (ell/3=0.0511, PB 0.1489)  image 3min=1.1385 (ell=0.1532, PB 0.4467)  ambient E+ min=1.1385 (ell/9=0.0170, PB 0.2965)
+   m= 20 rank 1: min hO_F=0.8901 (ell/3=0.0568, PB 0.1489)  image 3min=2.6703 (ell=0.1703, PB 0.4467)  ambient E+ min=0.2967 (ell/9=0.0189, PB 0.2965)
+   m= 30 rank 2: min hO_F=1.7377 (ell/3=0.1018, PB 0.1489)  image 3min=5.2130 (ell=0.3054, PB 0.4467)  ambient E+ min=0.5792 (ell/9=0.0339, PB 0.2965)
+   m= 50 rank 1: min hO_F=3.3628 (ell/3=0.1586, PB 0.1489)  image 3min=10.0884 (ell=0.4757, PB 0.4467)  ambient E+ min=1.1209 (ell/9=0.0529, PB 0.2965)
+   m= 70 rank 1: min hO_F=1.2403 (ell/3=0.1960, PB 0.1489)  image 3min=3.7208 (ell=0.5879, PB 0.4467)  ambient E+ min=0.4134 (ell/9=0.0653, PB 0.2965)
+   m= 90 rank 1: min hO_F=2.3801 (ell/3=0.2239, PB 0.1489)  image 3min=7.1403 (ell=0.6716, PB 0.4467)  ambient E+ min=0.7934 (ell/9=0.0746, PB 0.2965)
+D. 48 classes with positive rank: every lattice minimum respects all six floors; rank undecided by ellrank for m in []
+E. double = (b(2a^3-b^3), a(2b^3-a^3))/(a^3+b^3) (group law agrees at (1,2)); L' ~ -2v^2+8v+1, U' ~ -v^2-8v+2: OK
+   roots: [-0.121320343559642573202533086314547117854507813065422109765020 + 0.E-77*I, 4.12132034355964257320253308631454711785450781306542210976502 + 0.E-77*I]~  [-8.24264068711928514640506617262909423570901562613084421953004 + 0.E-77*I, 0.242640687119285146405066172629094235709015626130844219530039 + 0.E-77*I]~
+
+real	0m2.856s
+user	0m2.955s
+sys	0m0.586s

@@ -1,0 +1,3 @@
+signed words through index four: {(1, 2, 3): [(Fraction(0, 1), Fraction(1, 9))], (1, 2, 4): [(Fraction(0, 1), Fraction(1, 12))], (1, 3, 4): [(Fraction(0, 1), Fraction(1, 12))], (1, -3, 4): [(Fraction(1, 4), Fraction(1, 3))], (1, -3, -4): [(Fraction(2, 9), Fraction(1, 4))], (2, 3, 4): [(Fraction(0, 1), Fraction(1, 12))], (2, -3, 4): [(Fraction(5, 9), Fraction(7, 12))]}
+class 7, indices (1,-3,5): [(Fraction(1, 1), Fraction(2, 1)), (Fraction(17, 38), Fraction(73, 38)), (Fraction(65882, 40049), Fraction(90271, 40049))] denominators: [1, 38, 40049]
+classes from generator ratio height at most five: [7, 9, 19, 26, 28, 35, 37, 61, 63, 65, 91, 98, 117, 124, 126, 133]

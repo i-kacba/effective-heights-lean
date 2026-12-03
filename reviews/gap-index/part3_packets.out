@@ -1,0 +1,18 @@
+  ***   Warning: new maximum stack size = 2147483648 (2048.000 Mbytes).
+thetac(P) = 0.236899803881
+1. n=1..400: exact positivity of nP and -nP agrees with theta in (0,1/3) in all cases: 1 (134 positive multiples); endpoints strictly decrease along theta: 1
+2. explicit isolated positive rank-one packets on class 7 (exact arithmetic):
+   word [1, -3, 5]: G = 1*P, digits of n = 7, log z = 15.05; (3) N^2 q(G) = 11.178 <= 15.414: 1; (4) log H(G) = 0.693 < log 2 + log z/N^2 = 1.295: 1
+   word [5, 7, 12]: G = 11*P, digits of n = 5075, log z = 11686.33; (3) N^2 q(G) = 7790.931 <= 11686.694: 1; (4) log H(G) = 54.353 < log 2 + log z/N^2 = 81.848: 1
+   word [11, 13, 17]: G = 2*P, digits of n = 448, log z = 1031.63; (3) N^2 q(G) = 516.891 <= 1031.998: 1; (4) log H(G) = 1.609 < log 2 + log z/N^2 = 4.263: 1
+  *** ellmul: Warning: increasing stack size to 16000000.
+  *** ellheight: Warning: increasing stack size to 32000000.
+  *** digits: Warning: increasing stack size to 64000000.
+   word [9, -14, 19]: G = 78*P, digits of n = 751401, log z = 1730166.13; (3) N^2 q(G) = 982059.679 <= 1730166.499: 1; (4) log H(G) = 2720.194 < log 2 + log z/N^2 = 4793.397: 1
+   word [5,7,12] at G = 11*P and 17*P: normalized read sets differ: 1
+3. word [1, 39, 402] (primitive since it contains 1): all positive: 1; lower-cube width = 0.1809 < gap 7: 1
+4. 196 primitive triples 1<=k1<k2<k3<=12 realised (multiple found with theta < 1/(3N)); 34 verified exactly
+
+real	0m11.206s
+user	0m10.089s
+sys	0m0.040s
