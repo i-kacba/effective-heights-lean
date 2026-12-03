@@ -51,7 +51,7 @@ Consequently, with $N_{\rm crit}$ critical branches upstairs,
  12hd_0\le18M+810r_C+6N_{\rm crit}.
 \]
 
-The contact charge follows the rank-two and rank-three boundary arguments. Here the control on all-origin branches is the uniform deformation bound, and the mixed charge uses nonconstancy of the sum from the trace equation rather than a restriction on the slope dimension. [Earlier boundary charge](../../reviews/prior-cubes/REVIEW.md)
+The contact charge follows the rank-two and rank-three boundary arguments. Here the control on all-origin branches is the uniform deformation bound, and the mixed charge uses nonconstancy of the sum from the trace equation rather than a restriction on the slope dimension. The mixed-pole contact charge and the critical no-pole classification are an input from the rank-three degree theorem of the same owner's earlier attack on this problem, where they were audited internally only; they are extended to span four here. [Referee's note on this input](../../reviews/programme-a/REVIEW-PART3.md)
 
 ### The critical Gauss contacts in span four
 
