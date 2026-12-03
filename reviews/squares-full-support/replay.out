@@ -1,0 +1,261 @@
+full-support profiles 14560 author rows 14560
+A. schedule: tested 5695 untested 8865 all-column 197 centre-column 175 norm<=10: 29 of which tested 21
+A. schedule mismatches with the author's table: 0 []
+A. author's rows with an exclusion or fewer than four signs: 0
+B. sample size 232 (norm<=10: 29, all-column 40, centre-column 40, row-only 110, untested 15)
+B. (2, 3, 5) primes 0 column - signs ++ +- -+ --
+B. (2, 5, 3) primes 0 column - signs ++ +- -+ --
+B. (1, 6, 5) primes 38 column - signs ++ +- -+ --
+B. (1, 7, 6) primes 38 column - signs ++ +- -+ --
+B. (2, 5, 7) primes 1 column - signs ++ +- -+ --
+B. (3, 4, 7) primes 1 column - signs ++ +- -+ --
+B. (3, 7, 4) primes 1 column - signs ++ +- -+ --
+B. (4, 7, 7) primes 1 column - signs ++ +- -+ --
+B. (6, 1, 7) primes 38 column - signs ++ +- -+ --
+B. (6, 5, 7) primes 1 column - signs ++ +- -+ --
+B. (1, 3, 8) primes 38 column - signs ++ +- -+ --
+B. (3, 5, 8) primes 0 column - signs ++ +- -+ --
+B. (3, 8, 5) primes 0 column - signs ++ +- -+ --
+B. (5, 3, 8) primes 0 column - signs ++ +- -+ --
+B. (1, 9, 2) primes 38 column (71, 'centre') signs ++ +- -+ --
+B. (2, 1, 9) primes 38 column - signs ++ +- -+ --
+B. (4, 5, 9) primes 0 column - signs ++ +- -+ --
+B. (4, 7, 9) primes 1 column - signs ++ +- -+ --
+B. (4, 9, 5) primes 0 column - signs ++ +- -+ --
+B. (4, 9, 7) primes 1 column - signs ++ +- -+ --
+B. (5, 4, 9) primes 0 column - signs ++ +- -+ --
+B. (7, 2, 9) primes 1 column - signs ++ +- -+ --
+B. (7, 8, 9) primes 1 column - signs ++ +- -+ --
+B. (7, 9, 8) primes 1 column - signs ++ +- -+ --
+B. (1, 10, 7) primes 38 column - signs ++ +- -+ --
+B. (3, 5, 10) primes 1 column (193, 'all') signs ++ +- -+ --
+B. (3, 10, 7) primes 1 column - signs ++ +- -+ --
+B. (5, 3, 10) primes 1 column (241, 'all') signs ++ +- -+ --
+B. (7, 3, 10) primes 1 column - signs ++ +- -+ --
+B. (5, 6, 59) primes 1 column (109, 'all') signs ++ +- -+ --
+B. (1, 49, 40) primes 38 column (89, 'all') signs ++ +- -+ --
+B. (5, 59, 46) primes 1 column (89, 'all') signs ++ +- -+ --
+B. (10, 35, 29) primes 1 column (73, 'all') signs ++ +- -+ --
+B. (9, 11, 10) primes 1 column (241, 'all') signs ++ +- -+ --
+B. (50, 15, 59) primes 1 column (97, 'all') signs ++ +- -+ --
+B. (3, 22, 61) primes 1 column (109, 'all') signs ++ +- -+ --
+B. (22, 47, 65) primes 2 column (89, 'all') signs ++ +- -+ --
+B. (13, 12, 17) primes 1 column (193, 'all') signs ++ +- -+ --
+B. (5, 10, 21) primes 1 column (13, 'all') signs ++ +- -+ --
+B. (3, 41, 62) primes 1 column (241, 'all') signs ++ +- -+ --
+B. (30, 59, 31) primes 2 column (241, 'all') signs ++ +- -+ --
+B. (22, 7, 25) primes 2 column (241, 'all') signs ++ +- -+ --
+B. (15, 65, 44) primes 1 column (97, 'all') signs ++ +- -+ --
+B. (17, 35, 70) primes 1 column (113, 'all') signs ++ +- -+ --
+B. (35, 68, 49) primes 2 column (73, 'all') signs ++ +- -+ --
+B. (35, 59, 40) primes 1 column (241, 'all') signs ++ +- -+ --
+B. (5, 31, 24) primes 2 column (241, 'all') signs ++ +- -+ --
+B. (43, 18, 67) primes 1 column (193, 'all') signs ++ +- -+ --
+B. (10, 29, 21) primes 1 column (241, 'all') signs ++ +- -+ --
+B. (55, 35, 56) primes 1 column (137, 'all') signs ++ +- -+ --
+B. (23, 11, 56) primes 2 column (89, 'all') signs ++ +- -+ --
+B. (8, 69, 73) primes 1 column (241, 'all') signs ++ +- -+ --
+B. (23, 21, 52) primes 2 column (241, 'all') signs ++ +- -+ --
+B. (41, 74, 51) primes 1 column (193, 'all') signs ++ +- -+ --
+B. (21, 46, 61) primes 1 column (97, 'all') signs ++ +- -+ --
+B. (47, 47, 50) primes 2 column (89, 'all') signs ++ +- -+ --
+B. (31, 25, 70) primes 2 column (137, 'all') signs ++ +- -+ --
+B. (14, 13, 17) primes 1 column (89, 'all') signs ++ +- -+ --
+B. (1, 40, 49) primes 38 column (89, 'all') signs ++ +- -+ --
+B. (34, 7, 59) primes 2 column (41, 'all') signs ++ +- -+ --
+B. (21, 34, 41) primes 1 column (193, 'all') signs ++ +- -+ --
+B. (19, 23, 54) primes 2 column (241, 'all') signs ++ +- -+ --
+B. (33, 22, 73) primes 1 column (193, 'all') signs ++ +- -+ --
+B. (19, 4, 41) primes 1 column (113, 'all') signs ++ +- -+ --
+B. (1, 4, 59) primes 38 column (193, 'all') signs ++ +- -+ --
+B. (25, 30, 37) primes 1 column (193, 'all') signs ++ +- -+ --
+B. (35, 26, 51) primes 1 column (109, 'all') signs ++ +- -+ --
+B. (5, 45, 32) primes 1 column (73, 'all') signs ++ +- -+ --
+B. (10, 5, 31) primes 2 column (233, 'all') signs ++ +- -+ --
+B. (7, 54, 29) primes 2 column (71, 'centre') signs ++ +- -+ --
+B. (19, 55, 20) primes 1 column (167, 'centre') signs ++ +- -+ --
+B. (7, 36, 11) primes 2 column (239, 'centre') signs ++ +- -+ --
+B. (7, 47, 14) primes 3 column (191, 'centre') signs ++ +- -+ --
+B. (7, 71, 46) primes 3 column (79, 'centre') signs ++ +- -+ --
+B. (7, 44, 19) primes 2 column (31, 'centre') signs ++ +- -+ --
+B. (11, 43, 22) primes 1 column (71, 'centre') signs ++ +- -+ --
+B. (2, 35, 17) primes 1 column (71, 'centre') signs ++ +- -+ --
+B. (3, 56, 35) primes 1 column (167, 'centre') signs ++ +- -+ --
+B. (11, 61, 40) primes 1 column (31, 'centre') signs ++ +- -+ --
+B. (5, 29, 16) primes 1 column (31, 'centre') signs ++ +- -+ --
+B. (3, 44, 25) primes 1 column (167, 'centre') signs ++ +- -+ --
+B. (7, 54, 35) primes 2 column (23, 'centre') signs ++ +- -+ --
+B. (3, 16, 5) primes 1 column (47, 'centre') signs ++ +- -+ --
+B. (19, 73, 38) primes 1 column (191, 'centre') signs ++ +- -+ --
+B. (7, 70, 13) primes 2 column (31, 'centre') signs ++ +- -+ --
+B. (5, 20, 7) primes 1 column (7, 'centre') signs ++ +- -+ --
+B. (34, 73, 37) primes 1 column (31, 'centre') signs ++ +- -+ --
+B. (7, 48, 31) primes 3 column (71, 'centre') signs ++ +- -+ --
+B. (23, 68, 35) primes 2 column (31, 'centre') signs ++ +- -+ --
+B. (13, 35, 18) primes 1 column (239, 'centre') signs ++ +- -+ --
+B. (1, 66, 29) primes 38 column (167, 'centre') signs ++ +- -+ --
+B. (2, 45, 11) primes 1 column (71, 'centre') signs ++ +- -+ --
+B. (17, 71, 34) primes 2 column (239, 'centre') signs ++ +- -+ --
+B. (1, 35, 24) primes 38 column (71, 'centre') signs ++ +- -+ --
+B. (13, 56, 29) primes 1 column (31, 'centre') signs ++ +- -+ --
+B. (11, 54, 31) primes 2 column (47, 'centre') signs ++ +- -+ --
+B. (25, 64, 33) primes 1 column (167, 'centre') signs ++ +- -+ --
+B. (2, 55, 35) primes 1 column (7, 'centre') signs ++ +- -+ --
+B. (5, 60, 41) primes 1 column (47, 'centre') signs ++ +- -+ --
+B. (10, 29, 15) primes 1 column (191, 'centre') signs ++ +- -+ --
+B. (13, 65, 20) primes 1 column (7, 'centre') signs ++ +- -+ --
+B. (4, 45, 31) primes 2 column (71, 'centre') signs ++ +- -+ --
+B. (5, 61, 34) primes 1 column (151, 'centre') signs ++ +- -+ --
+B. (11, 31, 18) primes 2 column (71, 'centre') signs ++ +- -+ --
+B. (10, 27, 13) primes 1 column (191, 'centre') signs ++ +- -+ --
+B. (5, 19, 6) primes 1 column (239, 'centre') signs ++ +- -+ --
+B. (16, 73, 39) primes 1 column (71, 'centre') signs ++ +- -+ --
+B. (25, 60, 29) primes 1 column (167, 'centre') signs ++ +- -+ --
+B. (42, 47, 71) primes 2 column - signs ++ +- -+ --
+B. (11, 1, 28) primes 38 column - signs ++ +- -+ --
+B. (3, 28, 49) primes 1 column - signs ++ +- -+ --
+B. (7, 64, 57) primes 1 column - signs ++ +- -+ --
+B. (1, 53, 56) primes 38 column - signs ++ +- -+ --
+B. (47, 15, 58) primes 1 column - signs ++ +- -+ --
+B. (7, 13, 66) primes 1 column - signs ++ +- -+ --
+B. (7, 64, 33) primes 1 column - signs ++ +- -+ --
+B. (23, 11, 74) primes 1 column - signs ++ +- -+ --
+B. (11, 2, 23) primes 1 column - signs ++ +- -+ --
+B. (20, 23, 63) primes 1 column - signs ++ +- -+ --
+B. (9, 7, 68) primes 1 column - signs ++ +- -+ --
+B. (10, 57, 47) primes 1 column - signs ++ +- -+ --
+B. (49, 16, 63) primes 1 column - signs ++ +- -+ --
+B. (8, 71, 27) primes 1 column - signs ++ +- -+ --
+B. (1, 30, 31) primes 38 column - signs ++ +- -+ --
+B. (49, 9, 62) primes 1 column - signs ++ +- -+ --
+B. (7, 9, 44) primes 1 column - signs ++ +- -+ --
+B. (22, 71, 27) primes 1 column - signs ++ +- -+ --
+B. (12, 7, 59) primes 1 column - signs ++ +- -+ --
+B. (23, 15, 44) primes 1 column - signs ++ +- -+ --
+B. (15, 47, 32) primes 1 column - signs ++ +- -+ --
+B. (53, 1, 74) primes 38 column - signs ++ +- -+ --
+B. (44, 15, 71) primes 1 column - signs ++ +- -+ --
+B. (27, 23, 56) primes 1 column - signs ++ +- -+ --
+B. (39, 1, 52) primes 38 column - signs ++ +- -+ --
+B. (31, 7, 66) primes 2 column - signs ++ +- -+ --
+B. (37, 31, 58) primes 1 column - signs ++ +- -+ --
+B. (22, 3, 49) primes 1 column - signs ++ +- -+ --
+B. (8, 27, 71) primes 1 column - signs ++ +- -+ --
+B. (23, 57, 44) primes 1 column - signs ++ +- -+ --
+B. (23, 41, 66) primes 1 column - signs ++ +- -+ --
+B. (14, 47, 29) primes 1 column - signs ++ +- -+ --
+B. (56, 47, 59) primes 1 column - signs ++ +- -+ --
+B. (53, 7, 60) primes 1 column - signs ++ +- -+ --
+B. (1, 53, 18) primes 38 column - signs ++ +- -+ --
+B. (3, 23, 14) primes 1 column - signs ++ +- -+ --
+B. (52, 49, 61) primes 1 column - signs ++ +- -+ --
+B. (41, 1, 72) primes 38 column - signs ++ +- -+ --
+B. (36, 1, 55) primes 38 column - signs ++ +- -+ --
+B. (1, 57, 56) primes 38 column - signs ++ +- -+ --
+B. (7, 39, 56) primes 1 column - signs ++ +- -+ --
+B. (4, 71, 13) primes 1 column - signs ++ +- -+ --
+B. (23, 39, 34) primes 1 column - signs ++ +- -+ --
+B. (2, 47, 39) primes 1 column - signs ++ +- -+ --
+B. (33, 7, 74) primes 1 column - signs ++ +- -+ --
+B. (1, 72, 55) primes 38 column - signs ++ +- -+ --
+B. (7, 17, 66) primes 1 column - signs ++ +- -+ --
+B. (49, 23, 72) primes 2 column - signs ++ +- -+ --
+B. (1, 74, 21) primes 38 column - signs ++ +- -+ --
+B. (39, 1, 70) primes 38 column - signs ++ +- -+ --
+B. (21, 1, 58) primes 38 column - signs ++ +- -+ --
+B. (37, 23, 66) primes 1 column - signs ++ +- -+ --
+B. (31, 3, 38) primes 1 column - signs ++ +- -+ --
+B. (24, 31, 73) primes 1 column - signs ++ +- -+ --
+B. (15, 8, 47) primes 1 column - signs ++ +- -+ --
+B. (44, 45, 71) primes 1 column - signs ++ +- -+ --
+B. (1, 25, 72) primes 38 column - signs ++ +- -+ --
+B. (7, 63, 20) primes 1 column - signs ++ +- -+ --
+B. (42, 31, 49) primes 2 column - signs ++ +- -+ --
+B. (1, 33, 64) primes 38 column - signs ++ +- -+ --
+B. (7, 33, 50) primes 1 column - signs ++ +- -+ --
+B. (7, 60, 53) primes 1 column - signs ++ +- -+ --
+B. (23, 3, 40) primes 1 column - signs ++ +- -+ --
+B. (6, 23, 29) primes 1 column - signs ++ +- -+ --
+B. (36, 23, 67) primes 1 column - signs ++ +- -+ --
+B. (49, 39, 58) primes 1 column - signs ++ +- -+ --
+B. (49, 25, 52) primes 1 column - signs ++ +- -+ --
+B. (49, 40, 57) primes 1 column - signs ++ +- -+ --
+B. (53, 49, 66) primes 1 column - signs ++ +- -+ --
+B. (11, 31, 12) primes 1 column - signs ++ +- -+ --
+B. (47, 1, 62) primes 38 column - signs ++ +- -+ --
+B. (19, 49, 42) primes 1 column - signs ++ +- -+ --
+B. (51, 23, 56) primes 1 column - signs ++ +- -+ --
+B. (38, 49, 43) primes 1 column - signs ++ +- -+ --
+B. (1, 11, 10) primes 38 column - signs ++ +- -+ --
+B. (7, 49, 48) primes 1 column - signs ++ +- -+ --
+B. (1, 63, 38) primes 38 column - signs ++ +- -+ --
+B. (7, 1, 12) primes 38 column - signs ++ +- -+ --
+B. (36, 71, 55) primes 1 column - signs ++ +- -+ --
+B. (27, 31, 44) primes 1 column - signs ++ +- -+ --
+B. (41, 23, 48) primes 1 column - signs ++ +- -+ --
+B. (19, 47, 54) primes 1 column - signs ++ +- -+ --
+B. (2, 31, 51) primes 1 column - signs ++ +- -+ --
+B. (53, 1, 72) primes 38 column - signs ++ +- -+ --
+B. (18, 59, 31) primes 1 column - signs ++ +- -+ --
+B. (47, 15, 56) primes 1 column - signs ++ +- -+ --
+B. (7, 72, 65) primes 1 column - signs ++ +- -+ --
+B. (40, 59, 71) primes 1 column - signs ++ +- -+ --
+B. (22, 57, 49) primes 1 column - signs ++ +- -+ --
+B. (31, 32, 71) primes 2 column - signs ++ +- -+ --
+B. (21, 31, 40) primes 1 column - signs ++ +- -+ --
+B. (2, 71, 19) primes 1 column - signs ++ +- -+ --
+B. (22, 27, 31) primes 1 column - signs ++ +- -+ --
+B. (55, 24, 71) primes 1 column - signs ++ +- -+ --
+B. (38, 7, 51) primes 1 column - signs ++ +- -+ --
+B. (1, 17, 48) primes 38 column - signs ++ +- -+ --
+B. (19, 71, 70) primes 1 column - signs ++ +- -+ --
+B. (36, 7, 73) primes 1 column - signs ++ +- -+ --
+B. (54, 31, 73) primes 1 column - signs ++ +- -+ --
+B. (6, 71, 47) primes 2 column - signs ++ +- -+ --
+B. (37, 1, 48) primes 38 column - signs ++ +- -+ --
+B. (5, 66, 7) primes 1 column - signs ++ +- -+ --
+B. (16, 47, 69) primes 1 column - signs ++ +- -+ --
+B. (32, 31, 73) primes 1 column - signs ++ +- -+ --
+B. (69, 49, 70) primes 1 column - signs ++ +- -+ --
+B. (9, 64, 23) primes 1 column - signs ++ +- -+ --
+B. (35, 36, 71) primes 1 column - signs ++ +- -+ --
+B. (19, 49, 30) primes 1 column - signs ++ +- -+ --
+B. (59, 65, 70) primes 0 column - signs ++ +- -+ --
+B. (16, 37, 37) primes 0 column - signs ++ +- -+ --
+B. (25, 3, 32) primes 0 column - signs ++ +- -+ --
+B. (46, 35, 63) primes 0 column - signs ++ +- -+ --
+B. (51, 17, 58) primes 0 column - signs ++ +- -+ --
+B. (41, 15, 50) primes 0 column - signs ++ +- -+ --
+B. (6, 37, 17) primes 0 column - signs ++ +- -+ --
+B. (2, 69, 67) primes 0 column - signs ++ +- -+ --
+B. (6, 5, 29) primes 0 column - signs ++ +- -+ --
+B. (18, 17, 59) primes 0 column - signs ++ +- -+ --
+B. (21, 62, 73) primes 0 column - signs ++ +- -+ --
+B. (9, 53, 62) primes 0 column - signs ++ +- -+ --
+B. (29, 12, 73) primes 0 column - signs ++ +- -+ --
+B. (35, 32, 69) primes 0 column - signs ++ +- -+ --
+B. (56, 33, 59) primes 0 column - signs ++ +- -+ --
+B. profiles with a sign choice excluded: 0 ; disagreements with the author's table: 0
+B'. (1, 6, 5) at 7: charts 5, pass bare relation 4, pass with unit tests 3
+B'. (1, 6, -5) at 7: charts 5, pass bare relation 4, pass with unit tests 3
+B'. (-1, 6, 5) at 7: charts 5, pass bare relation 4, pass with unit tests 3
+B'. (-1, 6, -5) at 7: charts 5, pass bare relation 4, pass with unit tests 3
+B'. (1, 6, 5) at 41: charts 62, pass bare relation 22, pass with unit tests 10
+B'. (1, 6, -5) at 41: charts 62, pass bare relation 22, pass with unit tests 10
+B'. (-1, 6, 5) at 41: charts 62, pass bare relation 22, pass with unit tests 10
+B'. (-1, 6, -5) at 41: charts 62, pass bare relation 22, pass with unit tests 10
+B'. (6, 1, 7) at 73: charts 162, pass bare relation 22, pass with unit tests 10
+B'. (6, 1, -7) at 73: charts 162, pass bare relation 22, pass with unit tests 10
+B'. (-6, 1, 7) at 73: charts 162, pass bare relation 22, pass with unit tests 10
+B'. (-6, 1, -7) at 73: charts 162, pass bare relation 22, pass with unit tests 10
+B'. (1, 4, 59) at 193: charts 594, pass bare relation 54, pass with unit tests 5
+B'. (1, 4, -59) at 193: charts 594, pass bare relation 54, pass with unit tests 5
+B'. (-1, 4, 59) at 193: charts 594, pass bare relation 54, pass with unit tests 5
+B'. (-1, 4, -59) at 193: charts 594, pass bare relation 54, pass with unit tests 5
+B'. (1, 9, 2) at 71: charts 65, pass bare relation 9, pass with unit tests 4
+B'. (1, 9, -2) at 71: charts 65, pass bare relation 9, pass with unit tests 4
+B'. (-1, 9, 2) at 71: charts 65, pass bare relation 9, pass with unit tests 8
+B'. (-1, 9, -2) at 71: charts 65, pass bare relation 9, pass with unit tests 8
+C. reduced versus literal chart enumeration at 5,7,13,17,23: 820 comparisons agree
+D. (6,1,7) at 73, chart (3,15,6): bare relation per sign [True, True, True, True] with unit tests [False, False, False, False]
+elapsed_s 106 peak_rss_MB 36

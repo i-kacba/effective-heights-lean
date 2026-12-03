@@ -9,7 +9,29 @@
 
 using Mark = std::array<int,3>;
 using Board = std::array<Mark,9>;
-using Mask = std::bitset<512>;
+template<int Words>
+struct Bits {
+  std::array<std::uint64_t,Words> words{};
+  constexpr int size()const{return 64*Words;}
+  bool operator[](unsigned i)const{return words[i/64]&(std::uint64_t(1)<<(i%64));}
+  void set(unsigned i){words[i/64]|=std::uint64_t(1)<<(i%64);}
+  bool none()const{return std::all_of(words.begin(),words.end(),[](auto n){return !n;});}
+  Bits& operator&=(const Bits& other){
+    for(int k=0;k<Words;k++)words[k]&=other.words[k];
+    return *this;
+  }
+  Bits& operator|=(const Bits& other){
+    for(int k=0;k<Words;k++)words[k]|=other.words[k];
+    return *this;
+  }
+  template<class Use>
+  void each(Use use)const{
+    for(int k=0;k<Words;k++)for(auto b=words[k];b;b&=b-1)
+      use(64*k+__builtin_ctzll(b));
+  }
+};
+using Mask=Bits<8>;
+using Domain=Bits<4>;
 using Signs = std::uint64_t;
 struct Model {int a,b,tag,order,type,s,t;};
 
@@ -61,6 +83,12 @@ struct Local {
   std::vector<std::vector<std::pair<int,int>>> values;
   std::unordered_map<unsigned,Mask> cache;
   Mask all;
+  struct Completion {
+    int size;
+    std::vector<int> codes;
+    std::vector<Domain> pair;
+  };
+  std::vector<Completion> completions;
 
   Local(int p,int m,const std::vector<Mark>& labels):prime(p),L(labels.size()){
     int n=p+1;
@@ -96,6 +124,57 @@ struct Local {
     }
   }
 
+  bool permits(unsigned i,int a,int b,int c)const{
+    auto g=models[i];
+    auto [u,x]=values[i][a];auto [v,y]=values[i][b];auto [w,z]=values[i][c];
+    int p=prime.p;
+    if(g.type<=1)return prime.valid[g.type][(u*g.order+v)*g.order+w];
+    if(!u&&!v&&!w)return (cub(x,p)+cub(y,p)+cub(z,p))%p==0;
+    if((u!=0)+(v!=0)+(w!=0)==2)
+      return (u+v+w)==g.order&&((u?x:0)+(v?y:0)+(w?z:0))%p==0;
+    if(g.type==3&&u&&v&&w&&(u+v+w==4||u+v+w==5)){
+      int lone=u+v+w==4?2:1;
+      return (u==lone?x:v==lone?y:z)==0;
+    }
+    return false;
+  }
+
+  void prepare_completions(){
+    assert(L<=Domain{}.size());
+    for(unsigned i=0;i<models.size();i++){
+      const auto& g=models[i];
+      int stride=g.type<=1?1:prime.p;
+      int size=g.order*stride;
+      Completion data{size,{},std::vector<Domain>(size*size)};
+      std::vector<Domain> bins(size);
+      std::vector<int> example(size,-1);
+      for(int j=0;j<L;j++){
+        auto [a,b]=values[i][j];
+        int c=a*stride+b;
+        data.codes.push_back(c);
+        bins[c].set(j);
+        example[c]=j;
+      }
+      for(int a=0;a<size;a++)if(example[a]>=0)
+        for(int b=0;b<=a;b++)if(example[b]>=0){
+          auto& out=data.pair[a*size+b];
+          for(int c=0;c<size;c++)
+            if(example[c]>=0&&permits(i,example[a],example[b],example[c]))out|=bins[c];
+          data.pair[b*size+a]=out;
+        }
+      completions.push_back(std::move(data));
+    }
+  }
+
+  Domain complete_pair(int a,int b,const Mask& possible)const{
+    Domain out;
+    possible.each([&](int i){
+      const auto& d=completions[i];
+      out|=d.pair[d.codes[a]*d.size+d.codes[b]];
+    });
+    return out;
+  }
+
   const Mask& get(int a,int b,int c){
     A ids={a,b,c};
     std::sort(ids.begin(),ids.end());
@@ -104,21 +183,7 @@ struct Local {
     if(!inserted)return it->second;
     Mask& result=it->second;
     for(unsigned i=0;i<models.size();i++){
-      auto g=models[i];
-      auto [u,x]=values[i][a];auto [v,y]=values[i][b];auto [w,z]=values[i][c];
-      int p=prime.p;
-      bool ok=false;
-      if(g.type<=1){
-        ok=prime.valid[g.type][(u*g.order+v)*g.order+w];
-      }else if(!u&&!v&&!w){
-        ok=(cub(x,p)+cub(y,p)+cub(z,p))%p==0;
-      }else if((u!=0)+(v!=0)+(w!=0)==2){
-        ok=(u+v+w)==g.order && ((u?x:0)+(v?y:0)+(w?z:0))%p==0;
-      }else if(g.type==3 && u && v && w && (u+v+w==4||u+v+w==5)){
-        int lone=u+v+w==4?2:1;
-        ok=(u==lone?x:v==lone?y:z)==0;
-      }
-      if(ok)result.set(i);
+      if(permits(i,a,b,c))result.set(i);
     }
     return result;
   }
@@ -145,9 +210,13 @@ const auto symmetries=[]{
 struct Search{
   int d,m,bound,L,pivot_slot;
   bool use_rectangles,use_lift,deduplicate;
+  bool allow_repeats=true;
+  bool flex_descent=false;
+  bool prefix_domains=false;
   std::vector<Mark> labels;
   std::vector<Local> local;
   std::vector<std::vector<int>> compat;
+  std::vector<Domain> compat_domains;
   std::vector<int> minors;
   std::vector<std::vector<Signs>> links;
   std::array<int,9> id{};
@@ -189,6 +258,11 @@ struct Search{
       }
     local.emplace_back(5,m,labels);
     if(!p5)local.emplace_back(11,m,labels);
+    if(prefix_domains&&L<=Domain{}.size()){
+      compat_domains.assign(L,{});
+      for(int i=0;i<L;i++)for(int j:compat[i])compat_domains[i].set(j);
+      for(auto& p:local)p.prepare_completions();
+    }else compat_domains.clear();
   }
 
   bool rank_packet(int k,Signs& mask){
@@ -350,7 +424,8 @@ struct Search{
     std::cout<<")\n";
   }
 
-  void visit(int depth,Signs sign,bool repeated,const std::array<Mask,2>& state){
+  void visit(int depth,Signs sign,bool repeated,const std::array<Mask,2>& state,
+             unsigned descent=511){
     nodes[depth]++;
     if(depth==9){complete(state[0]);return;}
     int s=-1,best=-1,prior=-1;
@@ -365,41 +440,72 @@ struct Search{
       int score=10*((row==2)+(col==2))+row+col;
       if(score>best){s=i;best=score;}
     }
-    for(int j:compat[id[prior]]){
+    auto place=[&](int j){
       Mark q=labels[j];
       Signs allowed=sign;
       bool equal=repeated;
       for(int i=0;i<9&&allowed;i++)if(used[i]){
         int a=id[i]; Mark p=labels[a];
         if(std::abs(minors[a*L+j])>d){allowed=0;break;}
+        if(prefix_domains&&deduplicate&&pivot_slot==4&&same_packet(i,s)&&std::abs(minors[a*L+j])==d){
+          allowed=0;break;
+        }
         if(a==j){
-          if(equal){allowed=0;break;}
+          if(equal||!allow_repeats){allowed=0;break;}
           equal=true;
         }
         if(p[0]==q[0]&&p[1]==q[1])allowed&=links[9*i+s][2*a*m+q[2]];
         else if(p[0]==-q[0]&&p[1]==-q[1])allowed&=links[9*i+s][(2*a+1)*m+q[2]];
       }
-      if(!allowed)continue;
+      if(!allowed)return;
       used[s]=true;id[s]=j;
       if(rank_packet(s/3,allowed)&&rank_packet(3+s%3,allowed)){
         if(use_rectangles&&violates_rectangle(s)){
           rectangles_rejected++;
         }else{
           auto next=state;
+          unsigned possible_descent=descent;
+          if(flex_descent)for(int k:{s/3,3+s%3}){
+            auto [a,b,c]=lines[k];
+            if(!used[a]||!used[b]||!used[c])continue;
+            Mark sum{};
+            for(int i:{a,b,c})for(int j=0;j<3;j++)sum[j]+=labels[id[i]][j];
+            for(int a=0;a<3;a++)for(int b=0;b<3;b++)
+              if((a*sum[0]+b*sum[1]+sum[2])%3)possible_descent&=~(1u<<(3*a+b));
+          }
+          if(!possible_descent)allowed=0;
           for(unsigned p=0;p<local.size();p++){
+            if(!allowed)break;
             for(int k:{s/3,3+s%3}){
               auto [a,b,c]=lines[k];
               if(used[a]&&used[b]&&used[c])next[p]&=local[p].get(id[a],id[b],id[c]);
             }
             if(next[p].none()){local_rejected[p]++;allowed=0;break;}
           }
-          if(allowed)visit(depth+1,allowed,equal,next);
+          if(allowed)visit(depth+1,allowed,equal,next,possible_descent);
         }
       }
       for(int k:{s/3,3+s%3})
         if(std::all_of(lines[k].begin(),lines[k].end(),[&](int i){return used[i];}))kind[k]=0;
       used[s]=false;
+    };
+    if(compat_domains.empty()){
+      for(int j:compat[id[prior]])place(j);
+      return;
     }
+    Domain domain=compat_domains[id[prior]];
+    for(int i=0;i<9;i++)if(used[i]&&i!=prior)domain&=compat_domains[id[i]];
+    for(int k:{s/3,3+s%3}){
+      A packet=lines[k];
+      int a=-1,b=-1;
+      for(int i:packet)if(used[i]){
+        if(a<0)a=id[i];
+        else b=id[i];
+      }
+      if(b<0)continue;
+      for(unsigned p=0;p<local.size();p++)domain&=local[p].complete_pair(a,b,state[p]);
+    }
+    domain.each(place);
   }
 
   void pivot(int slot,V first,V second){
@@ -425,6 +531,7 @@ struct Search{
   }
 };
 
+#ifndef PART5_SEARCH_LIBRARY
 int main(int argc,char** argv){
   if(argc<3)return 1;
   int d=std::atoi(argv[1]),m=std::atoi(argv[2]),bound=d;
@@ -453,3 +560,4 @@ int main(int argc,char** argv){
              <<" p11 "<<run.local_rejected[1]<<" lift "<<run.lifted_rejected<<" duplicates "<<run.duplicates<<" emitted "<<run.accepted<<std::endl;
   }
 }
+#endif

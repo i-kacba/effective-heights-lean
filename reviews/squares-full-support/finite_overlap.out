@@ -1,0 +1,10 @@
+  (2,3,5) e = 0: nonzero resultant, 4 prime factors: [13, 59, 1021, 190979]
+  (2,3,5) e = 1: nonzero resultant, 6 prime factors: [-1, 2, 349, 7321, 9349, 1310999]
+  (2,3,5) e = -1: nonzero resultant, 6 prime factors: [-1, 2, 349, 7321, 9349, 1310999]
+(2,3,5): all prime factors [-1, 2, 13, 59, 349, 1021, 7321, 9349, 190979, 1310999]
+   contains 7321: 1, contains 521041: 0
+  (2,5,3) e = 0: nonzero resultant, 3 prime factors: [1021, 3433, 107339]
+  (2,5,3) e = 1: nonzero resultant, 7 prime factors: [-1, 2, 37, 151, 479, 1789, 521041]
+  (2,5,3) e = -1: nonzero resultant, 7 prime factors: [-1, 2, 37, 151, 479, 1789, 521041]
+(2,5,3): all prime factors [-1, 2, 37, 151, 479, 1021, 1789, 3433, 107339, 521041]
+   contains 7321: 0, contains 521041: 1

@@ -1,0 +1,26 @@
+residue witness [2, 3, 5] at p = 7321: on E_1, progression, exact orders [2, 3, 5], three doubles, nine square cells, simple zeros of psi_3 and psi_5
+residue witness [2, 5, 3] at p = 521041: on E_1, progression, exact orders [2, 5, 3], three doubles, nine square cells, simple zeros of psi_5 and psi_3
+p-adic lifts for [2, 3, 5] at p = 7321:
+  p-adic point (w = 1*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [7320, 571, 1143]
+    v_p(psi_3(X_0)) = 1, v_p(psi_5(X_+)) = 1; formal depths of [2]P_-, [3]P_0, [5]P_+ = [1, 1, 1]; v_p of the three left cells = [0, 0, 2]
+  p-adic point (w = 2*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [7320, 571, 1143]
+    v_p(psi_3(X_0)) = 1, v_p(psi_5(X_+)) = 1; formal depths of [2]P_-, [3]P_0, [5]P_+ = [1, 1, 1]; v_p of the three left cells = [0, 0, 2]
+  p-adic point (w = 3*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [7320, 571, 1143]
+    v_p(psi_3(X_0)) = 1, v_p(psi_5(X_+)) = 1; formal depths of [2]P_-, [3]P_0, [5]P_+ = [1, 1, 1]; v_p of the three left cells = [0, 0, 2]
+  p-adic point (w = 4*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [7320, 571, 1143]
+    v_p(psi_3(X_0)) = 1, v_p(psi_5(X_+)) = 1; formal depths of [2]P_-, [3]P_0, [5]P_+ = [1, 1, 1]; v_p of the three left cells = [0, 0, 2]
+  p-adic point (w = 5*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [7320, 571, 1143]
+    v_p(psi_3(X_0)) = 1, v_p(psi_5(X_+)) = 1; formal depths of [2]P_-, [3]P_0, [5]P_+ = [1, 1, 1]; v_p of the three left cells = [0, 0, 2]
+  lifts with both odd denominators of valuation exactly one: 5 of 5
+p-adic lifts for [2, 5, 3] at p = 521041:
+  p-adic point (w = 1*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [1, 23842, 47683]
+    v_p(psi_5(X_0)) = 1, v_p(psi_3(X_+)) = 1; formal depths of [2]P_-, [5]P_0, [3]P_+ = [1, 1, 1]; v_p of the three left cells = [2, 0, 0]
+  p-adic point (w = 2*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [1, 23842, 47683]
+    v_p(psi_5(X_0)) = 1, v_p(psi_3(X_+)) = 1; formal depths of [2]P_-, [5]P_0, [3]P_+ = [1, 1, 1]; v_p of the three left cells = [2, 0, 0]
+  p-adic point (w = 3*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [1, 23842, 47683]
+    v_p(psi_5(X_0)) = 1, v_p(psi_3(X_+)) = 1; formal depths of [2]P_-, [5]P_0, [3]P_+ = [1, 1, 1]; v_p of the three left cells = [2, 0, 0]
+  p-adic point (w = 4*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [1, 23842, 47683]
+    v_p(psi_5(X_0)) = 1, v_p(psi_3(X_+)) = 1; formal depths of [2]P_-, [5]P_0, [3]P_+ = [1, 1, 1]; v_p of the three left cells = [2, 0, 0]
+  p-adic point (w = 5*p, precision p^40, 7 secant steps): relation depth >= 34; residues of X_i: [1, 23842, 47683]
+    v_p(psi_5(X_0)) = 1, v_p(psi_3(X_+)) = 1; formal depths of [2]P_-, [5]P_0, [3]P_+ = [1, 1, 1]; v_p of the three left cells = [2, 0, 0]
+  lifts with both odd denominators of valuation exactly one: 5 of 5
