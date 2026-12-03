@@ -9,7 +9,7 @@ def log_bound(n, m, s, dimension, degree):
     curve_constant = 4 + log(432) / 4
     c3 = 3**n * factorial(n) * (2 * 12**(n - 1))**s
     c1 = n * (n - s + 1) * c3
-    c2 = m**3 * factorial(2 * m)**4 / m**(4 * m - 5)
+    c2 = m**3 * factorial(2 * m)**4 / 2**(4 * m - 5)
     ball_volume_product = pi**n / (factorial(n - s) * factorial(s))
     c4 = (
         c1 * c2 * n**2 * s * 2**(n + 2)
@@ -42,6 +42,7 @@ def main():
         (9, 1, 6, 4, 10**4),
         (9, 1, 6, 4, 10**6),
         (9, 1, 6, 4, 10**9),
+        (9, 1, 6, 4, 3**4 * 472392),
         (9, 1, 8, 4, 10**6),
         (9, 2, 4, 4, 10**6),
     ]

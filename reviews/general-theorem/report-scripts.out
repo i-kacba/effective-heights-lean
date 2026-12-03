@@ -1,0 +1,6 @@
+== general/theorem/surfaces.gp
+Primitive sup-norm <=2, up to simultaneous sign: [[0, 1], [1, -2], [1, -1], [1, 0], [1, 1], [1, 2], [2, -1], [2, 1]]
+Distinct positive taxicab pair: certified height and two-prime class lower bound.
+Distinct area pair: d=74074075185185174074074, H=2222222277777778, no abscissa translation.
+PASS: symbolic group laws, eight words, prime witnesses and sample points.
+exit 0

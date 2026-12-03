@@ -1,0 +1,11 @@
+== general/theorem/TwistClass.lean
+'EffectiveHeights.TwistClass.sextic_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.TwistClass.quartic_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.TwistClass.quadratic_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.TwistClass.sextic_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.TwistClass.quartic_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.TwistClass.quadratic_representative' depends on axioms: [propext, Quot.sound]
+'EffectiveHeights.TwistClass.abs_dvd_of_quotient_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+== general/theorem/Packing.lean
+'TwistPacking.separatedBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistPacking.countTuples' depends on axioms: [propext, Classical.choice, Quot.sound]

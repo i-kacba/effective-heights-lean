@@ -1,0 +1,41 @@
+### latin_fp.py
+p = 1579, #E(F_p) = 1548
+  reference curve with cell (0,2) offset O: 1464 F_p-points
+  reference curve with cell (0,2) offset T: 1476 F_p-points
+  reference curve with cell (0,2) offset -T: 1476 F_p-points
+  reference curve with cell (0,2) offset T2b: 1520 F_p-points
+  reference curve with cell (0,2) offset T2c: 1520 F_p-points
+  reference curve with cell (0,2) offset T2a: 1520 F_p-points
+offsets whose fibre is the whole reference curve: [('O', True), ('T', True), ('-T', True), ('T2a', True), ('T2b', True), ('T2c', True)]
+uniform offsets: 6 ; max F_p-points surviving on any other fibre: 12
+all assertions passed
+### latin_genus.py
+tau = O      : a**2 + a*b - a + b**2 - b = 0
+tau = +-T    : degree 6 factor of x(P_a+P_b-P_c)
+tau = T_2    : degree 9 factor of y(P_a+P_b-P_c)
+D on the conic: -t**3*(4*t**2 + 7*t + 4)/(t**2 + t + 1)**4
+sextic: total intersection order with D over the cusp fibre b^2+b+1 = 0: 2
+nonic: total intersection order with D over the cusp fibre b^2+b+1 = 0: 3
+conic: sheets 2, critical values 2, monodromy orbits 1 (1 = absolutely irreducible), geometric genus 0
+sextic: sheets 5, critical values 9, monodromy orbits 1 (1 = absolutely irreducible), geometric genus 2
+nonic: sheets 9, critical values 18, monodromy orbits 1 (1 = absolutely irreducible), geometric genus 4
+### degree_floor_checks.py
+two-colourings with both colours in every packet, by number of good crosses: {1: 90, 3: 12}
+directed-edge pairs: 21, sums occurring more than once: {(0, 0, 0)}
+Hermitian form (2,-1,2): counts of values 1..5 on the box: {5: 36, 2: 18, 3: 12}
+budget boards checked: 805
+bridgeless supports (size, rows, cols): {(4, 2, 2): 9, (6, 2, 3): 3, (6, 3, 2): 3, (6, 3, 3): 6}
+Hamiltonian 6-cycles checked: 6
+all assertions passed
+### fourfold_checks.py
+singular points of the packet sextic: 9
+collinear triples among them: 3 (the three coordinate lines)
+monomial maps preserving D: equal cubes; ordinates map to +- a permutation
+2000 random positive distinct semi-magic tables: six bags always distinct
+all assertions passed
+### monodromy_genus.py (validation)
+smooth cubic (genus 1) {'sheets': 2, 'critical': 3, 'orbits': 1, 'genus': 1}
+nodal cubic (genus 0) {'sheets': 2, 'critical': 2, 'orbits': 1, 'genus': 0}
+Fermat quartic (genus 3) {'sheets': 4, 'critical': 4, 'orbits': 1, 'genus': 3}
+Fermat sextic (genus 10) {'sheets': 6, 'critical': 6, 'orbits': 1, 'genus': 10}
+y^2 = x^5 + 1 (genus 2) {'sheets': 2, 'critical': 5, 'orbits': 1, 'genus': 2}

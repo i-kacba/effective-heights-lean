@@ -252,6 +252,17 @@ Dead ends get one sentence and stay in the log.
 - Searches by Mordell–Weil coordinates (`exotic/parity/PART2.md`): no square of cubes in the classes
   68, 181, 199 below canonical height 4,096 / 16,384 / 32,768, hence largest root above `10^889` there;
   Selmer filters for squares of squares pass a positive proportion of class pairs and exclude nothing.
+- General theorem, referee's verdict (`reviews/general-theorem/`): no clear defect; Theorem 5a holds as
+  stated for the three twist families over any fixed number field, and the dependence of the finite union
+  on the exponent is necessary. One wording repair (the locus of infinite fibres is not treated). The
+  general constants are effective only in principle.
+- Lemmas of the earlier attack behind the index-6 trimming, the rarity counts at ranks 3–4 and the
+  rank ≤ 4 consequence of Programme B (`reviews/exceptional/REVIEW-PART3.md`): re-derived by our referee,
+  correct. The `10^95` rank-two bound stays conditional (free scalar action: only the global step checked).
+- Explicit sections for mixed matrices (`classical/explicit-habegger/PART3.md`): one more relation lattice
+  excluded algebraically; an obstruction on positive-dimensional fibres of the exact matrix. Unrefereed.
+- Special loci (`exotic/fibrations/PART2.md`): Ramanujan's line has no completion with largest root up to
+  `3.6·10^9`; the genus-four Jacobian is simple of rank ≥ 4, so Chabauty does not apply. Unrefereed.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
