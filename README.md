@@ -181,6 +181,11 @@ their evidence labels; several of those reports are not yet refereed.
   paper is no longer needed); a relation on a rank-two axis has sup-norm between 5 and
   `0.652·log e + 0.226`, so such an axis needs `e ≥ 1525` (refereed); no fixed finite set of primes can
   exclude all relations `(0,q,−1)` (refereed).
+  Relation profiles excluded at every height, each refereed in a first pass (a second, slower pass is in
+  progress): an end mark equal to ±5 times the middle mark, `(0,5,1)`; one end mark equal to ±7 times the
+  other, `(1,0,7)`; an outer mark equal to `±[q]` times the central mark for `q ≡ 3, 7, 9, 11, 17, 19, 21, 25
+  (mod 28)`; and 70 of the 103 two-support profiles of norm at most 74. Still open there: the full-support
+  relations (first `(2,3,5)` and `(2,5,3)`), the Pell indices `q = 29, 169, …` and the unbounded tail.
 - The sector with both axes of rank three (the generic one): only the general counting statements.
 - The list of curves of genus at most one on the nine-root surface beyond plane degree two (refereed up to
   degree two; a census through degree five is not yet refereed), hence the explicit exceptional union of
