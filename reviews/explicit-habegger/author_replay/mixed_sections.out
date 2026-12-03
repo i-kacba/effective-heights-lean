@@ -1,0 +1,4 @@
+Cramer board: ((-4, -4), (-4, -4), (-4, 0), (-2, -2), (0, -4), (-2, 0), (0, 4), (4, 0), (0, 2))
+Exact Cayley gcd: q - 1
+Boundary section: max target row squared norm = 131 sum = 1908 scale = 44
+E[6] reduction at 31 admissible pairs: [(None, None), ((0, 4), (0, 27)), ((0, 27), (0, 4))]

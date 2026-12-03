@@ -1,0 +1,4 @@
+1. C_F: Kummer classes independent, degree 9 over the u-line, four branch points with inertia 3, genus 4
+2. frozen cross: moving readings a t, b/t, c/t, d t satisfy the remaining packet equations; four distinct private branch points (order-two poles) for random frozen data, hence four independent cubic classes
+3. Hilbert step (illustration): 39 of 39 random rational specialisations keep the four classes independent modulo cubes (full group (Z/3)^4 over Q(omega))
+all rank-six checks passed

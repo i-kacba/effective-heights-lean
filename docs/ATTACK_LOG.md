@@ -268,6 +268,9 @@ Dead ends get one sentence and stay in the log.
 - Squares of squares, anomalous curves (`squares/exceptional/PART3.md`): classified up to degree 3 (none
   through the physical locus); quartic charts timed out; boundary sections bound `log e` by about 211 on
   393 of 465 orbits. Unrefereed.
+- Barrier, exact rank six (`reviews/unboundedness/REVIEW-RANK6.md`): the proof that points of exact rank 6
+  have unbounded height on every non-empty open subset of the fourfold is refereed and correct. Mixed
+  sections (`reviews/explicit-habegger/REVIEW-PART3.md`): correct, one unevaluated prescription repaired.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
