@@ -1,0 +1,24 @@
+A(0) = 1, B(0) = 5; even in d: 1
+A = 5*T^6 - 62*T^5 - 105*T^4 + 300*T^3 - 125*T^2 + 50*T + 1
+B = T^6 + 50*T^5 - 125*T^4 + 300*T^3 - 105*T^2 - 62*T + 5
+authors' factored forms agree: 1
+x([5]R) = (A/B)^2 by ellmul on E_d over F_p, p < 200: 912 cases, mismatches 0
+Res_T(A,B) = [-1, 1; 2, 75]  (deg A = deg B = 6)
+f = 2B^2 - A^2 = -23*T^12 + 820*T^11 + 1706*T^10 - 39820*T^9 + 118255*T^8 - 124248*T^7 + 110060*T^6 - 8376*T^5 - 100265*T^4 + 43940*T^3 + 3338*T^2 - 1340*T + 49
+deg f = 12, leading coefficient -23, f(0) = 49
+irreducible over Q: 1
+disc f = [2, 288; 89, 1; 91842593, 1]
+number of real roots: 8
+factorisation of f modulo 3 (degrees): [Mod(1, 3)*T^6 + Mod(2, 3)*T^5 + Mod(1, 3)*T^2 + Mod(2, 3)*T + Mod(1, 3), Mod(1, 3)*T^6 + Mod(2, 3)*T^5 + Mod(1, 3)*T^4 + Mod(2, 3)*T + Mod(1, 3)]  degrees [6, 6]
+f mod 3 squarefree of degree 12: 1
+-(A + sqrt2 B)(A - sqrt2 B) = f: 1
+factorisation of f over Q(sqrt2), degrees: [6, 6]
+f(0) = 49 = 7^2 : 1;  (T,Y) mod 3 = [0, 1]
+f(1) = 4096 = 64^2 : 1;  (T,Y) mod 3 = [1, 1]
+f(4) = 537451489 = 23183^2 : 1;  (T,Y) mod 3 = [1, 2]
+f(-1) = 262144 = 512^2 : 1;  (T,Y) mod 3 = [2, 2]
+hyperellratpoints(f, 5000) abscissae: [-1, 0, 1, 4]
+#H(F_3^j), j = 1..5: [8, 20, 20, 116, 208]
+L-polynomial at 3: 243*x^10 + 324*x^9 + 351*x^8 + 252*x^7 + 183*x^6 + 104*x^5 + 61*x^4 + 28*x^3 + 13*x^2 + 4*x + 1
+#J(F_3) = L(1) = 1564 = [2, 2; 17, 1; 23, 1]
+library cross-check hyperellcharpoly(f mod 3), reversed: 1

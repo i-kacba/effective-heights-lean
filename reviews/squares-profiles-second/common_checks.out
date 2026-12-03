@@ -1,0 +1,9 @@
+odd psi_n equal the library division polynomials, n <= 13: 1
+(M1) x([n]P) = phi_n/psi_n^2 on 1260 (point, n) pairs modulo 10007, mismatches: 0
+(M2) n = 3: Res(phi_n, psi_n^2) = 2^72 * 1   [n^2 (n^2 - 1) = 72]
+(M2) n = 5: Res(phi_n, psi_n^2) = 2^600 * 1   [n^2 (n^2 - 1) = 600]
+(M2) n = 7: Res(phi_n, psi_n^2) = 2^2352 * 1   [n^2 (n^2 - 1) = 2352]
+(M2) n = 9: Res(phi_n, psi_n^2) = 2^6480 * 1   [n^2 (n^2 - 1) = 6480]
+(M2) n = 11: Res(phi_n, psi_n^2) = 2^14520 * 1   [n^2 (n^2 - 1) = 14520]
+x(2Q) - e = (((x - e)^2 - (3 e^2 - D^2))/(2y))^2 for e = 0, D, -D: [1, 1, 1]
+unit classes compatible modulo 8: (0,1,5): [];  (1,0,5): [];  (0,5,1): [1]

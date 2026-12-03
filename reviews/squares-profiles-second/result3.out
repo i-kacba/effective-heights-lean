@@ -1,0 +1,20 @@
+admissible discs d mod 7 (index p+1 = infinity): [0, 1, 6]
+odd q from 3 to 141: 70 values, delta = (-1)^((q-1)/2) in every case
+q mod 28 | surviving discs d mod 7: three columns | three rational squares, unit in the middle column only | middle column only
+  1 | [0, 1, 6] | [0, 1, 6] | [0, 1, 6]
+  3 | [] | [1, 6] | [1, 6]
+  5 | [0] | [0] | [0, 1, 6]
+  7 | [] | [1, 6] | [1, 6]
+  9 | [] | [] | [1, 6]
+  11 | [] | [1, 6] | [1, 6]
+  13 | [1, 6] | [1, 6] | [1, 6]
+  15 | [1, 6] | [1, 6] | [1, 6]
+  17 | [] | [1, 6] | [1, 6]
+  19 | [] | [] | [1, 6]
+  21 | [] | [1, 6] | [1, 6]
+  23 | [0] | [0] | [0, 1, 6]
+  25 | [] | [1, 6] | [1, 6]
+  27 | [0, 1, 6] | [0, 1, 6] | [0, 1, 6]
+mismatches with the claimed excluded classes {3,7,9,11,17,19,21,25}, or classes not constant: 0
+hand criterion (d=0: 2q^2-1, (1+-3q)/(delta(1+-3)); d=+-1: 2-q^2, (q+-3)/(1+-3)) disagrees on 0 of 14 classes
+over Z, n <= 15: B_n(0)=n, B_n(1)=delta_n 2^r, A_{n,h}(0)=1, A_{n,1}(1)=n delta_n 2^r, A_{n,0}(1)=A_{n,-1}(1)=2^r, translation formula, reflection: 1

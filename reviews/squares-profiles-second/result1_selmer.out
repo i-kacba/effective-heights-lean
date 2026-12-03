@@ -1,0 +1,32 @@
+f(theta) = 0: 1
+defining polynomial: x^12 - 4*x^11 - 10*x^10 + 76*x^9 - 137*x^8 + 64*x^7 + 120*x^6 - 280*x^5 + 303*x^4 - 196*x^3 + 82*x^2 - 20*x + 2
+field discriminant: [2, 24; 89, 1; 91842593, 1], signature [8, 2], class group [], torsion units 2, regulator 43432.26202684419182
+primes above 2, (e,f): [[4, 1], [4, 2]]
+local factorisation of f over Q_2, degrees: [4, 8]
+(-A(theta)/B(theta))^2 = 2: 1
+prime 1: degree 4, dim of L_P^*/squares found 6 (expected 6)
+prime 2: degree 8, dim of L_P^*/squares found 10 (expected 10)
+class map versus Hilbert symbols and multiplicativity: 160 tests, failures 0
+classes of the scalars -1, 2, 5: rank 2; class of 2 trivial: 1
+   5 is a square in L_2 (degree 8)
+   2 is a square in L_1 (degree 4)
+   2 is a square in L_2 (degree 8)
+   10 is a square in L_2 (degree 8)
+   -1 is a square in L_1 (degree 4)
+   -2 is a square in L_1 (degree 4)
+non-trivial classes of Q_2^* that are squares in L_1: 3, in L_2: 3
+after rational abscissae: 3 independent classes modulo scalars, from ["T = -257", "T = -253", "T = -251"]
+after quadratic points: 6 independent classes modulo scalars
+generators used: ["T = -257", "T = -253", "T = -251", "T^2 + -22 T + -15", "T^2 + -22 T + 1", "T^2 + -18 T + -11"]
+dim of (local image at 2) + (scalars) inside L_2^*/squares (dim 16): 8  [expected 6 + 2]
+further local divisors tested: 13018; classes outside the span: 0  [must be 0, since dim J(Q_2)/2 - 1 = 6]
+number of generators of the S-units modulo squares: 12 (1 + 9 + 2)
+rank modulo squares of the generators, from quadratic residue symbols at 60 degree-one primes: 12
+real embeddings of theta, sorted: [-8.330752994086096149, -0.7230732649428625132, -0.19013522638407198666, 0.04384142137121250304, 0.13082590532229533887, 0.5503934166681198579, 0.9448332689591326878, 36.48747555791585901]
+sign of f between consecutive real roots (last entry: beyond the largest root): [1, -1, 1, -1, 1, -1, 1, -1]
+rank of the conditions on the 12 generators: real 4, norm 2, dyadic 7, all 7
+number of words satisfying all conditions: 2^5
+the scalar -1 is among them: 1; the words are distinct as S-units modulo squares: 1
+=> dim of the fake Selmer group <= 4;  rank J(Q) + dim J(Q)[2] <= 5;  with dim J(Q)[2] >= 1: rank <= 4
+bnfcertify (unconditional class group and units): 1   [0 s]
+Minkowski bound 32252: prime ideals of norm up to the bound: 3422, not shown principal by an explicit generator: 0   [2 s]

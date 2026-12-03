@@ -1,0 +1,22 @@
+A(0) = 1, B(0) = 7
+A, B even in d: 1
+deg_T A = 12, deg_T B = 12
+d*R_7(1/d) = (A/B)^2 on all residues, primes 11..59: 1
+x([7]R) = (A/B)^2 by ellmul on E_d over F_p, p<200: 950 cases, mismatches 0
+Res_T(A,B) = 2^294 * 1 ; leading coefficients -7, -1 (both of degree 12: this is the homogeneous resultant)
+(A+iB)/(-1+i) == -F1 F2 F3 F4 : 1
+independent factorisation over Q(i), degrees of the irreducible factors: [1, 1, 5, 5]
+values at T = pi: F2, F3, F4 = 4, 1024, 2048*y + 1024   (1024*pi = 2048*y + 1024)
+norms of F_j(pi), j=2,3,4: [Mat([2, 4]), Mat([2, 20]), [2, 20; 5, 1]]
+u^2 - pi v^2 = -1 - 2i mod 8 for 8|u, v odd: 1
+squares of odd-norm Gaussian integers mod 8 (re, im): [[1, 0], [3, 4], [5, 4], [7, 0]]
+-pi = (7,6) square mod 8: 0; -pi/i = -2+i = (6,1): 0; -1 = (7,0): 1; -1/i = i = (0,1): 0
+admissible finite residues of d mod 5 (1+d, 1-d both squares mod 5): [0]
+E: Y^2 = X(X^2-10X+125): disc = [-1, 1; 2, 8; 5, 8], conductor = 100, torsion = [2, [2], [[0, 0]]]
+ellrank (2-descent bounds [lower, upper, ...]): [0, 0, 0, []]
+analytic rank and leading value: [0, 1.2630989622762394010139726420411036931]
+reduction orders: #E(F_3) = 2, #E(F_7) = 10, #E(F_11) = 12
+b1 = 2, 10: primitive (U,V) mod 16 with value a nonzero square mod 16: 0; with value 0 mod 16: 0
+b1 = 5: nonzero (U,V) mod 5 with U^4+4U^2V^2-16V^4 = 0 mod 5: 0
+(X,Y) = (5d^2, 25dz), z^2 = (d^4-2d^2+5)/5 lies on E: 1
+N(d^2 - pi) = d^4 - 2 d^2 + 5: 1
