@@ -279,21 +279,23 @@ def check_constants():
         return (4*(g*q)**2, g*q, 112*q, 9*(2*g*q)**6, 8*g*q, 32*g*q, 4*g*q)
 
     assert 4 < 3*F(7,6)**2
-    assert exp_lower(F(7,10)) > 2
-    assert exp_lower(F(11,10)) > 3
-    assert exp_lower(F(39,20)) > 7
-    assert F("2.832") + 3*F("0.7") + 2*F("1.1") + F("1.95")/3 < F("7.8")
+    log_2, log_3, log_7 = map(F, (".694", "1.099", "1.946"))
+    assert exp_lower(log_2) > 2
+    assert exp_lower(log_3) > 3
+    assert exp_lower(log_7) > 7
+    assert 8*F(".677") + 3*log_2 + 2*log_3 + log_7/3 < F("10.35")
+    assert F("10.35") + 2*F(".677") < F("11.71")
     for q, cutoff, bounds, weights in (
         (10**7, 6_600_000, (35,17,21,105,19,20,18), (3240,120,180,3240,540,20,180)),
         (2*10**7, 16_000_000, (36,17,22,109,20,21,19), (3240,120,180,3240,29160,20,3240)),
     ):
         assert all(exp_lower(b) > v for b,v in zip(bounds,logarithms_at(q),strict=True))
-        numerator = F("231.595") + sum(w*b for w,b in zip(weights,bounds,strict=True))
+        numerator = F("282.595") + sum(w*b for w,b in zip(weights,bounds,strict=True))
         assert 135810 + numerator / F(".074") < cutoff
         degree_sum = sum(w*d for w,d in zip(weights,(2,1,1,6,1,1,1),strict=True))
         assert F(degree_sum,cutoff) < F(".074")
     assert exp_lower(30) > logarithms_at(1_100_000)[0]
-    assert 129670 + (F("176.075")+2160*30)/F(".074") < 1_100_000
+    assert 129670 + (F("227.075")+2160*30)/F(".074") < 1_100_000
     assert F(4320,1_100_000) < F(".074")
     assert 3 + F(".677") / F(".074") < F("12.15")
     print("Both augmented ratio cutoffs and the small/bad sector cutoff checked exactly.")

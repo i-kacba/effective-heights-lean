@@ -47,7 +47,7 @@ For 2 and 3 the exact same-axis contributions are the local contrast of the inva
 \[
  \|E\|_{\rm op}\le 0.5216+4(4.504/2)+4(0.695/2)+30\delta<18.80 .
 \]
-Here \(0.695\) is the same-axis twice-pairing remainder, from the prior same-axis calculation; its underlying scalar constants are the prior referee's safe real/complex bounds. At the real place the packet opposite-\(c\) term is \(e_c-\min_T e\), so peeling an invalid layer changes an entry by at most its thickness even when two cells are high. All 45 entries now have a refereed formula. To reconstruct exact corrections, also retain the clipped valuations of t at 2 and of t+1 for units at 3, as specified by the same-axis referee. The cone and its reverse inclusion are separate, unrefereed deductions.
+Here \(0.695\) is the same-axis twice-pairing remainder, from the prior same-axis calculation; its underlying scalar constants are the prior referee's safe real/complex bounds. At the real place the packet opposite-\(c\) term is \(e_c-\min_T e\), so peeling an invalid layer changes an entry by at most its thickness even when two cells are high. All 45 entries now have a refereed formula. To reconstruct exact corrections, also retain the clipped valuations of t at 2 and of t+1 for units at 3, as specified by the same-axis referee. The cone and its reverse inclusion were verified separately. [Cone referee](../../reviews/gram-cone/REVIEW.md)
 
 ### Why no positive spectral constant exists
 
