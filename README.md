@@ -162,7 +162,12 @@ verdict per claim. In short:
 - **Also known:** the set of rational points of the base at which specialisation of sections fails to be
   injective is thin in Serre's sense (Néron's specialisation theorem as refined by Serre; quoted as
   Theorem 2.4 in Colliot-Thélène, *Point générique et saut du rang du groupe de Mordell–Weil*,
-  arXiv 1906.06670; reference supplied by an external reviewer, theorem number not yet verified here).
+  arXiv 1906.06670, checked at the primary text; the same paper shows that the set where the rank
+  jumps is NOT thin when the total space is rational, consistent with the counterexamples above).
+- **False, by an explicit argument here:** a single finite union of proper subvarieties outside which the
+  dependent points are fewer than every power of the height; on both worked surfaces infinitely many
+  rational curves of dependent points (graphs of multiplication maps) exist, so the family must depend
+  on `η`.
 - **Unverified at the source:** Masser's 1989 paper could not be consulted by any agent.
 
 "Apparently new" records a described search, never certainty.
