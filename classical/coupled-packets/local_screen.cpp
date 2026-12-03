@@ -16,6 +16,15 @@ static constexpr A lines[6]={{0,1,2},{3,4,5},{6,7,8},{0,3,6},{1,4,7},{2,5,8}};
 int mod(int x,int p){x%=p;return x<0?x+p:x;}
 int det(V x,V y){return x[0]*y[1]-x[1]*y[0];}
 int cub(int x,int p){return mod(mod(x*x,p)*x,p);}
+bool rectangle_violation(const B& board){
+  auto at=[](int a,int b){ return 3*((2*(a+b))%3)+mod(2*(a-b),3); };
+  for(int a=0;a<3;a++)for(int b=a+1;b<3;b++)
+    for(int c=0;c<3;c++)for(int d=c+1;d<3;d++){
+      auto u=board[at(a,c)], v=board[at(b,d)], w=board[at(a,d)], z=board[at(b,c)];
+      if(u[0]+v[0]==w[0]+z[0]&&u[1]+v[1]==w[1]+z[1])return true;
+    }
+  return false;
+}
 int inverse(int a,int p){for(int i=1;i<p;i++)if(mod(a*i,p)==1)return i;std::abort();}
 std::array<int,3> egcd(int a,int b){
   if(!b)return {std::abs(a),a<0?-1:1,0};
@@ -147,11 +156,14 @@ struct Prime{
 };
 int main(int argc,char** argv){
   int hi=argc>1?std::atoi(argv[1]):4;
+  bool ledger=argc>2&&std::string(argv[2])=="--ledger";
+  bool rectangles=argc>2&&std::string(argv[2])=="--rectangle-census";
+  bool witnesses=rectangles&&argc==4&&std::string(argv[3])=="--witnesses";
   std::vector<Prime> primes;
-  for(int i=2;i<argc;i++)primes.emplace_back(std::atoi(argv[i]));
-  assert(!primes.empty());
+  if(!rectangles)for(int i=ledger?3:2;i<argc;i++)primes.emplace_back(std::atoi(argv[i]));
+  assert(rectangles||!primes.empty());
   std::string s;int d=0;
-  std::vector<std::size_t> counts(primes.size()+1);
+  std::vector<std::size_t> counts(rectangles?2:primes.size()+1);
   while(std::getline(std::cin,s)){
     if(s.rfind("delta ",0)==0){
       std::istringstream read(s.substr(6));read>>d;
@@ -168,12 +180,20 @@ int main(int argc,char** argv){
       std::istringstream read(t);
       B b;
       for(auto& v:b) {read>>v[0]>>v[1];assert(read);}
+      if(rectangles){
+        if(rectangle_violation(b)){
+          counts[1]++;
+          if(witnesses)std::cout<<s<<"\n";
+        }
+        continue;
+      }
       b=coordinates(b,d);
       int k=0;
       while(k<(int)primes.size()&&(formal(b,primes[k].p)||
             small_reduction(b,primes[k].p,2)||small_reduction(b,primes[k].p,3)||
             primes[k].good(b))) counts[++k]++;
-      if(k==(int)primes.size())std::cout<<s<<"\n";
+      if(k==(int)primes.size())std::cout<<s<<(ledger?"\tpass":"")<<"\n";
+      else if(ledger)std::cout<<s<<"\tinert:"<<primes[k].p<<"\n";
     }
   }
   return 0;
