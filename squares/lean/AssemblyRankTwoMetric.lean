@@ -92,12 +92,10 @@ private theorem mark_relation_of_vector_relation {B : Board} (M : MarkedRankTwoF
     simpa only [map_add,map_zsmul,map_zero,vectorRelation] using h
   exact congrArg Subtype.val hz
 
-/-- The explicit metric and coupling bounds imply the former short-row input. -/
-theorem shortRowHeightInput_of_rankTwo_metric (I : RankTwoMetricInputs) :
-    ShortRowHeightInput Board.Rank22 := by
-  intro B hB hr he
-  obtain ⟨M⟩ := I.markedForm B hB hr he
-  have hcoupled := I.coupledDepth B hB hr he
+/-- The metric and a lower bound on the depth give a short row on this axis. -/
+theorem short_row_of_form {B : Board} (M : MarkedRankTwoForm B) (he : 24 ≤ B.e.natAbs)
+    (hcoupled : (4269/10000 : ℝ) * Real.log (B.e.natAbs : ℝ) < B.firstAxisDepth) :
+    ∃ r : RelationRow, relationSum B.mark r = 0 ∧ PrimitiveRow r ∧ ∀ i, (r i).natAbs ≤ 2 := by
   let L := Real.log (B.e.natAbs : ℝ)
   have hL : 0 < L := Real.log_pos (by exact_mod_cast (show 1 < B.e.natAbs by omega))
   have hμ : 0 < B.firstAxisDepth := lt_trans (by positivity) hcoupled
@@ -118,6 +116,13 @@ theorem shortRowHeightInput_of_rankTwo_metric (I : RankTwoMetricInputs) :
     simpa only [mul_assoc] using hnum.trans (by simpa only [mul_assoc] using hdeep)
   have hb' : (r i).natAbs < 3 := by exact_mod_cast (hb i).trans_lt hlt
   omega
+
+/-- The explicit metric and coupling bounds imply the former short-row input. -/
+theorem shortRowHeightInput_of_rankTwo_metric (I : RankTwoMetricInputs) :
+    ShortRowHeightInput Board.Rank22 := by
+  intro B hB hr he
+  obtain ⟨M⟩ := I.markedForm B hB hr he
+  exact short_row_of_form M he (I.coupledDepth B hB hr he)
 
 /-- Rank-two board exclusion with a positive definite marked metric and a
 coupled depth estimate as the explicit inputs. -/

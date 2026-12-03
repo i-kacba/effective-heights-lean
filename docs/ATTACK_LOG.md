@@ -412,6 +412,7 @@ Dead ends get one sentence and stay in the log.
 - Squares, the two-support tail (unrefereed): genus 24q^2 - 31, gonality 8, automorphism group of order 64 for every odd q. Dead end: no quotient or map to a curve of bounded genus and degree exists uniformly in q (Castelnuovo-Severi), so no single curve argument covers the Pell tail; a uniform elliptic gcd estimate would.
 - Squares, two-support relations (unrefereed): a global quadratic-unit descent on all three columns excludes 70 of the 103 two-support residual profiles at every height (33 survive; (0,q,1): only q = 5, 29); two authors' implementations agree row by row.
 - Lean, rank one for cubes: the last elementary premise (rational points of y^2 = x^3 + 1) is proved by descent; `rankOne_scalene_line` now assumes only the height inputs `RankOneDeepInputs`.
+- Lean, squares theorem: kernel-checked from four height estimates per axis (`TwoAxisHeightBounds`); the coupled depth inequality, the Gram criterion, the board arithmetic and the numerical comparisons are theorems.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
