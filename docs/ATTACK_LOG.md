@@ -22,6 +22,13 @@ Dead ends get one sentence and stay in the log.
   removes every physical point from the open sets; the gap-curve product at rank nine and above; the
   generic sector. Next: an effective version of rank two along the manuscript's own architecture
   (`classical/rank2-effective/`).
+- Review of the earlier squares attack finished (summary in `docs/prior-work-squares.md`). New deduction:
+  the six-mark surface in `E^6` has anomalous index 2, so "both axes of rank two" lies inside the
+  classical bounded-height range; referee assigned. The earlier attack already has statements of the
+  Programme B type for squares (independence of the axis marks below an explicit height threshold in
+  terms of the step class). Next: the anomalous curves through physical points and an effective roadmap
+  for the (2,2) sector (`squares/exceptional/`).
+- Own heavy-compute slot built and smoke-tested (one job at a time, single thread, 3 GiB).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

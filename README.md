@@ -72,7 +72,7 @@ recomputed here.
 | 0 | Anomalous index of the nine-cell embedding of the fourfold of squares of cubes in `E^9` is `6` | Prior; independent recomputation in progress | — | `classical/geometry/` |
 | 0 | Anomalous index of the packet surface (one transversal) in `E^3` | In progress | — | `classical/geometry/` |
 | 0 | Anomalous index of the gap-curve embedding (eighteen points on Fermat-type twists); prior claim `10` | Prior, unchecked; recomputation in progress | — | `stage0/gap-index/` |
-| 0 | Anomalous index of the surface of magic squares of squares in the product of its axis curves | In progress | — | `squares/` |
+| 0 | Anomalous index of the six-mark surface of magic squares of squares in `E^6` (`j = 1728`) is `2`, so the classical range is total rank ≤ 4, including both axes of rank two | Written here (two agents independently); referee in progress | — | `squares/`, `reviews/squares-index/` |
 | 0 | The grid curve has exactly nine independent sections over the function field of the variety | Prior, unrefereed; referee in progress | — | `reviews/multiplicity/` |
 | I | Transversal Gram formula: Néron–Tate pairings of the three marks of a line as sums of local terms with uniform error | Prior (refereed there) | no | — |
 | I | Same-axis pairings, completing the 9×9 Gram matrix | Prior, unrefereed; referee in progress | no | `reviews/sameaxis/` |
@@ -86,7 +86,8 @@ recomputed here.
 | II | Programme B: relation coefficients of rational squares are bounded absolutely outside two explicit regimes | Open (proposal, unchecked) | — | `barrier/programme-b/` |
 | III | General Gram formula for isotrivial families `y² = x³ + F`, `y² = x³ + Fx`, quadratic twists | Open | — | `general/gram-formula/` |
 | III | Specialisation theorem with absolute constants for twist families | Open | — | `general/gram-formula/` |
-| — | Magic squares of squares as second test case | In progress | — | `squares/` |
+| I | Magic squares of squares: each axis has marked rank 2 or 3 (Heard); the three marks of an axis are independent when `2e² ≤ K_n^7`; relations of coefficient sizes `(1,2,3)`, `(1,2,5)`, `(3,4,5)` are excluded at every height | Prior (written, with kernel-checked inputs there) | no | [`docs/prior-work-squares.md`](docs/prior-work-squares.md) |
+| I | Magic squares of squares, both axes of rank two: explicit height bound and the anomalous curves through physical points | Open | index 2: referee in progress | `squares/`, `squares/exceptional/` |
 
 Nothing in this repository is claimed as proven by this attack yet.
 
@@ -111,5 +112,6 @@ Each track folder has a `REPORT.md` and the scripts that reproduce its computati
 
 Two earlier attacks by the same owner (semi-magic squares of cubes; magic squares of squares) are
 unpublished. Their results are used here as inputs, credited as such, and carry the level **Prior** until
-they have been re-checked by this attack. Statement-level summary of the cube attack:
-[`docs/prior-work-cubes.md`](docs/prior-work-cubes.md).
+they have been re-checked by this attack. Statement-level summaries:
+[`docs/prior-work-cubes.md`](docs/prior-work-cubes.md),
+[`docs/prior-work-squares.md`](docs/prior-work-squares.md).
