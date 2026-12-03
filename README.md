@@ -76,9 +76,10 @@ the exact statements, conditions and files.
   bases of the relation lattice in ranks ≤ 6; squares of rank ≤ 4 number `O(Z (log 2Z)^94)`.
 - **Second test case.** In any 3×3 magic square of nine distinct integer squares, at least one of the two
   axes has three independent marks; equivalently the two marked ranks are not both at most two. The whole
-  classical range of that surface is empty. Written proof, independently refereed twice (the second time
-  as a standalone text by an adversarial referee who could not break it): no computer search, no sieve, no
-  unpublished input; the proof couples the two axes through an exact identity in the Gram formula. Parts
+  classical range of that surface is empty. Written proof, refereed: the final text was reviewed as a
+  standalone proof by an adversarial referee of another model family, who could not break it (an earlier,
+  weaker form had been audited separately). No computer search, no sieve, no unpublished input; the proof
+  couples the two axes through an exact identity in the Gram formula. Parts
   are Lean-verified, and a Lean assembly for ranks `(2,2)` holds modulo named height hypotheses. This does
   not decide whether a magic square of squares exists: a board with one axis of rank two and the other of
   rank three, or with both of rank three, is not excluded. Proof: [`squares/THEOREM.md`](squares/THEOREM.md);
