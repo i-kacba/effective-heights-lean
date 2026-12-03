@@ -1,0 +1,24 @@
+// Referee check for claim 2: the perpendicular-packet pair curve on a fixed-shape
+// fibre.  On the normalised curve E: y^2 = x^3 + 16, a mark with Cayley value w
+// has x^3 = 64 w/(w-1)^2.  In a perpendicular packet the fixed mark has value u
+// and the other two have values v and 1/(u v).  Take u = 5 (any u != 0, 1).
+// Run: Singular -q pair_curve.sing
+LIB "normal.lib";
+LIB "primdec.lib";
+ring r = 0, (v, X1, X2), dp;
+poly u = 5;
+ideal I = X1^3*(v-1)^2 - 64*v, X2^3*(1-u*v)^2 - 64*u*v;
+// Singular >= 4.3: sat returns the saturated ideal itself (older versions: a list)
+def Sres = sat(I, ideal(v*(v-1)*(1-u*v)));
+ideal S; if (typeof(Sres) == "list") { S = Sres[1]; } else { S = Sres; }
+"dimension:", dim(std(S)), " minimal primes over Q:", size(minAssGTZ(S));
+"genus of the space curve (normalisation):", genus(S);
+// Kani-Rosen: the four cyclic cubic subcovers y^3 = f1^a f2^b, (a,b) in {(1,0),(0,1),(1,1),(1,2)}
+ring s = 0, (v, y), dp;
+poly u = 5;
+int g1 = genus(ideal(y^3 - 64*v*(v-1)));            // f1 = 64v/(v-1)^2 ~ 64 v (v-1) mod cubes
+int g2 = genus(ideal(y^3 - 64*u*v*(1-u*v)));        // f2
+int g3 = genus(ideal(y^3 - 64^2*u*v^2*(v-1)*(1-u*v)));       // f1 f2
+int g4 = genus(ideal(y^3 - 64^3*u^2*v^3*(v-1)*(1-u*v)^2));   // f1 f2^2
+"cyclic subcover genera:", g1, g2, g3, g4, "sum:", g1 + g2 + g3 + g4;
+quit;

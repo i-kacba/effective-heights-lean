@@ -176,6 +176,10 @@ Dead ends get one sentence and stay in the log.
   exceptional set of size `O(T^η)`), and two counterexamples showing that no such statement holds for
   arbitrary bases. Next: its instances for cubes and for squares of squares, to be compared with
   Programme B and the rarity counts.
+- Referee report on Programme A: five of seven claims correct as stated; a real defect in the rank-5 example
+  (an index slip that makes the printed lattice cut out points, not surfaces; repairable) and a latent bug
+  in the planned decomposition script. The README's shorthand "finiteness for fixed R by Faltings" claimed
+  more than the report and has been corrected.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
