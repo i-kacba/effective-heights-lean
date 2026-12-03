@@ -7,3 +7,5 @@ import EffectiveHeights.CubeCounting
 import EffectiveHeights.GramRank
 import EffectiveHeights.GridMatroid
 import EffectiveHeights.GapCertificates
+import EffectiveHeights.GramSpec
+import EffectiveHeights.GramRankSpec
