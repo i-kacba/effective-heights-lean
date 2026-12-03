@@ -1,0 +1,5 @@
+Part 1 (odd table, synthetic): cases [unequal poles, eq.poles w=0, eq.poles w>0, one pole, h=0, nonbranch h>0, branch w=0, branch w>0] = [3682, 2006, 19632, 7390, 2336, 12576, 3916, 10130]; non-square pairs 29166
+Part 2 (dyadic equal-depth poles): 46490 signed pairs passed
+Part 3 (statement 4 + odd coupling on synthetic axes): 49002 pairs, 28719 with w>0; non-primitive inputs violating statement 4: 0
+Part 4 (dyadic axis coefficient s-2+v_2(i-j)): 57030 pairs passed
+Part 5 (statement 4 with gcd(m,D,S) arbitrary): 166677 inputs, 111761 with p | gcd(m,D,S); all equal

@@ -1,0 +1,9 @@
+section 1 (layout) done
+section 2 (halving identities, all sign choices) done
+near-miss board (Heard, Remark 5.3): two Robertson points on E_6, both doubles
+section 3 (radicands, F2 ranks 6 and 8, 28 Jacobians) done
+section 4 (secant, chord, duplication identities) done
+statements 2 and 5 random tests done
+sup of xi_inf on grid of 200001 points: 0.173286795140 at w=1.000000; log(2)/4 = 0.173286795140; log(2)/3 = 0.231049060187
+min over squarefree n <= 1e5 of L_old(n) - L_VY(n): 3.90652 e-8 (positive: the VY floor is never the larger one)
+dictionary.gp: 77741 checks passed

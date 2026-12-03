@@ -263,6 +263,8 @@ Dead ends get one sentence and stay in the log.
   excluded algebraically; an obstruction on positive-dimensional fibres of the exact matrix. Unrefereed.
 - Special loci (`exotic/fibrations/PART2.md`): Ramanujan's line has no completion with largest root up to
   `3.6·10^9`; the genus-four Jacobian is simple of rank ≥ 4, so Chabauty does not apply. Unrefereed.
+- Squares of squares, referee's verdict on the Gram formula (`reviews/squares-gram/`): correct, no defect;
+  the coupling between the axes is an exact identity at every odd prime.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

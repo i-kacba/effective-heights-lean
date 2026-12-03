@@ -1,0 +1,12 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+curves with points: 51; n with two independent points found: [34, 41, 65, 137, 138, 145, 154, 210, 330, 546, 1155]
+Part A: 1500 points (doubles and non-doubles, both real components, scaled models): hhat - h(X)/2 in [-0.173263485, 0.173259093]; max |hhat - exact formula| = 2.34 e-80
+Part B: 1807 pairs of doubles (1170 with complete factorisation); per-prime table tests 27898
+  odd cases [unequal poles, eq.poles w=0, eq.poles w>0, one pole, h=0, nonbranch, branch w=0, branch w>0]: [1171, 6065, 1188, 0, 0, 15724, 1931, 12]
+  dyadic cases [unequal, -, equal depth]: [1206, 0, 601]
+  complete pairs: 2<P,Q> - (table finite terms + closed real term) in [-0.086303404, 0.086303404]  (proved bound +-0.115524530, log(2)/8 = 0.086643398)
+  max |2<P,Q> - naive - (xi(P+Q)-xi(P-Q))/2| = 1.17 e-80
+Part C: coupling configurations 8430, primitive 8430; odd-prime checks 119416 (73770 nonzero), dyadic checks 2510, finite-mass identities 1606
+Part D1: 51 curves; min over curves of (minimal height of the found lattice - max(L_VY, L_old)) = 0.000034 (at n=210)
+Part D2: upper bound checked on 600 doubles; depth closure and hhat(R) >= K^fin on 564 combinations
+Part D3: lattice lemma on 436 rank-two triples; max ||c||/bound = 0.8507
