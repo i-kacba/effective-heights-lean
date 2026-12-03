@@ -1,0 +1,9 @@
+== Part 1: Theorem A deduction ==
+PASS top-pair determinant > 5/48 on 24238 admissible samples   [smallest 0.104168471, 5/48 = 0.104166667]
+PASS the envelope infimum 5/48 is approached (h_i -> 2/3, |G| -> 7/12)   [excess: 2.5e-01, 2.5e-02, 2.5e-03, 2.5e-04, 2.5e-05, 2.5e-06, 2.5e-07]
+== Part 2: Theorem C deduction ==
+PASS G - I/200 positive definite on 24283 admissible samples (exact minors)
+== Part 3: diagnostic estimate of the true infimum of lambda_min (floating point) ==
+estimated infimum of lambda_min over the envelope: 0.01094 (at ((0.23, 0.9166666666666666, 1.0833333333333333), (1, 1, -1))); the proof certifies > 0.005
+PASS diagnostic: estimated infimum exceeds 1/200
+ALL PASS

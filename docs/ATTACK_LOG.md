@@ -427,6 +427,7 @@ Dead ends get one sentence and stay in the log.
 - Squares, per-class lattice search refereed (adversarial; no significant issue): rank table for n <= 1000 re-certified unconditionally (rank-two list = OEIS A062695); no board in the 53 rank-two classes to marked radius 1024, hence centre e > 10^272,898 there; 'each axis has rank at least two' confirmed by a second referee through a second proof.
 - Squares, full-support relations (unrefereed). Dead end: the quadratic-unit descent that removes most two-support profiles excludes no full-support profile through the prime 251 (the two odd division denominators can share a prime).
 - Squares, conditional Theorem C (unrefereed; under correction): the hypothesis G(kappa) in its unrestricted form is reported FALSE by the referee (an explicit family on twists of y^2 = x^3 - 36x violates it for every kappa < 1); the implication must be restated for board pairs or with an exceptional set.
+- MILESTONE: second, slower referee pass on 'each axis of a magic square of nine distinct squares has rank at least two' (complete rewrite, exact tests): complete and correct. Both headline statements about squares now have two referee passes.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

@@ -1,0 +1,35 @@
+  ***   Warning: new stack size = 800000000 (762.939 Mbytes).
+== H0: x-only height formula against PARI (factor 2 measured) ==
+ellheight / hq on 21 points of E_34: [2.00000000000000000000000000000000000000, 2.00000000000000000000000000000000000000]
+== F: class floor  mu >= f(n)  on rational doubles of E_n (Lemma 3.2) ==
+points: 3852, doubles: 3852; least hhat(double)/f(n) = 1.0000383576853031102 (n = 210)
+side claim (VY clause, diagnostic): doubles below (1/2)log n + c log 2: 0 of 3852; least ratio 1.0001224343587631620
+== T: rank-two lattices of doubles: covolume relation bound with the class floor ==
+curves of rank >= 2: 23; triples: 4001; largest |c|_sup / (2 max h/(sqrt3 mu)) = 0.8299522836772975757
+== P: pairs of full D-lines from the exhaustive list of progressions of squares ==
+pairs of full lines with common D, both middles odd, gcd 1: 133; board-like orientations: 99; with e >= 65: 98
+largest |<P,Q>| / pairing bound = 0.9402031409566998844;  largest |<P,Q>|/(7L/12) = 0.8572463360813485233
+least top-pair det / L^2: D-axis 0.7010708529581089519, S-axis 0.8566400857612764690   (claimed > 5/48 = 0.10416666666666666666)
+configurations with at least seven square cells: [[180625, 138600, 41496, 7]]
+== Bremner's square with seven squares (centre 425^2) as a configuration ==
+squares among the nine cells: 7; rational marks D: [1, 1, 0], S: [1, 0, 0]
+G_D/L = [1.0069826240543713003, -0.08866646654172754248, 0.E-155; -0.08866646654172754248, 0.7572311888280454885, 0.E-155; 0.E-155, 0.E-155, 1.0365957564962416668]
+G_S/L = [0.9078821375158256133, 0.E-155, 0.E-155; 0.E-155, 1.0080258280152149629, 0.E-155; 0.E-155, 0.E-155, 1.0517375459616644753]
+K_D/L = 0.7121897331861170961, K_S/L = 0.8784860912682988304
+top-pair det/L^2: D 1.0438339149602115388, S 1.0601786106226970367
+crossing pair (-1,-1): h+k = 11.588932283454024624 >= 6.052089168924416830
+crossing pair (0,-1): h+k = 10.077414327397450120 >= 6.052089168924416830
+== R: two marks that are multiples of one point (genuine two-support relations) ==
+dependent pairs with odd middles: 242; with 8 | D (parity tested): 242; board-like orientations: 35
+local coefficient tests at shared primes: 70; relations under the norm-five hypotheses: 35, their norms: [5]
+largest q / (2 sqrt(H/log1201)): 0.9956417735821288837
+configurations with e >= 65: 35; with S >= T(e) (K_S test): 35, least K_S/L there: 0.8721490106593546198; with |c| >= 5 (K_D test): 35
+least lambda_min(G_S)/L over these configurations: 0.9601001433646999170
+== PART2 s5 controls, recomputed independently: P = (145^2, 127*145*161) on E_4896, multiples q ==
+q = 7: sign(X - x0) = -1, e = 145 b, L = 246.60023589988947314, K_S/L = 0.9384758812133598132, K_D = 4.248086912096081005 (claimed (1/2)log 4896 = 4.248086912096081005), lambda_min(G_S)/L = 0.9801964022322583236
+     top-pair det/L^2: D 0.9997209926233466464, S 0.9610407766194814152; rational marks D [1, 1, 0] S [0, 0, 0]; m > D+S: 1; S >= T(e): 1
+q = 29: sign(X - x0) = -1, e = 145 b, L = 4227.262852905142568, K_S/L = 0.9964329617471548656, K_D = 4.248086912096081005 (claimed (1/2)log 4896 = 4.248086912096081005), lambda_min(G_S)/L = 0.9988485747140622056
+     top-pair det/L^2: D 0.9999602613236635347, S 0.9977158044412766023; rational marks D [1, 1, 0] S [0, 0, 0]; m > D+S: 1; S >= T(e): 1
+
+checks run: 46183, failures: 0
+ALL PASS

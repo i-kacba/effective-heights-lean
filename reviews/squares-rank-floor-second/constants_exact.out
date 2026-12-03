@@ -1,0 +1,48 @@
+log 2 in [0.693147180559945286226763982995, 0.693147180559945286226763982995]
+
+== Theorem A (rank floor) ==
+PASS A1  6^3/2^2 = 54, so (1/4)log6-(1/6)log2 < L/12 exactly when e > 54; e >= 65 suffices
+PASS A2  source route: 6^3 < 2^8 and 2^6 < 65 (so (1/4)log6-(1/6)log2 < (1/2)log2 < L/12)
+PASS A3  H = L + (1/2)log2 < 4L/3 for every e >= 3 (8 < e^2)
+PASS A4  A(2L-A)/2 equals 4L^2/9 at A = 2L/3 and A = 4L/3; vertex at A = L inside
+PASS A5  4/9 - (7/12)^2 = 5/48
+PASS A6  (remark) at e = 65 the exact-cap envelope gives 4/9 - (1/2 + log54/(12 log65))^2 in (0.1084, 0.1085)   [0.108471]
+PASS A7  (remark) a positive determinant needs only e > sqrt(54): (1/2)L + (1/12)log54 < 2L/3 iff e^2 > 54
+
+== Theorem B (relation bounds) ==
+PASS B1  b_n = 144(n/d)/d >= 24 for all squarefree n <= 20000; equality only at n = 6   [minimisers: [6]]
+PASS B2  (b+1)^2 + b^2 = 1201 at b = 24 (and it increases with b >= 0)
+     log 1201 in [7.0909098220799835488037388, 7.0909098220799835488037388]
+PASS B3  8/(sqrt3 * log 1201) < 0.652   [0.652*sqrt3*log1201 >= 8.007744086593]
+PASS B4  8*(1/2 log 2)/(sqrt3 * log 1201) < 0.226   [margin 3.102e-03]
+     8/(sqrt3 log1201) <= 0.6513694673 ; 4log2/(sqrt3 log1201) <= 0.2257474549
+PASS B5  (remark) a rank-two axis forces e >= 1525 (log(e-1) < threshold < log e)   [threshold in [7.329561, 7.329561]]
+PASS B7  (remark) a two-support relation forces log e > 25 log1201/4 - (1/2)log 2 > 19 log 10 + log 1.2, i.e. e > 1.2e19   [threshold >= 43.971613]
+PASS B6  (remark) two-support bound is smaller than (1) whenever H > 3 log1201/16 (< 1.33), i.e. always for e >= 65
+
+== K_S > 0.23 L from one singular axis (THEOREM s5, re-derived) ==
+PASS C1  2^6 < 65, so t = log2/L < 1/6 for e >= 65
+PASS C2  phi(65) = 4(2-1/65)(1-1/65)^2 = 2113536/274625
+PASS C3  phi(65)^50 > 2^147  (log S >= (3/2)L + (147/100) log 2)
+PASS C4  4 sqrt(2/65) < 3/4  <=>  16*2*16 < 9*65
+PASS C5  log_2(19/4) < 9/4  <=>  19^4 < 2^17
+PASS C6  9/16 - 147/400 - 1/6 = 17/600
+PASS C7  23/200 + 1/8 = 6/25 ; (3/2-46/100)/6 = 13/75 ; (147/100)/6 = 49/200
+PASS C8  vertex (u, 2-u-H, H): u < 2-u-H < H at s = 0 and s = 1 (affine in s)
+PASS C9  Bernstein coefficients of u(2-u-H)H - 2b^2(1+b) on s in [0,1] equal the source's   [62/140625 130487/20250000 10760929/972000000 324247609/23328000000]
+PASS C10 all four Bernstein coefficients positive (so the cubic is positive on [0,1])
+PASS C11 the cubic is positive at s = k/600, k = 0..600 (exact)
+
+== Theorem C (eigenvalue margin on the opposite axis) ==
+PASS D1  13/12 cap: (1/2)log2 < L/12 for e >= 65 (2^6 < 65)
+PASS D2  13/(60 sqrt3) < 63/500  <=>  6500^2 < 3*3780^2
+PASS D3  85/576 < 19/125 (input beta(e) < 85/576 for e >= 65)
+PASS D4  19/125 + 63/500 = 139/500
+PASS D5  vertex: T' - u' - H' = 11/12 - 1/200 and u' < v' < w'
+PASS D6  u v w - b^2(u+v+w+2b) = 7039161/10^9 > 0   [7039161/1000000000]
+PASS D7  reciprocal sum at the vertex b*sum 1/(d_i+b) < 1 (same test)   [0.991327163]
+PASS D8  2/(5 sqrt3) * (13/12) / 2 = 13/(60 sqrt3) (K_D/(2L) cap) -- symbolic identity
+PASS D9  (remark) the vertex certificate is positive for the shift 109/10000 and negative for 1094/100000
+
+checks: 34, failures: 0
+ALL PASS
