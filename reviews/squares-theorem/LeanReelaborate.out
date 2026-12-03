@@ -1,0 +1,7 @@
+EffectiveHeights/SquaresRankTwo/SmallCenterFloor.lean          exit 0  3.8s  messages: none
+EffectiveHeights/SquaresRankTwo/ShortRows.lean                 exit 0  6.1s  messages: none
+EffectiveHeights/SquaresRankTwo/AssemblyShortKernel.lean       exit 0  2.2s  messages: none
+EffectiveHeights/SquaresRankTwo/Progression.lean               exit 0  5.9s  messages: none
+EffectiveHeights/SquaresDuplication.lean                       exit 0  3.0s  messages: none
+EffectiveHeights/Squares.lean                                  exit 0  10.0s  messages: none
+peak RSS over the six runs (KiB): 2263476

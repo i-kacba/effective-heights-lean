@@ -1,0 +1,50 @@
+PASS A1 EXACT count of X>Y>0 with X^2+Y^2=e^2 equals (prod(2v_p+1)-1)/2 for e<=3000  []
+PASS A2 EXACT least e with at least four representations is 65  65
+PASS A3 EXACT e=65 has exactly four representations  [(63, 16), (60, 25), (56, 33), (52, 39)]
+     offsets at e=65: [2016, 3000, 3696, 4056]
+PASS A4 EXACT no step pair at e=65 (floor is necessary, not sufficient)
+PASS A5 EXACT direct search: no magic square of nine distinct squares with centre root < 400  []
+PASS A6 EXACT the two enumerators agree for e<400
+PASS A7 EXACT number of positive offsets equals number of representations (each offset from one pair), e<400  []
+PASS B1 EXACT 4(2e-1)(e-1)^2 > e^3 for 2<=e<=10^5
+PASS B2 EXACT every offset 2XY has (2XY)^2 >= 4(2e-1)(e-1)^2, e<1500  []
+PASS C1 EXACT H(24) < 11091/10000
+PASS C2 EXACT beta(24) < 19/125
+PASS C3 EXACT H(23) > 2221/2000
+PASS C4 EXACT beta(23) > 15253/100000
+     FLOAT H(24)=1.109052146 beta(24)=0.151984038 H(23)=1.110532365 beta(23)=0.152538067
+PASS C5 EXACT 6^6 > 2^13
+PASS C6 FLOAT H(e), beta(e) strictly decreasing for 2<=e<200000
+PASS C7 EXACT beta(e) < 19/125 and H(e) < 11091/10000 for every 24<=e<=3000 (direct, not by monotonicity)
+PASS D1 EXACT vertex order u < 2-u-H < H at K_S/L <= 9/50  (Fraction(19, 100), Fraction(7009, 10000), Fraction(11091, 10000))
+PASS D2 EXACT start value equals 22269801/10^10 and is positive  22269801/10000000000
+PASS D3 EXACT F(9/50) = 109214991/5000000000 > 0  109214991/5000000000
+PASS D4 EXACT F(4269/10000) = 165617313/2000000000000 > 0  165617313/2000000000000
+PASS D5 EXACT vertex order x < 2-H < H on [x0,x1]
+PASS D6 EXACT 4H^2 < 27 x1^2 (coefficient bound 2H/(sqrt3 x1) < 3)  2.9999493256416674
+PASS D7 EXACT rank-one bound H/x1 < 4  2.5980323260716793
+PASS D8 EXACT subtracted cubic has nonnegative coefficients (so F is concave on x>=0)  (Fraction(103968, 1953125), Fraction(6194, 15625), Fraction(22, 25), Fraction(1, 2))
+PASS D9 EXACT F > 0 on a 5001-point grid of [x0,x1] (redundant with concavity)  8.28086565e-05
+PASS D10 EXACT first test positive and vertex valid for every K_S/L in a grid of [0,9/50]  0.0022269801
+PASS E1 FLOAT criterion b*sum 1/(h_i+b) < 1 implies positive definite (200000 random Grams)  min eigenvalue 4.360e-05
+PASS E2 FLOAT vertex rule: reciprocal sum on the box {u<=h<=H, sum>=T} is maximal at (u,T-u-H,H)  0
+PASS E3 EXACT equivalence of the product form and the reciprocal-sum form (20000 random rationals)
+PASS F1 FLOAT with exact caps the two tests exclude every depth in [0, 2H/(3 sqrt3)] first at e=24  24
+PASS F2 FLOAT same at every 24<=e<=4000 and at 10^4..10^12
+     FLOAT min margin at e=24: 1.395e-04 ; e=65: 2.741e-02 ; e=10^6: 4.716e-02
+PASS F3 FLOAT second test negative at the target depth for every 3<=e<=23  max -1.676e-03
+PASS F4 EXACT value at x_- with H_-,B_- equals -816514098097/5e14  -816514098097/500000000000000
+PASS F5 EXACT 4H_-^2 > 27 x_-^2 and x_- > 2B_-
+PASS F6 FLOAT H(3) < 4/3 (vertex applies for 3<=e<=23)  1.3154648767857287
+PASS G1 EXACT 65 > 2^6, so t = log2/L < 1/6 for e>=65
+PASS G2 EXACT [4(2-1/65)(1-1/65)^2]^50 > 2^147
+PASS G3 EXACT 4 sqrt(2/65) < 3/4, i.e. 32/65 < 9/16
+PASS G4 EXACT 2T(e)/m = 4(e-1)sqrt(2e-1)/e^2 < 4 sqrt(2/e): (e-1)^2(2e-1) < 2e^3 for e<=10^5
+PASS G5 EXACT 19^4 < 2^17
+PASS G6 EXACT (9/4 - 147/100)/4 - 1/6 = 17/600
+PASS G7 EXACT u = (3/2 + (147/100)t - 46/100)/6 = 13/75 + (49/200)t
+PASS G8 EXACT Bernstein coefficients equal the four printed fractions and are positive  [Fraction(62, 140625), Fraction(130487, 20250000), Fraction(10760929, 972000000), Fraction(324247609, 23328000000)]
+PASS G9 EXACT vertex order holds at t=0 and t=1/6 (affine in t)
+PASS G10 EXACT cubic positive on a 2001-point grid of [0,1/6]
+
+ALL PASS

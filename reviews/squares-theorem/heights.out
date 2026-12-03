@@ -1,0 +1,43 @@
+calibration: ellheight(P) = 1.8994821725317955901 ; 4^-7 h(x(2^7 P)) = 1.8994692422423790215
+  => theorem's hhat = ellheight/2 (difference of the two numbers above is O(4^-7))
+  bilinear form: ellheight(A,A)-ellheight(A) = 0.E-76 ; ellheight(A,B) - (h(A+B)-h(A-B))/4 = 0.E-77
+n=5: rank>=1, doubles 4, odd two-line boards tested 1
+n=6: rank>=1, doubles 4, odd two-line boards tested 1
+n=7: rank>=1, doubles 4, odd two-line boards tested 1
+n=13: rank>=1, doubles 3, odd two-line boards tested 0
+n=14: rank>=1, doubles 4, odd two-line boards tested 1
+n=15: rank>=1, doubles 4, odd two-line boards tested 1
+n=21: rank>=1, doubles 4, odd two-line boards tested 1
+n=22: rank>=1, doubles 4, odd two-line boards tested 1
+n=23: rank>=1, doubles 2, odd two-line boards tested 0
+n=29: rank>=1, doubles 3, odd two-line boards tested 0
+n=30: rank>=1, doubles 4, odd two-line boards tested 1
+n=31: rank>=1, doubles 3, odd two-line boards tested 0
+n=34: rank>=2, doubles 12, odd two-line boards tested 19
+n=37: rank>=1, doubles 2, odd two-line boards tested 0
+n=38: rank>=1, doubles 3, odd two-line boards tested 0
+n=39: rank>=1, doubles 4, odd two-line boards tested 1
+n=41: rank>=2, doubles 12, odd two-line boards tested 17
+n=46: rank>=1, doubles 4, odd two-line boards tested 1
+n=47: rank>=1, doubles 2, odd two-line boards tested 0
+n=65: rank>=2, doubles 12, odd two-line boards tested 16
+n=138: rank>=2, doubles 12, odd two-line boards tested 16
+n=154: rank>=2, doubles 12, odd two-line boards tested 19
+n=210: rank>=2, doubles 12, odd two-line boards tested 18
+n=330: rank>=2, doubles 12, odd two-line boards tested 17
+n=1254: rank>=3, doubles 13, odd two-line boards tested 37
+Bremner board: m=425^2, D=138600, S=41496, squarefree class 154; on curve: 11
+  tested as an odd two-line board: 1 ; K_S = 5.316676158015618061 ; 2<P0,P1> = -1.0732347236079769075 ; h0, h1 = 4.582830676277973970, 6.094348632334548474 ; L = 6.052089168924416830
+control (a): hhat - h(X)/2 - xi = 9.378696879493065701 E-69
+control (b): hhat - h(X)/2 - xi = -0.17328679513998632736 ; -(log 2)/4 = -0.17328679513998632736
+
+T1 doubles tested: 155 ; max |hhat - h(X)/2 - xi| = 2.570842076934958305 E-68 ; xi in [2.715493678468508334 E-6, 0.17324996329014256496], bound log(2)/3 = 0.23104906018664843647
+pairs of doubles: 616 ; odd two-line boards tested: 170 ; (pair, prime) incidences: 3202
+  odd-prime cases [p|D,p|S ; p|D,p!|S ; p!|D,p|S ; neither ; p=2]: [143, 1344, 1545, 0, 170]
+  sub-cases: p|D only [both middles units ; nonunit middle, still a pole ; nonunit middle, integral]: [257, 155, 932]
+  sub-cases: p|S only [l=0 ; 0<l<s ; l>=s]: [1428, 9, 108] ; of these with nonzero |A_p|: 1437
+  max |2<P,Q> - (sum_v A_v + correction)| = 1.2840955697350215767 E-68
+  min slack of the pair bound: 0.07967150165068100027 ; max |<P,Q>|/bound: 0.9967714557462030676 ; min slack of the real bound: 0.003916717190384596654
+pairs with a singular 2x2 Gram (a genuine integer relation between the two marks): 10
+lattice vectors tested: 6628 ; min (hhat - K_common) = 0.17372021126909229959 ; min hhat/K_common = 1.0295075301145522437
+ALL PASS

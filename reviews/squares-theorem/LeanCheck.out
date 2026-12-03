@@ -1,0 +1,86 @@
+center_floor_64 : ∀ (B : Board), 64 < B.e.natAbs
+'EffectiveHeights.Squares22.center_floor_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure EffectiveHeights.Squares22.Board : Type
+number of parameters: 0
+fields:
+  EffectiveHeights.Squares22.Board.e : ℤ
+  EffectiveHeights.Squares22.Board.D : ℤ
+  EffectiveHeights.Squares22.Board.S : ℤ
+  EffectiveHeights.Squares22.Board.center_pos : 0 < self.e
+  EffectiveHeights.Squares22.Board.stepD_pos : 0 < self.D
+  EffectiveHeights.Squares22.Board.stepS_pos : 0 < self.S
+  EffectiveHeights.Squares22.Board.steps_lt : self.D + self.S < self.e ^ 2
+  EffectiveHeights.Squares22.Board.root : Fin 3 → Fin 3 → ℤ
+  EffectiveHeights.Squares22.Board.root_pos : ∀ (i j : Fin 3), 0 < self.root i j
+  EffectiveHeights.Squares22.Board.square_eq : ∀ (i j : Fin 3), self.root i j ^ 2 = cell (self.e ^ 2) self.D self.S i j
+  EffectiveHeights.Squares22.Board.distinct : Function.Injective fun ij => cell (self.e ^ 2) self.D self.S ij.1 ij.2
+constructor:
+  EffectiveHeights.Squares22.Board.mk (e D S : ℤ) (center_pos : 0 < e) (stepD_pos : 0 < D) (stepS_pos : 0 < S)
+    (steps_lt : D + S < e ^ 2) (root : Fin 3 → Fin 3 → ℤ) (root_pos : ∀ (i j : Fin 3), 0 < root i j)
+    (square_eq : ∀ (i j : Fin 3), root i j ^ 2 = cell (e ^ 2) D S i j)
+    (distinct : Function.Injective fun ij => cell (e ^ 2) D S ij.1 ij.2) : Board
+@center_floor_of_check : ∀ {limit : ℕ}, centerCheck limit = true → ∀ (B : Board), limit < B.e.natAbs
+@crossing_content : ∀ {m D S : ℤ},
+  Primitive m D S →
+    ∀ (i j : Fin 3), (content m D S i).Coprime (content m S D j) ∧ ↑(content m D S i * content m S D j) ∣ cell m D S i j
+'EffectiveHeights.Squares22.crossing_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+@contents_pairwise : ∀ {m D S : ℤ},
+  Primitive m D S → Odd m → Even S → ∀ {i j : Fin 3}, i ≠ j → (content m D S i).Coprime (content m D S j)
+@Squares.congruent_tangent : ∀ {R : Type u_1} [inst : CommRing R] (a b c D : R),
+  D = c ^ 2 - a ^ 2 →
+    D = b ^ 2 - c ^ 2 →
+      have U := (c + a) * (c + b);
+      have V := U * (a + b);
+      have l := a + b + c;
+      V ^ 2 = U ^ 3 - D ^ 2 * U ∧
+        2 * V * l = 3 * U ^ 2 - D ^ 2 ∧ l ^ 2 - 2 * U = c ^ 2 ∧ l * (U - c ^ 2) - V = a * b * c
+@Squares.doubling_sum : ∀ {R : Type u_1} [inst : CommRing R] (A B : R),
+  Squares.doublingNumerator A B + Squares.doublingDenominator A B = (A + B) ^ 4 - 4 * A * B ^ 2 * (A + 2 * B)
+Squares.doubling_sup_norm : ∀ (A B : ℝ),
+  max |Squares.doublingNumerator A B| |Squares.doublingDenominator A B| = Squares.doublingNumerator A B
+@Squares.secant_product : ∀ {R : Type u_1} [inst : CommRing R] (x z y w : R),
+  y ^ 2 = x ^ 3 - x →
+    w ^ 2 = z ^ 3 - z →
+      have B := (x + z) * (x * z - 1);
+      have C := 2 * y * w;
+      (B - C) * (B + C) = (x - z) ^ 2 * (x * z + 1) ^ 2
+Squares.secant_positive_bound : ∀ (x z y w : ℝ),
+  1 < x → 1 < z → y ^ 2 = x ^ 3 - x → w ^ 2 = z ^ 3 - z → 0 < |2 * y * w| ∧ |2 * y * w| ≤ (x + z) * (x * z - 1)
+Squares.doubling_gcd_and_parity : ∀ (A B : ℤ),
+  A.gcd B = 1 →
+    have g := (Squares.doublingNumerator A B).gcd (Squares.doublingDenominator A B);
+    (g = if Odd A ∧ Odd B then 4 else 1) ∧
+      Odd (Squares.doublingNumerator A B / ↑g) ∧ Even (Squares.doublingDenominator A B / ↑g)
+'EffectiveHeights.Squares.congruent_tangent' depends on axioms: [propext, Quot.sound]
+'EffectiveHeights.Squares.doubling_gcd_and_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares.secant_positive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+norm_two_shapes : ∀ (r : RelationRow),
+  (∀ (i : Fin 3), (r i).natAbs ≤ 2) →
+    PrimitiveRow r → (r 0 + r 1 + r 2) % 2 = 0 → UnitPairShape r ∨ GroupProgressionShape r
+no_unit_pair_axis : ∀ (B : Board) (r : RelationRow), UnitPairShape r → relationSum B.mark r ≠ 0
+structure EffectiveHeights.Squares22.HeightInputs22Short : Prop
+number of parameters: 0
+fields:
+  EffectiveHeights.Squares22.HeightInputs22Short.shortRow : ∀ (B : Board),
+      Primitive B.m B.D B.S →
+        B.Rank22 → 24 ≤ B.e.natAbs → ∃ r, relationSum B.mark r = 0 ∧ PrimitiveRow r ∧ ∀ (i : Fin 3), (r i).natAbs ≤ 2
+  EffectiveHeights.Squares22.HeightInputs22Short.parity : ∀ (B : Board) (r : RelationRow),
+      Primitive B.m B.D B.S → relationSum B.mark r = 0 → (r 0 + r 1 + r 2) % 2 = 0
+constructor:
+  EffectiveHeights.Squares22.HeightInputs22Short.mk
+    (shortRow :
+      ∀ (B : Board),
+        Primitive B.m B.D B.S →
+          B.Rank22 → 24 ≤ B.e.natAbs → ∃ r, relationSum B.mark r = 0 ∧ PrimitiveRow r ∧ ∀ (i : Fin 3), (r i).natAbs ≤ 2)
+    (parity :
+      ∀ (B : Board) (r : RelationRow), Primitive B.m B.D B.S → relationSum B.mark r = 0 → (r 0 + r 1 + r 2) % 2 = 0) :
+    HeightInputs22Short
+no_board_22_short_kernel : HeightInputs22Short → ¬∃ B, Primitive B.m B.D B.S ∧ B.Rank22
+'EffectiveHeights.Squares22.no_board_22_short_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.norm_two_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.no_unit_pair_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+@no_group_progression : ∀ {b : ℚ},
+  b ≠ 0 →
+    ∀ {A P C : (congruentCurve b).Point},
+      IsDouble P → IsDouble C → A ≠ 0 → P ≠ 0 → C ≠ 0 → X C ≠ X P → InAP (X A) (X P) (X C) → A + C ≠ P + P
+'EffectiveHeights.Squares22.no_group_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
