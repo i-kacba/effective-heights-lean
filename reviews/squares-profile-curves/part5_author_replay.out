@@ -1,0 +1,17 @@
+== python -B part5_five.py
+3 [8, 20, 20, 116, 208] x^10 + 4*x^9 + 13*x^8 + 28*x^7 + 61*x^6 + 104*x^5 + 183*x^4 + 252*x^3 + 351*x^2 + 324*x + 243
+5 [8, 32, 104, 660, 3108] x^10 + 2*x^9 + 5*x^8 + 5*x^6 - 10*x^5 + 25*x^4 + 625*x^2 + 1250*x + 3125
+real field y^5 + 2*y^4 - 20*y^3 - 40*y^2 + 55*y + 90 1068692000
+11 [20, 148, 1358, 14680, 161450] x^10 + 8*x^9 + 45*x^8 + 198*x^7 + 750*x^6 + 2604*x^5 + 8250*x^4 + 23958*x^3 + 59895*x^2 + 117128*x + 161051
+real field y^5 + 8*y^4 - 10*y^3 - 154*y^2 - 130*y + 184 4790737088336
+exit 0 (2 s)
+== python -B part5_pell.py
+3 [1, 2, 2, 2, 9, 12, 35, 56, 90] remaining dimensions: 87
+5 [1, 2, 18, 29, 36, 37, 86] remaining dimensions: 36
+7 [23, 41, 145] remaining dimensions: 0
+common vanishing modulus: 2560 bits; T = 3362/839
+exit 0 (1 s)
+== python -B part5_triangles.py
+-2 179 (36, 172) Hessian discriminant 121 F/p mod p 143 cycle fibres (4, 2)
+1 109 (32, 15) Hessian discriminant 20 F/p mod p 42 cycle fibres (3, 2)
+exit 0 (0 s)

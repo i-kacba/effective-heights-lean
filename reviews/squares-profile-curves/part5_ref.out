@@ -1,0 +1,14 @@
+H_5 p=5: counts [8, 32, 104, 660, 3108]; c1..c5 [2, 5, 0, 5, -10]; irreducible True; c1 mod p != 0 True; quadratic subfields 0; quintic subfields 1 (= Q[y]/R: True); R = x^5 + 2*x^4 - 20*x^3 - 40*x^2 + 55*x + 90; field disc 1068692000; x^5 R(x+p/x) = P: True
+H_5 p=11: counts [20, 148, 1358, 14680, 161450]; c1..c5 [8, 45, 198, 750, 2604]; irreducible True; c1 mod p != 0 True; quadratic subfields 0; quintic subfields 1 (= Q[y]/R: True); R = x^5 + 8*x^4 - 10*x^3 - 154*x^2 - 130*x + 184; field disc 4790737088336; x^5 R(x+p/x) = P: True
+H_29 p=3: Hasse-Witt nonzero factor degrees [1, 2, 2, 2, 9, 12, 35, 56, 90] (sum 209; table True); possible d<=104 left 87
+H_29 p=5: Hasse-Witt nonzero factor degrees [1, 2, 18, 29, 36, 37, 86] (sum 209; table True); possible d<=104 left 36
+H_29 p=7: Hasse-Witt nonzero factor degrees [23, 41, 145] (sum 209; table True); possible d<=104 left 0
+H_29 node integer: M has 2560 bits; gcd(M, 6q(2q^2-1)(q^2-2)) = 1; M > 1: True
+triangle b=-2 p=179: D_b mod p degree 54, nonzero at 0,1, single double root at t0=36: True; v_p(disc D_b) = 1; repeated discriminant factors nonzero at t0: True; leading u-coefficient unit: True; one double root u0=172: True; F=F_t=F_u=0: True; Hessian discriminant 121; F/p mod p 143; cycle types at t=(4, 2): [[6], [1, 5]]
+triangle b=1 p=109: D_b mod p degree 54, nonzero at 0,1, single double root at t0=32: True; v_p(disc D_b) = 1; repeated discriminant factors nonzero at t0: True; leading u-coefficient unit: True; one double root u0=15: True; F=F_t=F_u=0: True; Hessian discriminant 20; F/p mod p 42; cycle types at t=(3, 2): [[6], [1, 5]]
+peak RSS MiB 153
+
+real	0m33.504s
+user	0m24.776s
+sys	0m0.313s
+H_29: no prime factor of M below 2000000 (existence of p | M suffices for the proof)
