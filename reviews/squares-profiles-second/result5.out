@@ -1,0 +1,21 @@
+pairs (a,b), k = 1..4: [[1, 7], [17, 31], [73, 161], [191, 863]]
+(C) numerator of x(2P) + x(P): 5*x^4 - 2*x^2 + 1  [= 5x^4 - 2x^2 + 1, i.e. T^2 - 2T + 5 with T = 1/x^2]
+(C) B_5 = [T^2 - 2*T + 5, 1; T^4 + 52*T^3 - 26*T^2 - 12*T + 1, 1];  over Q(i) the degrees are [1, 1, 4]
+(C) nonzero (u,v) mod 5 with u^2 - pi v^2 = 0 mod pibar: 0;  mod pi: [[0, 1], [0, 2], [0, 3], [0, 4]]  (only u = 0)
+(A) k = 1, (a,b) = [1, 7]: A_{n,0}(d) = delta_n psi_n(d) for n = a, b;  deg_T U = 12, deg_T V = 12, deg_T H = 24 = c^2 - 1: 1, lc(H) = a^2 + b^2: 1, (U(0), V(0)) = [7, 1]
+    T^2 - 2T + 5 divides H: 1;  (T^2 - 2T + 5)^2 divides H: 0;  gcd(U, V) = 1;  H squarefree: 1
+    T - pi divides U - iV exactly; cofactor G of degree 11 in Z[i][T]: 1;  lc(F) = -1 + 7*I of norm 50
+    norm G(pi) = 2^e2 * 5^e5 * rest, [e2, e5, rest] = [45, 1, 1];  norm of the other conjugate at pi: [50, 0, 1];  norm H'(pi): [95, 1, 1];  G(pi)*Fbar(pi) = H'(pi): 1
+    [0 s]
+(A) k = 2, (a,b) = [17, 31]: A_{n,0}(d) = delta_n psi_n(d) for n = a, b;  deg_T U = 312, deg_T V = 312, deg_T H = 624 = c^2 - 1: 1, lc(H) = a^2 + b^2: 1, (U(0), V(0)) = [31, 17]
+    T^2 - 2T + 5 divides H: 1;  (T^2 - 2T + 5)^2 divides H: 0;  gcd(U, V) = 1;  H squarefree: 1
+    T - pi divides U + iV exactly; cofactor G of degree 311 in Z[i][T]: 1;  lc(F) = -17 - 31*I of norm 1250
+    norm G(pi) = 2^e2 * 5^e5 * rest, [e2, e5, rest] = [1245, 3, 1];  norm of the other conjugate at pi: [1250, 0, 1];  norm H'(pi): [2495, 3, 1];  G(pi)*Fbar(pi) = H'(pi): 1
+    [0 s]
+(A) k = 1: degrees of the irreducible factors of U + eps*iV over Q(i): [1, 1, 5, 5];  G(pi) = 4194304 - 12582912*I  [result 2: -(1-i)*4*1024*1024*pi up to the unit normalisation; norm 2^45*5]
+(A) k = 2: degrees of the irreducible factors of U + eps*iV over Q(i): [1, 1, 5, 5, 25, 25, 125, 125]   [CM prediction 1, 5, 25, 125 twice]   [0 s]
+(B) k = 1, (a,b) = [1, 7]: H(pi) = 0;  T - pi divides U - iV;  norm G(pi) = F'(pi): [e2, e5, rest] = [45, 1, 1];  norm H'(pi): [95, 1, 1];  size of norm H'(pi): 30 digits   [0 s]
+(B) k = 2, (a,b) = [17, 31]: H(pi) = 0;  T - pi divides U + iV;  norm G(pi) = F'(pi): [e2, e5, rest] = [1245, 3, 1];  norm H'(pi): [2495, 3, 1];  size of norm H'(pi): 754 digits   [0 s]
+(B) k = 3, (a,b) = [73, 161]: H(pi) = 0;  T - pi divides U - iV;  norm G(pi) = F'(pi): [e2, e5, rest] = [31245, 5, 1];  norm H'(pi): [62495, 5, 1];  size of norm H'(pi): 18817 digits   [0 s]
+(B) k = 4, (a,b) = [191, 863]: H(pi) = 0;  T - pi divides U + iV;  norm G(pi) = F'(pi): [e2, e5, rest] = [781245, 7, 1];  norm H'(pi): [1562495, 7, 1];  size of norm H'(pi): 470363 digits   [3 s]
+(B) pointwise values equal the exact polynomial values for k = 1, 2: [1, 1]

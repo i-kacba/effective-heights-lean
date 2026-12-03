@@ -1,0 +1,580 @@
+S  K = 1: g(t) = t - (K/3) t^4 + O(t^7); next coefficient 8/63
+S  K = 2: g(t) = t - (K/3) t^4 + O(t^7); next coefficient 32/63
+S  K = 4: g(t) = t - (K/3) t^4 + O(t^7); next coefficient 128/63
+S  K = 7: g(t) = t - (K/3) t^4 + O(t^7); next coefficient 56/9
+S  (4): psi(az^2q + bz) psi(cz^2q + dz)/(bd z^2) = 1 + (a/b + c/d) qz + (ac/bd) q^2 z^2 + (K/3)(b^3 + d^3) z^3 + O(z^4)
+C  p = 5: radicand in 1 + pZ_p, y_ij = b_ij p (1 + O(p)), a_ij,p integral: yes; v(a_ij,p) = [1, 1, 1]
+C  p = 7: radicand in 1 + pZ_p, y_ij = b_ij p (1 + O(p)), a_ij,p integral: yes; v(a_ij,p) = [1, 1, 2]
+C  primes [5, 7], N = 10, M = 8275642060546875, R = 10: label [[4, 0], [87706116729369635, 1], [833025827920431215, 4], [8280591756670775885, 1], [7, 0], [82762102736798573795, 7], [827569667676553243715, 4], [8275647742678204823795, 7], [28, 0]]
+C  properties [max |minor|, additive rectangle equalities, packet rectangle equalities]: [57350199479589843750000, 0, 0]; R = 1000: [57929436494333701171875000000000000, 0, 0]
+C  p = 5: six trace valuations [17, 17, 18, 17, 17, 18] (want >= 10; any label in this footprint gets 6); Cayley products minus 1: valuations [11, 11, 12, 11, 11, 12]; group-law vs formal-log agreement to valuation 62; marks [v(x), y mod p] [[2, 4], [1, 1], [1, 1], [1, 1], [2, 4], [1, 1], [1, 1], [1, 1], [2, 4]]
+C  p = 5, control with a_01 + 3: trace valuations [7, 17, 18, 17, 7, 18], Cayley valuations [1, 11, 12, 11, 1, 12]
+C  p = 7: six trace valuations [18, 20, 19, 17, 19, 20] (want >= 10; any label in this footprint gets 6); Cayley products minus 1: valuations [12, 11, 10, 11, 10, 11]; group-law vs formal-log agreement to valuation 73; marks [v(x), y mod p] [[2, 4], [1, 3], [1, 3], [1, 3], [3, 4], [2, 3], [1, 3], [2, 3], [3, 4]]
+C  p = 7, control with a_01 + 3: trace valuations [7, 20, 19, 17, 10, 20], Cayley valuations [1, 11, 10, 11, 1, 11]
+C  p = 11: radicand in 1 + pZ_p, y_ij = b_ij p (1 + O(p)), a_ij,p integral: yes; v(a_ij,p) = [1, 1, 1]
+C  p = 13: radicand in 1 + pZ_p, y_ij = b_ij p (1 + O(p)), a_ij,p integral: yes; v(a_ij,p) = [1, 1, 1]
+C  primes [11, 13], N = 4, M = 1254484803, R = 10: label [[4, 0], [13692645395, 1], [126336764840, 4], [1255632600365, 1], [7, 0], [12545303680481, 7], [125449368584540, 4], [1254485258650481, 7], [28, 0]]
+C  properties [max |minor|, additive rectangle equalities, packet rectangle equalities]: [8693579684790000, 0, 0]; R = 1000: [8781384839606379000000000000, 0, 0]
+C  p = 11: six trace valuations [11, 11, 11, 11, 11, 11] (want >= 4; any label in this footprint gets 6); Cayley products minus 1: valuations [5, 5, 5, 5, 5, 5]; group-law vs formal-log agreement to valuation 86; marks [v(x), y mod p] [[2, 4], [1, 7], [1, 7], [1, 7], [2, 4], [1, 7], [1, 7], [1, 7], [2, 4]]
+C  p = 11, control with a_01 + 3: trace valuations [7, 11, 11, 11, 7, 11], Cayley valuations [1, 5, 5, 5, 1, 5]
+C  p = 13: six trace valuations [11, 11, 11, 11, 11, 11] (want >= 4; any label in this footprint gets 6); Cayley products minus 1: valuations [5, 5, 5, 5, 5, 5]; group-law vs formal-log agreement to valuation 86; marks [v(x), y mod p] [[2, 4], [1, 9], [1, 9], [1, 9], [2, 4], [1, 9], [1, 9], [1, 9], [2, 4]]
+C  p = 13, control with a_01 + 3: trace valuations [7, 11, 11, 11, 7, 11], Cayley valuations [1, 5, 5, 5, 1, 5]
+F  p = 5 modes: [["origin", 1, 1], ["good", 1, 6], ["two", 1, 2], ["flex", 1, 3], ["good", 2, 6], ["two", 2, 2]]
+FP alt14-inert 5 origin 1 O O thm8
+FP alt14-inert 5 good 1 O O thm8
+FP alt14-inert 5 good 1 0,1 O thm8
+FP alt14-inert 5 good 1 0,4 O thm8
+FP alt14-inert 5 good 1 2,2 O thm8
+FP alt14-inert 5 good 1 2,3 O thm8
+FP alt14-inert 5 good 1 4,0 O thm8
+FP alt14-inert 5 two 1 O O thm8
+FP alt14-inert 5 two 1 4,0 O thm8
+FP alt14-inert 5 flex 1 O O thm8
+FP alt14-inert 5 flex 1 0,1 O thm8
+FP alt14-inert 5 flex 1 0,4 O thm8
+FP alt14-inert 5 good 2 O O thm8
+FP alt14-inert 5 good 2 2,0 O thm8
+FP alt14-inert 5 good 2 3,2 O thm8
+FP alt14-inert 5 good 2 3,3 O thm8
+FP alt14-inert 5 good 2 4,1 O thm8
+FP alt14-inert 5 good 2 4,4 O thm8
+FP alt14-inert 5 two 2 O O thm8
+FP alt14-inert 5 two 2 2,0 O thm8
+FP alt14-all 5 origin 1 O O thm8
+FP alt14-all 5 good 1 O O thm8
+FP alt14-all 5 good 1 0,1 O thm8
+FP alt14-all 5 good 1 0,4 O thm8
+FP alt14-all 5 good 1 2,2 O thm8
+FP alt14-all 5 good 1 2,3 O thm8
+FP alt14-all 5 good 1 4,0 O thm8
+FP alt14-all 5 two 1 O O thm8
+FP alt14-all 5 two 1 4,0 O thm8
+FP alt14-all 5 flex 1 O O thm8
+FP alt14-all 5 flex 1 0,1 O thm8
+FP alt14-all 5 flex 1 0,4 O thm8
+FP alt14-all 5 good 2 O O thm8
+FP alt14-all 5 good 2 2,0 O thm8
+FP alt14-all 5 good 2 3,2 O thm8
+FP alt14-all 5 good 2 3,3 O thm8
+FP alt14-all 5 good 2 4,1 O thm8
+FP alt14-all 5 good 2 4,4 O thm8
+FP alt14-all 5 two 2 O O thm8
+FP alt14-all 5 two 2 2,0 O thm8
+FP cubic-family 5 origin 1 O O slope
+FP cubic-family 5 good 1 O O slope
+FP cubic-family 5 good 1 O 0,1 slope
+FP cubic-family 5 good 1 O 0,4 slope
+FP cubic-family 5 good 1 0,1 O thm7
+FP cubic-family 5 good 1 0,1 0,1 slope
+FP cubic-family 5 good 1 0,4 O thm7
+FP cubic-family 5 good 1 0,4 0,4 slope
+FP cubic-family 5 good 1 2,2 O thm7
+FP cubic-family 5 good 1 2,2 2,2 translated
+FP cubic-family 5 good 1 2,2 4,0 translated
+FP cubic-family 5 good 1 2,3 O thm7
+FP cubic-family 5 good 1 2,3 2,3 translated
+FP cubic-family 5 good 1 2,3 4,0 translated
+FP cubic-family 5 good 1 4,0 O thm7
+FP cubic-family 5 good 1 4,0 2,2 translated
+FP cubic-family 5 good 1 4,0 2,3 translated
+FP cubic-family 5 two 1 O O slope
+FP cubic-family 5 two 1 4,0 O thm7
+FP cubic-family 5 flex 1 O O slope
+FP cubic-family 5 flex 1 O 0,1 slope,fractional
+FP cubic-family 5 flex 1 O 0,4 slope,fractional
+FP cubic-family 5 flex 1 0,1 O thm7
+FP cubic-family 5 flex 1 0,1 0,1 slope,fractional
+FP cubic-family 5 flex 1 0,4 O thm7
+FP cubic-family 5 flex 1 0,4 0,4 slope,fractional
+FP cubic-family 5 good 2 O O slope
+FP cubic-family 5 good 2 2,0 O thm7
+FP cubic-family 5 good 2 3,2 O thm7
+FP cubic-family 5 good 2 3,3 O thm7
+FP cubic-family 5 good 2 4,1 O thm7
+FP cubic-family 5 good 2 4,4 O thm7
+FP cubic-family 5 two 2 O O slope
+FP cubic-family 5 two 2 2,0 O thm7
+FP finite-flex 5 origin 1 O O slope
+FP finite-flex 5 good 1 O O slope
+FP finite-flex 5 good 1 0,1 O flexnext
+FP finite-flex 5 good 1 0,4 O flexnext
+FP finite-flex 5 two 1 O O slope
+FP finite-flex 5 flex 1 O O slope
+FP finite-flex 5 flex 1 0,1 O fractional
+FP finite-flex 5 flex 1 0,4 O fractional
+FP finite-flex 5 good 2 O O slope
+FP finite-flex 5 good 2 4,1 3,3 
+FP finite-flex 5 good 2 4,4 3,2 
+FP finite-flex 5 two 2 O O slope
+FP flex-crt 5 origin 1 O O slope
+FP flex-crt 5 good 1 O O slope
+FP flex-crt 5 good 1 0,1 O 
+FP flex-crt 5 good 1 0,4 O 
+FP flex-crt 5 two 1 O O slope
+FP flex-crt 5 flex 1 O O slope
+FP flex-crt 5 flex 1 0,1 O fractional
+FP flex-crt 5 flex 1 0,4 O fractional
+FP flex-crt 5 good 2 O O slope
+FP flex-crt 5 two 2 O O slope
+FP sample-10 5 origin 1 O O 
+FP sample-10 5 good 1 O O 
+FP sample-10 5 two 1 O O 
+FP sample-10 5 flex 1 O O 
+FP sample-10 5 good 2 O O 
+FP sample-10 5 two 2 O O 
+FP sample-15 5 origin 1 O O 
+FP sample-15 5 good 1 O O 
+FP sample-15 5 two 1 O O 
+FP sample-15 5 flex 1 O O 
+FP sample-15 5 good 2 O O 
+FP sample-15 5 two 2 O O 
+FP sample-18 5 origin 1 O O 
+FP sample-18 5 good 1 O O 
+FP sample-18 5 two 1 O O 
+FP sample-18 5 flex 1 O O 
+FP sample-18 5 good 2 O O 
+FP sample-18 5 two 2 O O 
+FP sample-21 5 origin 1 O O 
+FP sample-21 5 good 1 O O 
+FP sample-21 5 two 1 O O 
+FP sample-21 5 flex 1 O O 
+FP sample-21 5 good 2 O O 
+FP sample-21 5 two 2 O O 
+FP sample-24 5 origin 1 O O 
+FP sample-24 5 good 1 O O 
+FP sample-24 5 two 1 O O 
+FP sample-24 5 flex 1 O O 
+FP sample-24 5 good 2 O O 
+FP sample-24 5 two 2 O O 
+FP sample-27 5 origin 1 O O 
+FP sample-27 5 good 1 O O 
+FP sample-27 5 good 1 0,1 0,1 slope
+FP sample-27 5 good 1 0,4 0,4 slope
+FP sample-27 5 two 1 O O 
+FP sample-27 5 flex 1 O O 
+FP sample-27 5 flex 1 0,1 0,1 slope,fractional
+FP sample-27 5 flex 1 0,4 0,4 slope,fractional
+FP sample-27 5 good 2 O O 
+FP sample-27 5 two 2 O O 
+FP sample-30 5 origin 1 O O 
+FP sample-30 5 good 1 O O 
+FP sample-30 5 two 1 O O 
+FP sample-30 5 flex 1 O O 
+FP sample-30 5 good 2 O O 
+FP sample-30 5 two 2 O O 
+FP sample-33 5 origin 1 O O 
+FP sample-33 5 good 1 O O 
+FP sample-33 5 two 1 O O 
+FP sample-33 5 flex 1 O O 
+FP sample-33 5 good 2 O O 
+FP sample-33 5 two 2 O O 
+FP sample-36 5 origin 1 O O 
+FP sample-36 5 good 1 O O 
+FP sample-36 5 two 1 O O 
+FP sample-36 5 flex 1 O O 
+FP sample-36 5 good 2 O O 
+FP sample-36 5 two 2 O O 
+FP sample-40 5 origin 1 O O 
+FP sample-40 5 good 1 O O 
+FP sample-40 5 two 1 O O 
+FP sample-40 5 flex 1 O O 
+FP sample-40 5 good 2 O O 
+FP sample-40 5 two 2 O O 
+F  p = 7 modes: [["origin", 1, 1], ["good", 1, 12], ["two", 1, 4], ["flex", 1, 3], ["good", 2, 9], ["flex", 2, 3], ["good", 3, 13], ["good", 4, 3], ["flex", 4, 3], ["good", 5, 7], ["good", 6, 4], ["two", 6, 4]]
+FP alt14-inert 7 origin 1 O O slope
+FP alt14-inert 7 good 1 O O slope
+FP alt14-inert 7 good 1 0,1 O slope
+FP alt14-inert 7 good 1 0,6 O slope
+FP alt14-inert 7 good 1 1,3 O slope,torsion
+FP alt14-inert 7 good 1 1,4 O slope,torsion
+FP alt14-inert 7 good 1 2,3 O slope,torsion
+FP alt14-inert 7 good 1 2,4 O slope,torsion
+FP alt14-inert 7 good 1 3,0 O slope,torsion
+FP alt14-inert 7 good 1 4,3 O slope,torsion
+FP alt14-inert 7 good 1 4,4 O slope,torsion
+FP alt14-inert 7 good 1 5,0 O slope,torsion
+FP alt14-inert 7 good 1 6,0 O slope,torsion
+FP alt14-inert 7 two 1 O O slope
+FP alt14-inert 7 two 1 3,0 O slope,torsion
+FP alt14-inert 7 two 1 5,0 O slope,torsion
+FP alt14-inert 7 two 1 6,0 O slope,torsion
+FP alt14-inert 7 flex 1 O O slope
+FP alt14-inert 7 flex 1 0,1 O slope
+FP alt14-inert 7 flex 1 0,6 O slope
+FP alt14-inert 7 good 2 O O slope
+FP alt14-inert 7 good 2 0,3 O slope
+FP alt14-inert 7 good 2 0,4 O slope
+FP alt14-inert 7 good 2 3,1 O slope,torsion
+FP alt14-inert 7 good 2 3,6 O slope,torsion
+FP alt14-inert 7 good 2 5,1 O slope,torsion
+FP alt14-inert 7 good 2 5,6 O slope,torsion
+FP alt14-inert 7 good 2 6,1 O slope,torsion
+FP alt14-inert 7 good 2 6,6 O slope,torsion
+FP alt14-inert 7 flex 2 O O slope
+FP alt14-inert 7 flex 2 0,3 O slope
+FP alt14-inert 7 flex 2 0,4 O slope
+FP alt14-inert 7 good 3 O O slope
+FP alt14-inert 7 good 4 O O slope
+FP alt14-inert 7 good 4 0,2 O slope
+FP alt14-inert 7 good 4 0,5 O slope
+FP alt14-inert 7 flex 4 O O slope
+FP alt14-inert 7 flex 4 0,2 O slope
+FP alt14-inert 7 flex 4 0,5 O slope
+FP alt14-inert 7 good 5 O O slope
+FP alt14-inert 7 good 6 O O slope
+FP alt14-inert 7 good 6 1,0 O slope,torsion
+FP alt14-inert 7 good 6 2,0 O slope,torsion
+FP alt14-inert 7 good 6 4,0 O slope,torsion
+FP alt14-inert 7 two 6 O O slope
+FP alt14-inert 7 two 6 1,0 O slope,torsion
+FP alt14-inert 7 two 6 2,0 O slope,torsion
+FP alt14-inert 7 two 6 4,0 O slope,torsion
+FP alt14-all 7 origin 1 O O 
+FP alt14-all 7 good 1 O O 
+FP alt14-all 7 good 1 0,1 O 
+FP alt14-all 7 good 1 0,6 O 
+FP alt14-all 7 good 1 1,3 O 
+FP alt14-all 7 good 1 1,4 O 
+FP alt14-all 7 good 1 2,3 O 
+FP alt14-all 7 good 1 2,4 O 
+FP alt14-all 7 good 1 3,0 O 
+FP alt14-all 7 good 1 4,3 O 
+FP alt14-all 7 good 1 4,4 O 
+FP alt14-all 7 good 1 5,0 O 
+FP alt14-all 7 good 1 6,0 O 
+FP alt14-all 7 two 1 O O 
+FP alt14-all 7 two 1 3,0 O 
+FP alt14-all 7 two 1 5,0 O 
+FP alt14-all 7 two 1 6,0 O 
+FP alt14-all 7 flex 1 O O 
+FP alt14-all 7 flex 1 0,1 O 
+FP alt14-all 7 flex 1 0,6 O 
+FP alt14-all 7 good 2 O O 
+FP alt14-all 7 good 2 0,3 O 
+FP alt14-all 7 good 2 0,4 O 
+FP alt14-all 7 good 2 3,1 O 
+FP alt14-all 7 good 2 3,6 O 
+FP alt14-all 7 good 2 5,1 O 
+FP alt14-all 7 good 2 5,6 O 
+FP alt14-all 7 good 2 6,1 O 
+FP alt14-all 7 good 2 6,6 O 
+FP alt14-all 7 flex 2 O O 
+FP alt14-all 7 flex 2 0,3 O 
+FP alt14-all 7 flex 2 0,4 O 
+FP alt14-all 7 good 3 O O 
+FP alt14-all 7 good 3 1,2 O 
+FP alt14-all 7 good 3 1,5 O 
+FP alt14-all 7 good 3 2,2 O 
+FP alt14-all 7 good 3 2,5 O 
+FP alt14-all 7 good 3 3,3 O 
+FP alt14-all 7 good 3 3,4 O 
+FP alt14-all 7 good 3 4,2 O 
+FP alt14-all 7 good 3 4,5 O 
+FP alt14-all 7 good 3 5,3 O 
+FP alt14-all 7 good 3 5,4 O 
+FP alt14-all 7 good 3 6,3 O 
+FP alt14-all 7 good 3 6,4 O 
+FP alt14-all 7 good 4 O O 
+FP alt14-all 7 good 4 0,2 O 
+FP alt14-all 7 good 4 0,5 O 
+FP alt14-all 7 flex 4 O O 
+FP alt14-all 7 flex 4 0,2 O 
+FP alt14-all 7 flex 4 0,5 O 
+FP alt14-all 7 good 5 O O 
+FP alt14-all 7 good 5 3,2 O 
+FP alt14-all 7 good 5 3,5 O 
+FP alt14-all 7 good 5 5,2 O 
+FP alt14-all 7 good 5 5,5 O 
+FP alt14-all 7 good 5 6,2 O 
+FP alt14-all 7 good 5 6,5 O 
+FP alt14-all 7 good 6 O O 
+FP alt14-all 7 good 6 1,0 O 
+FP alt14-all 7 good 6 2,0 O 
+FP alt14-all 7 good 6 4,0 O 
+FP alt14-all 7 two 6 O O 
+FP alt14-all 7 two 6 1,0 O 
+FP alt14-all 7 two 6 2,0 O 
+FP alt14-all 7 two 6 4,0 O 
+FP cubic-family 7 origin 1 O O slope
+FP cubic-family 7 good 1 O O slope
+FP cubic-family 7 good 1 O 0,1 slope,flexcoef
+FP cubic-family 7 good 1 O 0,6 slope,flexcoef
+FP cubic-family 7 good 1 0,1 O 
+FP cubic-family 7 good 1 0,1 0,1 slope,flexcoef
+FP cubic-family 7 good 1 0,6 O 
+FP cubic-family 7 good 1 0,6 0,6 slope,flexcoef
+FP cubic-family 7 good 1 1,3 O 
+FP cubic-family 7 good 1 1,3 1,3 translated
+FP cubic-family 7 good 1 1,3 3,0 translated
+FP cubic-family 7 good 1 1,4 O 
+FP cubic-family 7 good 1 1,4 1,4 translated
+FP cubic-family 7 good 1 1,4 3,0 translated
+FP cubic-family 7 good 1 2,3 O 
+FP cubic-family 7 good 1 2,3 2,3 translated
+FP cubic-family 7 good 1 2,3 6,0 translated
+FP cubic-family 7 good 1 2,4 O 
+FP cubic-family 7 good 1 2,4 2,4 translated
+FP cubic-family 7 good 1 2,4 6,0 translated
+FP cubic-family 7 good 1 3,0 O 
+FP cubic-family 7 good 1 3,0 1,3 translated
+FP cubic-family 7 good 1 3,0 1,4 translated
+FP cubic-family 7 good 1 4,3 O 
+FP cubic-family 7 good 1 4,3 4,3 translated
+FP cubic-family 7 good 1 4,3 5,0 translated
+FP cubic-family 7 good 1 4,4 O 
+FP cubic-family 7 good 1 4,4 4,4 translated
+FP cubic-family 7 good 1 4,4 5,0 translated
+FP cubic-family 7 good 1 5,0 O 
+FP cubic-family 7 good 1 5,0 4,3 translated
+FP cubic-family 7 good 1 5,0 4,4 translated
+FP cubic-family 7 good 1 6,0 O 
+FP cubic-family 7 good 1 6,0 2,3 translated
+FP cubic-family 7 good 1 6,0 2,4 translated
+FP cubic-family 7 two 1 O O slope
+FP cubic-family 7 two 1 3,0 O 
+FP cubic-family 7 two 1 5,0 O 
+FP cubic-family 7 two 1 6,0 O 
+FP cubic-family 7 flex 1 O O slope
+FP cubic-family 7 flex 1 O 0,1 slope,fractional
+FP cubic-family 7 flex 1 O 0,6 slope,fractional
+FP cubic-family 7 flex 1 0,1 O 
+FP cubic-family 7 flex 1 0,1 0,1 slope,fractional
+FP cubic-family 7 flex 1 0,6 O 
+FP cubic-family 7 flex 1 0,6 0,6 slope,fractional
+FP cubic-family 7 good 2 O O slope
+FP cubic-family 7 good 2 O 0,3 slope
+FP cubic-family 7 good 2 O 0,4 slope
+FP cubic-family 7 good 2 0,3 O 
+FP cubic-family 7 good 2 0,3 0,3 slope
+FP cubic-family 7 good 2 0,4 O 
+FP cubic-family 7 good 2 0,4 0,4 slope
+FP cubic-family 7 good 2 3,1 O 
+FP cubic-family 7 good 2 3,1 5,6 translated
+FP cubic-family 7 good 2 3,1 6,6 translated
+FP cubic-family 7 good 2 3,6 O 
+FP cubic-family 7 good 2 3,6 5,1 translated
+FP cubic-family 7 good 2 3,6 6,1 translated
+FP cubic-family 7 good 2 5,1 O 
+FP cubic-family 7 good 2 5,1 3,6 translated
+FP cubic-family 7 good 2 5,1 6,6 translated
+FP cubic-family 7 good 2 5,6 O 
+FP cubic-family 7 good 2 5,6 3,1 translated
+FP cubic-family 7 good 2 5,6 6,1 translated
+FP cubic-family 7 good 2 6,1 O 
+FP cubic-family 7 good 2 6,1 3,6 translated
+FP cubic-family 7 good 2 6,1 5,6 translated
+FP cubic-family 7 good 2 6,6 O 
+FP cubic-family 7 good 2 6,6 3,1 translated
+FP cubic-family 7 good 2 6,6 5,1 translated
+FP cubic-family 7 flex 2 O O slope
+FP cubic-family 7 flex 2 O 0,3 slope,fractional
+FP cubic-family 7 flex 2 O 0,4 slope,fractional
+FP cubic-family 7 flex 2 0,3 O 
+FP cubic-family 7 flex 2 0,3 0,3 slope,fractional
+FP cubic-family 7 flex 2 0,4 O 
+FP cubic-family 7 flex 2 0,4 0,4 slope,fractional
+FP cubic-family 7 good 3 O O slope
+FP cubic-family 7 good 4 O O slope
+FP cubic-family 7 good 4 O 0,2 slope,flexcoef
+FP cubic-family 7 good 4 O 0,5 slope,flexcoef
+FP cubic-family 7 good 4 0,2 O 
+FP cubic-family 7 good 4 0,2 0,2 slope,flexcoef
+FP cubic-family 7 good 4 0,5 O 
+FP cubic-family 7 good 4 0,5 0,5 slope,flexcoef
+FP cubic-family 7 flex 4 O O slope
+FP cubic-family 7 flex 4 O 0,2 slope,fractional
+FP cubic-family 7 flex 4 O 0,5 slope,fractional
+FP cubic-family 7 flex 4 0,2 O 
+FP cubic-family 7 flex 4 0,2 0,2 slope,fractional
+FP cubic-family 7 flex 4 0,5 O 
+FP cubic-family 7 flex 4 0,5 0,5 slope,fractional
+FP cubic-family 7 good 5 O O slope
+FP cubic-family 7 good 6 O O slope
+FP cubic-family 7 good 6 1,0 O 
+FP cubic-family 7 good 6 2,0 O 
+FP cubic-family 7 good 6 4,0 O 
+FP cubic-family 7 two 6 O O slope
+FP cubic-family 7 two 6 1,0 O 
+FP cubic-family 7 two 6 2,0 O 
+FP cubic-family 7 two 6 4,0 O 
+FP finite-flex 7 origin 1 O O slope
+FP finite-flex 7 good 1 O O slope
+FP finite-flex 7 good 1 0,1 O flexcoef,flexnext
+FP finite-flex 7 good 1 0,6 O flexcoef,flexnext
+FP finite-flex 7 two 1 O O slope
+FP finite-flex 7 flex 1 O O slope
+FP finite-flex 7 flex 1 0,1 O fractional
+FP finite-flex 7 flex 1 0,6 O fractional
+FP finite-flex 7 good 2 O O slope
+FP finite-flex 7 good 2 0,3 O flexnext
+FP finite-flex 7 good 2 0,4 O flexnext
+FP finite-flex 7 flex 2 O O slope
+FP finite-flex 7 flex 2 0,3 O fractional
+FP finite-flex 7 flex 2 0,4 O fractional
+FP finite-flex 7 good 3 O O slope
+FP finite-flex 7 good 4 O O slope
+FP finite-flex 7 good 4 0,2 O flexcoef,flexnext
+FP finite-flex 7 good 4 0,5 O flexcoef,flexnext
+FP finite-flex 7 flex 4 O O slope
+FP finite-flex 7 flex 4 0,2 O fractional
+FP finite-flex 7 flex 4 0,5 O fractional
+FP finite-flex 7 good 5 O O slope
+FP finite-flex 7 good 6 O O slope
+FP finite-flex 7 two 6 O O slope
+FP flex-crt 7 origin 1 O O slope
+FP flex-crt 7 good 1 O O slope
+FP flex-crt 7 good 1 0,1 O flexcoef
+FP flex-crt 7 good 1 0,6 O flexcoef
+FP flex-crt 7 two 1 O O slope
+FP flex-crt 7 flex 1 O O slope
+FP flex-crt 7 flex 1 0,1 O fractional
+FP flex-crt 7 flex 1 0,6 O fractional
+FP flex-crt 7 good 2 O O slope
+FP flex-crt 7 good 2 0,3 O 
+FP flex-crt 7 good 2 0,4 O 
+FP flex-crt 7 flex 2 O O slope
+FP flex-crt 7 flex 2 0,3 O fractional
+FP flex-crt 7 flex 2 0,4 O fractional
+FP flex-crt 7 good 3 O O slope
+FP flex-crt 7 good 4 O O slope
+FP flex-crt 7 good 4 0,2 O flexcoef
+FP flex-crt 7 good 4 0,5 O flexcoef
+FP flex-crt 7 flex 4 O O slope
+FP flex-crt 7 flex 4 0,2 O fractional
+FP flex-crt 7 flex 4 0,5 O fractional
+FP flex-crt 7 good 5 O O slope
+FP flex-crt 7 good 6 O O slope
+FP flex-crt 7 two 6 O O slope
+FP sample-10 7 origin 1 O O slope
+FP sample-10 7 good 1 O O slope
+FP sample-10 7 two 1 O O slope
+FP sample-10 7 flex 1 O O slope
+FP sample-10 7 good 2 O O slope
+FP sample-10 7 flex 2 O O slope
+FP sample-10 7 good 3 O O slope
+FP sample-10 7 good 4 O O slope
+FP sample-10 7 flex 4 O O slope
+FP sample-10 7 good 5 O O slope
+FP sample-10 7 good 6 O O slope
+FP sample-10 7 two 6 O O slope
+FP sample-15 7 origin 1 O O slope
+FP sample-15 7 good 1 O O slope
+FP sample-15 7 two 1 O O slope
+FP sample-15 7 flex 1 O O slope
+FP sample-15 7 good 2 O O slope
+FP sample-15 7 flex 2 O O slope
+FP sample-15 7 good 3 O O slope
+FP sample-15 7 good 4 O O slope
+FP sample-15 7 flex 4 O O slope
+FP sample-15 7 good 5 O O slope
+FP sample-15 7 good 6 O O slope
+FP sample-15 7 two 6 O O slope
+FP sample-18 7 origin 1 O O slope
+FP sample-18 7 good 1 O O slope
+FP sample-18 7 two 1 O O slope
+FP sample-18 7 flex 1 O O slope
+FP sample-18 7 good 2 O O slope
+FP sample-18 7 flex 2 O O slope
+FP sample-18 7 good 3 O O slope
+FP sample-18 7 good 4 O O slope
+FP sample-18 7 flex 4 O O slope
+FP sample-18 7 good 5 O O slope
+FP sample-18 7 good 6 O O slope
+FP sample-18 7 two 6 O O slope
+FP sample-21 7 origin 1 O O slope
+FP sample-21 7 good 1 O O slope
+FP sample-21 7 two 1 O O slope
+FP sample-21 7 flex 1 O O slope
+FP sample-21 7 good 2 O O slope
+FP sample-21 7 flex 2 O O slope
+FP sample-21 7 good 3 O O slope
+FP sample-21 7 good 4 O O slope
+FP sample-21 7 flex 4 O O slope
+FP sample-21 7 good 5 O O slope
+FP sample-21 7 good 6 O O slope
+FP sample-21 7 two 6 O O slope
+FP sample-24 7 origin 1 O O slope
+FP sample-24 7 good 1 O O slope
+FP sample-24 7 two 1 O O slope
+FP sample-24 7 flex 1 O O slope
+FP sample-24 7 good 2 O O slope
+FP sample-24 7 flex 2 O O slope
+FP sample-24 7 good 3 O O slope
+FP sample-24 7 good 4 O O slope
+FP sample-24 7 flex 4 O O slope
+FP sample-24 7 good 5 O O slope
+FP sample-24 7 good 6 O O slope
+FP sample-24 7 two 6 O O slope
+FP sample-27 7 origin 1 O O slope
+FP sample-27 7 good 1 O O slope
+FP sample-27 7 good 1 0,1 0,1 slope,flexcoef
+FP sample-27 7 good 1 0,6 0,6 slope,flexcoef
+FP sample-27 7 two 1 O O slope
+FP sample-27 7 flex 1 O O slope
+FP sample-27 7 flex 1 0,1 0,1 slope,fractional
+FP sample-27 7 flex 1 0,6 0,6 slope,fractional
+FP sample-27 7 good 2 O O slope
+FP sample-27 7 good 2 0,3 0,3 slope
+FP sample-27 7 good 2 0,4 0,4 slope
+FP sample-27 7 flex 2 O O slope
+FP sample-27 7 flex 2 0,3 0,3 slope,fractional
+FP sample-27 7 flex 2 0,4 0,4 slope,fractional
+FP sample-27 7 good 3 O O slope
+FP sample-27 7 good 4 O O slope
+FP sample-27 7 good 4 0,2 0,2 slope,flexcoef
+FP sample-27 7 good 4 0,5 0,5 slope,flexcoef
+FP sample-27 7 flex 4 O O slope
+FP sample-27 7 flex 4 0,2 0,2 slope,fractional
+FP sample-27 7 flex 4 0,5 0,5 slope,fractional
+FP sample-27 7 good 5 O O slope
+FP sample-27 7 good 6 O O slope
+FP sample-27 7 two 6 O O slope
+FP sample-30 7 origin 1 O O slope
+FP sample-30 7 good 1 O O slope
+FP sample-30 7 two 1 O O slope
+FP sample-30 7 flex 1 O O slope
+FP sample-30 7 good 2 O O slope
+FP sample-30 7 flex 2 O O slope
+FP sample-30 7 good 3 O O slope
+FP sample-30 7 good 4 O O slope
+FP sample-30 7 flex 4 O O slope
+FP sample-30 7 good 5 O O slope
+FP sample-30 7 good 6 O O slope
+FP sample-30 7 two 6 O O slope
+FP sample-33 7 origin 1 O O slope
+FP sample-33 7 good 1 O O slope
+FP sample-33 7 two 1 O O slope
+FP sample-33 7 flex 1 O O slope
+FP sample-33 7 good 2 O O slope
+FP sample-33 7 flex 2 O O slope
+FP sample-33 7 good 3 O O slope
+FP sample-33 7 good 4 O O slope
+FP sample-33 7 flex 4 O O slope
+FP sample-33 7 good 5 O O slope
+FP sample-33 7 good 6 O O slope
+FP sample-33 7 two 6 O O slope
+FP sample-36 7 origin 1 O O slope
+FP sample-36 7 good 1 O O slope
+FP sample-36 7 two 1 O O slope
+FP sample-36 7 flex 1 O O slope
+FP sample-36 7 good 2 O O slope
+FP sample-36 7 flex 2 O O slope
+FP sample-36 7 good 3 O O slope
+FP sample-36 7 good 4 O O slope
+FP sample-36 7 flex 4 O O slope
+FP sample-36 7 good 5 O O slope
+FP sample-36 7 good 6 O O slope
+FP sample-36 7 two 6 O O slope
+FP sample-40 7 origin 1 O O slope
+FP sample-40 7 good 1 O O slope
+FP sample-40 7 two 1 O O slope
+FP sample-40 7 flex 1 O O slope
+FP sample-40 7 good 2 O O slope
+FP sample-40 7 flex 2 O O slope
+FP sample-40 7 good 3 O O slope
+FP sample-40 7 good 4 O O slope
+FP sample-40 7 flex 4 O O slope
+FP sample-40 7 good 5 O O slope
+FP sample-40 7 good 6 O O slope
+FP sample-40 7 two 6 O O slope
+F  [label, p] -> [footprints, excluded by none of my tests]: [["alt14-all", 5], [20, 0]; ["alt14-all", 7], [66, 66]; ["alt14-inert", 5], [20, 0]; ["alt14-inert", 7], [48, 0]; ["cubic-family", 5], [34, 0]; ["cubic-family", 7], [102, 36]; ["finite-flex", 5], [12, 2]; ["finite-flex", 7], [24, 0]; ["flex-crt", 5], [10, 2]; ["flex-crt", 7], [24, 2]; ["sample-10", 5], [6, 6]; ["sample-10", 7], [12, 0]; ["sample-15", 5], [6, 6]; ["sample-15", 7], [12, 0]; ["sample-18", 5], [6, 6]; ["sample-18", 7], [12, 0]; ["sample-21", 5], [6, 6]; ["sample-21", 7], [12, 0]; ["sample-24", 5], [6, 6]; ["sample-24", 7], [12, 0]; ["sample-27", 5], [10, 6]; ["sample-27", 7], [24, 0]; ["sample-30", 5], [6, 6]; ["sample-30", 7], [12, 0]; ["sample-33", 5], [6, 6]; ["sample-33", 7], [12, 0]; ["sample-36", 5], [6, 6]; ["sample-36", 7], [12, 0]; ["sample-40", 5], [6, 6]; ["sample-40", 7], [12, 0]]
