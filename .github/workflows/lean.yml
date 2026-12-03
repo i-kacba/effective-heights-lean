@@ -26,7 +26,10 @@ jobs:
         with:
           path: .lake/build
           key: >-
-            effective-heights-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json', 'EffectiveHeights.lean', 'EffectiveHeights/**/*.lean', 'EffectiveHeights/**/*.data', 'EffectiveHeights/**/*.txt') }}
+            effective-heights-v2-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json', 'EffectiveHeights/**/*.data', 'EffectiveHeights/**/*.txt') }}-${{ hashFiles('EffectiveHeights.lean', 'EffectiveHeights/**/*.lean') }}
+          # Lake tracks Lean sources. Certificate files read by elaborators must match exactly.
+          restore-keys: >-
+            effective-heights-v2-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json', 'EffectiveHeights/**/*.data', 'EffectiveHeights/**/*.txt') }}-
       - name: Build library on cache miss
         if: steps.library-cache.outputs.cache-hit != 'true'
         env:
