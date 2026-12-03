@@ -1,0 +1,18 @@
+delta_inf lower endpoint: [-2.872521449612, -2.872521449612]  (enclosure width 6.9e-42)
+delta_inf upper endpoint: [1.661045756772, 1.661045756772]  (enclosure width 8.0e-60)
+DXi_inf lower endpoint: [-0.517244162226, -0.517244162226]  (enclosure width 1.1e-60)
+DXi_inf upper endpoint: [0.629023216344, 0.629023216344]  (enclosure width 2.3e-60)
+rho lower endpoint: [-4.488377900506, -4.488377900506]  (enclosure width 6.9e-42)
+rho upper endpoint: [2.752167093490, 2.752167093490]  (enclosure width 1.3e-59)
+xi lower endpoint: [-0.521587162321, -0.521587162321]  (enclosure width 2.0e-60)
+xi upper endpoint: [0.366204096223, 0.366204096223]  (enclosure width 1.1e-60)
+PASS  rho lower endpoint >= -4.488378  (margin 9.949e-08)
+PASS  rho upper endpoint <= 2.752168  (margin 9.065e-07)
+PASS  xi lower endpoint >= -0.521588  (margin 8.377e-07)
+PASS  xi upper endpoint <= 0.366205  (margin 9.038e-07)
+PASS  0.521588 + 2.752168/2 == 1.897672
+PASS  0.521588 + 4.488378 == 5.009966
+PASS  (7/8)z^2 - sqrt5 z + 1 > 0 at z = 2, i.e. 81 > 80
+PASS  2*5^(2/3) + 5 <= 11, i.e. 25 <= 27
+PASS  4/(J-4) = J, i.e. J^2 - 4J - 4 = 0 for J = 2+sqrt 8
+ALL PASS

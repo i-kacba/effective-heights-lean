@@ -1,0 +1,8 @@
+  ***   Warning: new maximum stack size = 2000003072 (1907.352 Mbytes).
+box |a|,|b|,|c| <= 40: 69236 lines, 207708 orderings
+2-adic family: 3003 lines; largest v_2(D) seen so far 121
+3-adic family: 3000 lines; largest v_3(D) seen 84
+total orderings 225717 (closed forms compared with the series on 4376 of them)
+R_2/log 2 values: [0, 1/3, 2/3]   (claimed range [0, 2/3])
+R_3/log 3 values: [-1, 0, -2/3, -1/2]   (claimed range [-1, 0])
+PASS
