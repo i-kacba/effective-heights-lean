@@ -1,0 +1,14 @@
+d=199 k=3184 h0=32768 duplications=6
+  hA in [2.831906171,2.832169596] hB in [4.319907236,4.320170662] <A,B> in [-1.312073793,-1.311942081]
+  lower form (a,b,c) = (2.831840315,-1.312007937,4.319841380); ellipse points = 31736; bounds = (117, 94)
+  primes 2147483579 2147483563
+  mod p1: 7530 (pair, third) hits; 31736 distinct u-values of 31736  [11.6s]
+  surviving mod p2: 0
+  exact rational packet triples (as index sets): 0
+  orthogonal packet frames on nine distinct marks: 0
+  points passed to the refereed grid search: 0; distinct grids: 0
+  elapsed 11.7s
+
+real	0m11.963s
+user	0m12.594s
+sys	0m0.054s

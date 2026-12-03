@@ -1,0 +1,20 @@
+1. Generic additive tables (values need not be cubes; H-identities are polynomial):
+   additive-layout row/col pair D's: [1393744, -1141056, 75984, 14184000, 22786000, 10133968]
+   semi-magic-layout row/col pair D's: [2504449, 2504449, 2504449, 2504449, 2504449, 2504449]
+   additive-layout row/col pair D's: [916096, 1857216, 3151936, 5085924, 4873509, 7970436]
+   semi-magic-layout row/col pair D's: [-943175, -943175, -943175, -943175, -943175, -943175]
+   additive-layout row/col pair D's: [-562064, -1642304, 21326704, 739696, 1755376, 896749]
+   semi-magic-layout row/col pair D's: [11615769, 11615769, 11615769, 11615769, 11615769, 11615769]
+2. The REPORT's start grid: three identical additive rows (x, y, z) = (1, p^3, 1+p^3), p = 5
+   semi-magic order: [[126, 125, 1], [1, 126, 125], [125, 1, 126]]
+   common D (semi-magic pairs): {240156001}
+   H(yz, zx, xy) = 240156001
+   REPORT's H(x^2, y^2, z^2) = 0 (not the invariant of this grid)
+3. Real place: x = y = 1, z = 3 (z > x + y, where the REPORT predicts D > 0): -11
+   x = y = 1, z = 1/5 (needs sqrt(xy) > sqrt(z)(sqrt(x)+sqrt(y))): 1/5
+   x = 1, y = 10, z = 10 (a strict triangle, where the REPORT predicts D < 0): 6000
+4. Repaired local start: x = 1, y = p^6, z0 = p^6/(1+p^3)^2 is a zero of D(z) = H(yz, zx, xy)
+   p=2: D(z0)=0, D'(z0)=-2048 (nonzero), 1+p^3=9
+   p=3: D(z0)=0, D'(z0)=-78732 (nonzero), 1+p^3=28
+   p=5: D(z0)=0, D'(z0)=-7812500 (nonzero), 1+p^3=126
+   p=7: D(z0)=0, D'(z0)=-161414428 (nonzero), 1+p^3=344

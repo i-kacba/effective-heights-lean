@@ -1,0 +1,6 @@
+d=199 h0=32768 floor_checks=1 bounds=(116, 94) ball_superset=31822
+d=199 modular_pairs=0 points_to_grid_search=0 distinct_grids=0
+
+real	2m36.040s
+user	2m25.549s
+sys	0m0.417s

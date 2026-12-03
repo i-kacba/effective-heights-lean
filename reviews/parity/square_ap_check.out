@@ -1,0 +1,21 @@
+n=34: 312 distinct double abscissae, 0 arithmetic progressions
+n=41: 312 distinct double abscissae, 0 arithmetic progressions
+n=65: 312 distinct double abscissae, 0 arithmetic progressions
+n=137: 312 distinct double abscissae, 0 arithmetic progressions
+n=138: 312 distinct double abscissae, 0 arithmetic progressions
+n=145: 312 distinct double abscissae, 0 arithmetic progressions
+n=154: 312 distinct double abscissae, 0 arithmetic progressions
+n=161: 312 distinct double abscissae, 0 arithmetic progressions
+n=194: 312 distinct double abscissae, 0 arithmetic progressions
+n=210: 312 distinct double abscissae, 0 arithmetic progressions
+n=219: 312 distinct double abscissae, 0 arithmetic progressions
+n=226: 312 distinct double abscissae, 0 arithmetic progressions
+n=257: 312 distinct double abscissae, 0 arithmetic progressions
+n=265: 312 distinct double abscissae, 0 arithmetic progressions
+n=291: 312 distinct double abscissae, 0 arithmetic progressions
+n=299: 312 distinct double abscissae, 0 arithmetic progressions
+total arithmetic progressions: 0
+
+real	1m31.602s
+user	1m26.724s
+sys	0m0.257s

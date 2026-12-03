@@ -1,0 +1,10 @@
+d=68 h0=32 floor_checks=5 bounds=(12, 9) ball_superset=350
+d=68 modular_pairs=all points_to_grid_search=350 distinct_grids=0
+d=181 h0=32 floor_checks=1 bounds=(6, 4) ball_superset=72
+d=181 modular_pairs=all points_to_grid_search=72 distinct_grids=0
+d=199 h0=32 floor_checks=1 bounds=(3, 2) ball_superset=28
+d=199 modular_pairs=all points_to_grid_search=28 distinct_grids=0
+
+real	0m1.813s
+user	0m1.649s
+sys	0m0.023s

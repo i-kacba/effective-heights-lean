@@ -282,6 +282,9 @@ Dead ends get one sentence and stay in the log.
   gap-mark route of Programme B.
 - Rank three, large class, referee's verdict (`reviews/rank3-effective/`): no significant issue; the
   bounds depend on the earlier attack less than the report said (the free-action theorem is not used).
+- Parity and Mordell–Weil searches, referee's verdict (`reviews/parity/`): no defect changes a result; the
+  exclusion on the classes 68, 181, 199 is replayed and re-implemented; one proof in the first report used
+  the wrong layout (statement true, proof repaired by the referee).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

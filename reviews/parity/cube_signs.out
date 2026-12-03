@@ -1,0 +1,17 @@
+  ***   Warning: new stack size = 128000000 (122.070 Mbytes).
+root-number table vs ellrootno, sixth-power-free 0 < |d| <= 3000: 5900 classes, 0 failures
+0 < |d| <= 200: 394 classes; undetermined ranks: 0
+  [w, r1, r2] = [-1, 1, 1]: 190
+  [w, r1, r2] = [-1, 3, 3]: 1
+  [w, r1, r2] = [1, 0, 0]: 168
+  [w, r1, r2] = [1, 2, 2]: 35
+  d = 68: w = 1, ellrank = [2, 2, 0]
+  d = 181: w = 1, ellrank = [2, 2, 0]
+  d = 199: w = 1, ellrank = [2, 2, 0]
+  d = -107: w = -1, ellrank = [3, 3, 0]
+  d = 1: w = 1; d = 289: w = -1
+  289 a sixth power in Q_2, Q_3? 1 1
+
+real	0m6.344s
+user	0m3.251s
+sys	0m1.182s
