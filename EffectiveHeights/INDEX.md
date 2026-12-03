@@ -36,6 +36,8 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.GapCertificates.two_gap_wedge_certificate` | Selected two-gap quartets have unique total character and nonzero minor modulo 1009, and cover every five-column subset. | Lean-verified | — |
 | `EffectiveHeights.GapCertificates.full_axis_wedge_certificate` | Selected full-axis quartets have unique total character and nonzero minor modulo 1009, and cover every ten-column subset. | Lean-verified | — |
 | `EffectiveHeights.GapCertificates.mixed_heron_discriminant` | The quadratic-pencil mixed Heron identity holds over every commutative ring. | Lean-verified | — |
+| `EffectiveHeights.GapCertificates.search_sound` | A successful pruned search certifies that every subset of the chosen size contains a supplied quartet. | Lean-verified | — |
+| `EffectiveHeights.GapCertificates.count_eq_one_of_checkUnique` | If the character check passes, each requested character present in the full list occurs exactly once. | Lean-verified | — |
 | `EffectiveHeights.GramSpec.GramHypotheses.transversal_no_excess` | A transversal pairing opposite a zero-excess cell lies in the prescribed two-sided interval. | Lean-verified modulo named hypotheses | `GramHypotheses.transversalError` |
 | `EffectiveHeights.GramSpec.GramHypotheses.transversal_pairing_abs` | Bounds the absolute transversal pairing by the opposite cell's whole-grid excess plus 2.252. | Lean-verified modulo named hypotheses | `GramHypotheses.transversalError` |
 | `EffectiveHeights.GramSpec.GramHypotheses.height_le_line_size` | Upper height bound for a cell in terms of its line size. | Lean-verified modulo named hypotheses | `GramHypotheses.diagonal`, `GramHypotheses.naiveHeightBounds` |
