@@ -1,0 +1,24 @@
+== A. v(H) = v(T - pi) + v(gamma), exact polynomials, middle column ==
+   14 pairs (a, b) with a <= 9, b <= 27, 5 | N; split primes 13..97, both embeddings, v(T - pi) = 1, 2, 3: 1680 cases, v(gamma) up to 1
+== B. the same through the ladder, v(gamma) = 0, 1, 2 ==
+   primes 13, 17, 29, 37, both embeddings, a = 1, 3, both orientations, v(gamma) = 0, 1, 2, v(T - pi) = 1, 2: 192 cases
+== C. condition (1), examples, Pell exponents, the class at 2, the last curve ==
+   p = 13: roots of (d^2-1)^2 + 4: 2, with d, 1+d, 1-d all squares: 0
+   p = 17: roots of (d^2-1)^2 + 4: 2, with d, 1+d, 1-d all squares: 0
+   p = 409: roots of (d^2-1)^2 + 4: 0, with d, 1+d, 1-d all squares: 0
+   Pell: 5 | c exactly for 3 | n (odd n <= 61); first cases [n, q, c]: [[3, 7, 5], [9, 1393, 985], [15, 275807, 195025]]
+   classes i^eps pi^j w^2 congruent to -pi modulo 8: [[0, 1]] (eps, j)
+   Y^2 = X(X^2 - 10X + 125): rank bounds [0, 0], torsion [2] (PARI, independent of the refereed descent)
+== D. the two 7-adic exclusions ==
+   (289,319): residue discs passing the three-column test at 7: [0]; D0 = 2b^2 - a^2 = [7, 31, 79; 2, 1, 1], D1 = 2a^2 - b^2 = [97, 673; 1, 1]
+   (359,449): residue discs passing the three-column test at 7: [1, 6]; D0 = 2b^2 - a^2 = [23, 11927; 1, 1], D1 = 2a^2 - b^2 = [7, 71, 113; 1, 1, 1]
+   (289,319): d in 7Z/343: residues with Z - d, Z, Z + d all squares modulo 343: 0 of 49
+   (289,319): reverse disc, 1 - d = 7^2 s^2 and 7^4 s^2: 36 values of Y = (Z - d)/(1 - d): valuation 0, unit 6 (nonsquare)
+   (359,449): reverse disc, 1 - d = 7^2 s^2 and 7^4 s^2: 36 values of Y = (Z - d)/(1 - d): valuation 1 (odd): not a square
+   (359,449): zero disc, Z = D0/(ab)^2 = 3 modulo 7, a nonsquare
+== E. the constants of section 6 ==
+   q = 3401: 2q^2 - 1 = [359, 64439; 1, 1], q^2 - 2 = [257, 45007; 1, 1], q mod 28 = 13, q mod 8 = 1
+   q = 6161: 2q^2 - 1 = [103, 737047; 1, 1], q^2 - 2 = [31, 761, 1609; 1, 1, 1], q mod 28 = 1, q mod 8 = 1
+   q = 8399: 2q^2 - 1 = [141086401; 1], q^2 - 2 = [337, 209327; 1, 1], q mod 28 = 27, q mod 8 = 7
+   J = a^2 + b^2 - 2 = 11566800 for (1,3401): (384 J)^2 = 1.9728265382461440000 E19, 192 J - 63 = 2220825537
+ALL PASS

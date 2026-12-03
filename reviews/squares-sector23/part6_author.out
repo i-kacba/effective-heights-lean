@@ -1,0 +1,36 @@
+# part6_endpoint.py
+independent valuation comparisons 480 split primes [13, 17, 29, 37, 53, 73, 89, 97]
+safe prime 13 roots [2, 11]
+safe prime 17 roots [3, 14]
+safe prime 409 roots []
+endpoint rc=0
+# part6_small.py
+all charts empty (289, 319) modulo 343
+all charts empty (359, 449) modulo 49
+reversed nonsquare leading unit lifts 359 869 6
+independently checked 7-adic cases 316
+physical cusp and pole comparisons at 5 2530
+supersingular subfamily 3401 [3, 5, 7, 17] fraction requiring a generic witness 75/512
+supersingular subfamily 6161 [3, 5, 7, 11, 13, 79] fraction requiring a generic witness 847/6656
+supersingular subfamily 8399 [3, 5, 7, 13, 17, 19] fraction requiring a generic witness 4675/36864
+other placement (0, 1, 3401) passes residues through 501
+other placement (1, 0, 3401) obstruction at 43
+other placement (0, 1, 6161) passes residues through 501
+other placement (1, 0, 6161) obstruction at 61
+other placement (0, 1, 8399) obstruction at 449
+other placement (1, 0, 8399) obstruction at 43
+small rc=0
+# part6_local.py --limit 50000
+(49, 241) without a nonvanishing witness through 50000 []
+(289, 319) without a nonvanishing witness through 50000 [7]
+(271, 359) without a nonvanishing witness through 50000 []
+(361, 241) without a nonvanishing witness through 50000 []
+(361, 311) without a nonvanishing witness through 50000 []
+(359, 439) without a nonvanishing witness through 50000 []
+(359, 449) without a nonvanishing witness through 50000 [7]
+(31, 479) without a nonvanishing witness through 50000 []
+local rc=0
+# part6_local.py --flagships --limit 200000
+(1, 6161) without a nonvanishing witness through 200000 []
+(1, 8399) without a nonvanishing witness through 200000 []
+flagships rc=0

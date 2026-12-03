@@ -1,0 +1,4 @@
+   q = 6161: odd primes up to 200000: 17983; strict witness at d = 0: 6698, reverse boundary: 2787, generic: 8498; also at [737047]; primes without a strict witness: []
+   q = 8399: odd primes up to 200000: 17983; strict witness at d = 0: 6741, reverse boundary: 2782, generic: 8460; also at [141086401, 209327]; primes without a strict witness: []
+   q = 3401: odd primes up to 200000: 17983; strict witness at d = 0: 6713, reverse boundary: 2765, generic: 8505; also at []; primes without a strict witness: []
+ALL PASS
