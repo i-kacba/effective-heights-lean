@@ -360,7 +360,7 @@ for cubes is in the library in its final form, `rankOne_scalene_line (deep : Ran
 three-field height bundle as its only hypothesis; the standalone copies of its Lean files were removed.
 The exclusion for squares in the library still assumes `RankTwoMetricInputs.markedForm` and
 `RankTwoMetricInputs.coupledDepth`; its later proofs are in the standalone files of the rows above.
-CI builds the library and runs the check on every push (about 23 minutes cold, 2 minutes with the build
+CI builds the library and runs the check on every push (about 19 minutes cold, 2 minutes with the build
 cache). No `sorry`, no `native_decide`, axioms limited to `propext`, `Classical.choice`, `Quot.sound`.
 
 An isolated branch (`lean-pin-experiment`, not merged) shows that the library as of its base commit builds
