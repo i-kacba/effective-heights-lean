@@ -1,0 +1,28 @@
+  ***   Warning: new stack size = 64000000 (61.035 Mbytes).
+== (A) two local certificates of section 1, rebuilt from the lemma
+   p = 3, word (10,1), R0 = R: z(C0) mod p^9 = 6201, depth of the word residual oo; trace valuations at the root [[1, 239], [1, 242], [1, 285], [1, 239], [1, 289], [1, 239]], at a random C0 [[1, 285], [1, 289], [1, 285], [1, 293], [1, 289], [1, 293]]
+PASS p = 3: the root z(C0) agrees with the table (6201 mod p^9); the word holds to working precision
+PASS p = 3: all six packet traces are p-adic zero (to absolute precision >= 239), also at an arbitrary C0 (they hold by construction)
+PASS p = 3: rows in their cosets: C in E_e, P - R0 and Q + R0 in E_e; z(C0) has depth 2, z(C1) depth 3
+   reconstruction: forward marks match 1, cubes 1, distinct 1, sixth-power class 1, sign -1, cell valuations [0, 0, 0; 21, 18, 15; 21, 18, 15]
+PASS p = 3: the readings reconstruct nine distinct cubes whose forward marks are the grid (up to the global sign of the isomorphism)
+   section 3 data: u = [0, 0, 0], depth(C) = [2, 3, 4], m_ij (i != j) = [11, 8, 11, 5, 8, 5], v(x_i/x_j - 1) = [5, 5, 8], v(z(S_ij)/z(S_ji) - 1) = [5, 5, 8]
+PASS p = 3: section 3 on this grid: m_ij = u_i + 3 depth(C_k) - v_p(3), x(P_i)/x(P_j) = 1 and z(S_ij)/z(S_ji) = 1 mod p^5 (e = 2)
+   p = 2, word (10,1), R0 = R' = R + 72A: z(C0) mod p^9 = 320, depth of the word residual oo; trace valuations at the root [[1, 451], [1, 454], [1, 568], [1, 439], [1, 572], [1, 439]], at a random C0 [[1, 568], [1, 572], [1, 568], [1, 580], [1, 572], [1, 580]]
+PASS p = 2: the root z(C0) agrees with the table (320 mod p^9); the word holds to working precision
+PASS p = 2: all six packet traces are p-adic zero (to absolute precision >= 439), also at an arbitrary C0 (they hold by construction)
+PASS p = 2: rows in their cosets: C in E_e, P - R0 and Q + R0 in E_e; z(C0) has depth 6, z(C1) depth 7
+   reconstruction: forward marks match 1, cubes 1, distinct 1, sixth-power class 1, sign 1, cell valuations [0, 0, 0; 66, 63, 60; 66, 63, 60]
+PASS p = 2: the readings reconstruct nine distinct cubes whose forward marks are the grid (up to the global sign of the isomorphism)
+   section 3 data: u = [7, 7, 7], depth(C) = [6, 7, 8], m_ij (i != j) = [31, 28, 31, 25, 28, 25], v(x_i/x_j - 1) = [19, 19, 22], v(z(S_ij)/z(S_ji) - 1) = [19, 19, 22]
+PASS p = 2: section 3 on this grid: m_ij = u_i + 3 depth(C_k) - v_p(3), x(P_i)/x(P_j) = 1 and z(S_ij)/z(S_ji) = 1 mod p^18 (e = 6)
+== (B) section 2: the step G = 144A and the new rows at the second sieve prime
+PASS G = 144A has depth 5 at 2 and 2 at 3 (generating E_5 and E_2); 67G = 24[402]A has depth one at 401
+PASS second sieve prime: X, Y, Z on the curve, nonflex; packet trace vanishes; X + Y has order 3
+PASS second sieve prime: ord(144A) = h2/2, and X, Y + R', Z - R' are killed by h2/2 (the group is cyclic, so they lie in <144A>)
+PASS first sieve prime: 144A still has the odd order h1; h1, h2/2, 67*401 pairwise coprime and prime to 6
+== (C) section 3 counterpart: an exact 5:1 grid on y^2 = x^3 + 17 over Q_3 with R0 = T2 + C*, z(C*) = 9
+PASS T2 = (cbrt(-17), 0) exists over Q_3 and [4]R0 lies in E_2
+   z(C0) mod 3^9 = 11592; reconstruction [1, 1, 1, 1, -1]
+PASS the 5:1 root agrees with the author's 11592 mod 3^9; traces zero; nine distinct cubes with matching forward marks
+ALL PASS

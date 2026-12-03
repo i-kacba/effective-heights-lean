@@ -1,0 +1,4 @@
+PASS random labels on all eight word loci (40 each, entries up to 10^6) give no eligible input to any label predicate {(10, 1): 0, (5, -4): 0, (7, -2): 0, (8, -1): 0, (11, 2): 0, (13, 4): 0, (11, -7): 0, (13, -5): 0}
+PASS control: a forced repeat on the 10:1 locus is detected parallel pair, repeat or opposite
+PASS maximum pair minor grows without bound along the line (corner moved, other labels fixed) [84865, 957865, 9687865, 96987865]
+ALL PASS

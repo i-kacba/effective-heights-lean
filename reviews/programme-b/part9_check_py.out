@@ -1,0 +1,5 @@
+PASS pairs with |det| >= 9 need a squared length >= 9 (min of the max is exactly 9)  [(Fraction(9, 1), Fraction(1, 2), (-3, 0), (-3, 3))]
+PASS pairs with |det| >= 6 need a squared length >= 6 (min of the max is exactly 6)  [(Fraction(6, 1), Fraction(1, 4), (-2, -1), (-2, 2))]
+PASS sharp examples: t = 0, (3,0), (0,3): lengths 9, det 9;  t = 1/4, (1,2), (2,-2): lengths 6, det 6
+PASS every vector outside |m|,|n| <= 3 has squared length >= 12 for 0 <= t <= 1/2
+ALL PASS
