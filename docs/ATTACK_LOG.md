@@ -368,6 +368,8 @@ Dead ends get one sentence and stay in the log.
 - REFEREED: Gram route, part 5 (`reviews/gram-cone/REVIEW-PART5.md`): no significant issue; the report undersold two statements: `h < 11.338·max(q_row, q_col)` holds at every marked rank ≥ 2, and `h/q < 100` at marked rank exactly two needs no input from the earlier attack.
 - REFEREED: Programme B, part 5 (`reviews/programme-b/REVIEW-PART5.md`): no clear defect. The exclusion of exact opposite cell marks holds for any rational additive grid of non-zero cubes with `D ≠ 0` (positivity is never used) and is now also kernel-checked in the Lean library. The conditional ratio bounds reproduce; the obstruction is a statement about the method.
 - `squares/THEOREM.md` reordered after its review (theorem first, proof in dependency order, history at the end; two sentences added for the two citation repairs). The reviewed text is commit `848cb32`; a check of the reordered text against it is under way.
+- REFEREED: class table, part 6 (`reviews/parity/REVIEW-PART6.md`): no significant issue; `Z > 5·10^13` for every class with `|d| ≤ 3000` now has no input from the earlier attack. The class table is complete for this range.
+- Stage III, squares instance (`general/theorem/SQUARES-INSTANCE.md`): what the general theorem says for squares once both axes cannot be dependent; counts for exactly one dependent axis by restriction of refereed counts.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

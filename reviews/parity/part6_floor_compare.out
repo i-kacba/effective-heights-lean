@@ -1,0 +1,7 @@
+sampled classes: 292 ; abscissa counts (box, nontorsion) identical to the author's: 292 ; differences: []
+  d=5 rank 1: box 3 nontorsion 3, own floor 0.07682, author floor 0.07281, own index bound 1, author 1, saturated 1
+  d=68 rank 2: box 6 nontorsion 6, own floor 0.22731, author floor 0.22398, own index bound 1, author 1, saturated 1
+  d=432 rank 1: box 4 nontorsion 4, own floor 0.07505, author floor 0.07055, own index bound 1, author 1, saturated 1
+  d=-2213 rank 3: box 0 nontorsion 0, own floor 0.50000, author floor 0.50000, own index bound 24, author 24, saturated 1
+  d=-2861 rank 1: box 0 nontorsion 0, own floor 0.50000, author floor 0.50000, own index bound 11, author 11, saturated 1
+  d=2917 rank 4: box 0 nontorsion 0, own floor 0.50000, author floor 0.50000, own index bound 17, author 17, saturated 1
