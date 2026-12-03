@@ -173,8 +173,15 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.Squares22.no_progression_axis` | The 3-adic obstruction excludes every signed relation of magnitude shape (1,1,2) on an axis. | Lean-verified | — |
 | `EffectiveHeights.Squares22.HeightInputs22'.preliminary` | A primitive exact row of norm at most four passes the preliminary profile filters. | Lean-verified modulo named hypotheses | `HeightInputs22'.signedSums`. |
 | `EffectiveHeights.Squares22.no_board_22_kernel` | The finite norm-four cover at 19 excludes primitive boards with both marked ranks equal to two. | Lean-verified modulo named hypotheses | `HeightInputs22'.shortRows` (an exact primitive row of norm at most four on each axis), `HeightInputs22'.signedSums` (the row profile passes the signed-sum tests modulo 4 and 3), and `HeightInputs22'.reduction19` (the row passes `Allowed 4 19` in its genuine lifted chart). |
-| `EffectiveHeights.Squares22.no_board_22_short_of_floor` | The norm-two argument excludes primitive boards with both marked ranks equal to two given the centre threshold. | Lean-verified modulo named hypotheses | `HeightInputs22Short.shortRow`, `HeightInputs22Short.parity`, and `floor`, discharged by `center_floor_64` in the kernel assembly. |
-| `EffectiveHeights.Squares22.no_board_22_short_kernel` | The centre floor through 64 and the norm-two obstruction exclude primitive boards with both marked ranks equal to two. | Lean-verified modulo named hypotheses | `HeightInputs22Short.shortRow` (one exact primitive row of norm at most two on the first axis when the central root is at least 24) and `HeightInputs22Short.parity` (every exact relation on a primitive board has even coefficient sum). |
+| `EffectiveHeights.Squares22.shortAddCoordinates_scale` | The projective addition polynomials for the short model with zero constant term are homogeneous of degree two in each input. | Lean-verified | — |
+| `EffectiveHeights.Squares22.shortAddCoordinates_affine` | The projective addition polynomials agree with Mathlib's affine chord and tangent coordinates at nonvertical inputs. | Lean-verified | — |
+| `EffectiveHeights.Squares22.dyadic_chart_neg` | Negation negates both coordinates in the integral `(x/y, 1/y)` chart. | Lean-verified | — |
+| `EffectiveHeights.Squares22.dyadic_chart_add` | In the integral chart at two, the first coordinate of the group sum reduces to the sum of the two first coordinates. | Lean-verified | — |
+| `EffectiveHeights.Squares22.dyadic_chart_add_mod_four` | After the dyadic scaling, the parameter at infinity is additive modulo four. | Lean-verified | — |
+| `EffectiveHeights.Squares22.dyadic_relation_even` | An integral relation among chart points of residue one has even coefficient sum. | Lean-verified | — |
+| `EffectiveHeights.Squares22.Board.relation_even` | Every exact relation among the three marks of a primitive oriented square board has even coefficient sum. | Lean-verified | — |
+| `EffectiveHeights.Squares22.no_board_22_short_kernel` | The centre floor through 64 and norm-two obstruction exclude primitive boards with both marked ranks equal to two. | Lean-verified modulo named hypotheses | `ShortRowHeightInput Board.Rank22`, an exact primitive row of norm at most two on the first axis for each such board with central root at least 24. |
+| `EffectiveHeights.Squares22.no_board_rank_at_most_two_short_kernel` | The same obstruction excludes primitive boards with both marked ranks at most two given the short-row input on that sector. | Lean-verified modulo named hypotheses | `ShortRowHeightInput (fun B => B.axisRank ≤ 2 ∧ B.transpose.axisRank ≤ 2)`. |
 | `EffectiveHeights.line_mark_y` | Either transversal through a cell gives the same raw ordinate. | Lean-verified | — |
 | `EffectiveHeights.cell_on_mordell` | The raw coordinates of every cell satisfy the common Mordell equation over a commutative ring. | Lean-verified | — |
 | `EffectiveHeights.mordell_nonsingular` | Every affine point of a Mordell equation with nonzero constant term is nonsingular over a characteristic-zero field. | Lean-verified | — |
@@ -187,25 +194,20 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 
 ## Scope of the squares exclusion
 
-The two kernel assemblies start with a primitive oriented board and both marked
-subgroups of rank exactly two. The [written theorem](../squares/THEOREM.md)
-treats ranks at most two on both axes, including a separate rank-one
-contradiction using the height lower bound for a generator and distinct
-abscissae. The norm-two assembly uses the written threshold of 24 via the
-kernel centre floor through 64. The independent kernel search through 8192
-remains in [the standalone formalisation](../squares/lean/README.md). Its
-reported 640 seconds of CPU would take the single-threaded CI check beyond
-15 minutes.
+The norm-four assembly treats primitive oriented boards with both marked
+subgroups of rank exactly two. The norm-two assemblies cover that sector
+and the sector with both ranks at most two. Each assumes an exact primitive
+row of norm at most two on the first axis for its sector when the central
+root is at least 24. The [written theorem](../squares/THEOREM.md) derives
+the short relation in rank two by height estimates and treats rank one
+separately using the height lower bound for a generator and distinct
+abscissae. The pinned Mathlib lacks the canonical heights and comparisons
+with abscissa heights and common local pole depths used in those arguments.
 
-The affine group law and rational valuations in Mathlib suffice to prove the
-3-adic progression obstruction. Dyadic parity requires an additional bridge
-from the integral model to its group of points near infinity. After scaling
-by `(x,y) = (4x',8y')`, the parameter `-x'/y'` must add modulo four on
-points of positive depth, giving the same nonzero class modulo the next
-filtration level for all three marks. Mathlib's reduction module handles the
-coefficients of integral models and their reduction types. The needed
-point-reduction homomorphism and first formal filtration quotient are still
-missing. The short-row deduction requires elliptic-curve canonical heights,
-their quantitative comparison with abscissa heights and common local pole
-depths, and the rank-two lattice bound applied to the resulting height pairing.
-The pinned Mathlib lacks those canonical-height results.
+The kernel checks dyadic parity via addition in the integral
+`(x/y, 1/y)` chart and checks the 3-adic progression obstruction via
+the affine group law and rational valuations. The centre floor through 64
+supplies the analytic threshold of 24. The independent kernel search
+through 8192 remains in [the standalone formalisation](../squares/lean/README.md)
+because its reported 640 seconds of CPU would take the single-threaded CI
+check beyond 15 minutes.

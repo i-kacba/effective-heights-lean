@@ -180,21 +180,4 @@ theorem no_progression_axis (B : Board) (r : RelationRow) (h : GroupProgressionS
     · exact exclude 1 0 2 (by decide) (by decide) (by decide) h1 h0 h2
         (by simpa only [relationSum, add_right_comm] using hr)
 
-/-- The sharper written bound gives a second assembly needing just one short relation
-and dyadic parity. -/
-structure HeightInputs22Short : Prop where
-  shortRow : ∀ B : Board, Primitive B.m B.D B.S → B.Rank22 → 24 ≤ B.e.natAbs →
-    ∃ r : RelationRow, relationSum B.mark r = 0 ∧ PrimitiveRow r ∧ ∀ i, (r i).natAbs ≤ 2
-  parity : ∀ (B : Board) (r : RelationRow), Primitive B.m B.D B.S →
-    relationSum B.mark r = 0 → (r 0+r 1+r 2) % 2 = 0
-
-theorem no_board_22_short_of_floor (H : HeightInputs22Short)
-    (floor : ∀ B : Board, 24 ≤ B.e.natAbs) :
-    ¬ ∃ B : Board, Primitive B.m B.D B.S ∧ B.Rank22 := by
-  rintro ⟨B,hB,hRank⟩
-  obtain ⟨r,hr,hp,hb⟩ := H.shortRow B hB hRank (floor B)
-  rcases norm_two_shapes r hb hp (H.parity B r hB hr) with hu | hg
-  · exact no_unit_pair_axis B r hu hr
-  · exact no_progression_axis B r hg hr
-
 end EffectiveHeights.Squares22
