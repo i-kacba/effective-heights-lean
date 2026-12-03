@@ -1,0 +1,16 @@
+crossings: 20; lines through them: 12 double, 8 triple, max 3
+lines through two crossings: 69, of which non-cell: 60
+  b=3 genus=0 components=64 root degree=2: 2 lines, e.g. [0:0:1], [0:1:0]
+  b=5 genus=5 components=16 root degree=8: 10 lines, e.g. [0:1:-1], [0:1:1], [1:-1/2:0], [1:-1/3:-1/3], [1:-1/3:1/3], [1:0:-1/2]
+  b=6 genus=17 components=8 root degree=16: 20 lines, e.g. [1:-3:-1], [1:-3:1], [1:-2:-1], [1:-2:1], [1:-1:-3], [1:-1:-2]
+  b=7 genus=49 components=4 root degree=32: 28 lines, e.g. [0:1:-2], [0:1:-1/2], [0:1:1/2], [0:1:2], [1:-3:-2], [1:-3:2]
+non-cell lines with b <= 4 (genus <= 1): [(Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)), (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1))]
+  cell line L(-1, -1): b=5 genus=5 components=8 root degree=8
+  cell line L(-1, 0): b=6 genus=17 components=4 root degree=16
+  cell line L(-1, 1): b=5 genus=5 components=8 root degree=8
+  cell line L(0, -1): b=6 genus=17 components=4 root degree=16
+  cell line L(0, 0): b=4 genus=1 components=16 root degree=4
+  cell line L(0, 1): b=6 genus=17 components=4 root degree=16
+  cell line L(1, -1): b=5 genus=5 components=8 root degree=8
+  cell line L(1, 0): b=6 genus=17 components=4 root degree=16
+  cell line L(1, 1): b=5 genus=5 components=8 root degree=8

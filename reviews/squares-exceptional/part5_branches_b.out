@@ -1,0 +1,13 @@
+{"profile": [1, 2, 2], "degree": 16, "base_genus": 9, "branch_places_at_crossings": 12, "odd_smooth_noncrossing_places": 0, "singular_noncrossing_points_on_cell_lines": []}
+    POINT 0:1:0 branches 6 | mult 1 contacts 2 1 1 | mult 1 contacts 2 1 1 | mult 1 contacts 1 1 2 | mult 1 contacts 1 1 2 | mult 1 contacts 1 2 1 | mult 1 contacts 1 2 1
+    POINT 1:-1:0 branches 6 | mult 1 contacts 2 1 1 | mult 1 contacts 2 1 1 | mult 1 contacts 1 1 2 | mult 1 contacts 1 1 2 | mult 1 contacts 1 2 1 | mult 1 contacts 1 2 1
+{"profile": [2, 1, 2], "degree": 16, "base_genus": 9, "branch_places_at_crossings": 12, "odd_smooth_noncrossing_places": 0, "singular_noncrossing_points_on_cell_lines": [[4, "s**2 - 2*s*w - w**2", 4], [4, "s**2 + 2*s*w - w**2", 4]]}
+    POINT 1:-1:0 branches 6 | mult 1 contacts 2 1 1 | mult 1 contacts 2 1 1 | mult 1 contacts 1 1 2 | mult 1 contacts 1 1 2 | mult 1 contacts 1 2 1 | mult 1 contacts 1 2 1
+    POINT 1:1:0 branches 6 | mult 1 contacts 1 1 2 | mult 1 contacts 1 1 2 | mult 1 contacts 2 1 1 | mult 1 contacts 2 1 1 | mult 1 contacts 1 2 1 | mult 1 contacts 1 2 1
+{"profile": [1, 2, 3], "degree": 25, "base_genus": 16, "branch_places_at_crossings": 9, "odd_smooth_noncrossing_places": 0, "singular_noncrossing_points_on_cell_lines": []}
+    POINT 0:0:1 branches 1 | mult 1 contacts 1 1 1
+    POINT 0:1:0 branches 6 | mult 1 contacts 2 1 1 | mult 1 contacts 2 1 1 | mult 1 contacts 1 1 2 | mult 1 contacts 1 1 2 | mult 1 contacts 1 2 1 | mult 1 contacts 1 2 1
+    POINT 1:-1:0 branches 8 | mult 2 contacts 2 2 2 | mult 2 contacts 2 2 2 | mult 2 contacts 2 2 2 | mult 2 contacts 2 2 2 | mult 2 contacts 2 2 2 | mult 2 contacts 2 2 2 | mult 2 contacts 2 2 2 | mult 2 contacts 2 2 2
+    POINT 1:0:-1 branches 1 | mult 1 contacts 1 1 1
+    POINT 1:0:1 branches 1 | mult 1 contacts 1 1 1
+EXIT 0

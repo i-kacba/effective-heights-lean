@@ -1,0 +1,23 @@
+{"system": 0, "result": ["infeasible tangent equations"]}
+{"system": 1, "result": ["dual conic fails primal constraints"]}
+{"system": 2, "result": ["dual conic fails primal constraints"]}
+{"system": 3, "result": ["infeasible tangent equations"]}
+{"system": 4, "result": ["dual conic fails primal constraints"]}
+{"system": 5, "result": ["infeasible tangent equations"]}
+{"system": 6, "result": ["dual conic fails primal constraints"]}
+{"system": 7, "result": ["dual conic fails primal constraints"]}
+{"system": 8, "result": ["dual conic fails primal constraints"]}
+{"system": 9, "result": ["infeasible tangent equations"]}
+{"system": 10, "result": ["dual conic fails primal constraints"]}
+{"system": 11, "result": ["dual conic fails primal constraints"]}
+{"system": 12, "result": ["dual conic fails primal constraints"]}
+{"system": 13, "result": ["dual conic fails primal constraints"]}
+{"system": 14, "result": ["infeasible tangent equations"]}
+{"system": 15, "result": ["infeasible tangent equations"]}
+{"system": 16, "result": ["dual conic fails primal constraints"]}
+{"system": 17, "result": ["dual conic fails primal constraints"]}
+{"system": 18, "result": ["infeasible tangent equations"]}
+{"system": 19, "result": ["dual conic fails primal constraints"]}
+{"system": 20, "result": ["dual conic fails primal constraints"]}
+TIME 0.7 s, peak RSS 72432 kB
+EXIT 0

@@ -1,0 +1,9 @@
+A. K^2 = 576, c2 = 768, chi(O) = 112
+   BTVA's own figure: first m with a positive lower bound = 47, value at m=47: 8448
+   m=66: chi = -10888304, 256*chi_1 = 11404800, lower bound 516496, restriction bound 454581, surplus 61915
+   orders m <= 120 with lower bound > restriction bound: [64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+B. contraction bounds
+   N=6: D_N = 1024, K.H_pl = 2560, plane degree <= 168960, root degree <= 128*plane = 21626880; directly from Gamma'.H_pl >= 2 deg Gamma: root degree <= 84480
+   N=8: D_N = 4096, K.H_pl = 14336, plane degree <= 946176, root degree <= 128*plane = 121110528; directly from Gamma'.H_pl >= 2 deg Gamma: root degree <= 473088
+C. N=6: 15 wedges, distinct Kummer characters: True, all Jacobians non-zero: True
+C. N=8: 28 wedges, distinct Kummer characters: True, all Jacobians non-zero: True

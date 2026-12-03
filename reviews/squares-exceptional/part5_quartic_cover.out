@@ -1,0 +1,43 @@
+== J0: C: x**2*y**2 + 3*x**2 + 3*y**2 - 3 = 0 on P^1 x P^1 (x=(t+z)/r, y=(t-z)/r)
+   smooth bidegree (2,2) curve, genus 1: True
+   place (oo, (0.0 - 1.7320508j)): valuations [-1, -1, 0, -1, -1, 0, -1, -1]
+   place (oo, (0.0 + 1.7320508j)): valuations [-1, -1, 0, -1, -1, 0, -1, -1]
+   place ((0.0 - 1.7320508j), oo): valuations [0, -1, -1, -1, -1, -1, -1, 0]
+   place ((0.0 + 1.7320508j), oo): valuations [0, -1, -1, -1, -1, -1, -1, 0]
+   place ((1.0 + 0.0j), (0.0 + 0.0j)): valuations [2, 0, 0, 0, 0, 0, 0, 0]
+   place ((1.0 + 1.4142136j), (1.0 - 1.4142136j)): valuations [0, 2, 0, 0, 0, 0, 0, 0]
+   place ((1.0 - 1.4142136j), (1.0 + 1.4142136j)): valuations [0, 2, 0, 0, 0, 0, 0, 0]
+   place ((0.0 + 0.0j), (1.0 + 0.0j)): valuations [0, 0, 2, 0, 0, 0, 0, 0]
+   place ((1.0 + 1.4142136j), (-1.0 + 1.4142136j)): valuations [0, 0, 0, 2, 0, 0, 0, 0]
+   place ((1.0 - 1.4142136j), (-1.0 - 1.4142136j)): valuations [0, 0, 0, 2, 0, 0, 0, 0]
+   place ((-1.0 - 1.4142136j), (1.0 - 1.4142136j)): valuations [0, 0, 0, 0, 2, 0, 0, 0]
+   place ((-1.0 + 1.4142136j), (1.0 + 1.4142136j)): valuations [0, 0, 0, 0, 2, 0, 0, 0]
+   place ((0.0 + 0.0j), (-1.0 + 0.0j)): valuations [0, 0, 0, 0, 0, 2, 0, 0]
+   place ((-1.0 - 1.4142136j), (-1.0 + 1.4142136j)): valuations [0, 0, 0, 0, 0, 0, 2, 0]
+   place ((-1.0 + 1.4142136j), (-1.0 - 1.4142136j)): valuations [0, 0, 0, 0, 0, 0, 2, 0]
+   place ((-1.0 + 0.0j), (0.0 + 0.0j)): valuations [0, 0, 0, 0, 0, 0, 0, 2]
+   branch places b = 4; F2-rank of the divisor parities = 2
+   p=1000003: good reduction True, support separated True; N=1000568, square kernel dim 5, max |S_hat| off kernel 572
+      => Kummer rank 3, relative degree 8, components 32, root degree 16, genus 1 + 8*4/4 = 9
+   p=999983: good reduction True, support separated True; N=1001420, square kernel dim 5, max |S_hat| off kernel 1444
+      => Kummer rank 3, relative degree 8, components 32, root degree 16, genus 1 + 8*4/4 = 9
+== J1: C: x**2*y**2 - x**2 - y**2 + 5 = 0 on P^1 x P^1 (x=(t+z)/r, y=(t-z)/r)
+   smooth bidegree (2,2) curve, genus 1: True
+   place (oo, (-1.0 + 0.0j)): valuations [-1, -1, 0, -1, -1, 2, -1, -1]
+   place (oo, (1.0 + 0.0j)): valuations [-1, -1, 2, -1, -1, 0, -1, -1]
+   place ((-1.0 + 0.0j), oo): valuations [0, -1, -1, -1, -1, -1, -1, 2]
+   place ((1.0 + 0.0j), oo): valuations [2, -1, -1, -1, -1, -1, -1, 0]
+   place ((-0.41421356 + 0.0j), (2.4142136 + 0.0j)): valuations [0, 2, 0, 0, 0, 0, 0, 0]
+   place ((2.4142136 + 0.0j), (-0.41421356 + 0.0j)): valuations [0, 2, 0, 0, 0, 0, 0, 0]
+   place ((-0.41421356 + 0.0j), (-2.4142136 + 0.0j)): valuations [0, 0, 0, 2, 0, 0, 0, 0]
+   place ((2.4142136 + 0.0j), (0.41421356 + 0.0j)): valuations [0, 0, 0, 2, 0, 0, 0, 0]
+   place ((-2.4142136 + 0.0j), (-0.41421356 + 0.0j)): valuations [0, 0, 0, 0, 2, 0, 0, 0]
+   place ((0.41421356 + 0.0j), (2.4142136 + 0.0j)): valuations [0, 0, 0, 0, 2, 0, 0, 0]
+   place ((-2.4142136 + 0.0j), (0.41421356 + 0.0j)): valuations [0, 0, 0, 0, 0, 0, 2, 0]
+   place ((0.41421356 + 0.0j), (-2.4142136 + 0.0j)): valuations [0, 0, 0, 0, 0, 0, 2, 0]
+   branch places b = 4; F2-rank of the divisor parities = 2
+   p=1000003: good reduction True, support separated True; N=999392, square kernel dim 5, max |S_hat| off kernel 592
+      => Kummer rank 3, relative degree 8, components 32, root degree 16, genus 1 + 8*4/4 = 9
+   p=999983: good reduction True, support separated True; N=999576, square kernel dim 5, max |S_hat| off kernel 1572
+      => Kummer rank 3, relative degree 8, components 32, root degree 16, genus 1 + 8*4/4 = 9
+EXIT 0

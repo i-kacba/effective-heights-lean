@@ -362,6 +362,7 @@ Dead ends get one sentence and stay in the log.
 - REFEREED (conditional statement): the single-union theorem for the nine cube cells (`reviews/general-theorem/REVIEW-SINGLE-UNION.md`): the deduction from Vojta's conjecture for points of bounded degree is correct; the complement is empty; the coefficient bound is not computable. The unconditional question for small `η` stays open.
 - Lean, squares: parity of relations on an axis is proved (standalone `DyadicParity`); the kernel-only exclusion now assumes only the short relation from heights, and a rank-at-most-two variant exists.
 - REFEREED: span-two curves, part 4 (`reviews/exceptional/REVIEW-PART5.md`): no mathematical error; one claim (three references on the whole `E[6]^7` menu at norm seven) exceeded the listed computations; the referee ran the twelve missing cases and they pass. Second time a referee finds a coverage gap in an enumeration; both closed.
+- REFEREED: squares of squares, low-genus relation curves (`reviews/squares-exceptional/REVIEW-PART5.md`): no clear defect; the three enumerations that carry proofs re-implemented from the definitions and in exact agreement. The degree bounds 168,960 / 946,176 are a theorem only outside at most 66 uncomputed directions.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

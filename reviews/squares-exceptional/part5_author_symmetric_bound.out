@@ -1,0 +1,6 @@
+order 66, Euler -10888304, node correction 11404800
+global lower 516496, restriction upper 454581, difference 61915
+6 marks: common cover degree 1024, plane degree at most 168960, root degree at most 21626880, exceptional fibre bound multiplier 512
+8 marks: common cover degree 4096, plane degree at most 946176, root degree at most 121110528, exceptional fibre bound multiplier 2048
+TIME 0.0 s, peak RSS 11860 kB
+EXIT 0

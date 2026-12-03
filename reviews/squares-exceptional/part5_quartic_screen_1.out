@@ -1,0 +1,2 @@
+{"range": [524288, 1048576], "counts": {"survivor": 7586, "more than three forced singular points": 121169, "full rank mod p": 395533}, "kernel_dimensions": {"1": 2172, "2": 2917, "3": 2296, "4": 194, "5": 7}}
+EXIT 0

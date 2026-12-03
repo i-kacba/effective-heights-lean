@@ -1,0 +1,3 @@
+{"profile": [1, 1, 1], "degree": 4, "prime": 200003, "points": 199810, "kernel_dim": 5, "rank": 3, "max_offkernel": 402}
+{"profile": [1, 1, 1], "degree": 4, "prime": 300007, "points": 300976, "kernel_dim": 5, "rank": 3, "max_offkernel": 976}
+EXIT 0

@@ -1,0 +1,18 @@
+{"section": "lines", "crossings": 20, "tested_noncell_lines": 60, "low_genus": [{"line": [0, -1, 0], "branches": 3, "relative_degree": 4, "components": 64, "root_degree": 2, "genus": 0}, {"line": [0, 0, -1], "branches": 3, "relative_degree": 4, "components": 64, "root_degree": 2, "genus": 0}]}
+{"section": "zero-cell line", "line": [-1, -1, -1], "branches": 5, "relative_degree": 16, "components": 8, "root_degree": 8, "genus": 5}
+{"section": "zero-cell line", "line": [-1, -1, 0], "branches": 6, "relative_degree": 32, "components": 4, "root_degree": 16, "genus": 17}
+{"section": "zero-cell line", "line": [-1, -1, 1], "branches": 5, "relative_degree": 16, "components": 8, "root_degree": 8, "genus": 5}
+{"section": "zero-cell line", "line": [-1, 0, -1], "branches": 6, "relative_degree": 32, "components": 4, "root_degree": 16, "genus": 17}
+{"section": "zero-cell line", "line": [-1, 0, 0], "branches": 4, "relative_degree": 8, "components": 16, "root_degree": 4, "genus": 1}
+{"section": "zero-cell line", "line": [-1, 0, 1], "branches": 6, "relative_degree": 32, "components": 4, "root_degree": 16, "genus": 17}
+{"section": "zero-cell line", "line": [-1, 1, -1], "branches": 5, "relative_degree": 16, "components": 8, "root_degree": 8, "genus": 5}
+{"section": "zero-cell line", "line": [-1, 1, 0], "branches": 6, "relative_degree": 32, "components": 4, "root_degree": 16, "genus": 17}
+{"section": "zero-cell line", "line": [-1, 1, 1], "branches": 5, "relative_degree": 16, "components": 8, "root_degree": 8, "genus": 5}
+{"section": "two mark", "profile": [0, 1, 2], "branches": 15, "rank": 5, "relative_degree": 32, "root_degree": 64, "components": 8, "genus": 89, "branch_factors": ["x + 1", "x - 1", "x**4 + 2*x**3 - 4*x**2 - 2*x - 1", "x**4 - 2*x**3 - 4*x**2 + 2*x - 1", "x**4 - 4*x**2 - 1", "x"]}
+{"section": "two mark", "profile": [0, 2, 1], "branches": 15, "rank": 5, "relative_degree": 32, "root_degree": 64, "components": 8, "genus": 89, "branch_factors": ["x + 1", "x - 1", "x**4 + 4*x**3/7 - 10*x**2/7 - 4*x/7 - 1/7", "x**4 - 10*x**2/7 - 1/7", "x**4 - 4*x**3/7 - 10*x**2/7 + 4*x/7 - 1/7", "x"]}
+{"section": "two mark", "profile": [1, 0, 2], "branches": 15, "rank": 5, "relative_degree": 32, "root_degree": 64, "components": 8, "genus": 89, "branch_factors": ["x + 1", "x - 1", "x**4 + 8*x**3/5 - 2*x**2/5 - 8*x/5 + 1/5", "x**4 - 2*x**2/5 + 1/5", "x**4 - 8*x**3/5 - 2*x**2/5 + 8*x/5 + 1/5", "x"]}
+{"section": "known quartic", "plane": "J0", "relative_degree": 8, "components": 32, "root_degree": 16, "branches": 4, "genus": 9}
+{"section": "known quartic", "plane": "J1", "relative_degree": 8, "components": 32, "root_degree": 16, "branches": 4, "genus": 9}
+{"section": "symmetric full-support profile", "profile": [1, 2, 1], "norm_factors": [[["x**4 - 2*x**2 - 4*x + 1", 4, 2]], [["x**4 - 4*x**2 - 1", 4, 2]], [["x**4 - 2*x**2 + 4*x + 1", 4, 2]]], "base_genus": 3, "branches": 6, "relative_degree": 16, "components": 16, "root_degree": 64, "genus": 57}
+TIME 2.9 s, peak RSS 75060 kB
+EXIT 0
