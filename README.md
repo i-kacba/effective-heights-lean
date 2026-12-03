@@ -114,7 +114,8 @@ row in the status table; "refereed" means refereed inside this project (see the 
   [`squares/OBSTRUCTION.md`](squares/OBSTRUCTION.md); refereed in a first pass). The first full-support
   profiles `(2,3,5)` and `(2,5,3)` are locally soluble at every place (unrefereed) and the Jacobians of their
   curves have no factor of dimension below 25 over `Q`, `Q(i)`, `Q(√2)` (refereed). There is no cap on the
-  relation norm. Five mechanisms tried on the two profiles failed, each with a recorded reason.
+  relation norm. Five mechanisms tried on the two profiles have excluded neither (two descents, a depth
+  test, quotients of genus below 25, fibrations); the log records what each one did.
 - First steps on resuming: (1) referee the reports left unrefereed (list in the table: the local solubility
   of the triangles, the endpoint theorem for `5 ∣ c`, the last parts on depth, profiles and fibrations);
   (2) a global argument on one explicit curve: the smallest open members are `(0,5,7)` (a genus-17
