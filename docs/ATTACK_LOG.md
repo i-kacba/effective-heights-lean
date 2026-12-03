@@ -312,6 +312,9 @@ Dead ends get one sentence and stay in the log.
   (the hidden factor is still `Z^{5.2}` at `log Z = 10^6`), and the README now says so.
 - General theorem, Theorem 5c (`general/theorem/THEOREM.md`): rank bounded by the number of prime factors
   when an isogeny survives twisting; sharper instance for squares of squares. Unrefereed.
+- Class table for squares of cubes with `|d| ≤ 1000` (`exotic/parity/PART3.md`), referee's verdict
+  (`reviews/parity/REVIEW-PART3.md`): correct; ranks recomputed in all 1,968 classes; the 733 classes of rank
+  0 need no input from the earlier attack, only the 963 classes of rank one do.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

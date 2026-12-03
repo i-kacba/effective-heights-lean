@@ -1,0 +1,7 @@
+  ***   Warning: new maximum stack size = 400003072 (381.473 Mbytes).
+  *** _lfuninit_theta2_worker: Warning: increasing stack size to 16000000.
+  *** _lfuninit_theta2_worker: Warning: increasing stack size to 32000000.
+
+real	0m30.898s
+user	0m27.349s
+sys	0m0.203s

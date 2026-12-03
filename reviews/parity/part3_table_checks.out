@@ -1,0 +1,9 @@
+1. independent enumeration: 1968 classes; table rows 1968; identical sets: True
+2. torsion order vs classical formula: 0 disagreements []
+3. status/rank and N(d) consistency failures: []
+   ranks of bounded rows: Counter({'2': 251, '3': 21}) ; rank<=1 rows: 1696
+   rank counts: Counter({'1': 963, '0': 733, '2': 251, '3': 21})
+   minimum h0 = 32 in classes ['229', '257']; Z > exp((h0 - log(36)/6)/2) = 6.5920e+06; 2 log(6.5e6) + log(36)/6 = 31.9719
+   index bounds (max): 20 ; h0 distribution: [(32, 2), (48, 7), (64, 9), (96, 3), (128, 1), (192, 2), (256, 14), (384, 20), (512, 42), (768, 45), (1024, 66), (1536, 31), (2048, 27), (4096, 1), (16384, 1), (32768, 1)]
+   rows with survivors != 0: []
+4. classes with positive-abscissa torsion: [('4', '0', '6'), ('-27', '0', '3')]
