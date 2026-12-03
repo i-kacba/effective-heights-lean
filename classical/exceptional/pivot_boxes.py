@@ -2,7 +2,7 @@
 
 from functools import lru_cache
 from itertools import product
-from reference_sieve import norm, rotate, swarm
+from reference_sieve import norm, rotate, rotate_shift, swarm
 
 
 def mul(left, right):
@@ -63,11 +63,8 @@ def image_boxes(bound,rainbow,group):
             b=mul(sub(mul(u[0],y),mul(u[1],x)),inverse)
             key=(a,b,shift)
             if key not in transforms:
-                s1=s2=shift
-                # The two rotations of a nonzero T2 index are sigma(i)=i mod 3+1.
-                if group=='two' and shift:
-                    s2=shift%3+1
-                    s1=s2%3+1
+                s2=rotate_shift(shift,group)
+                s1=rotate_shift(s2,group)
                 transforms[key]=min(key,(rotate(a),rotate(b),s2),
                                     (rotate(rotate(a)),rotate(rotate(b)),s1))
             images.append(transforms[key])

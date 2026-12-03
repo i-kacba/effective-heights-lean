@@ -34,18 +34,36 @@ def rotate(alpha):
     return -b,a-b
 
 
+SHIFT_COUNTS={'flex':3,'two':4,'mixed':12,'six':36}
+
+
+def rotate_shift(shift,group):
+    if group=='flex':
+        return shift
+    primary,two=divmod(shift,4)
+    nonflex,flex=divmod(primary,3)
+    return 4*(3*nonflex+(flex+nonflex)%3)+(two%3+1 if two else 0)
+
+
+def negate_shift(shift,group):
+    if group=='flex':
+        return -shift%3
+    primary,two=divmod(shift,4)
+    nonflex,flex=divmod(primary,3)
+    return 4*(3*(-nonflex%3)+(-flex%3))+two
+
+
 def swarm(bound, group):
     cap = int((4*bound/3)**.5) + 1
     scalars = [(a,b) for a,b in product(range(-cap,cap+1),repeat=2) if norm((a,b)) <= bound]
     result=[]
-    for first,second,shift in product(scalars,scalars,range(3 if group=='flex' else 4)):
+    for first,second,shift in product(scalars,scalars,range(SHIFT_COUNTS[group])):
         if first == second == (0,0):
             continue
         label = first,second,shift
         for _ in range(2):
             first,second=rotate(first),rotate(second)
-            if group=='two' and shift:
-                shift = shift % 3 + 1
+            shift=rotate_shift(shift,group)
             if (first,second,shift) < label:
                 break
         else:
@@ -61,13 +79,27 @@ def finite_data(prime,group):
         squares[y*y%prime].append(y)
     points=[(x,y) for x in range(prime) for y in squares[(x**3+16)%prime] if x]
     omega=next(x for x in range(prime) if (x*x+x+1)%prime == 0)
+    flex=[None,(0,4),(0,prime-4)]
     if group=='flex':
-        torsion=[None,(0,4),(0,prime-4)]
+        torsion=flex
     else:
         xi=next((x for x in range(prime) if (x**3+16)%prime==0),None)
         if xi is None:
             return None
-        torsion=[None,(xi,0),(xi*omega%prime,0),(xi*omega**2%prime,0)]
+        two=[None,(xi,0),(xi*omega%prime,0),(xi*omega**2%prime,0)]
+        if group=='six':
+            if prime%9!=1:
+                return None
+            nonflex=(-4%prime,4*(1+2*omega)%prime)
+            torsion=[add(add(multiply(nonflex,i,prime),f,prime),t,prime)
+                     for i,f,t in product(range(3),flex,two)]
+            assert len(set(torsion))==36
+        else:
+            torsion=two if group=='two' else [add(f,t,prime) for f,t in product(flex,two)]
+    for label,point in enumerate(torsion):
+        rotated=None if point is None else (omega*point[0]%prime,point[1])
+        assert torsion[rotate_shift(label,group)]==rotated
+        assert torsion[negate_shift(label,group)]==neg(point,prime)
     return points,omega,torsion
 
 
@@ -118,21 +150,52 @@ def chord_value(first,second,prime):
     return (u*y-x*v)*pow(u-x,-1,prime)%prime
 
 
+def shifted_line_ratio(point,tau,prime):
+    x,y=point
+
+    def line(through):
+        partner=add(tau,neg(through,prime),prime)
+        slope=(partner[1]-through[1])*pow(partner[0],-1,prime)
+        return (y-through[1]-slope*x)%prime
+
+    divisor=line((0,prime-4))
+    return line((0,4))*pow(divisor,-1,prime)%prime if divisor else None
+
+
 def all_same_base(point,tau,group,tau_id,prime):
     if tau is None:
         return 1
+    if group=='six':
+        nonflex_id,mixed_id=divmod(tau_id,12)
+        if not nonflex_id:
+            return all_same_base(point,tau,'mixed',mixed_id,prime)
+        omega=next(x for x in range(prime) if (x*x+x+1)%prime==0)
+        zeta=next(x for x in range(1,prime) if x**3%prime==omega)
+        nonflex=multiply((-4%prime,4*(1+2*omega)%prime),nonflex_id,prime)
+        shifted=add(point,neg(nonflex,prime),prime)
+        if cayley(shifted,prime) is None:
+            return None
+        first=all_same_base(shifted,add(tau,neg(nonflex,prime),prime),'mixed',mixed_id,prime)
+        second=shifted_line_ratio(point,nonflex,prime)
+        return -pow(zeta,3-nonflex_id,prime)*first*second%prime if first is not None and second is not None else None
+    if group=='mixed':
+        flex_id,two_id=divmod(tau_id,4)
+        two=multiply(tau,3,prime)
+        flex=add(tau,neg(two,prime),prime)
+        shifted=add(point,neg(two,prime),prime)
+        if flex is not None and cayley(shifted,prime) is None:
+            return None
+        first=all_same_base(shifted,flex,'flex',flex_id,prime)
+        second=all_same_base(point,two,'two',two_id,prime)
+        return first*second%prime if first is not None and second is not None else None
     x,y=point
     r=cayley(point,prime)
     if group=='flex':
         if tau_id==1:
             return x*(r-1)*pow(4*r,-1,prime)%prime
         return x*x*(1-r)*pow(16*r,-1,prime)%prime
-    def line(through):
-        partner=add(tau,neg(through,prime),prime)
-        slope=(partner[1]-through[1])*pow(partner[0],-1,prime)
-        return (y-through[1]-slope*x)%prime
-    divisor=line((0,prime-4))
-    return -line((0,4))*pow(divisor,-1,prime)%prime if divisor else None
+    ratio=shifted_line_ratio(point,tau,prime)
+    return -ratio%prime if ratio is not None else None
 
 
 def double_base(point,tau,group,tau_id,prime):
@@ -147,7 +210,7 @@ def double_base(point,tau,group,tau_id,prime):
         doubled=add(point,point,prime)
         if cayley(doubled,prime) is None:
             return None
-        inverse_id=3-tau_id if group=='flex' else tau_id
+        inverse_id=negate_shift(tau_id,group)
         ratio=all_same_base(doubled,neg(tau,prime),group,inverse_id,prime)
         if not ratio:
             return None
@@ -260,6 +323,8 @@ def candidates(tests):
 
 
 PRIMES=(601, 643, 691, 727, 733, 739, 811, 919, 997, 1093, 1471)
+SIX_PRIMES=tuple(p for p in range(613,6000,18)
+                 if all(p%d for d in range(2,1+isqrt(p))) and pow(2,(p-1)//3,p)==1)[:12]
 
 
 def screen(bound,group,tau_id,kind):

@@ -4,7 +4,6 @@
 #include <cstdint>
 #include <iostream>
 #include <set>
-#include <unordered_map>
 #include <vector>
 
 using Triple = std::array<int, 3>;
@@ -33,6 +32,17 @@ static std::vector<int> inverses(int prime) {
     return output;
 }
 
+static std::vector<int> pair_keys(int prime, int stride) {
+    const auto inverse = inverses(prime);
+    std::vector<int> output(prime * prime);
+    for (int a = 1; a < prime; ++a) {
+        for (int b = 1; b < prime; ++b) {
+            output[a * prime + b] = stride * inverse[a * b % prime];
+        }
+    }
+    return output;
+}
+
 int main() {
     std::cin.tie(nullptr);
     std::ios::sync_with_stdio(false);
@@ -48,9 +58,10 @@ int main() {
             std::cin >> value;
         }
     }
-    const auto inv1 = inverses(primes[0]);
-    const auto inv2 = inverses(primes[1]);
     const int p1 = primes[0], p2 = primes[1];
+    const auto keys1 = pair_keys(p1, 1);
+    const auto keys2 = pair_keys(p2, p1);
+    std::vector<int> first_by_value(p1 * p2, -1);
     std::set<Triple> all_survivors;
     for (int box = 0; box < box_count; ++box) {
         int count;
@@ -59,30 +70,34 @@ int main() {
         for (int &label : labels) {
             std::cin >> label;
         }
-        std::unordered_map<int,std::vector<int>> by_value;
+        std::sort(labels.begin(), labels.end());
         std::vector<int> safe;
+        std::vector<int> next_by_value;
         for (const int label : labels) {
             if (values[0][label] > 0 && values[1][label] > 0) {
+                const int key = values[0][label] + p1 * values[1][label];
+                next_by_value.push_back(first_by_value[key]);
+                first_by_value[key] = int(safe.size());
                 safe.push_back(label);
-                by_value[values[0][label] + p1 * values[1][label]].push_back(label);
             }
         }
         for (std::size_t i = 0; i < safe.size(); ++i) {
             int a = safe[i];
+            const int row1 = values[0][a] * p1;
+            const int row2 = values[1][a] * p2;
             for (std::size_t j = i; j < safe.size(); ++j) {
                 int b = safe[j];
-                int key = inv1[values[0][a] * values[0][b] % p1]
-                    + p1 * inv2[values[1][a] * values[1][b] % p2];
-                auto found = by_value.find(key);
-                if (found == by_value.end()) {
-                    continue;
-                }
-                for (int c : found->second) {
-                    if (c >= b && check({a,b,c}, values, primes)) {
+                const int key = keys1[row1 + values[0][b]] + keys2[row2 + values[1][b]];
+                for (int k = first_by_value[key]; k >= int(j); k = next_by_value[k]) {
+                    int c = safe[k];
+                    if (check({a,b,c}, values, primes)) {
                         all_survivors.insert({a,b,c});
                     }
                 }
             }
+        }
+        for (int label : safe) {
+            first_by_value[values[0][label] + p1 * values[1][label]] = -1;
         }
         // Every matching triple with a zero or pole in either of the first
         // two samples must have both a zero and a pole in that sample.
