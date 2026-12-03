@@ -1,0 +1,81 @@
+  ***   Warning: new stack size = 64000000 (61.035 Mbytes).
+== (A) class-68 branch: labels P = (t, b t, 4), C = (0, -9 t, -1)
+PASS y^2 = x^3 + 16 Delta for all nine marks, identically in (t, b)
+PASS block entries are t*(1, 10; b, b+9); outside entries t+1, bt+1, 4, 4+9t, 5
+PASS s1 = 5 + (b+10)t, s2 = H t + b t^2, s3 = 4 b t^2 with H = 4(1+b) - 9
+PASS Delta / t^2 at t = 0 is D0(b) = H^2 - 80 b
+PASS D0(b0) = 41579489/18769 > 0, a 29-adic unit
+PASS 10 b0/(b0+9) = (13/7)^3, so x00/x01 -> 13/7 at t = 0 (ratio (7))
+PASS the eight nonpole cells have finite nonzero normalized abscissa at t = 0; only Z_22 is a pole
+PASS central marks lie on Y^2 = X^3 + 16 D0
+PASS the two ordinary pairs through the corner, (00,11) and (01,10), are exact opposites at t = 0
+PASS the pairs (02,12), (20,21) are NOT opposite in characteristic 0: ordinate sums 8(-10-b0), 32(-10-b0)
+PASS outside ordinates 4(H-10s) at s = 1, b0, 0, -9 (row 2 negated), pairwise distinct
+PASS (C) all four central outside marks are nontorsion (fixed-kernel argument needs one)
+PASS (C) the torsion ordinate test: y^2/B never in {0, -3, 9} for these four
+PASS 16 D0 = 1088 lambda^6 mod 29 has the two solutions lambda = +-25 (D0/68 is a 29-adic sixth power)
+PASS E_68 mod 29 is cyclic of order 30 with generator (25,3)
+   discrete logs, lambda = 25: [14, 26, 2; 4, 16, 28; 18, 12, 0]   lambda = -25: [16, 4, 28; 26, 14, 2; 12, 18, 0]
+PASS matrix (9) is reproduced (lambda = 25); lambda = -25 gives its negative mod 30
+PASS eight nonpole residues distinct, all orders divide 15, exponent exactly 15, so [12] does not kill them
+PASS rows mod 6 are constant 2, 4, 0
+PASS logs of A = (-8,24), B1 = (16,72) are (5, 24); G = A + B1 has log 29 (a generator)
+PASS R = 4A + 5B1 has log 20 = 2 mod 6, matching row 0; (4,5) = (1,2) mod 3 (class-68 zero-axis form)
+PASS 30A, 30B1 have formal parameters of 29-adic valuation 1 with units 16, 19 mod 29; 16 + 19 != 0
+PASS sieve primes are prime; N_k is #E_68(F_l_k); N_k kills A and B1 mod l_k; gcd(N1 N2, 145) = 1
+PASS gcd(72 N1 N2, 30) = 6, so 72N Z G has index 6 in the procyclic group E(Q_29)
+== (B) the branch 7(Z00+Z11) = 13(Z01+Z10) at 29 and at the real place
+   n = 1: v(b - b0) = 6, depth(7S1 - 13S2) = +oo (working precision 29^80), depth Z22, S1, S2 = [1, 3, 3]
+PASS 29-adic, n = 1: secant solution b(t) = b0 + O(t), exact word to working precision
+PASS 29-adic, n = 1: only Z22 is a pole (depth n); S1, S2 have depth exactly 3n; other marks have unit coordinates
+PASS 29-adic, n = 1: congruence (5): 7 x(Z00) - 13 x(Z01) = 0 mod 29^(3n)
+PASS 29-adic, n = 1: nine distinct nonzero entries; block entries of valuation 3n, others units
+   n = 2: v(b - b0) = 12, depth(7S1 - 13S2) = +oo (working precision 29^80), depth Z22, S1, S2 = [2, 6, 6]
+PASS 29-adic, n = 2: secant solution b(t) = b0 + O(t), exact word to working precision
+PASS 29-adic, n = 2: only Z22 is a pole (depth n); S1, S2 have depth exactly 3n; other marks have unit coordinates
+PASS 29-adic, n = 2: congruence (5): 7 x(Z00) - 13 x(Z01) = 0 mod 29^(3n)
+PASS 29-adic, n = 2: nine distinct nonzero entries; block entries of valuation 3n, others units
+   real r = 0.20000000000000000000000000000000000000: b(t) - b0 = 0.0099788154061455784188139200633443187320, |x(7S1 - 13S2)| = 1.3162016270008378067 E145
+PASS real, r = 0.20000000000000000000000000000000000000: solution with 7S1 = 13S2, nine distinct positive entries, positive twist
+   real r = 0.10000000000000000000000000000000000000: b(t) - b0 = 0.00016610034426397379995649791476267363816, |x(7S1 - 13S2)| = 5.821441689769505030 E146
+PASS real, r = 0.10000000000000000000000000000000000000: solution with 7S1 = 13S2, nine distinct positive entries, positive twist
+   real r = 0.050000000000000000000000000000000000000: b(t) - b0 = 2.6171234815621726438862461022962446804 E-6, |x(7S1 - 13S2)| = 3.869912540317757268 E148
+PASS real, r = 0.050000000000000000000000000000000000000: solution with 7S1 = 13S2, nine distinct positive entries, positive twist
+== (D) one-parameter eliminants, derived here from the label arrays
+PASS tripling ordinate formula of section 1 agrees with the group law on a generic point
+PASS duplication of the Cayley coordinate: f(2P) = (2w-1)^3/(w(2-w)^3), w = f(P)
+PASS array 1: repeated R = -A-2V in packet row 1 with J = R + 3V; middle column is (6V, J, -(R+V))
+PASS array 2: last row (-V, -(A+2V), -5V), middle column (6V, A+5V, -(A+2V))
+PASS array 3: last column (J, R, R) with R = -A+3V, J = R - V; first row (A, 6V, 2V-A)
+PASS (10): R and J lie on y^2 = x^3 + B and (R, R, J) satisfies the packet trace 2 y_R y_J + y_R^2 + B = 0
+   array 1: degree 195, factor degrees [1, 1, 3, 62, 128], multiplicities [1], rational roots [1/2, 1]~, hash Mod(445510593526089614, 2305843009213693951)
+PASS array 1: eliminant of degree 195 with irreducible factors of degrees 1, 1, 3, 62, 128; rational roots 1, 1/2
+PASS array 1, z = 1: J = R;  z = 1/2: on y^2 = x^3 + 8, J - R = (1,-3) - (2,4) = (-2,0) has order 2
+   array 3: degree 190, factor degrees [62, 128], rational roots []~, hash Mod(2280202422506219537, 2305843009213693951)
+PASS array 3: eliminant of degree 190, irreducible factors of degrees 62 and 128, no rational root
+PASS V lies on y^2 = x^3 + K^2 and the chain gives 6V = 2(3V)
+   equation (2): degree 48, leading coefficient 269, factor degrees [48]
+PASS (2): degree 48, leading coefficient 269, irreducible; mod 5 coprime to t^25 - t
+   array 2: degree 264, factor degrees [78, 186], multiplicities [1], hash Mod(1653330859437062015, 2305843009213693951)
+PASS array 2: eliminant of degree 264 with irreducible factors of degrees 78 and 186 (no root of degree <= 2)
+PASS (11): 27(e3 + B e1)^2 = e2 (e2 + 9B)^2 for the ordinates of the three intersections of y = mx + b
+== (E) local boards: complete pole packet, crossing depth, b_p = s_p, and the Eisenstein norm
+   single p = 5, n = 1, U = 3: k = 0, u = 1, s_p = 1, v(sum l^3) = 9 (>= 5n = 5), best depth(W) = 4 (>= n+2u = 3), v_p(N(sum d^3)) = 12  ok
+   single p = 5, n = 1, U = 2: k = 0, u = 1, s_p = 1, v(sum l^3) = 9 (>= 5n = 5), best depth(W) = 3 (>= n+2u = 3), v_p(N(sum d^3)) = 10  ok
+   single p = 5, n = 2, U = 2: k = 1, u = 1, s_p = 1, v(sum l^3) = 18 (>= 5n = 10), best depth(W) = 4 (>= n+2u = 4), v_p(N(sum d^3)) = 16  ok
+   single p = 5, n = 3, U = 4: k = 1, u = 2, s_p = 2, v(sum l^3) = 27 (>= 5n = 15), best depth(W) = 7 (>= n+2u = 7), v_p(N(sum d^3)) = 26  ok
+   single p = 11, n = 1, U = 4: k = 0, u = 1, s_p = 1, v(sum l^3) = 9 (>= 5n = 5), best depth(W) = 5 (>= n+2u = 3), v_p(N(sum d^3)) = 14  ok
+   single p = 11, n = 2, U = 2: k = 1, u = 1, s_p = 1, v(sum l^3) = 18 (>= 5n = 10), best depth(W) = 4 (>= n+2u = 4), v_p(N(sum d^3)) = 24  ok
+   single p = 11, n = 3, U = 2: k = 2, u = 1, s_p = 1, v(sum l^3) = 27 (>= 5n = 15), best depth(W) = 5 (>= n+2u = 5), v_p(N(sum d^3)) = 22  ok
+   single p = 17, n = 2, U = 2: k = 1, u = 1, s_p = 1, v(sum l^3) = 18 (>= 5n = 10), best depth(W) = 4 (>= n+2u = 4), v_p(N(sum d^3)) = 16  ok
+   single p = 19, n = 1, U = 3: k = 0, u = 1, s_p = 1, v(sum l^3) = 9 (>= 5n = 5), best depth(W) = 4 (>= n+2u = 3), v_p(N(sum d^3)) = 12  ok
+   single p = 19, n = 2, U = 2: k = 1, u = 1, s_p = 1, v(sum l^3) = 18 (>= 5n = 10), best depth(W) = 4 (>= n+2u = 4), v_p(N(sum d^3)) = 12  ok
+   single p = 19, n = 2, U = 4: k = 0, u = 2, s_p = 2, v(sum l^3) = 18 (>= 5n = 10), best depth(W) = 6 (>= n+2u = 6), v_p(N(sum d^3)) = 13  ok
+   single p = 31, n = 1, U = 2: k = 0, u = 1, s_p = 1, v(sum l^3) = 9 (>= 5n = 5), best depth(W) = 3 (>= n+2u = 3), v_p(N(sum d^3)) = 10  ok
+   single p = 31, n = 3, U = 2: k = 2, u = 1, s_p = 1, v(sum l^3) = 27 (>= 5n = 15), best depth(W) = 5 (>= n+2u = 5), v_p(N(sum d^3)) = 22  ok
+   separated p = 5, n = 1, U_i = [1, 2, 3]: k = 0, u = 1, s_p = 1, v(sum l^3) = 9 (>= 5n = 5), best depth(W) = 6 (>= n+2u = 3), v_p(N(sum d^3)) = 16  ok
+   separated p = 11, n = 2, U_i = [2, 3, 3]: k = 0, u = 2, s_p = 2, v(sum l^3) = 18 (>= 5n = 10), best depth(W) = 8 (>= n+2u = 6), v_p(N(sum d^3)) = 24  ok
+   separated p = 19, n = 1, U_i = [1, 2, 2]: k = 0, u = 1, s_p = 1, v(sum l^3) = 9 (>= 5n = 5), best depth(W) = 5 (>= n+2u = 3), v_p(N(sum d^3)) = 16  ok
+   separated p = 31, n = 2, U_i = [2, 2, 3]: k = 0, u = 2, s_p = 2, v(sum l^3) = 18 (>= 5n = 10), best depth(W) = 7 (>= n+2u = 6), v_p(N(sum d^3)) = 22  ok
+PASS claim (i), local data: all 17 boards satisfy the depth pattern, v(sum l^3) >= 5n, depth(W) >= n + 2u, b_p = s_p, and the norm divisibility
+ALL PASS

@@ -1,0 +1,16 @@
+PASS every packet is an additive transversal, and the six packets are the six transversals
+PASS first determinant-six array: singleton caps in additive order are (4,4,1; 1,9,4; 1,1,100)  [[4, 4, 1, 1, 9, 4, 1, 1, 100]]
+PASS no cap is divisible by p^2 for p >= 5 except 100 at p = 5, which is inert and needs 5^4: all excluded
+PASS short-word table: (input, (12a) failures, signed-pair failures, zero packet sums) = (6,6,6,0), (1,1,1,0), (5,3,3,0), (3,3,3,0)  [{8: (6, 6, 6, 0), 9: (1, 1, 1, 0), 10: (5, 3, 3, 0), 11: (3, 3, 3, 0)}]
+PASS determinant ten: the two signed-pair survivors contain packets (R,R,-5V), (R,4V,2V) with V = (0,1), (-2,-2)  [survivors [0, 1]]
+PASS the three determinant-six arrays pass the signed-pair and rectangle (12a) predicates (so section 4 needs the eliminants)
+PASS (14) with N = 1: residues mod M and real-log numerators mod L; no signed-pair label collision; no packet word of coefficients <= 4; no slot sum/difference parallel to a third; distinct, no opposites; largest vector > 9x the next  [generated determinant 1.931e+49; flags [True, True, True, True, True, True, True]]
+PASS (14) with N = 3: residues mod M and real-log numerators mod L; no signed-pair label collision; no packet word of coefficients <= 4; no slot sum/difference parallel to a third; distinct, no opposites; largest vector > 9x the next  [generated determinant 1.737e+50; flags [True, True, True, True, True, True, True]]
+PASS (14) with N = 1000: residues mod M and real-log numerators mod L; no signed-pair label collision; no packet word of coefficients <= 4; no slot sum/difference parallel to a third; distinct, no opposites; largest vector > 9x the next  [generated determinant 1.931e+55; flags [True, True, True, True, True, True, True]]
+PASS (12): for actual rational pairs on y^2 = x^3 + 1088 and + 4672, (u, v, k) rescale them to V = (k,k^2), A = (uk, vk^2) on y^2 = x^3 + k^3(k-1)
+PASS (3)/(4): N(sum d^3) <= 9(2 gamma Q)^6 from |d_i| <= 2 gamma Q; parallel case 4 gamma^2 Q^2 <= M(Q); 6 x 54 / 2 = 162
+PASS augmented test at Q = 10^7: logs < 35, 17, 21, log M(Q) < 105, right-hand side < 5.3e6, slope < 1  [33.91, 16.26, 20.84, 103.93; RHS 5.1935e+06; slope 0.030]
+PASS 3 log 210 = 3 log(2*3*5*7) for the four exceptional primes
+PASS triples: 3 m^6 + 28 m^3 + 108 > 0 for all real m (discriminant 28^2 - 4*3*108 < 0)
+PASS real example on B = 4672: three points on the curve, trace y1y2 + y1y3 + y2y3 = -B, pairwise ordinate sums negative, distinct x
+ALL PASS
