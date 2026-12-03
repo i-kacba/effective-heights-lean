@@ -111,6 +111,11 @@ Dead ends get one sentence and stay in the log.
 - Programme A, first report (`barrier/programme-a/`, referee assigned): geometry of the first relation loci;
   dead end for now: Gröbner decompositions over `Q` within seconds; next: runs with real time budgets
   and a uniform genus bound for curves in `W_R`.
+- Exceptional sets for cubes (`classical/exceptional/`, referee queued): exact but astronomically large
+  description of `Z_6`, `Z_7`; on the physical chart only curves of span two or three can be exceptional.
+  Dead end: enumerating the relation lattices allowed by the uniform degree bound. Next attempt: decide
+  existence of span-two curves through physical points from the packet classification and small relation
+  matrices (`classical/exceptional/PART2.md`).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
