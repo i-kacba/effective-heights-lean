@@ -1,0 +1,36 @@
+PARI height / (h(x)/2) = 2
+  1254 R=160 lambda=1.157333206  X(referee)= 52113  X(table)= 52111  diff=2
+  2605 R=128 lambda=2.975425740  X(referee)= 86014  X(table)= 86013  diff=1
+  2774 R=128 lambda=2.194073577  X(referee)= 63426  X(table)= 63425  diff=1
+  3502 R=128 lambda=2.303264837  X(referee)= 66583  X(table)= 66582  diff=1
+  4199 R=128 lambda=2.156286657  X(referee)= 62334  X(table)= 62333  diff=1
+  4669 R=128 lambda=2.122836391  X(referee)= 61367  X(table)= 61366  diff=1
+  4895 R=128 lambda=1.902689423  X(referee)= 55003  X(table)= 55002  diff=1
+  6286 R= 88 lambda=2.555661490  X(referee)= 35166  X(table)= 35165  diff=1
+  6671 R= 80 lambda=2.885868612  X(referee)= 32891  X(table)= 32891  diff=0
+  7230 R= 96 lambda=1.939813601  X(referee)= 31706  X(table)= 31705  diff=1
+  7766 R= 88 lambda=2.538837682  X(referee)= 34934  X(table)= 34934  diff=0
+  8005 R= 80 lambda=2.988559977  X(referee)= 34062  X(table)= 34062  diff=0
+  9015 R= 80 lambda=2.985492046  X(referee)= 34027  X(table)= 34026  diff=1
+  9430 R=112 lambda=1.426064315  X(referee)= 31632  X(table)= 31632  diff=0
+  9654 R= 80 lambda=2.857629774  X(referee)= 32570  X(table)= 32569  diff=1
+ 10199 R= 96 lambda=1.879346804  X(referee)= 30717  X(table)= 30717  diff=0
+ 10549 R= 88 lambda=2.348915625  X(referee)= 32321  X(table)= 32320  diff=1
+ 11005 R= 80 lambda=2.801116328  X(referee)= 31925  X(table)= 31925  diff=0
+ 11029 R= 80 lambda=2.728743439  X(referee)= 31101  X(table)= 31100  diff=1
+ 12166 R=100 lambda=1.723557092  X(referee)= 30542  X(table)= 30542  diff=0
+ 12270 R= 80 lambda=2.687963103  X(referee)= 30636  X(table)= 30635  diff=1
+ 12534 R= 80 lambda=3.260025738  X(referee)= 37156  X(table)= 37155  diff=1
+ 12935 R= 80 lambda=2.802610659  X(referee)= 31942  X(table)= 31942  diff=0
+ 13317 R= 80 lambda=3.263078244  X(referee)= 37191  X(table)= 37190  diff=1
+ 14965 R= 80 lambda=2.642711846  X(referee)= 30120  X(table)= 30119  diff=1
+ 15655 R= 80 lambda=2.635533417  X(referee)= 30038  X(table)= 30038  diff=0
+ 16151 R= 80 lambda=2.972599033  X(referee)= 33880  X(table)= 33880  diff=0
+ 16206 R= 96 lambda=2.002907943  X(referee)= 32737  X(table)= 32737  diff=0
+ 16887 R= 80 lambda=3.874039983  X(referee)= 44154  X(table)= 44153  diff=1
+ 17958 R= 96 lambda=2.133261096  X(referee)= 34868  X(table)= 34867  diff=1
+ 18221 R= 80 lambda=2.799794928  X(referee)= 31910  X(table)= 31910  diff=0
+ 19046 R= 96 lambda=2.093580019  X(referee)= 34219  X(table)= 34219  diff=0
+ 19726 R= 80 lambda=3.264521631  X(referee)= 37207  X(table)= 37207  diff=0
+smallest exponent over the 33: [15655, 30038]; over the classes <= 5000: [1254, 52113]
+referee minus table, range: [0, 2]
