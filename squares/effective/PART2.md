@@ -2,7 +2,7 @@
 
 ## 1. Coupled Gram obstruction to two rank-two axes
 
-**Claimed, independent audit in progress.** There is no magic square of nine distinct positive squares whose two marked axis subgroups both have rank two. The argument below forces the common finite pole depth on **each** axis to exceed \((\log e)/20\). Thus the bounded-coefficient sieve is applicable without any assumption on the squarefree parts. The conclusion depends on the finite certificate and the signed local mass relation. Their evidence is given at the end of this section. Section 2 supplies an independent exact floor for the only height cutoff used below.
+**Refereed proof via the bounded-coefficient sieve.** There is no magic square of nine distinct positive squares whose two marked axis subgroups both have rank two. The argument below forces the common finite pole depth on **each** axis to exceed \((\log e)/20\). Section 2 independently supplies the centre floor needed for this proof. The final theorem also treats marked rank one and uses the elementary centre floor and norm-two exclusions. [Analytic audit](../../reviews/squares-22/REVIEW.md) · [Sieve referee](../../reviews/squares-effective/REVIEW.md) · [Final theorem](../THEOREM.md)
 
 ### Setup and height conventions
 
@@ -137,9 +137,9 @@ The table displays rounded values. The inequalities for all \(L>12\) use the rat
 **Input and evidence ledger.**
 
 - The normalized diagonal comparison (1), crossing inequality (2), and Schur argument are written above. The opposite-axis mass identity (5) and the real formula are from the track's Gram calculation. Its independent review is complete and confirms these exact identities. [Gram report](../REPORT.md) · [Gram referee report](../../reviews/squares-gram/REVIEW.md)
-- The original norm-40 sieve has an exact reproducible run, with an independent referee assigned. It already covers the subset of coefficient norms \(\le23\), and makes no assumption on twist-class coincidences or on the ordinary open. [Effective sieve report](REPORT.md#certificate-outcome)
+- The independently refereed norm-40 sieve covers coefficient norms \(\le23\), including at coincident twist classes and on anomalous points. [Effective sieve report](REPORT.md#certificate-outcome) · [Sieve referee](../../reviews/squares-effective/REVIEW.md)
 - The earlier seventh-power cutoff is used only for \(L>12\), with a written proof and partial Lean verification reported by the review. The exhaustive central-offset computation in §2 supplies the same floor independently. [Prior squares review](../../reviews/prior-squares/REVIEW.md#42-minima-and-the-coefficient-lattice)
-- Heard's rank-one exclusion supplies axis rank \(\ge2\) when drawing the consequence that every hypothetical board has an axis of rank three. The proof for the \((2,2)\) sector assumes these two ranks explicitly. Heard's working paper also records the rational torsion theorem, which is used in the reduction to an exact primitive relation. [Heard, Theorem 1.1 and Lemma 2.1](https://github.com/rheard/magic-squares-rank-one/blob/main/paper/rank1-exclusion.pdf)
+- This sieve proof assumes both ranks are two. Heard records the rational torsion theorem used here to obtain exact primitive relations. The final theorem derives the torsion statement for doubles from their height formula and treats the lower axis ranks directly. [Heard, Lemma 2.1](https://github.com/rheard/magic-squares-rank-one/blob/main/paper/rank1-exclusion.pdf) · [Final theorem](../THEOREM.md#b-ranks-zero-one-and-two)
 
 
 
@@ -155,7 +155,7 @@ nice -n 19 python3 -B squares/effective/center_floor.py
 
 ## 3. First-place sieve certificate and independent replay
 
-The bound-40 gzip schema and the definition of `Allowed` are unchanged. The compact bound-74 artifact in §4 represents the same first-place partition by its defining predicates. It uses a separate reader and requires no change to the bound-40 Lean replay.
+The bound-40 gzip contains the first-place rectangles. The bound-74 artifact in §4 records the prime schedule and stage counts. Its full replay recomputes the partition using the same `Allowed` predicate.
 
 **Exact computation.** The compressed certificate gives an obstruction for every ordered pair of primitive signed integer relations with sup-norm at most \(40\), up to explicitly justified profile normalization. The files are [generator](make_certificate.py), [independent checker](check_certificate.py), and [certificate](certificate-40.json.gz). The generator uses the existing finite-group evaluator. The checker uses only the Python standard library and does not import it. In particular it obtains the cusp weights from \(\tau^2=x/(x^2-d^2)\), not from the generator's ordinate routine. It rebuilds the admissible residue arrays by testing all nine entries, and computes finite-group multiples by a separate left-to-right binary walk.
 
@@ -225,20 +225,24 @@ nice -n 19 python3 -B -u squares/effective/make_certificate.py 74 --prime-max 94
 
 The generator stops the family scan early only after it has found a compatibility witness for every still-live pair. Its period reduction is confined to the plain good-reduction group test. Each reduced mark is a double by the square-root criterion, so its order divides \(\#2E_d(\mathbf F_p)\) and coefficients can be reduced modulo that integer up to sign. The first-digit branch uses the exact integer test \(C=0\) and retains the original coefficients. One dense matrix of 57,843 bitset rows contains about 399 MiB of bits. The norm-74 run retained the current matrix and stage counts, discarding the historical rectangles.
 
-**Compact certificate and replay.** For the profile set \(F\), each prime \(p\) defines the compatibility set
+**Bound-74 stage log and full replay.** For the profile set \(F\), each prime \(p\) defines the compatibility set
 \[
 U_p=\bigcup_{(m,d,s)\text{ a family at }p}
 \{a\in F:\operatorname{Allowed}_p(m,d,s,a)\}\times
 \{b\in F:\operatorname{Allowed}_p(m,s,d,b)\}.
 \]
-The artifact gives the prime sequence \(p_1,\ldots,p_k\), the family and visit counts, and the sizes of \(L_j=L_{j-1}\cap U_{p_j}\) from \(L_0=F^2\). For a pair passing the preliminary tests, its witness is the first \(p_j\) with the pair in \(L_{j-1}\setminus L_j\), together with the complete family count for that prime. At \(p=947\), all 3,849 families were checked and both remaining pairs were removed. The replay computes the intersections with the independent finite predicates of §3 and checks that no pair survives. A single-pair lookup evaluates each place until it finds the first absent compatibility, then reports its prime and family count. The artifact has 118 stages and is 12,529 bytes. [Compact certificate](certificate-74.json) · [Independent replay and lookup](replay_compact.py)
+The artifact gives the prime sequence \(p_1,\ldots,p_k\), the family and visit counts, and the sizes of \(L_j=L_{j-1}\cap U_{p_j}\) from \(L_0=F^2\). Certification at 74 comes from the **full replay**, which recomputes every intersection with the independent finite predicates of §3 and checks that no pair survives. At \(p=947\), all 3,849 families were checked and both remaining pairs were removed. A single-pair lookup likewise recomputes the first prime \(p_j\) where the pair belongs to \(L_{j-1}\setminus L_j\). The artifact has 118 stages and is 12,529 bytes. [Stage-count log](certificate-74.json) · [Independent replay and lookup](replay_compact.py) · [Sieve referee, §6.3](../../reviews/squares-effective/REVIEW.md#63-certificate-74json-and-replay_compactpy)
 
 ~~~sh
 nice -n 19 python3 -B squares/effective/replay_compact.py squares/effective/certificate-74.json
 nice -n 19 python3 -B squares/effective/replay_compact.py squares/effective/certificate-74.json --pair 3,16,13 4,19,5
 ~~~
 
-The independent replay used `--rows 0:20000`, `--rows 20000:40000`, and `--rows 40000:57843`. These are half-open ranges in the lexicographic profile list of §3, always tested against every column. All three shards finished with zero survivors in 121.108, 402.567, and 395.191 seconds respectively. The last two ran in parallel. The sum of the three survivor counts agreed with the generator at all 118 primes.
+The independent replay used `--rows 0:20000`, `--rows 20000:40000`, and `--rows 40000:57843`. These are half-open ranges in the lexicographic profile list of §3, always tested against every column. All three shards finished with zero survivors in 121.108, 402.567, and 395.191 seconds respectively. The last two ran in parallel. A sharded replay must cover the row range once and sum the per-stage survivor counts. The totals agreed with the stage-count log at all 118 primes in both the original replay and the referee's replay. To compare three files written by redirecting the corresponding commands' standard output, run the following check. [Shard summation script](sum_replay_shards.py)
+
+~~~sh
+nice -n 19 python3 -B squares/effective/sum_replay_shards.py squares/effective/certificate-74.json shard-0.log shard-1.log shard-2.log
+~~~
 
 **Conditional boundary-orbit consequence.** The boundary-section calculation reports \(\log e\le(913/3)\log 2\) on 393 of the 465 rounding orbits. With the coefficient menu of §5, on each such orbit every primitive row on a rank-two axis satisfies
 \[

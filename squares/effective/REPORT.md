@@ -1,6 +1,6 @@
 # Bounded relations on the two square axes
 
-**Written proof with an exact finite certificate, pending independent review.** There is no magic square of nine distinct positive squares with marked ranks \((2,2)\) and primitive relation max norms at most **40** on both axes. Both axes may have the same quadratic twist class. The sector has joint Gaussian rank at most \(4\) for six marks, and exactly \(4\) for distinct classes. The certificate uses simultaneous reductions of a board and its two relations. Characteristic-zero computations below give explicit relation curves and a smaller independent intersection census.
+**Refereed exact finite theorem.** There is no magic square of nine distinct positive squares with marked ranks \((2,2)\) and primitive relation max norms at most **40** on both axes. Both axes may have the same quadratic twist class. The sector has joint Gaussian rank at most \(4\) for six marks, and exactly \(4\) for distinct classes. The certificate uses simultaneous reductions of a board and its two relations. Characteristic-zero computations below give explicit relation curves and a smaller independent intersection census. [Sieve referee](../../reviews/squares-effective/REVIEW.md) · [Final theorem](../THEOREM.md)
 
 ## Relation coefficients and the favourable regime
 
