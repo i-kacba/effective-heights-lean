@@ -115,6 +115,28 @@ recomputed here.
 
 Nothing in this repository is claimed as proven by this attack yet.
 
+## Formal results (Lean)
+
+The library `EffectiveHeights` has 71 declarations under the axiom audit
+([index](EffectiveHeights/INDEX.md), [audit](EffectiveHeights/AXIOMS.md)); CI builds it and runs the
+check on every push. No `sorry`, no `native_decide`, axioms limited to `propext`, `Classical.choice`,
+`Quot.sound`.
+
+- **Lean:** the packet identities and the discriminant of the restricted Fermat cubic; repeated minimal
+  depth at every valuation; the 512-subset classification of nine-cell patterns and its link to additive
+  cube grids; the relations `P_a + P_b = 2P_c` on the line `a + b = c`, `P_a + P_b = P_c` on the conic and
+  exact order three on the quartic, as statements in the Weierstrass group; the divisor bound for
+  differences of two cubes and for common cube rows; the `K_{3,3}` rank table over all 512 masks, the
+  frozen-label counts and two wedge certificates of Stage 0; the identities of Programme A and the witness
+  modulo 23; for magic squares of squares the tangent and secant identities, the gcd and parity of the
+  duplication forms, the sign equations, non-vanishing Jacobian numerators and the multiplicative depth
+  formula at odd places.
+- **Lean modulo named hypotheses:** the rank-four criterion (hypotheses: the common Gram bundle
+  `GramHypotheses` and explicit data on sums and differences of axial pairs); the bounded independent
+  relations of Programme B (hypothesis: Hermite's bound) and its ratio `h/μ < 97` (hypotheses: the height
+  floor, the Lang-type bound, the pole and height comparisons); the rank-one classification
+  (hypotheses: the height inputs AND four elementary elimination steps that are not yet formalised).
+
 ## Novelty audit
 
 A literature audit of the statements above is in
