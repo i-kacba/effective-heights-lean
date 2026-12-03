@@ -1,0 +1,7 @@
+board words with entries up to 40: 22844; failures: 0
+  least n*slack for [K_S <= sigma/2]: 3 (= 3.0000) at (1, 1, 2)
+  least n*slack for [K_S >= 0.23]: 393/100 (= 3.9300) at (1, 1, 2)
+  least n*slack for [K_D <= h_i]: 0 (= 0.0000) at (1, 1, 2)
+  least n*slack for [h_i >= (sigma - 2 K_S)/6]: 2 (= 2.0000) at (1, 1, 2)
+  least n*slack for [|2 G_ij| <= h_i + h_j]: 6 (= 6.0000) at (1, 1, 2)
+  least n*slack for [2 k + K_D <= C^2 h_i]: 33 (= 33.0000) at (1, 1, 2)

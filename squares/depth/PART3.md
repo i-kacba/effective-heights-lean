@@ -1,15 +1,15 @@
 # Depth, part 3: the coupled test with one common step
 
-**Outcome: no exclusion. Neither word of norm five is excluded; the smallest surviving norm on the depth route stays five.** The coupled test turns out to be an exact statement, and it has no content beyond the equation of one plane curve:
+**Outcome: no exclusion. Neither word of norm five is excluded.** Refereed: the referee confirmed the three side divisibilities, the restriction on the primes of the central root and the size test, and found five defects, all corrected in this text ([review](../../reviews/squares-depth/REVIEW-PART3.md)). For a fixed word the relation is one polynomial equation in \((m:D:S)\), the equation of a plane **value curve**. A board is a rational point of it in the positive chart whose nine cells are squares; the curve also has rational points that are not boards, for instance \((1:1:0)\).
 
-1. For a full-support word \(c\) the boards carrying the relation are the rational points \((m:D:S)\) of an explicit plane curve \(\Gamma_c\) of degree \(n_c=2W-2-z\) (73 for both words of norm five). The digits of the first report, at every prime and to every order, are the Taylor expansion of its equation along the line \(S=0\); the four phases are the four groups of points of \(\Gamma_c\) on that line. Restricting the equation to the three sides gives three exact divisibilities, for the integers \(S\), \(D\) and \(m\) (§1.2). For \((2,3,5)\): \(S\mid56\,m(m^2-D^2)\Psi_4\Psi_6\Psi_{10}(m,D)\) and \(D^2\mid m^{16}(m-S)^6(m+S)^{48}(81S^3-378S^2m+1201Sm^2-840m^3)\).
-2. Sizes are rigid. The masses of the four phases are determined by the three row contents (an identity for every board, §1.4), and on \(\Gamma_c\) every mass is the height of a boundary point, hence a fixed multiple of \(\log e\) up to \(O(\sqrt{\log e})\). The resulting profile is unique up to two archimedean deficits. **It satisfies every inequality of the size model, for all 14,560 full-support residual words**, with equality only in identities and in one floor that it attains for 188 words (§1.5). So the size inequalities available, in any combination, exclude no full-support word at leading order; the linear and semidefinite relaxations returned "feasible" because the true profile is a point of their feasible sets.
+1. For a full-support word \(c\) the triples \((m:D:S)\) that carry the relation for some signs of the ordinates form a plane curve \(\Gamma_c\) of degree \(n_c=2W-2-z\) (73 for both words of norm five; computed here on 16 words, proved for every board word in [Part 4](PART4.md)). Restricting the equation to the three sides gives three exact divisibilities, for the integers \(S\), \(D\) and \(m\) (§1.2). For \((2,3,5)\): \(S\mid56\,m(m^2-D^2)\Psi_4\Psi_6\Psi_{10}(m,D)\) and \(D^2\mid m^{16}(m-S)^6(m+S)^{48}(81S^3-378S^2m+1201Sm^2-840m^3)\). The equation modulo every power of \(S\) is the equation itself; this is a tautology, and it does not exhaust what the local identity, the signs and the nine squares say (§1.3).
+2. Sizes. On the two curves of degree 73 the heights of the three marks and the six contents are fixed multiples of \(\log e\) up to \(O(\sqrt{\log e})\) and explicit real corrections (§1.5); the four phase masses then follow from the Gram relation once \(K_S\) and the signed real terms are given (§1.4). The candidate profile at zero real deficit **satisfies every inequality of the size model, linear and lattice, for all 14,560 full-support residual words** (the referee repeated this in exact arithmetic), with equality only in rows that are identities there, in variable bounds, and in one floor for 188 words. So no combination of the listed inequalities is infeasible at leading order. This is a statement about the model and its candidate point; it describes actual boards only where the curve is known to be irreducible.
 3. For \((2,3,5)\) and \((2,5,3)\) the conditions that remain are listed in §2, as congruences and sizes on \((m,D,S)\). They are consistent with the 43-adic discs of the curve report (for \((2,3,5)\) the disc is a boundary point of the side \(D=0\), which forces \(43\mid D\)) and with the row-content restrictions of the full-support report. No contradiction arises.
 4. The same data for the 29 full-support residual words of norm at most ten are in §3.
 
-What would exclude a word is the arithmetic of \(\Gamma_c\) itself, which is the subject of the curve reports; a depth argument cannot add to it.
+What the test does not do: it does not close the depth route. The rational square-cell lift, the choice of signs, and the arithmetic of the simultaneous factors of \(S\) and \(D\) carry information that the value curve and a size profile do not see.
 
-Labels as in the first report. Everything here is **unrefereed** unless a review is cited. The repairs required by the second review are in [Part 2, §0](PART2.md#0-corrections).
+Labels as in the first report. A statement is **refereed** where the review confirms it; §§1.3–1.5, 2.2–2.4 were rewritten after the review. The repairs required by the second review are in [Part 2, §0](PART2.md#0-corrections).
 
 ## 1. The exact coupled test
 
@@ -17,13 +17,13 @@ Labels as in the first report. Everything here is **unrefereed** unless a review
 
 A board with cells \(m+iS+jD\) has marks \(P_i=(m+iS,y_i)\) on \(E_D\). Fix a primitive word \(c=(c_-,c_0,c_+)\) with all \(c_i\ne0\). Put \(W=\sum c_i^2\), \(C_\epsilon=c_0+\epsilon_-c_-+\epsilon_+c_+\), \(\Delta_\epsilon=\epsilon_+c_+-\epsilon_-c_-\), and let \(z\) be the number of sign pairs with \(C_\epsilon=0\) (\(z\le1\) for a board word, and then \(\Delta_\epsilon\ne0\)).
 
-The condition "\(\pm c_-P_-\pm c_0P_0\pm c_+P_+=O\) for some signs" depends only on \((m:D:S)\) and is one polynomial equation: the Kummer relation among the abscissae of \([c_i]P_i\). Its factor of largest degree is a form \(F_c(m,D,S)\in\mathbf Z[m,D,S]\), primitive; \(\Gamma_c=\{F_c=0\}\subset\mathbf P^2\). A board with a relation of magnitudes \(c\) on its \(D\)-axis is a point of \(\Gamma_c(\mathbf Q)\) with \(m>D+S>0\) and nine square cells.
+The condition "\(\pm c_-P_-\pm c_0P_0\pm c_+P_+=O\) for some signs" depends only on \((m:D:S)\) and is one polynomial equation, the Kummer relation among the abscissae \(A,B,C\) of \([c_i]P_i\) on \(E_1\): \((AB+AC+BC+1)^2=4(A+B+C)ABC\). For each of the 16 words below the Kummer form in the chart \(m=1\) is \(d^2s^zF_c(1,d,s)\) with one irreducible factor; \(F_c\in\mathbf Z[m,D,S]\) is the primitive form, \(\Gamma_c=\{F_c=0\}\subset\mathbf P^2\). This is a **value curve**: it forgets the signs of the ordinates and the square conditions. A board with a relation of magnitudes \(c\) on its \(D\)-axis is a point of \(\Gamma_c(\mathbf Q)\) with \(m>D+S\), \(D,S>0\) and nine distinct square cells; \((1:1:0)\) is a rational point of both curves of degree 73 and is not a board. For a word outside the list, "the factor of largest degree" would need an exhaustion of the components that are not sides; [Part 4](PART4.md) defines the reduced curve for every board word and proves its degree and its three sides.
 
 **Exact computation** (16 words: the nine smallest, both words of norm five, \((1,6,5)\), \((1,7,6)\), \((2,5,7)\), \((3,4,7)\), \((3,7,4)\)).
 \[
  \deg F_c=n_c:=2W-2-z,\qquad F_c\ \text{is even in }D .
 \]
-For \((2,3,5)\) and \((2,5,3)\): \(n_c=73\), in agreement with the curve report. The formula is **not proved here in general**; in §3 it is used for words on which it was not computed, and that is marked. [part3_curves.py](part3_curves.py) · [output](part3_curves.out) · [Kummer relation, heights tools](../effective/curves.py) · [Curve report](../profile-curves/PART2.md)
+For \((2,3,5)\) and \((2,5,3)\): \(n_c=73\), in agreement with the curve report. The general proof is in [Part 4, Theorem 1](PART4.md); in §3 the formulae are used for words on which the curve was not computed, and that is marked. [part3_curves.py](part3_curves.py) · [output](part3_curves.out) · [Kummer relation, heights tools](../effective/curves.py) · [Curve report](../profile-curves/PART2.md)
 
 ### 1.2 The three sides
 
@@ -49,77 +49,81 @@ and for odd \(c_0\): \(u=2(c_0^2-1)\), \(\deg G_c=c_-^2+c_+^2-1\); for even \(c_
 \]
 *Proof.* \(F_c(m,D,S)=0\), \(F_c\) has integer coefficients, and \(F_c\) is even in \(D\). \(\square\)
 
-Read prime by prime with the table, these are: the first digit of every phase (Theorem A of the first report), now including the constant; the cusp relation at the primes of \(D\), to the modulus \(D^2\); and a statement on the primes of the central root, which I have not seen in the other reports:
+Read prime by prime, with their hypotheses, these contain: at a good unit prime of the phase \(\epsilon\) not dividing \(C_\epsilon\), the first digit of that phase (Theorem A of the first report), and the constant; at a prime of \(D\) not dividing \(M_-M_0M_+\), the cusp relation to the modulus \(D^2\); and a statement on the primes of the central root:
 
 **Corollary 1.2 (proved here).** Let \(c_0\) be odd and \(p\mid e\), \(p\nmid2DS(S^2-D^2)\). Then \(p\equiv1\bmod4\), and \(\gcd(c_+\pm ic_-,\ \pi-1)\ne1\) in \(\mathbf Z[i]\) for the Frobenius \(\pi\) of \(E_D\) at \(p\) and one of the two signs. If \(c_-^2+c_+^2\) is prime it divides \(\#E_D(\mathbf F_p)\).
 
 *Proof.* Modulo \(p\): \(P_0=(0,0)\), \(x(P_-)=-x(P_+)\), \(y_-^2=-y_+^2\ne0\), so \(-1\) is a square and \(P_-=[\pm i]P_+\). The relation gives \(\alpha P_+=(0,0)\), \(\alpha=\pm c_+\pm ic_-\) of odd norm. \(E_D(\mathbf F_p)\cong\mathbf Z[i]/(\pi-1)\). If \(\alpha\) were prime to \(\pi-1\) it would act invertibly, and \(P_+\) would be the unique point with annihilator \((1+i)\), which is \((0,0)\); but \(x(P_+)=S\not\equiv0\). \(\square\)
 
-The constant \(A_c\) carries the part of Theorem A that is not a division polynomial. In the 16 words \(A_c=\pm2^a\cdot(\text{odd part of }\Delta\text{ of the zero phase, or }1)\): \(56\) for \((2,3,5)\) (\(\Delta=7\)), \(8\) for \((2,5,3)\) and \((1,6,5)\), \(40\) for \((1,7,6)\) and \((3,4,7)\), \(72\) for \((2,5,7)\), \(16\) for \((3,7,4)\). This agrees with the zero-phase entries of the table in Part 2, and with its dyadic column: for the two words of norm five \(\Psi_4,\Psi_6,\Psi_{10}\) have odd leading coefficients \(1,3,5\), so they are odd at \(m\) odd, \(D\) even, and the divisibility gives \(v_2(S)\le3\), hence \(v_2(S)=3\); for \((3,7,4)\) it allows \(v_2(S)=4\), the value in the table. **This is an independent derivation of those entries.** [Part 2, §2.2](PART2.md#22-the-table)
+The constant \(A_c\) carries the part of Theorem A that is not a division polynomial. With \(\Psi_j\) of positive leading coefficient and the normalisations \(F_{235}(1,0,0)=-840\), \(F_{253}(1,0,0)=120\), the constants are \(A_{235}=-56\) and \(A_{253}=8\); the sign depends on these conventions and plays no role in a divisibility. In the 16 words \(|A_c|=2^a\cdot(\text{odd part of }\Delta\text{ of the zero phase, or }1)\): \(56\) for \((2,3,5)\) (\(\Delta=7\)), \(8\) for \((2,5,3)\) and \((1,6,5)\), \(40\) for \((1,7,6)\) and \((3,4,7)\), \(72\) for \((2,5,7)\), \(16\) for \((3,7,4)\). For the two words of norm five \(\Psi_4,\Psi_6,\Psi_{10}\) have leading coefficients \(1,3,5\), so they are odd at \(m\) odd, \(D\) even, and the divisibility gives \(v_2(S)\le3\), hence \(v_2(S)=3\) with \(8\mid S\): **an independent derivation of that entry of the table in Part 2**, confirmed by the referee. Two conventions: \(K_c\) is taken primitive (for \((1,2,3)\) the displayed norm has content 4), and when two signed sums have the same absolute value the corresponding \(\Psi\) occurs squared (for \((1,1,4)\), \(\Psi_4^2\)): the phases are divisors counted with multiplicity and can share points. [Part 2, §2.2](PART2.md#22-the-table)
 
-### 1.3 The digits are the Taylor expansion
+### 1.3 The equation modulo powers of \(S\), and what it does not say
 
-**Proved here, in outline.** Write \(F_c(m,D,S)=\sum_{k\ge0}F_k(m,D)S^k\). The equation modulo \(S^{k+1}\) is
-\[
- F_0\equiv0\ (S),\qquad F_0/S\equiv-F_1\ (S),\qquad\dots
-\]
-At a unit prime \(p^s\,\|\,S\) of the phase \(\epsilon\) the point \(m/D\) is \(p\)-adically within \(p^{-s}\) of a root \(\xi_\tau\) of \(\Psi_{|C_\epsilon|}\), and the board lies on the branch of \(\Gamma_c\) through \((\xi_\tau,0)\). That branch is transversal to \(S=0\): along it \([C_\epsilon]P_0=-(c_-\epsilon_-T_-+c_+\epsilon_+T_+)\), and by Proposition 1 of the first report the right side has formal parameter \(-\Delta_\epsilon S/(2y_0)\) plus a term of order \(S^2\) with the factor \(3m^2-D^2\). So the congruences of the first report modulo \(p^{2s}\), \(p^{3s}\), \(p^{5s}\) are the first coefficients of that branch, and the range condition of its Corollary 1.2 is the statement of which coefficient leads. Taken over all primes of \(S\) at once they are the equation modulo \(S^2,S^3,\dots\).
+**Proved here; rewritten after the review.** Write \(F_c(m,D,S)=\sum_{k\ge0}F_k(m,D)S^k\). For integers with \(|S|>1\), the congruences \(F_c(m,D,S)\equiv0\bmod S^k\) for all \(k\) are equivalent to \(F_c(m,D,S)=0\). This is a tautology; its first step is the divisibility \(S\mid F_0\) of Proposition 1.2.
 
-**So the coupled test "one integer \(S\) for the four phases" is exactly: \(F_c(m,D,S)=0\).** The coupling is visible already modulo \(S^2\): the cofactor \(F_0(m,D)/S\), which contains the other three phase factors and the contents, is prescribed modulo \(S\) by \((m,D)\). There is no further condition to extract from the local identity: a triple \((m,D,S)\) satisfying all the digit congruences to all orders satisfies the equation.
+The relation with the digits of the first report is local and has hypotheses. At a good prime \(p^s\,\|\,S\) with unit cells, in the phase \(\epsilon\), the central mark satisfies \([C_\epsilon]P_0\equiv O\) to depth \(s+v_p(\Delta_\epsilon)\), in the range of the first report. **If moreover \(p\nmid C_\epsilon\)**, multiplication by \(C_\epsilon\) is an isomorphism of the formal group, \(m/D\) is within \(p^{-s}\) of the abscissa of a point of order dividing \(C_\epsilon\), and the board lies on the branch of \(\Gamma_c\) through that boundary point, which is transversal to \(S=0\); the congruences of the first report are then the first coefficients of that branch. **If \(p\mid C_\epsilon\) this fails.** The referee's example: the residual word \((41,44,45)\), \(p=13\), \(m=1\), \(D=2\), all ordinates aligned, \(C=130\), \(\Delta=4\). Then \([5]P_0\) has depth 1 and \([130]P_0\) depth 2, an exact local board has \(v_{13}(S)=2\) with nine square cells, and \(m/D\) is not within \(13^{-2}\) of any \(130\)-torsion abscissa. Divisibility of a division polynomial does not measure the distance to one of its roots when \(p\) divides the order.
 
-### 1.4 Sizes: the phases are determined by the row contents
+Further limits of a reading by Taylor coefficients: the local equation of a branch is determined only up to a unit, and multiplying by a unit changes the coefficients; a product vanishing to a given precision need not give that precision on a chosen factor; torsion orders of different phases can share points; the zero phase has no division polynomial; primes dividing both steps see the cusp and not a torsion point. So the equation of \(\Gamma_c\) contains the divisibilities of §1.2, and nothing here shows that it contains the signed local information of the first report at every prime. The test "one integer \(S\) for the four phases" is **not exhausted** by the value curve. [Referee's example and discussion](../../reviews/squares-depth/REVIEW-PART3.md#clear-defects)
+
+### 1.4 Sizes: the Gram relation
 
 **Proved here.** Let \(g_i=\gcd(M_i,D)\), \(N_\epsilon\) the phase factors, \(k_\epsilon=\tfrac12\log N_\epsilon\), \(K_S=\sum k_\epsilon\), \(L=\log e\).
 
 (a) \(\widehat h(P_i)=\tfrac12\log(M_i/g_i)+O(1)\), with an absolute constant: \(E_D\) is a twist of \(E_1\), the twist preserves the canonical height, on the fixed curve \(E_1\) the canonical height is half the height of the abscissa up to \(O(1)\) over \(\overline{\mathbf Q}\), and the abscissa is \(M_i/D\).
 
-(b) The relation gives \(2c_ic_jG_{ij}=c_k^2h_k-c_i^2h_i-c_j^2h_j\) for the Gram matrix of the marks. So **the Gram matrix of a deficient axis is determined by its three row contents.**
+(b) The relation gives \(2c_ic_jG_{ij}=c_k^2h_k-c_i^2h_i-c_j^2h_j\) for the Gram matrix of the marks, \(h_i=\widehat h(P_i)\). So **the Gram matrix of a deficient axis is determined by the three canonical heights of its marks**, that is by the three ratios \(M_i/g_i\) up to bounded real corrections.
 
 (c) The size model of the first report (refereed there) writes each pairing as \(2G_{ij}=-\sum_\epsilon\epsilon_i\epsilon_jk_\epsilon+a_{ij}\), with an archimedean term \(|a_{ij}|\le\tfrac12\log(m/S)+O(1)\) and bounded terms dropped. The four sign characters are independent, so
 \[
  4k_\epsilon=K_S-\sum_{i<j}\epsilon_i\epsilon_j\,(2G_{ij}-a_{ij}).
 \]
-**The masses of the four phases are determined by the three row contents, \(K_S\) and the archimedean terms.** In particular
+**The masses of the four phases are determined by the three mark heights, \(K_S\) and the three signed real terms \(a_{ij}\)** (the \(a_{ij}\) include the bounded dyadic and height corrections; with the real contribution alone the formula holds up to \(O(1)\)). The three row contents alone do not determine them. In particular
 \[
  \sum_\epsilon C_\epsilon^2\,k_\epsilon=W\,K_S+2\sum_ic_i^2\,\widehat h(P_i)+O\big(\|c\|^2\log(m/S)\big)+O(1).
 \]
-The zero phase has \(k_\epsilon=O(\log\|c\|)\), which is one linear equation among \(\log g_-,\log g_0,\log g_+,K_S\). [First report, §3.2](REPORT.md)
+The zero phase has \(k_\epsilon=O(\log\|c\|)\), which is one linear relation among the three mark heights, \(K_S\) and the real terms. The bounded terms cost \(O(\|c\|^2)\) in the weighted identity when the word varies. [First report, §3.2](REPORT.md) · [Height and pairing identities](../THEOREM.md#canonical-heights-and-the-gram-estimates)
 
-### 1.5 The unique leading-order profile
+### 1.5 The leading-order profile
 
-**Proved here from the standard height machine; asymptotic, the constant in \(O(\sqrt L)\) is not computed.** On the normalisation of \(\Gamma_c\), heights with respect to two divisors of the same degree differ by \(O(\sqrt h)+O(1)\) (their difference has degree zero). The board is a point of height \(\log m=2L\) with respect to a line. For a boundary point \(b\) on a side (a Galois orbit of them), the sum of \(v_p(\text{coordinate})\log p\) over the primes at which the board is \(p\)-adically close to \(b\) is the multiplicity of \(b\) on that side times the finite part of the height of \(b\), up to \(O(1)\) in total; the archimedean local height is bounded below and is large only if the real point \((D/m,S/m)\) is close to \(b\). Hence every mass of §1.2 is its multiplicity times \(2L/n_c\), minus an archimedean deficit, up to \(O(\sqrt L)\):
+**For the two words of norm five: refereed, asymptotic, no explicit constant. For other words: candidate numbers, see the scope below.** Let \(b_i\) be the ordinary multiplicity of \(\Gamma_c\) at the vertex \(M_i=D=0\) and \(b'_j\) at the vertex \(J_j:=m+jD=S=0\). Projection from a vertex has degree \(n_c\) minus that multiplicity, so the functions \(M_i/D\) and \(J_j/S\) have degrees \(n_c-b_i\) and \(n_c-b'_j\) on the normalisation; the intersection number with a side would not give this by itself, since a side can be tangent. For the two curves of degree 73 the multiplicities are \((b_-,b_0,b_+)=(6,16,48)\) and \((6,48,16)\), \((b'_j)=(1,1,1)\) (referee, by expansion at the six vertices); they equal \(2(c_i^2-1)\) and \(2-z\). Both curves are irreducible over \(\mathbf Q\) and have the smooth rational point \((1:1:0)\), hence are geometrically irreducible. A primitive board has hyperplane height \(2L\), and in the positive chart the heights of the two projections are exactly \(\log(M_i/g_i)\) and \(\log(J_j/g'_j)\). On an irreducible curve two divisor heights scaled to the same degree differ by \(O_c(\sqrt L+1)\). Hence, **up to \(O_c(\sqrt L+1)\) in each line**,
+\[
+ \widehat h(P_i)=\Big(1-\frac{b_i}{n_c}\Big)L,\qquad\log g_i=\frac{2b_i}{n_c}L+\log\frac{M_i}{m},\qquad\log g'_j=\frac{2b'_j}{n_c}L+\log\frac{J_j}{m}.
+\]
+The two step masses follow from the exact factorisations \(2K_D=\log D-\sum_i\log g_i\) and \(2K_S=\log S-\sum_j\log g'_j\), which contain the real deficits \(\log(m/D)\) and \(\log(m/S)\); the phase masses follow from §1.4 up to the same error and the signed real terms. **The real corrections are not bounded by \(\sqrt L\) and must be kept:** \(\log(M_-/m)\) is large and negative near \(S/m=1\), and the two deficits can be a positive proportion of \(L\). At zero leading deficit, \(\log(m/D),\log(m/S)=o(L)\), all normalised quantities converge along any unbounded sequence to
 \[
 \begin{aligned}
- \log N_\epsilon&=\frac{C_\epsilon^2-4}{n_c}L,&\log g'_j&=\frac{2(2-z)}{n_c}L,&K_S&=\Big(1-\frac{3(2-z)}{n_c}\Big)L,\\
+ \log N_\epsilon&=\frac{\max(C_\epsilon^2-4,0)}{n_c}L,&\log g'_j&=\frac{2(2-z)}{n_c}L,&K_S&=\Big(1-\frac{3(2-z)}{n_c}\Big)L,\\
  \log g_i&=\frac{4(c_i^2-1)}{n_c}L,&\log D_K&=\frac{2(4-z)}{n_c}L,&\widehat h(P_i)&=\Big(1-\frac{2(c_i^2-1)}{n_c}\Big)L .
 \end{aligned}
 \]
-(The first vanishes for \(|C_\epsilon|=2\): the empty phases of Theorem A.) The deficits are \(\log(m/S)\), taken from the one boundary point of \(S=0\) that the real point approaches, and \(\log(m/D)\) likewise on \(D=0\); each is at most the multiplicity of that point times \(2L/n_c\). When \(S\) and \(D\) are both \(m^{1-o(1)}\) the profile has no free parameter. In that case the limiting height form on the marked lattice is
+(The first is zero for \(|C_\epsilon|\le2\): the zero phase and the empty phases of Theorem A.) The limiting height form on the marked lattice needs only the three mark heights, so it holds with real deficits:
 \[
  n_c\,\widehat h(v)/L\ \to\ 2\big(W|v|^2-(c\cdot v)^2\big)-\sum_{C_\epsilon=0}(\sigma_\epsilon\cdot v)^2,\qquad\sigma_\epsilon=(\epsilon_-,1,\epsilon_+),
 \]
 in the basis in which the relation has positive coefficients: for \(z=0\) the marks behave like the projections of an orthonormal basis to \(c^\perp\).
 
-**Two checks of the multiplicities (exact).** (i) The profile satisfies the Gram relation of §1.4 identically: with the masses above, \(2h_ic_i+c_iK_S=\sum_\epsilon\epsilon_ik_\epsilon C_\epsilon\) reduces to \(c_i(6W-4c_i^2-8)=2c_i(3W-2c_i^2-4)\). This ties the multiplicities on \(S=0\) (phases) to those on \(D=0\) (row contents), which were computed separately. Verified with exact fractions on all 14,560 full-support residual words. (ii) The two sides meeting at a vertex give the same mass: \(g_0=\gcd(m,D)\) has multiplicity \(2(c_0^2-1)\) on \(D=0\) and on \(m=0\) (odd \(c_0\)), and \(g'_0=\gcd(m,S)\) has \(2-z\) on both.
+**Scope.** For the other words of the 14,560 the displayed numbers are *candidates*. The multiplicities \(2(c_i^2-1)\), \(2-z\) and the degree are proved for every board word in [Part 4](PART4.md); the comparison of heights needs the curve to be irreducible, which is computed on 17 words. No bound for an archimedean deficit is claimed: a Galois orbit of boundary points of degree \(f\) and local multiplicity \(r\) has degree \(fr\), and no approximation argument is given here. Part 4 gives an explicit error term.
 
-**The size model at the profile (exact fractions for the equalities, floating point for the inequalities).** The profile was inserted in the linear model of the first report at its strongest level (all refereed inequalities and Theorems A and B), for every full-support residual word:
+**Two checks of the candidate numbers (exact; they are identities among numbers and do not measure a board).** (i) The profile satisfies the Gram relation of §1.4 identically: with the masses above, \(2h_ic_i+c_iK_S=\sum_\epsilon\epsilon_ik_\epsilon C_\epsilon\) reduces to \(c_i(6W-4c_i^2-8)=2c_i(3W-2c_i^2-4)\). This ties the multiplicities on \(S=0\) (phases) to those on \(D=0\) (row contents), which were computed separately. Verified with exact fractions on all 14,560 full-support residual words. (ii) The two sides meeting at a vertex give the same mass: \(g_0=\gcd(m,D)\) has multiplicity \(2(c_0^2-1)\) on \(D=0\) and on \(m=0\) (odd \(c_0\)), and \(g'_0=\gcd(m,S)\) has \(2-z\) on both.
+
+**The size model at the candidate point (exact fractions for the equalities, floating point for the inequalities; the referee repeated every row, and every lattice row of the semidefinite model, in exact integer arithmetic).** The profile was inserted in the linear model of the first report at its strongest level (all refereed inequalities and Theorems A and B), for every full-support residual word:
 
 | words | Gram relation and identity of §1.4 fail | equalities of the model fail | words with a violated inequality |
 |---:|---:|---:|---:|
 | 14,560 | 0 | 0 | 0 |
 
-Equality holds in the rows that are identities at the profile (\(\sum h_i=2+K_D\) when \(\log D=2L\); \(k_\epsilon=0\) for \(|C_\epsilon|\le2\); zero archimedean terms), and in the floor \(\widehat h\ge K_D\), which the profile attains exactly when \(z=0\) and two magnitudes are equal (188 words, for instance \((1,1,38)\) and \((4,7,7)\)): \(n_c\widehat h(v)/L\ge4-6/W\) for every lattice vector, and \(=2|c\times v|^2\ge4\) for \(z=0\). For the words of norm at most ten the smallest remaining slack is listed in §3; for \((2,3,5)\) it is \(3/73\), the three column contents. [part3_profile.py](part3_profile.py) · [output](part3_profile.out)
+Equality holds in the variable bound \(h_i\le1\) for the 832 words with a coefficient \(\pm1\), in the rows that are identities at the profile (\(\sum h_i=2+K_D\) when \(\log D=2L\); \(k_\epsilon=0\) for \(|C_\epsilon|\le2\); zero archimedean terms), and in the floor \(\widehat h\ge K_D\), which the profile attains exactly when \(z=0\) and two magnitudes are equal (188 words, for instance \((1,1,38)\) and \((4,7,7)\)): \(n_c\widehat h(v)/L\ge4-6/W\) for every lattice vector, and \(=2|c\times v|^2\ge4\) for \(z=0\). For the words of norm at most ten the smallest remaining slack is listed in §3; for \((2,3,5)\) it is \(3/73\), the three column contents. [part3_profile.py](part3_profile.py) · [output](part3_profile.out)
 
-**Consequence.** The profile is the shape that any board of the word has, up to \(O(\sqrt L)\), and none of the size inequalities available (the refereed estimates and Theorems A and B, as collected in the model) fails at it. So these inequalities, in any combination, exclude no full-support residual word at leading order. An inequality outside the model that failed at the profile by a margin proportional to \(L\) would exclude the word for all large \(e\); I know of none. Otherwise an exclusion by sizes has to come from the error term, for which no bound is computed here; for the 188 words on the floor it would be decided there.
+**Consequence, and its scope.** The candidate point at zero real deficit is a simultaneous witness for the linear model and for every lattice row: no combination of the listed inequalities is infeasible, for any of the 14,560 words. This is a statement about the formal model. It imposes neither one set of integer square roots and prime powers nor the exact real and local identities at finite height. For the two words of norm five it is also the limit shape of any unbounded sequence of boards with zero leading deficit; with real deficits the corrections of the first display enter, and a violation of some further inequality at the zero-deficit point would not by itself exclude all large boards. An inequality outside the model that failed by a margin proportional to \(L\) for all admissible real corrections would exclude the word for large \(e\); I know of none.
 
 ### 1.6 What the relaxations dropped
 
 Against the exact statement, the linear and semidefinite models of the first report dropped:
 
-1. **Equalities.** They kept \(K_D\le h_i\le1\), \(\sum h_i\ge2+K_D\), \(k_\epsilon\ge0\). The truth is \(h_i=L-\tfrac12\log g_i\), \(\sum_\epsilon\log N_\epsilon+\sum_j\log g'_j=\log S\), \(\sum_i\log g_i+\log D_K=\log D\), and one fixed value for each of these masses. Their feasible set is a polytope of positive dimension; the truth is one point of it, with two archimedean parameters.
+1. **Equalities.** They kept \(K_D\le h_i\le1\), \(\sum h_i\ge2+K_D\), \(k_\epsilon\ge0\). The truth is \(h_i=\tfrac12\log(M_i/g_i)+O(1)\), \(\sum_\epsilon\log N_\epsilon+\sum_j\log g'_j=\log S\), \(\sum_i\log g_i+\log D_K=\log D\), and, on an irreducible curve, one leading value for each content. Their feasible set is a polytope of positive dimension; the truth is one point of it, with two archimedean parameters.
 2. **The row contents and the central root.** The models had no variable for \(g_i\) or for the factorisation of \(m\). The contents carry most of \(D\): for \((2,3,5)\), \(g_-g_0g_+\approx D^{70/73}\).
-3. **Atoms.** A mass is a product of prime powers, and the primes are restricted: a unit prime of \(S\) is at least 11 and has a central order dividing \(C_\epsilon\); a prime of \(g_i\) needs a point of order dividing \(c_i\) with rational abscissa on a twist of \(E_1\) modulo \(p\); a prime of \(D_K\) divides \(K_c(m,S)\); a prime of \(e\) satisfies Corollary 1.2. The models used real numbers.
-4. **Digits.** The models contain no congruence. All of them are in \(F_c=0\) (§1.3).
+3. **Atoms.** A mass is a product of prime powers, and the primes are restricted: a good unit prime of \(S\) is at least 11 and has a central order dividing \(C_\epsilon\) (primes dividing both steps, such as 5 and 7, can have unit cells); a prime of \(g_i\) needs a point of order dividing \(c_i\) with rational abscissa on a twist of \(E_1\) modulo \(p\); a prime of \(D\) prime to \(M_-M_0M_+\) divides \(K_c(m,S)\); a prime of \(e\) satisfies Corollary 1.2. The models used real numbers.
+4. **Digits.** The models contain no congruence (§1.3 for what the equation does and does not contain).
 5. **The nine squares.** Each column is a progression of three squares with difference \(S\), so \(S=4k_j^2p_jq_j(p_j^2-q_j^2)\) in three ways, and likewise \(D\) in three ways by rows. The size models used this only through the Gram estimates.
 
 ## 2. The two words of norm five
@@ -132,7 +136,7 @@ Orientation: the coefficient 2 is on \(P_-=(m-S,\cdot)\); the list word also sta
 |---|---|---|
 | signed sums; zero phase | \(10,6,0,-4\); \(\Delta=7\) | \(10,6,4,0\); \(\Delta=1\) |
 | \(\deg F_c\); \(F_c(1,0,0)\) | 73; \(-840\) | 73; \(120\) |
-| side \(S=0\) | \(56\,m(m^2-D^2)\,\Psi_4\Psi_6\Psi_{10}\) | \(8\,m(m^2-D^2)\,\Psi_4\Psi_6\Psi_{10}\) |
+| side \(S=0\) | \(-56\,m(m^2-D^2)\,\Psi_4\Psi_6\Psi_{10}\) | \(8\,m(m^2-D^2)\,\Psi_4\Psi_6\Psi_{10}\) |
 | side \(D=0\) | \(m^{16}(m-S)^{6}(m+S)^{48}K\), \(K=81S^3-378S^2m+1201Sm^2-840m^3\) | \(m^{48}(m-S)^{6}(m+S)^{16}K\), \(K=625S^3-250S^2m-431Sm^2+120m^3\) |
 | side \(m=0\) | \(D^{16}\,S\,G^2\), \(G\) irreducible of degree 28 | \(D^{48}\,S\,G^2\), \(G\) irreducible of degree 12 |
 | \(\alpha=c_+\pm ic_-\); its norm | \(5\pm2i\); 29 | \(3\pm2i\); 13 |
@@ -150,8 +154,8 @@ Here \(\Psi_4=(m^2+D^2)(m^4-6m^2D^2+D^4)\), \(\deg\Psi_6=16\), \(\deg\Psi_{10}=4
 A board with this word is a triple \((m,D,S)\), \(m=e^2\), with nine square cells and:
 
 1. **The equation.** \(F_{235}(m,D,S)=0\).
-2. **The step \(S\).** \(S\mid56\,m(m^2-D^2)\Psi_4(m,D)\Psi_6(m,D)\Psi_{10}(m,D)\). Hence \(v_2(S)=3\). \(v_3(S)=1\), with 3 in the phase \(C=6\) (Part 2; consistent: the leading coefficient of \(\Psi_6\) is 3 and \(3\mid D\)). The prime 7 can divide \(S\) only together with a cell. Every other prime power \(p^s\,\|\,S\) with unit cells has \(p\ge11\) and divides one of \(\Psi_4,\Psi_6,\Psi_{10}\) at \((m,D)\), to the exponent \(s+v_p(\Delta_\epsilon)\) in the range of the first report. Sizes: \(N_{10}\approx m^{48/73}\), \(N_6\approx m^{16/73}\), \(N_4\approx m^{6/73}\), each column content \(\approx m^{1/73}\).
-3. **The step \(D\).** \(D^2\mid m^{16}(m-S)^6(m+S)^{48}\,(81S^3-378S^2m+1201Sm^2-840m^3)\). Every prime of \(D_K\) divides the cubic form to at least twice its exponent in \(D\). Sizes: \(g_-\approx m^{6/73}\), \(g_0\approx m^{16/73}\), \(g_+\approx m^{48/73}\), \(D_K\approx m^{3/73}\).
+2. **The step \(S\).** \(S\mid56\,m(m^2-D^2)\Psi_4(m,D)\Psi_6(m,D)\Psi_{10}(m,D)\). Hence \(v_2(S)=3\). \(v_3(S)=1\), with 3 in the phase \(C=6\) (Part 2; the divisibility alone does not distinguish the phase of 3). A **good** prime power \(p^s\,\|\,S\) with unit cells has \(p\ge11\) and divides one of \(\Psi_4,\Psi_6,\Psi_{10}\) at \((m,D)\); for \(p\nmid C_\epsilon\) it does so to the exponent \(s+v_p(\Delta_\epsilon)\) in the range of the first report. Primes dividing both steps are different: 5 and 7 can divide \(S\) and \(D\) with all nine cells units (exact local boards of the referee: \(m=1\), \(D=7\), \(S=7u\), \(u\equiv2\bmod7\), the zero phase with \(\Delta=-7\); and \(D=5\), \(S=5u\), \(u\equiv3\bmod5\)). Leading sizes at zero real deficit: \(N_{10}\approx m^{48/73}\), \(N_6\approx m^{16/73}\), \(N_4\approx m^{6/73}\), each column content \(\approx m^{1/73}\).
+3. **The step \(D\).** \(D^2\mid m^{16}(m-S)^6(m+S)^{48}\,(81S^3-378S^2m+1201Sm^2-840m^3)\). Every prime of \(D\) prime to \(M_-M_0M_+\) divides the cubic form to at least twice its exponent in \(D\); for this word the same holds at every prime of \(D_K\) (referee, by the content lemma of the full-support report: partial row content would need \(p=5\) in an end row, which is impossible here). Leading sizes: \(g_-\approx m^{6/73}(M_-/m)\), \(g_0\approx m^{16/73}\), \(g_+\approx m^{48/73}\), and \(D_K\approx m^{3/73}\,(D/m)(m/M_-)\).
 4. **The prime 43.** \(43\mid D_K\): the only residue disc of the curve report at 43 is \((D/m,S/m)\equiv(0,3)\), which is the boundary point of the side \(D=0\) at the root \(\rho\equiv3\) of the cubic (\(K(1,3)=1548=36\cdot43\)); its refinement \(S/m\equiv1078\bmod43^2\) is the lift of that root, as item 3 requires (checked: the root above 3 modulo \(43^2\) is 1078). So \(S/m\equiv\rho\bmod43^{2v_{43}(D)}\).
 5. **Row contents** (full-support report, as stated there): the content of the coefficient-2 row has its square dividing the ordinate of that mark; the primes of the content of the coefficient-3 row are \(\equiv1\bmod12\). Seen from the side \(D=0\): at a prime of \(g_i\) the ratio \(M_i/D\) reduces to the abscissa of a nonzero point of \(E_1[c_i]\); for the coefficient-5 row this needs a root of the 5-division polynomial modulo \(p\).
 6. **The central root.** Every prime \(p\mid e\) prime to \(2DS(S^2-D^2)\) is \(\equiv1\bmod4\) and has \(29\mid\#E_D(\mathbf F_p)\); the part of \(m\) made of such primes is \(\approx m^{56/73}\); \(\gcd(m,D)=g_0\), \(\gcd(m,S)\approx m^{1/73}\).
@@ -161,20 +165,20 @@ A board with this word is a triple \((m,D,S)\), \(m=e^2\), with nine square cell
 
 ### 2.3 What remains for \((2,5,3)\)
 
-The same list with: \(S\mid8\,m(m^2-D^2)\Psi_4\Psi_6\Psi_{10}(m,D)\), so again \(v_2(S)=3\), \(v_3(S)=1\) in the phase \(C=6\), and no prime in the zero phase; \(D^2\mid m^{48}(m-S)^6(m+S)^{16}(625S^3-250S^2m-431Sm^2+120m^3)\); row contents \(g_-\approx m^{6/73}\), \(g_0\approx m^{48/73}\), \(g_+\approx m^{16/73}\), the primes of the coefficient-3 row \(\equiv1\) or \(23\bmod24\) (full-support report); every prime of \(e\) prime to \(2DS(S^2-D^2)\) is \(\equiv1\bmod4\) with \(13\mid\#E_D(\mathbf F_p)\), and that part of \(m\) is \(\approx m^{24/73}\); heights \((67,25,57)L/73\).
+The corresponding list: \(S\mid8\,m(m^2-D^2)\Psi_4\Psi_6\Psi_{10}(m,D)\), so again \(v_2(S)=3\); \(v_3(S)=1\) in the phase \(C=6\) (Part 2); the zero phase has \(\Delta=1\). \(D^2\mid m^{48}(m-S)^6(m+S)^{16}(625S^3-250S^2m-431Sm^2+120m^3)\), and every prime of \(D\) prime to \(M_-M_0M_+\) divides the cubic to at least twice its exponent in \(D\). **This does not extend to every prime of \(D_K\):** at 5, with partial content in the central row, the referee's exact local board (\(S=1\), \(D=125\), \(m=25u^2\), \(u\equiv2\bmod5\)) has \(v_5(K)=5<2v_5(D)=6\). The shared prime 5 can also divide \(S\) with unit cells (\(D=5\), \(S=5u\), \(u\equiv4\bmod5\)). Row contents at zero deficit: \(g_-\approx m^{6/73}(M_-/m)\), \(g_0\approx m^{48/73}\), \(g_+\approx m^{16/73}\); the primes of the coefficient-3 row are \(\equiv1\) or \(23\bmod24\) (full-support report); every prime of \(e\) prime to \(2DS(S^2-D^2)\) is \(\equiv1\bmod4\) with \(13\mid\#E_D(\mathbf F_p)\), and that part of \(m\) is \(\approx m^{24/73}\); heights \((67,25,57)L/73\).
 
-The discs of the curve report are of two kinds. At 43 they are \((D/m,S/m)\equiv(\pm20,20)\), interior points: nothing in this part applies beyond the equation. At 11 they are \((\pm3,0)\): **every \((2,5,3)\)-board has \(11\mid S\)**, and since \(E_D(\mathbf F_{11})\cong\mathbf Z/2\times\mathbf Z/6\) for every \(D\), the central mark has order 3 or 6 there, so 11 is a unit prime of the phase \(C=6\) (the three rows are \((9,1,4)\) modulo 11). The discs at 67 and 283 are interior.
+The discs of the curve report are of two kinds. At 43 they are \((D/m,S/m)\equiv(\pm20,20)\), interior points: nothing in this part applies beyond the equation. At 11 they are \((\pm3,0)\): **every \((2,5,3)\)-board has \(11\mid S\)**, and since \(E_D(\mathbf F_{11})\cong\mathbf Z/2\times\mathbf Z/6\) for every \(D\), the central mark, being a double, has order 3 there, so 11 is a unit prime of the phase \(C=6\) (the three rows are \((9,1,4)\) modulo 11). The discs at 67 and 283 are interior.
 
 ### 2.4 Is there a contradiction?
 
 **No.** Each condition is met by the others:
 
 - the sizes of §2.1 satisfy the Gram identity and every inequality of the size model (§1.5), the tightest being the column contents;
-- the 43-adic disc of \((2,3,5)\) is a point of the side \(D=0\) and needs \(D_K\ge43\), which the profile provides (\(D_K\approx m^{3/73}\)); with an explicit error term this would be a lower bound for \(e\) of the shape \(\tfrac{6}{73}L+O(\sqrt L)\ge\log43\), and without one it is nothing;
+- the 43-adic disc of \((2,3,5)\) is a point of the side \(D=0\) and forces \(43\mid D\); the asymptotic size of \(D_K\) is \(m^{3/73}\) times the real factor \((D/m)(m/M_-)\), up to \(e^{O(\sqrt L)}\) with no computed constant, so this gives no effective bound and no board;
 - the row-content restrictions concern the primes of the contents, and the profile requires nontrivial contents exactly in the rows with \(|c_i|\ge2\): "\(|c_i|=1\Rightarrow g_i=1\)" of the full-support report is the multiplicity \(2(c_i^2-1)=0\);
 - the dyadic and triadic digits are contained in the constants and leading coefficients of the side \(S=0\) (§1.2).
 
-So the coupled test does not exclude \((2,3,5)\) or \((2,5,3)\). What it produces is the reduction of the depth route to the curves \(\Gamma_{235}\), \(\Gamma_{253}\): every digit and every size is a statement about one of their rational points. The curve report finds their quotients of least genus to be of genus 25 with no certified rank; that is where an exclusion has to come from.
+So the coupled test, as carried out here, does not exclude \((2,3,5)\) or \((2,5,3)\). It reduces the *value* conditions to the curves \(\Gamma_{235}\), \(\Gamma_{253}\), whose quotients of least genus the curve report finds to be of genus 25 with no certified rank. It does not show that the depth route is exhausted: the square-cell lift, the signs and the simultaneous factors lie outside the value curve (the sign-unit test at 17 of the fibration report excludes a local chart that passes the axial relation test).
 
 ## 3. The words of norm at most ten
 
@@ -214,7 +218,7 @@ So the coupled test does not exclude \((2,3,5)\) or \((2,5,3)\). What it produce
 
 The three two-support words \((0,5,1)\), \((0,5,7)\), \((1,0,7)\) are not in the table: with one coefficient zero the relation involves two marks, the relation curve is rational (\(S\) is a rational function of \(m/D\)) and the boundary structure is different. Two of them are reported excluded elsewhere.
 
-Reading: for every word with a zero phase the lattice has a vector of height \(6L/n\) and \(D_K\approx m^{3/n}\); the row of the largest coefficient carries a content of size \(m^{2(c_i^2-1)/n}\), which is \(m^{48/73}\) for the two words of norm five; the phase of the largest signed sum carries most of \(S\). None of these is in conflict with a refereed inequality.
+Reading (candidate numbers at zero real deficit; proved asymptotics only on irreducible curves): for every word with a zero phase the lattice has a vector of height \(6L/n\) and \(D_K\approx m^{3/n}\); the row of the largest coefficient carries a content of size \(m^{2(c_i^2-1)/n}\), which is \(m^{48/73}\) for the two words of norm five; the phase of the largest signed sum carries most of \(S\). None of these is in conflict with a refereed inequality.
 
 ## 4. Files, reproduction, evidence
 
@@ -227,20 +231,20 @@ nice -n 19 python3 -B squares/depth/part3_profile.py
 
 | Claim | Level |
 | --- | --- |
-| Degree \(2W-2-z\), evenness in \(D\), the three side factorisations, the constants \(A_c\), \(B_c=1\) | exact computation on 16 words; not proved in general |
-| Proposition 1.2 | proved here (immediate from the equation) |
-| Corollary 1.2 (primes of \(e\)) | proved here, unrefereed |
-| §1.3 (digits as Taylor coefficients) | proved here in outline, from Proposition 1 of the first report (refereed) |
-| §1.4 (a)–(c) | proved here; (c) uses the pairing decomposition of the size model (refereed in the first review) |
-| §1.5 profile | standard height machine; asymptotic, error constant not computed; unrefereed |
-| Gram relation at the profile | algebraic identity; exact check on 14,560 words |
-| Size model at the profile | 0 violations on 14,560 words; inequalities in floating point with margins listed |
+| Degree \(2W-2-z\), evenness in \(D\), the three side factorisations, the constants \(A_c\), \(B_c=1\) | exact computation on 16 words; for the two words of norm five confirmed by the referee's independent construction; general proof in Part 4 |
+| Proposition 1.2 | proved here, refereed |
+| Corollary 1.2 (primes of \(e\)) | proved here, refereed |
+| §1.3 | rewritten after the review: the first version's claim that the Taylor coefficients carry the signed local digits at every prime was false (13-adic example) |
+| §1.4 (a)–(c) | exact identities; refereed in the corrected form (mark heights, \(K_S\), signed real terms) |
+| §1.5 profile | for the two words of norm five: refereed, asymptotic, no explicit constant; for other words: candidate numbers |
+| Gram relation at the candidate point | algebraic identity among candidate numbers; exact check on 14,560 words |
+| Size model at the candidate point | 0 violations on 14,560 words; repeated by the referee in exact arithmetic, including every lattice row |
 | §2.2–2.3 items 4, 5 and the discs | quoted from the curve and full-support reports at their own evidence levels; the identification of the 43-adic disc of \((2,3,5)\) with a boundary point is checked here |
 | §3 table beyond the first seven rows | formulae, not recomputed curves |
 
 **Cross-checks kept in the replay.** \(F_c(1,0,0)=-840,\ 120\) against the curve report; the constants \(A_c\) against the zero-phase and dyadic columns of Part 2; the 43-adic root 1078; the Gram identity, which links two sides computed separately.
 
-**Not done.** A general proof of the degree and side formulae. An explicit constant in \(O(\sqrt L)\); with one, items such as \(D_K\ge43\) would give lower bounds for \(e\), and the 188 words on the floor \(\widehat h\ge K_D\) could be examined. The two-support words. The side \(m=0\) for even \(c_0\) is computed only on three small words.
+**Not done here.** An explicit constant in \(O(\sqrt L)\) (Part 4 gives one on irreducible curves). Irreducibility of \(\Gamma_c\) beyond the computed words. The two-support words. The side \(m=0\) for even \(c_0\) is computed only on three small words here.
 
 **Open.** Any exclusion of \((2,3,5)\) or \((2,5,3)\).
 
@@ -248,4 +252,3 @@ nice -n 19 python3 -B squares/depth/part3_profile.py
 
 1. Use Proposition 1.2 and Corollary 1.2 as sieve conditions in the curve work on the two words: \(43\mid D\) and the cubic congruence modulo \(43^2\) for \((2,3,5)\); \(11\mid S\) in the phase \(C=6\) for \((2,5,3)\); \(29\) (resp. \(13\)) dividing \(\#E_D(\mathbf F_p)\) at the primes of \(e\).
 2. If an effective comparison of heights on \(\Gamma_c\) is wanted, do it on the genus-25 quotient, where the degrees are smaller.
-3. The depth route has no further door: the remaining work on these words is on the curves.
