@@ -63,8 +63,10 @@ quit
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--gp", default="gp")
+    parser.add_argument("--n", type=int, nargs="+",
+                        default=(205,221,438,445,582,646,791,799,901,943,959,1158,1205,3805))
     args = parser.parse_args()
-    for n in (205,221,438,445,582,646,791,799,901,943,959,1158,1205,3805):
+    for n in args.n:
         print(json.dumps(derivative(args.gp, n), separators=(",",":")))
 
 

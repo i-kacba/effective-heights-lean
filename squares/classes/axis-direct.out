@@ -1,0 +1,36 @@
+radius 2 classes 33 prefix 4 large 53 61
+direct residue vectors 2046
+class 1254 labels 62 stages 4 0 0 exact 0
+class 2605 labels 62 stages 2 0 0 exact 0
+class 2774 labels 62 stages 1 0 0 exact 0
+class 3502 labels 62 stages 4 0 0 exact 0
+class 4199 labels 62 stages 9 3 0 exact 0
+class 4669 labels 62 stages 9 0 0 exact 0
+class 4895 labels 62 stages 14 0 0 exact 0
+class 6286 labels 62 stages 2 0 0 exact 0
+class 6671 labels 62 stages 49 14 0 exact 0
+class 7230 labels 62 stages 40 0 0 exact 0
+class 7766 labels 62 stages 0 0 0 exact 0
+class 8005 labels 62 stages 5 0 0 exact 0
+class 9015 labels 62 stages 184 5 0 exact 0
+class 9430 labels 62 stages 1 0 0 exact 0
+class 9654 labels 62 stages 10 2 0 exact 0
+class 10199 labels 62 stages 16 0 0 exact 0
+class 10549 labels 62 stages 3 0 0 exact 0
+class 11005 labels 62 stages 86 2 0 exact 0
+class 11029 labels 62 stages 16 0 0 exact 0
+class 12166 labels 62 stages 1 0 0 exact 0
+class 12270 labels 62 stages 52 1 0 exact 0
+class 12534 labels 62 stages 44 1 0 exact 0
+class 12935 labels 62 stages 7 0 0 exact 0
+class 13317 labels 62 stages 266 5 0 exact 0
+class 14965 labels 62 stages 8 0 0 exact 0
+class 15655 labels 62 stages 14 1 0 exact 0
+class 16151 labels 62 stages 38 0 0 exact 0
+class 16206 labels 62 stages 109 3 0 exact 0
+class 16887 labels 62 stages 81 2 1 exact 0
+class 17958 labels 62 stages 91 7 0 exact 0
+class 18221 labels 62 stages 3 0 0 exact 0
+class 19046 labels 62 stages 4 0 0 exact 0
+class 19726 labels 62 stages 5 0 0 exact 0
+total 1178 46 1 direct 1
