@@ -1,0 +1,6 @@
+exact maximum pair determinant (s = 1 optimal): 109 witness ((-11, -7), (-3, 8))
+the quoted nine vectors all have height < 97 at t = -49/100, s = 1
+grid check over s in [1,2], t in [-1/2,1/2]: pairs with det >= 110 found: 0
+family N = 2..40: h = 1+81N^2, q_row = 4N^2, q_col = 36N^2, Delta = 8N-1, word (4N, -(8N-1), 4N-1), distinct, no opposites, generates Z^2, h/q < 100: all verified
+quoted family vs h < q_row + q_col + 4.669: violated for all N
+centred variant v_ij = (1, a_i + b_j), a = (-N,0,N), b = (-(3N+1),0,3N+1): distinct, no opposites, generates Z^2, mu = 1, h/q < 100, q >= 1/2, h < q_row + q_col + 4.669, Delta = 8N+2: verified N = 2..40

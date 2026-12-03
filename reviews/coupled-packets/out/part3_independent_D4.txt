@@ -1,0 +1,9 @@
+frame (1, 0) (1, 4): boards 67984, orbit keys 1214
+frame (1, 0) (3, 4): boards 67984, orbit keys 1214
+frame (1, 0) (0, 4): boards 166432, orbit keys 598
+frame (1, 0) (2, 4): boards 1857744, orbit keys 15032
+frame (2, 0) (1, 2): boards 1857744, orbit keys 15032
+frame (4, 0) (0, 1): boards 166432, orbit keys 598
+frame (2, 0) (0, 2): boards 4690560, orbit keys 15032
+Delta=4: orbits before sign screen 15630, after 11938
+elapsed 6687 s

@@ -1,0 +1,2 @@
+epsilon=1: admissible good 20, small 3, formal slopes [(1, 0)]; W reduces to O in all: True; X does not: True
+epsilon=-1: admissible good 20, small 3, formal slopes [(1, 0)]; W reduces to O in all: True; X does not: True

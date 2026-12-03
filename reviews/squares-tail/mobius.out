@@ -1,0 +1,4 @@
+q=3: 96 branch points; Mobius maps preserving the set: 8
+q=5: 288 branch points; Mobius maps preserving the set: 8
+ALL PASS: the set stabiliser is the dihedral group of order 8 for q = 3, 5
+# wall 83.5s, peak RSS 43 MiB

@@ -1,0 +1,12 @@
+group order 64, subgroups 569
+q=3: min positive quotient genus 1 (claim (q^2-5)/4 = 1), attained by 1 subgroup(s); within the sign group 3 (= (q^2-3)/2 = 3); middle-square quotient genera [1]; t-line intermediate bound holds: True; degree bound m >= 8(q^2-1)/(g+7) holds for all quotients: True
+   quotient genera with multiplicity (smallest 8): [(0, 10), (1, 1), (2, 3), (3, 6), (4, 16), (5, 1), (6, 5), (7, 18)]
+q=5: min positive quotient genus 5 (claim (q^2-5)/4 = 5), attained by 1 subgroup(s); within the sign group 11 (= (q^2-3)/2 = 11); middle-square quotient genera [5]; t-line intermediate bound holds: True; degree bound m >= 8(q^2-1)/(g+7) holds for all quotients: True
+   quotient genera with multiplicity (smallest 8): [(0, 10), (5, 1), (6, 3), (11, 6), (12, 16), (17, 1), (18, 3), (22, 2)]
+q=7: min positive quotient genus 11 (claim (q^2-5)/4 = 11), attained by 1 subgroup(s); within the sign group 23 (= (q^2-3)/2 = 23); middle-square quotient genera [11]; t-line intermediate bound holds: True; degree bound m >= 8(q^2-1)/(g+7) holds for all quotients: True
+q=9: min positive quotient genus 19 (claim (q^2-5)/4 = 19), attained by 1 subgroup(s); within the sign group 39 (= (q^2-3)/2 = 39); middle-square quotient genera [19]; t-line intermediate bound holds: True; degree bound m >= 8(q^2-1)/(g+7) holds for all quotients: True
+q=11: min positive quotient genus 29 (claim (q^2-5)/4 = 29), attained by 1 subgroup(s); within the sign group 59 (= (q^2-3)/2 = 59); middle-square quotient genera [29]; t-line intermediate bound holds: True; degree bound m >= 8(q^2-1)/(g+7) holds for all quotients: True
+q=13: min positive quotient genus 41 (claim (q^2-5)/4 = 41), attained by 1 subgroup(s); within the sign group 83 (= (q^2-3)/2 = 83); middle-square quotient genera [41]; t-line intermediate bound holds: True; degree bound m >= 8(q^2-1)/(g+7) holds for all quotients: True
+q=15: min positive quotient genus 55 (claim (q^2-5)/4 = 55), attained by 1 subgroup(s); within the sign group 111 (= (q^2-3)/2 = 111); middle-square quotient genera [55]; t-line intermediate bound holds: True; degree bound m >= 8(q^2-1)/(g+7) holds for all quotients: True
+q=29: min positive quotient genus 209 (claim (q^2-5)/4 = 209), attained by 1 subgroup(s); within the sign group 419 (= (q^2-3)/2 = 419); middle-square quotient genera [209]; t-line intermediate bound holds: True; degree bound m >= 8(q^2-1)/(g+7) holds for all quotients: True
+ALL PASS
