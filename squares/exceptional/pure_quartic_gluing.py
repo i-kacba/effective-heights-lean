@@ -15,9 +15,9 @@ CELLS = [(1,i,j) for i,j in product((-1,0,1),repeat=2)]
 PRIME = 1000003
 
 
-def chart():
+def chart(kept=range(9)):
     points = {}
-    for i,j in combinations(range(9),2):
+    for i,j in combinations(kept,2):
         P = canonical(cross(CELLS[i],CELLS[j]))
         points.setdefault(P,set()).update((i,j))
     # All lines have coefficient one on r, so t,z are coordinates
@@ -38,7 +38,7 @@ def chart():
             plus[3*j:3*j+3] = [-v for v in values]
             minus[3*j:3*j+3] = values
             edges.append((plus,minus,fix))
-    assert len(edges)==28 and sum(fix for _,_,fix in edges)==8
+    assert sum(fix for _,_,fix in edges)==len(kept)-1
     return points,edges
 
 

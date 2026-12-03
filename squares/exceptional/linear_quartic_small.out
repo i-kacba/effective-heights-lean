@@ -1,0 +1,1 @@
+{"range": [0, 4096], "counts": {"orbits": 3286, "identically_square": 214, "too_many_singular_points": 772, "forced_cell_line": 984, "full_modular_rank": 1307, "zero_system": 13}, "dimension": {}}

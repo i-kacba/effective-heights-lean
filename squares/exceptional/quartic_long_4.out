@@ -1,2 +1,9 @@
 SYSTEM degree 4 lead 4, 7200s, 3.5 GiB
 {"stage": "entries", "degree": 4, "lead": 4, "equation": "t^4 + r^3*c0 + r^2*t*c1 + r*t^2*c2 + t^3*c3 + r^2*c4 + r*t*c5 + t^2*c6 + r*c7 + t*c8 + c9"}
+{"stage": "determinant", "columns": [0, 1, 2, 3, 4]}
+
+Singular error: no more memory
+System 2165092k:2165092k Appl 2007792k/31623k Malloc 19k/0k Valloc 2039396k/31623k Pages 509849/0 Regions 1404:1404 Internal: 190440
+
+halt 14
+EXIT 14

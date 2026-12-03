@@ -10,9 +10,9 @@ from geometry_orbits import canonical, cross
 CELLS=[(1,i,j) for i,j in product((-1,0,1),repeat=2)]
 
 
-def graph():
+def graph(kept=range(9)):
     points={}
-    for i,j in combinations(range(9),2):
+    for i,j in combinations(kept,2):
         P=canonical(cross(CELLS[i],CELLS[j]))
         points.setdefault(P,set()).update((i,j))
     edges=[]
@@ -51,8 +51,9 @@ def transport(mask,permutation,points,edges):
             tree[j].append((i,sign))
         else:
             values.append((i,j,sign))
-    gauge={0:0}
-    pending=[0]
+    first=edges[0][0]
+    gauge={first:0}
+    pending=[first]
     while pending:
         i=pending.pop()
         for j,s in tree[i]:

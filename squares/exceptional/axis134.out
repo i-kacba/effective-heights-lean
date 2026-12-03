@@ -1,0 +1,1 @@
+{"profile": [1, 3, 4], "plane_degree": 49, "tangent_cubic": "-u**3/8 - 7*u**2*v/8 - 15*u*v**2/16 - 9*v**3/16", "gradient_intersection": "unit ideal", "arithmetic_genus": 99, "ordinary_pole_nodes": 23, "all_origin_delta": 3, "cover_genus": 73, "involution_fixed": 12, "plane_genus": 34}

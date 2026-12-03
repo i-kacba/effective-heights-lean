@@ -1,0 +1,6 @@
+{"input": "quartic_linear_verify.out", "isolated_cases": 5}
+{"input": "quartic_reconstruct_0.out", "isolated_cases": 29}
+{"input": "quartic_reconstruct_1.out", "isolated_cases": 21}
+{"input": "quartic_reconstruct_4.out", "family_mask": 113276, "possible_parameters": ["p - 2", "p"]}
+{"input": "quartic_reconstruct_4.out", "family_mask": 119883, "possible_parameters": ["p - 2/5", "p"]}
+{"input": "quartic_reconstruct_4.out", "isolated_cases": 26}
