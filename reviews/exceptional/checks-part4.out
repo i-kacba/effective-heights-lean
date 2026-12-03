@@ -1,0 +1,25 @@
+### part4_boundary_budget.py
+feasible signed supports by number of boundary edges: {0: 1, 4: 18, 6: 48, 7: 108, 8: 216, 9: 102}  total 493
+moving sets: {'one loop': 468, 'two loops': 144, 'two parallel nonloops': 144}
+degree-12 cross: Delta = -280000  traces [[-400, -400, -40], [-400, -400, -40], [-600, -600, -150]]
+degree-27 budget, boards checked per form: {'(2,0,2)': 715, '(2,-1,2)': 6937, '(2,b,3)': 0, '(2,b,>=4)': 'ok'}
+all assertions passed
+### part4_reference_check.py 700
+p = 727, #E(F_p) = 684
+rainbow   tau=O  : 576 reference points, 2880 labels, 2 surviving triples (mod independent cubic rotations)
+      [((-1, -1), (-1, -1), 'O'), ((-1, -1), (0, 0), 'O'), ((0, 0), (-1, -1), 'O')]
+      [((-1, 0), (-1, 0), 'O'), ((-1, 0), (0, 0), 'O'), ((0, 0), (-1, 0), 'O')]
+rainbow   tau=T  : 624 reference points, 2880 labels, 2 surviving triples (mod independent cubic rotations)
+      [((-1, -1), (-1, -1), 'T'), ((-1, -1), (0, 0), 'O'), ((0, 0), (-1, -1), 'O')]
+      [((-1, 0), (-1, 0), '-T'), ((-1, 0), (0, 0), 'O'), ((0, 0), (-1, 0), 'O')]
+rainbow   tau=T2a: 626 reference points, 3840 labels, 2 surviving triples (mod independent cubic rotations)
+      [((-1, -1), (-1, -1), 'T2b'), ((-1, -1), (0, 0), 'O'), ((0, 0), (-1, -1), 'O')]
+      [((-1, 0), (-1, 0), 'T2a'), ((-1, 0), (0, 0), 'O'), ((0, 0), (-1, 0), 'O')]
+ramified+ tau=O  : 648 reference points, 2880 labels, 2 surviving triples (mod independent cubic rotations)
+      [((-2, -1), (1, 1), 'O'), ((-1, -1), (0, 0), 'O'), ((0, 0), (-1, -1), 'O')]
+      [((-1, -2), (0, 1), 'O'), ((-1, 0), (0, 0), 'O'), ((0, 0), (-1, 0), 'O')]
+repeat+   tau=T  : 540 reference points, 2880 labels, 4 surviving triples (mod independent cubic rotations)
+      [((-1, -1), (0, 0), 'O'), ((-1, -1), (0, 0), 'T'), ((0, 0), (-1, -1), 'O')]
+      [((-1, -1), (0, 0), '-T'), ((0, 0), (-1, -1), 'T'), ((0, 0), (-1, -1), '-T')]
+      [((-1, 0), (0, 0), 'O'), ((-1, 0), (0, 0), '-T'), ((0, 0), (-1, 0), 'O')]
+      [((-1, 0), (0, 0), 'T'), ((0, 0), (-1, 0), 'T'), ((0, 0), (-1, 0), '-T')]

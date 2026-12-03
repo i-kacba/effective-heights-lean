@@ -321,6 +321,8 @@ Dead ends get one sentence and stay in the log.
   (reduction to Fermat for exponent three); the three-conic locus decomposed. Unrefereed.
 - Dead end inside it: Gröbner bases for the three-conic system over the rationals (no basis after 97
   minutes); replaced by an exact nested resultant on the Cayley correspondence.
+- Span-two curves, third report, referee's verdict (`reviews/exceptional/REVIEW-PART4.md`): no significant
+  issue; degree ≥ 27 for every physical span-two curve; the sieve at norm 7 is sound within its stated class.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
