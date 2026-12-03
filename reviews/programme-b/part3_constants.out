@@ -1,0 +1,46 @@
+== Section 1: Voutier-Yabuta slopes on the two gap models
+PASS positive model, row (c): u/9 - c with c < .496  [c=0.49517]
+PASS positive model, row (a): u/3 - c with c < 1.524  [c=1.52311]
+PASS positive crossover 9(.2965+.496) = 7.1325
+PASS row (a) dominates row (c) above the crossover
+PASS negative model, row (c): constant < .693  [c=0.69280]
+PASS negative model, row (a): constant < 2.023  [c=2.02281]
+PASS 3 x .693 = 2.079 <= 2.080
+PASS 3 x .1489 = .4467
+PASS upper correction log2/3 + log(3/2)/3 < .367  [0.36620]
+PASS (1): log(3/2)/3 < .136  [0.13516]
+PASS (1): lower real+3-adic correction > -.354 on the positive model  [-0.353078]
+== Section 2: the seven tests
+PASS class test: max_u (u+.136)/M(u) < 18  [17.2733 at u=7.5801: 17.2736]
+PASS depth test: 1 + (.354+.136)/.4467 < 2.1  [2.0969]
+PASS cell class test: max_L (2L+.635)/max(.074, L/36-.265) < 339  [338.419]
+PASS cell depth test: 2 + (2*.354+.635)/.074 < 21  [20.149]
+   B_k(18): {1: 4, 2: 20, 3: 108, 4: 648, 5: 3888, 6: 26936, 7: 197944}
+PASS packet bounds 4 and 20
+PASS axis bound 3,888 (k <= 5)
+PASS eighteen-mark bound 197,944 for r <= 8 (k <= 7)
+PASS rank-unrestricted ceiling floor((11*18)^(11/2)) = 4,282,117,168,786  [4,282,117,168,786]
+== Section 3: alternative test
+PASS A=3/4: constant 22.0738 <= 22.074
+PASS A=1/2: constant 14.8174 <= 14.818
+PASS 9 x .496 = 4.464
+== Section 4: rank bound, packing envelope, explicit o(1)
+PASS dim K(S,3) = 1 + |S|, |S| <= 2 + 2 omega: two cokernels give 6 + 4 omega
+PASS M_+(u) >= (1+u)/28 for 0 <= u <= 200
+   t = log Z | worst omega | log N(Z) | exponent e(Z) with N_one <= Y Z^e(Z), e = 4 log(3N)/t
+          10 |     12 |       86.6 | 35.072
+          30 |     26 |      169.6 | 22.756
+         100 |     66 |      407.4 | 16.342
+         300 |    159 |      965.2 | 12.884
+        1000 |    438 |     2633.8 | 10.540
+       10000 |   3269 |    19574.5 | 7.830
+      100000 |  26072 |   156034.3 | 6.241
+     1000000 | 216942 |  1298252.7 | 5.193
+     3000000 | 602637 |  3606355.4 | 4.808
+PASS exponent decreases along the table and stays > 1 up to log Z = 3e6
+   heuristic 48 log(1+2 sqrt3)/log(3t): ['21.11', '15.96', '12.59', '10.56', '8.97', '6.97', '5.69', '4.81', '4.48']
+   heuristic exponent < 1 only for log Z > 5.13e+30, i.e. Z > exp(5.1e+30)
+== Section 4: four-reading reconstruction on the archived near-grids (exact)
+PASS reconstruction recovers the third row and the missing value on all 227 near-grids
+PASS C_g | n and n <= 2 C_g U_g on the 227 complete row packets used
+ALL PASS

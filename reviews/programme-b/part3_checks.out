@@ -1,0 +1,15 @@
+  positive model: 94 candidates, torsion among them 0; four smallest [t, hhat]: [[5/4, 0.29670519961554547173233123788060006183347094461330], [-16/25, 0.29670519961554547173233123788060006183347094461330], [80, 0.29670519961554547173233123788060006183347094461330], [3, 0.40734772028341299072051519528245456129646772083360]]
+  negative model: 57 candidates, torsion among them 0; three smallest: [[-28, 0.14904596336893218856358199806195619546420015687650], [-4/3, 0.25318367769004947985982506012153873203722190875976], [-13, 0.37138056649629933262229706875825425653325518380834]]
+PASS positive model: minimum exactly at t in {-16/25,5/4,80}, value in (0.2965, 0.30), others > 0.30
+PASS negative model: minimum only at t = -28, value in (0.1489, 0.15), others > 0.15
+  hhat(20,120) on m=20: 0.2967051996 ; hhat(84,756) on F_7: 0.1490459634 ; image (-7,-21) on E_7: 0.4471378901
+PASS reading (1,2): hhat on E_7 equals 3 x hhat on F_7
+  20599 primitive readings with b <= 260; min margins in (1): lower 0.079349784017845517404908051323056039114628266422051, upper 0.092395988160179159024754044892259603858281630490846
+PASS factor 3, flex translates, interval (1) and floor (2) on all readings with b <= 260
+  27 same-class collections (2 or 3 readings, m <= 3000, b <= 400); min margin mu - bound(3): 0.00043789010679656569074599418586858639260047062950904
+PASS lower bound (3) on every tested same-class collection
+PASS ellrank upper bound <= 6 + 4 omega(m) for all 126 cubefree m <= 150
+PASS m = 2: E_2 has rank 0 (no positive readings)
+PASS x^3+y^3 = 9z^3 example: on curve, x(2P) = 252, x(4P) = 87948/1369, nontorsion
+PASS F_7 reading (1,2) is nontorsion
+ALL PASS

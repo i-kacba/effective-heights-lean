@@ -305,6 +305,11 @@ Dead ends get one sentence and stay in the log.
   informative on 328 of the 393 orbits and superseded by an elementary argument on 65.
 - General theorem, extensions, referee's verdict (`reviews/general-theorem/REVIEW-EXTENSIONS.md`): no clear
   defect; explicit constants reproduced; one finite union serves every exponent for squares of squares.
+- Programme B, third report, referee's verdict (`reviews/programme-b/REVIEW-PART3.md`): no defect; the
+  height floor on the gap curves is a proof for every class. The count `O(Z^{δ+ε})` is purely asymptotic
+  (the hidden factor is still `Z^{5.2}` at `log Z = 10^6`), and the README now says so.
+- General theorem, Theorem 5c (`general/theorem/THEOREM.md`): rank bounded by the number of prime factors
+  when an isogeny survives twisting; sharper instance for squares of squares. Unrefereed.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
