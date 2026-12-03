@@ -474,7 +474,7 @@ theorem rectangle_incompatible {bound : ℕ} {ps : List ℕ} {p : ℕ} {q q' : P
   | here h => exact fun cfg hc ⟨ha,hb⟩ => h ⟨cfg,hc,ha,hb⟩
   | later _ _ ih => exact ih
 
-def smallStages : List ℕ := [5,7,11,13,19]
+def smallStages : List ℕ := [19]
 
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 0 in

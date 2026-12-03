@@ -1,3 +1,4 @@
+import CenterSearch
 import Board
 import Mathlib.NumberTheory.PythagoreanTriples
 import Mathlib.Data.Int.NatAbs
@@ -150,11 +151,6 @@ theorem catalogue_mem {e g : ℤ} {limit : ℕ} (he : 0 < e) (hg : 0 < g)
   · simp; omega
   · exact Or.inl (offset_pair_mem he hg he' hf)
 
-private def noStepPair (values : List ℕ) : Bool :=
-  if values.length < 4 then true else
-    values.all fun d => values.all fun s =>
-      !(s > 0 && s < d && d != 2*s && values.contains (d+s) && values.contains (d-s))
-
 def centerCheck (limit : ℕ) : Bool := (offsetCatalogue limit).all noStepPair
 
 private theorem noStepPair_sound {values : List ℕ} {d s : ℕ} (h : noStepPair values = true)
@@ -172,9 +168,9 @@ private theorem list_length_four {l : List ℕ} {a b c d : ℕ}
   have hn : ([a,b,c,d] : List ℕ).Nodup := by simp [hab,hac,had,hbc,hbd,hcd]
   simpa using hn.length_le_of_subset (by simpa using And.intro ha (And.intro hb (And.intro hc hd)) : [a,b,c,d] ⊆ l)
 
-theorem center_floor_of_check {limit : ℕ} (h : centerCheck limit = true) (B : Board) :
-    limit < B.e.natAbs := by
-  by_contra! he
+theorem no_board_from_offsets (B : Board) {values : List ℕ}
+    (mem : ∀ g : ℤ, 0 < g → IsOffset B.e g → g.natAbs ∈ values)
+    (h : noStepPair values = true) : False := by
   have central (g : ℤ) (i j k l : Fin 3)
       (h₁ : cell B.m B.D B.S i j = B.e^2-g) (h₂ : cell B.m B.D B.S k l = B.e^2+g) :
       IsOffset B.e g := ⟨B.root i j,B.root k l,B.root_pos ..,B.root_pos ..,
@@ -187,30 +183,18 @@ theorem center_floor_of_check {limit : ℕ} (h : centerCheck limit = true) (B : 
   have oh (D S : ℤ) (hs : 0 < S) (hd : S < D) (hne : D ≠ 2*S)
       (od : IsOffset B.e D) (os : IsOffset B.e S) (op : IsOffset B.e (D+S))
       (om : IsOffset B.e (D-S)) : False := by
-    let V := (offsetCatalogue limit)[B.e.natAbs]!
     let d := D.natAbs
     let s := S.natAbs
     have hdpos : 0 < D := by omega
     have hsd := sub_nonneg.mpr hd.le
-    have hd' : d ∈ V := catalogue_mem B.center_pos hdpos he od
-    have hs' : s ∈ V := catalogue_mem B.center_pos hs he os
-    have hp : d+s ∈ V := by
+    have hd' : d ∈ values := mem D hdpos od
+    have hs' : s ∈ values := mem S hs os
+    have hp : d+s ∈ values := by
       simpa [d,s,Int.natAbs_add_of_nonneg hdpos.le hs.le] using
-        catalogue_mem B.center_pos (by omega : 0 < D+S) he op
-    have hm : d-s ∈ V := by
+        mem (D+S) (by omega) op
+    have hm : d-s ∈ values := by
       simpa [d,s,Int.natAbs_sub_of_nonneg_of_le hs.le hd.le] using
-        catalogue_mem B.center_pos (by omega : 0 < D-S) he om
-    have hsizeA (l : List (ℕ×ℕ)) (a : Array (List ℕ)) :
-        (l.foldl insertOffset a).size = a.size := by
-      induction l generalizing a with
-      | nil => rfl
-      | cons x xs ih => simp [List.foldl_cons,ih,insertOffset]
-    have hei : B.e.natAbs < (offsetCatalogue limit).size := by
-      simp [offsetCatalogue, hsizeA]; omega
-    have hc : noStepPair V = true := by
-      change noStepPair (offsetCatalogue limit)[B.e.natAbs]! = true
-      simpa only [getElem!_pos,hei] using
-        (Array.all_eq_true.mp (show (offsetCatalogue limit).all noStepPair = true from h) B.e.natAbs hei)
+        mem (D-S) (by omega) om
     have hs0 : 0 < s := Int.natAbs_pos.mpr hs.ne'
     have hsd' : s < d := by
       exact_mod_cast (show (s : ℤ) < (d : ℤ) by simpa [s,d,Int.natAbs_of_nonneg hdpos.le,Int.natAbs_of_nonneg hs.le] using hd)
@@ -220,7 +204,7 @@ theorem center_floor_of_check {limit : ℕ} (h : centerCheck limit = true) (B : 
       simpa [d,s,Int.natAbs_of_nonneg hdpos.le,Int.natAbs_of_nonneg hs.le] using h
     have hlen := list_length_four hd' hs' hp hm (by omega) (by omega) (by omega)
       (by omega) (by omega) (by omega)
-    exact noStepPair_sound hc hlen hd' hs' hp hm hs0 hsd' hn'
+    exact noStepPair_sound h hlen hd' hs' hp hm hs0 hsd' hn'
   have d0 := central B.D 1 0 1 2 (by simp [cell,middle,offset,Board.m,sub_eq_add_neg])
     (by simp [cell,middle,offset,Board.m])
   have s0 := central B.S 0 1 2 1 (by simp [cell,middle,offset,Board.m,sub_eq_add_neg])
@@ -243,6 +227,21 @@ theorem center_floor_of_check {limit : ℕ} (h : centerCheck limit = true) (B : 
       simp [cell,middle,offset]; omega)
     exact (by decide : ((2 : Fin 3),(0 : Fin 3)) ≠ (0,1)) eq
 
+theorem center_floor_of_check {limit : ℕ} (h : centerCheck limit = true) (B : Board) :
+    limit < B.e.natAbs := by
+  by_contra! he
+  apply no_board_from_offsets B (values := (offsetCatalogue limit)[B.e.natAbs]!)
+  · exact fun g hg ho => catalogue_mem B.center_pos hg he ho
+  · have size (l : List (ℕ × ℕ)) (a : Array (List ℕ)) :
+        (l.foldl insertOffset a).size = a.size := by
+      induction l generalizing a with
+      | nil => rfl
+      | cons x xs ih => simp [List.foldl_cons,ih,insertOffset]
+    have hei : B.e.natAbs < (offsetCatalogue limit).size := by
+      simp [offsetCatalogue,size]; omega
+    simpa only [getElem!_pos,hei] using
+      (Array.all_eq_true.mp (show (offsetCatalogue limit).all noStepPair = true from h) B.e.natAbs hei)
+
 set_option maxHeartbeats 0 in
 theorem center_check_64 : centerCheck 64 = true := by decide +kernel
 
@@ -250,6 +249,7 @@ theorem center_floor_64 (B : Board) : 64 < B.e.natAbs := center_floor_of_check c
 
 #print axioms offset_parameters
 #print axioms catalogue_mem
+#print axioms no_board_from_offsets
 #print axioms center_floor_of_check
 #print axioms center_floor_64
 
