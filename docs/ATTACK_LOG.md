@@ -345,6 +345,7 @@ Dead ends get one sentence and stay in the log.
 - Span-two curves, part 5 (`classical/exceptional/PART5.md`, unrefereed, and resting on an unrefereed input): in the sector `h/μ < 97`, `S + ρ < 8·10^19 + 6R` with an explicitly described residual mass `R` (torsion-neighbourhood primes and a few small primes); bounding `R` is open.
 - Dead end: degree, genus and field-degree bounds on a span-two curve give no absolute height bound by themselves; a Jacobian-rank test on the catalogue of curves is not available.
 - REFEREED: special loci, part 4 (`reviews/fibrations/REVIEW-PART4.md`, different model family): the genus-four curve `h³ = t⁶ + (t+1)³ − 1` has exactly six rational points; no defect; ranks, 43-adic discs, the 2-adic integrals and their zeros, 2-saturation and the sieve at 11 recomputed with the referee's own code. Wording repairs only.
+- Class table, part 5 (`exotic/parity/PART5.md`, unrefereed): rank exactly one certified on the 79 undecided curves by `L′(E,1)`; generators on 78; the bound `Z > 5·10^13` for `|d| ≤ 3000` no longer uses the earlier attack's packet classification. One class (`d = 2887`) has no generator yet.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

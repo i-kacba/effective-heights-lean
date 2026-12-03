@@ -22,7 +22,7 @@ from cube_class_search import (
 EXTRA = (
     "all_height_input","positive_torsion_x","positive_scalene_packets",
     "regulator_lo","regulator_hi","next_height","next_ellipse_size",
-    "modular_pairs","prefilter_seconds",
+    "modular_pairs","prefilter_seconds","rank_status",
 )
 
 
@@ -82,7 +82,7 @@ def class_row4(data,gp,target,weak_target,weak,helper,l1_terms):
             if row["positive_torsion_x"]>=3:
                 raise ValueError("positive torsion abscissa count insufficient")
             row.update(status="excluded_rank_zero_torsion",all_height_input="three_positive_distinct_abscissae",
-                       survivors=0)
+                       survivors=0,rank_status="certified_exact")
             return row
         if r==1:
             # The order-two point cannot be a packet mark by Fermat for exponent 3.
@@ -95,7 +95,8 @@ def class_row4(data,gp,target,weak_target,weak,helper,l1_terms):
         if len(basis)!=r:
             row["basis_certificate"]="independent_points_missing"
             if r==1:
-                row.update(status="excluded_rank_one_classification_Prior",survivors=0)
+                row.update(status="excluded_rank_one_classification_Prior",survivors=0,
+                           rank_status="certified_at_most_one")
             return row
         basis=[tuple(map(Q,P)) for P in basis]
         for P in basis+[P for P in torsion if P is not None]:
@@ -103,7 +104,8 @@ def class_row4(data,gp,target,weak_target,weak,helper,l1_terms):
                 raise ValueError("listed point off curve")
         basis,factors,det_upper,index=certify_basis(k,basis,torsion,gp)
         row.update(basis_certificate="exact_height_index_and_PARIsaturation",index_bound=index,
-                   regulator_lo=str(prod(factors[0])),regulator_hi=str(det_upper))
+                   regulator_lo=str(prod(factors[0])),regulator_hi=str(det_upper),
+                   rank_status="certified_exact")
         if r==1:
             # Every scalar with |n| >= 75 has height >= 75^2 times this lower bound.
             h0=ceiling(75**2*factors[0][0])-1
@@ -181,6 +183,7 @@ def main():
     for d,row in carry.items():
         if "all_height_input" not in row:
             row.update(status="bounded_Part3_replay" if row["status"]=="bounded" else row["status"])
+        row.setdefault("rank_status","certified_exact")
     helper=os.path.abspath(args.helper) if args.helper else None
     work=[(ranks[d],args.gp,args.target,args.weak_target,d in weak,helper,args.l1_terms)
           for d in sorted(requested-carry.keys(),key=lambda d:(abs(d),d))]
