@@ -67,6 +67,18 @@ Dead ends get one sentence and stay in the log.
   on subvarieties (`exotic/fibrations/`).
 - First result of this attack to pass an independent referee from another model family: the six-mark
   surface of magic squares of squares has anomalous index 2 (`reviews/squares-index/`).
+- Literature reviews finished. Result for novelty: with index 6 the explicit literature (Viada's
+  approximation by translates plus arithmetic Bézout) covers rank 1 only, with constants like `10^336` for
+  plausible degrees; ranks 2–3 need a stronger approximation; Masser's specialisation theorem is the
+  precedent for Programme B. Voutier–Yabuta: `ĥ(P) > (log|d|)/36 − 0.27` on `y² = x³ + 16d`.
+- Packet level settled in the negative: rank-two packets are unbounded even for a fixed relation
+  (`classical/packet-rank2/`); rank-two results must use the whole square.
+- Rank two along the earlier manuscript's architecture (`classical/rank2-effective/`): first explicit bound
+  of this attack for squares, `log Z < 2.679·10^25` in the large-class range on the isolated locus. Dead
+  end: Manin–Demjanenko on the Faltings curves (each spans exactly an abelian surface, so rank-two points
+  are out of its range); replaced by effective Chevalley–Weil via the free scalar action. Dead end:
+  Viada's translates at index 7 or on rank-preserving quotients (the absorption condition `N > ms` fails
+  on every proper quotient). Open: small classes relative to the height.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

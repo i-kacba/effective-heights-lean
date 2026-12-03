@@ -84,10 +84,12 @@ recomputed here.
 | I | Two parallel packets of rank ≤ 1 (in particular marked rank ≤ 1): `log Z < 1,629,000` for the largest primitive root `Z` (Chow-height route; effective, far above any search range) | Prior | no | [`docs/prior-work-cubes.md`](docs/prior-work-cubes.md) |
 | I | Squares of marked rank exactly two form a finite set (qualitative: Habegger, offset descent, Faltings) | Prior (written; geometric steps refereed there, sublemmas kernel-checked there) | index 6 and 7: replayed by our reviewer, independent recomputation in progress | [`docs/prior-work-cubes.md`](docs/prior-work-cubes.md) |
 | I | Rank criteria from the Gram formula for positive grids with distinct roots: `K ≥ 6` and `max X_i ≤ K/20` force rank ≥ 3; with `K ≥ 14` and `K_fg ≥ 19K/20` they force rank ≥ 4 (`K` common depth, `X_i` excesses, `K_fg` formal-group part) | Written here, conditional on the prior Gram bounds; referee in progress | no | [`exotic/wildcard/`](exotic/wildcard/REPORT.md), `reviews/wildcard/` |
-| I | Rank 2: explicit height bound for squares | Open. The leading-order Gram model of the earlier attack does admit rank-two solutions (found here by two agents), so that route needs additional arithmetic input; referee in progress | index 6: recomputed, referee in progress | `classical/gram-cone/`, `classical/rank2-effective/`, `reviews/gramrank2/` |
+| I | Rank 2, large class: if `log|d| ≥ (1/10) log Z` and the marked point is isolated in its minimal torsion coset (this contains the whole ordinary locus at index 7), then `log Z < 2.679·10^25`; the remaining points of that range lie on an explicit finite family of curves, for which an effective Chevalley–Weil cutoff exists in principle (not yet evaluated). Rank 3 analogue: `2.430·10^30` | Written here, on top of prior geometric results; referee in progress | index 7 (prior) | [`classical/rank2-effective/`](classical/rank2-effective/REPORT.md) |
+| I | Rank 2: explicit height bound for squares | Open. Referee report on the prior Gram-route report: its gap principle, dichotomy, mixed-place bound and mod-72 quantisation stand with stated conditions; its Theorem 5 needs a non-identity hypothesis (counterexamples); its leading-order model has an exact rank-two solution, so no infeasibility certificate exists, and the missing constraint is identified (a floor for a combination with non-unit Eisenstein coefficients) | index 6: recomputed, referee in progress | `classical/gram-cone/`, `classical/rank2-effective/`, `reviews/gramrank2/` |
 | I | Rank 3: explicit height bound for squares | Open | index 6: recomputed, referee in progress | `classical/gram-cone/` |
 | I | The exceptional loci at indices 6 and 7 through physical points (what a rank ≤ 3 or rank ≤ 2 statement must exclude) | Open (boundary curves of degree 1, 2 classified; no anomalous curves of degree ≤ 11 on the affine chart) | — | `classical/exceptional/` |
-| I | Rank-2 packets: the curves of lines with a given relation among the three marks | In progress | no | `classical/packet-rank2/` |
+| I | Rank-2 packets: positive scalene packets of rank two have unbounded height even for a fixed relation (four families with an exact relation, e.g. `a + b = c ⇒ P_a + P_b = 2P_c` and the conic `c(a+b) = a² + ab + b² ⇒ P_a + P_b = P_c`, and two modulo torsion, one of them a genus-one curve `Y² = X³ − 48` with infinitely many positive packets); classification of the relation curves for `‖λ‖_∞ ≤ 2`; degree `‖λ‖₂² − 1` and genus ≤ `1 + 9‖λ‖₂²`; `‖λ‖₂ ≤ √3(log H + 0.63445)/μ₀`; exact ranks of all 14,442 lines with `H ≤ 30` | Written here; referee in progress | no | [`classical/packet-rank2/`](classical/packet-rank2/REPORT.md) |
+| II | The barrier is real: on the nine-mark fourfold over the algebraic closure the height is unbounded at each exact rank 4, 5 and 6 (explicit monomial curves; repeated entries allowed, so this says nothing about positive distinct rational squares) | Written here; referee in progress | — | [`literature/bounded-height/`](literature/bounded-height/REPORT.md) |
 | II | Programme A: components of the relation loci for ranks 4–6 | Open | — | `barrier/programme-a/` |
 | II | Programme B: relation coefficients of rational squares are bounded absolutely outside two explicit regimes | Open (proposal, unchecked) | — | `barrier/programme-b/` |
 | — | Counting: ordered additive `k × l` grids of pairwise distinct positive cubes with roots ≤ `Z` number `O(Z^{4/3+ε})`, for every rank (Heath-Brown's bound for `a³+d³=b³+c³` plus a divisor argument); in particular 3×3 semi-magic squares of cubes | Written here; referee in progress | no | [`exotic/wildcard/`](exotic/wildcard/REPORT.md), `reviews/wildcard/` |
@@ -95,6 +97,7 @@ recomputed here.
 | III | General Gram formula for isotrivial families `y² = x³ + F`, `y² = x³ + Fx`, quadratic twists | Open | — | `general/gram-formula/` |
 | III | Specialisation theorem with absolute constants for twist families | Open | — | `general/gram-formula/` |
 | I | Magic squares of squares: each axis has marked rank 2 or 3 (Heard); the three marks of an axis are independent when `2e² ≤ K_n^7`; relations of coefficient sizes `(1,2,3)`, `(1,2,5)`, `(3,4,5)` are excluded at every height | Prior (written, with kernel-checked inputs there) | no | [`docs/prior-work-squares.md`](docs/prior-work-squares.md) |
+| I | Magic squares of squares: Gram formula for the axis marks; at an odd prime the off-diagonal term of `2⟨P_i,P_j⟩` on one axis has absolute value exactly the common pole depth on the opposite axis, with explicit signs, dyadic and real terms | Written here; validated numerically on 2,868 pairs (residual below `3.2·10^-69`); referee in progress | no | [`squares/`](squares/REPORT.md) |
 | I | Magic squares of squares, both axes of rank two: explicit height bound and the anomalous curves through physical points | Open | index 2: refereed | `squares/`, `squares/exceptional/` |
 
 Nothing in this repository is claimed as proven by this attack yet.
@@ -104,7 +107,7 @@ Nothing in this repository is claimed as proven by this attack yet.
 | Path | Content |
 |---|---|
 | `EffectiveHeights/` | Lean 4 library (Lake project at the repository root, pinned Mathlib) |
-| `literature/` | Literature review: precise statements, hypotheses and constants of the results this work builds on |
+| `literature/` | Literature review: [`bounded-height/`](literature/bounded-height/REPORT.md) (Habegger, Rémond, Viada et al., Masser; applicability and gap statement), [`adjacent/`](literature/adjacent/REPORT.md) (Lang-type bounds, primitive divisors, Mordell–Weil of isotrivial fibrations, truncated Vojta, status of both problems) |
 | `stage0/` | Anomalous indices and counts of marks |
 | `classical/` | Stage I: packets, the grid fourfold, the Gram cone |
 | `barrier/` | Stage II: programmes A and B |
@@ -122,4 +125,5 @@ Two earlier attacks by the same owner (semi-magic squares of cubes; magic square
 unpublished. Their results are used here as inputs, credited as such, and carry the level **Prior** until
 they have been re-checked by this attack. Statement-level summaries:
 [`docs/prior-work-cubes.md`](docs/prior-work-cubes.md),
-[`docs/prior-work-squares.md`](docs/prior-work-squares.md).
+[`docs/prior-work-squares.md`](docs/prior-work-squares.md). A detailed review of the cube attack is in
+[`reviews/prior-cubes/REVIEW.md`](reviews/prior-cubes/REVIEW.md).
