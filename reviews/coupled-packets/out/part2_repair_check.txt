@@ -1,0 +1,2 @@
+check_bounded: 70,300 data, 11,953 accepted, 0 mismatches with the referee's direct condition
+check_torsion: 70,300 data, 11,953 accepted, 0 mismatches with the referee's direct condition

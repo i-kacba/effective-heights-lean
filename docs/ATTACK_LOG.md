@@ -352,6 +352,7 @@ Dead ends get one sentence and stay in the log.
 - Lean, fifth round: 170 audited declarations; the two kernel-only versions of the exclusion of both axes of rank two are in the library; the 3-adic obstruction for `(1,1,2)` is proved (`no_progression_axis`).
 - Infrastructure note: several referees were stopped by an API rate limit at about 14:25 and resumed after the reset; no result was lost.
 - Coupled packets, part 2, repaired by the author after the review: both screens replaced, every range rerun, exhaustive comparison of the screen with the direct condition (70,300 patterns, no mismatch) added to the replay; corrected counts, same undecided orbits, same three headline exclusions. Awaiting the referee's confirmation.
+- CONFIRMED: the repair of the coupled-packets enumerators (`reviews/coupled-packets/REVIEW-PART2-REPAIR.md`): the new screens are the direct condition; counts through `Δ = 5` re-derived from the committed code and byte-identical to the referee's corrected copy; the first report and the packet searches never used the defective screen.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
