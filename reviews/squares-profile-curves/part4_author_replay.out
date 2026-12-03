@@ -1,0 +1,4 @@
+== python -B squares/profile-curves/part4_pell_size.py
+Real roots across -1, 0, 1: [13, 14, 28, 15] signature: (70, 175)
+Frobenius at 17: [1, 7, 12, 22, 75, 100, 203] unique complementary pair: [(7, 203), (1, 12, 22, 75, 100)]
+exit 0 (3 s)
