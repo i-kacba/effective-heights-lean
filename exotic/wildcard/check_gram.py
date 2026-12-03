@@ -169,17 +169,32 @@ def main():
     space = [tuple(a * int(i == j) for j in range(3)) for i, a in product(range(3), (20, 21, 22))]
     verify_model(space, singleton, axes)
 
-    W, g1, g2 = 399, 330, 336
-    implied_extra_height = 2 * (g1 + g2) - W
-    assert implied_extra_height == 933
-    assert sum((plane[4][k] + plane[8][k] - plane[5][k] - plane[7][k])**2 for k in range(2)) == 1
+    def dot(i, j):
+        return sum(a * b for a, b in zip(plane[i], plane[j]))
+
+    violations = []
+    for cell in range(9):
+        (i, j), (k, l) = opposite_pairs(cell)
+        W = dot(cell, cell) - 1
+        g1, g2 = dot(i, j), dot(k, l)
+        implied_extra_height = max(0, 2 * (g1 + g2) - W)
+        q = sum((a + b - c - d)**2 for a, b, c, d in zip(plane[i], plane[j], plane[k], plane[l]))
+        if q and q < 1 + implied_extra_height - F(354, 1000):
+            violations.append(cell)
+        if cell == 0:
+            assert (W, g1, g2, implied_extra_height, q) == (399, 330, 336, 933, 1)
+    assert violations == [0, 1, 2, 6, 7, 8]
 
     # Uniform near-common-depth rank >= 4 bound.
-    K = 14
-    a = (F(23, 40) * K + F(544, 1000)) / (K - F(522, 1000))
-    b = (F(1, 20) * K + F(2255, 1000)) / (K - F(522, 1000))
-    assert 10 * a * a + 11 * b * b < F(14, 3)
-    print("PASS: overlap-cut violation and K >= 14 threshold")
+    def trace_expression(K, floor_correction):
+        a = (F(23, 40) * K + F(367, 1000) + floor_correction / 2) / (K - F(522, 1000))
+        b = (F(1, 20) * K + F(2255, 1000)) / (K - F(522, 1000))
+        return 10 * a * a + 11 * b * b
+
+    assert trace_expression(14, F(354, 1000)) < F(14, 3)
+    assert trace_expression(14, F(5216, 10000)) > F(14, 3)
+    assert trace_expression(15, F(5216, 10000)) < F(14, 3)
+    print("PASS: six overlap-cut violations and both rank-four thresholds")
 
 
 if __name__ == "__main__":
