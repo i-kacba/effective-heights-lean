@@ -1,6 +1,6 @@
 # The free determinant-eight and tagged determinant-five leaves at 11
 
-**Written proof with independent exact replay.** All ten free \(\Delta=8\) labels and all 56 actual \(C_2,\Delta=5\) labels left by the parent sieve are excluded over \(\mathbb Q_{11}\), uniformly in the sextic twist. Both survivor lists are empty. This closes the two slices subject to the completeness of the parent census, which is still unrefereed. Together with its \(C_3\) result the census then reaches \(\Delta\le8\) for free marked groups and \(\Delta\le5\) for arbitrary marked torsion, with arbitrary packet words. [Free input ledger](../coupled-packets/part6_delta8_q5.txt) · [Tagged input ledger](../coupled-packets/part6_delta5_C2_q5.txt) · [Pinned inputs](part6_inputs.txt) · [Parent census and torsion classification](../coupled-packets/PART6.md)
+**Refereed written proof with independent exact replay.** All ten free \(\Delta=8\) labels and all 56 actual \(C_2,\Delta=5\) labels left by the parent sieve are excluded over \(\mathbb Q_{11}\), uniformly in the sextic twist. The 66-label exclusion is Prior-free. Full-word exclusion through \(\Delta=8\) for free marked groups and through \(\Delta=5\) for arbitrary marked torsion inherits the completeness and all inputs of the unrefereed census, including the earlier attack's results and the unrefereed determinant-six sieve. [Free input ledger](../coupled-packets/part6_delta8_q5.txt) · [Tagged input ledger](../coupled-packets/part6_delta5_C2_q5.txt) · [Pinned inputs](part6_inputs.txt) · [Parent census and torsion classification](../coupled-packets/PART6.md) · [Referee report](../../reviews/rank2-uniform/REVIEW-PART6.md)
 
 ## 1. Twist classes and residue footprints
 
@@ -47,7 +47,7 @@ The quotient is a unit and reduces to 1 since there is just one cube root of 1 i
  e(L_A+L_{B'})=e(L_A)+3e(R)\ge 4s.
  \tag{3}
 \]
-The two exact flex centres add to zero, so \(L_A+L_{B'}\) is the log of the ordinary packet pair sum, including all torsion tags. If the free label of this sum is \(kD\) with \(v_{11}(k)\le1\), the first packet instead gives its depth as \(2s+v_{11}(k)<4s\). Here \(s\ge1\) on the good model. For tagged row 21 at either surviving flex footprint, packet 1 has minority \(5U\) and majority components 1 and 1 along \(V\). Packet 2 has opposite flexes with sum \(-3U\) and one origin, which gives the contradiction. [Tagged input](part6_inputs.txt) · [Per-footprint witness](part6_certificates.txt)
+The two exact flex centres add to zero, so \(L_A+L_{B'}\) is the log of the ordinary packet pair sum, including all torsion tags. If the free label of this sum is \(kD\) with \(v_{11}(k)\le1\), the first packet instead gives its depth as \(2s+v_{11}(k)<4s\). Here \(s\ge1\) on the good model. For tagged row 21 at either surviving flex footprint, packet 1 has minority \(5U\) and majority components 1 and 1 along \(V\). Packet 2 has opposite flexes with sum \(-3U\) and one origin, which gives the contradiction. This is a second certificate on these inputs. The referee checked that (2) independently excludes all 72 footprints assigned to (3) in the transcript. [Tagged input](part6_inputs.txt) · [Per-footprint witness](part6_certificates.txt) · [Referee comparison](../../reviews/rank2-uniform/REVIEW-PART6.md)
 
 ## 3. Other witnesses and replay
 

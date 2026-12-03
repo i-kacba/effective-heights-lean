@@ -152,11 +152,11 @@ def verify(index, board):
 
 
 if __name__ == "__main__":
-    ledger = Path(__file__).resolve().parents[1] / "coupled-packets" / "part6_delta7.txt"
+    inputs = Path(__file__).with_name("part5_inputs.txt")
     ids = (20, 21, 25, 31, 32, 173, 174, 242, 243, 244, 271, 274, 294, 336, 371,
            *range(385, 404), 442, 446, 447)
-    lines = ledger.read_text().splitlines()
-    for i in ids:
-        raw, _ = lines[i - 1].split(") ", 1)
-        verify(i, literal_eval(raw + ")"))
+    lines = [line.split(maxsplit=1) for line in inputs.read_text().splitlines()]
+    assert tuple(int(i) for i, _ in lines) == ids
+    for i, raw in lines:
+        verify(int(i), literal_eval(raw))
     print(len(ids), "direct Q_5 exclusions")

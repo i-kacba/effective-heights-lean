@@ -15,7 +15,7 @@ GOOD = {
     2: (None, (4, 1), (3, 3), (2, 0), (3, 2), (4, 4)),
 }
 EXACT_SIX = (None, (2, -3), (0, -1), (-1, 0), (0, 1), (2, 3))
-LEDGER = Path(__file__).resolve().parents[1] / "coupled-packets" / "part6_delta7.txt"
+INPUT = Path(__file__).with_name("part5_inputs.txt")
 NEW_FLEX = (20, 21, 25, 31, 32, 173, 174, 242, 243, 244, 271, 274, 294, 336, 371)
 OLD_TWO = (*range(385, 404), 442, 446)
 IDS = (*NEW_FLEX, *OLD_TWO, 447)
@@ -30,13 +30,14 @@ def det(u, v):
 
 
 def rows(path):
-    lines = path.read_text().splitlines()
-    for i in IDS:
-        board = literal_eval(lines[i - 1].split(") ", 1)[0] + ")")
+    lines = [line.split(maxsplit=1) for line in path.read_text().splitlines()]
+    assert tuple(int(i) for i, _ in lines) == IDS
+    for i, line in lines:
+        board = literal_eval(line)
         minors = [abs(det(u, v)) for u, v in combinations(board, 2)]
         assert len(board) == 9 and all(any(v) for v in board)
         assert max(minors) == 7 and gcd(*minors) == 1
-        yield i, board
+        yield int(i), board
 
 
 def residues(board, b, indices):
@@ -213,6 +214,6 @@ def certificate(board):
 
 
 if __name__ == "__main__":
-    for index, labels in rows(LEDGER):
+    for index, labels in rows(INPUT):
         print(index, certificate(labels))
     print("Q_5 exclusions:", len(IDS), "survivors: 0")
