@@ -115,8 +115,5 @@ theorem smallShifted_proved {L : Line} (P : CyclicPresentation L)
   · exact exclude_two P hindex hshift htwo (covers_two _ hm)
   · exact exclude_three P hindex hshift hthree (covers_three _ hm)
 
-#print axioms covers_two
-#print axioms covers_three
-#print axioms smallShifted_proved
 
 end EffectiveHeights.RankOne.SmallShifted

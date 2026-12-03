@@ -8,6 +8,7 @@ set_option maxHeartbeats 0 in
 theorem maskRows3_6_40 (i : Fin 1) :
     checkGroupedRow 3 (sieveStage 3 6) (40+i.val)
       (coords3_6[(40+i.val)]?.getD none) buckets3_0 buckets3_1 buckets3_2 = true := by
-  fin_cases i <;> decide +kernel
+  fin_cases i
+  decide +kernel
 
 end EffectiveHeights.RankOne.Sieve

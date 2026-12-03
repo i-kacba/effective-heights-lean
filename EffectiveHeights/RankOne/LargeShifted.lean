@@ -31,6 +31,5 @@ theorem largeShifted_proved (deep : RankOneDeepInputs)
     exact Sieve.large_three_by_sieve Sieve.order_three_masks_proved N hw hlarge
       (Sieve.parameter_mem (Or.inr rfl) N (by exact hbox))
 
-#print axioms largeShifted_proved
 
 end EffectiveHeights.RankOne

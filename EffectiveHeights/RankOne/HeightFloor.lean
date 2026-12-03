@@ -66,9 +66,6 @@ theorem height_from_fifth {g h : ℝ} (hcomp : h - 3 < 6*4^5*g)
   norm_num at hcomp hlarge ⊢
   linarith
 
-#print axioms height_floor_row
-#print axioms finite_height_floor
-#print axioms height_from_fifth
 
 end EffectiveHeights.RankOne.Floor
 

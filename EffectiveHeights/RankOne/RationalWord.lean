@@ -67,7 +67,7 @@ theorem normalized_rational_ordinate {order : ℕ} (ho : order=2 ∨ order=3)
   congr 1
   rcases ho with rfl | rfl
   · let e := twoAbscissa q
-    have he : e^3 = -k := by simp [e,t,k,twoAbscissa,seedCoefficient,seedParameter,parameterValue]; ring
+    have he : e^3 = -k := by simp [e,k,twoAbscissa,seedCoefficient,seedParameter,parameterValue]; ring
     have hTd : (G.torsion : MordellPoint k) =
         shortPoint k hk₀ e 0 (by linarith only [he]) := rfl
     have hT : j • (G.torsion : MordellPoint k) = twoOffset hk₀ e he j := by
@@ -107,6 +107,5 @@ theorem normalized_rational_ordinate {order : ℕ} (ho : order=2 ∨ order=3)
     simp only [S,one_pow,one_mul] at H
     exact H
 
-#print axioms normalized_rational_ordinate
 
 end EffectiveHeights.RankOne.Sieve

@@ -120,8 +120,5 @@ def MaskChecks (order : ℕ) (stages : Array PackedStage) : Prop :=
   ∀ stage ∈ stages.toList, ∀ r b, stage.2[r]?.join = some b →
     directMaskRowMatches order stage r = true
 
-#print axioms direct_mask_row_from_parts
-#print axioms direct_mask_bit
-#print axioms allows_of_specialization
 
 end EffectiveHeights.RankOne.Sieve

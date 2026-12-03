@@ -21,7 +21,6 @@ theorem shiftedOrbit_not_packet (y : ℚ) (hp : y + 1 ≠ 0) (hm : y - 1 ≠ 0) 
     y*y₁ + y*y₂ + y₁*y₂ ≠ -1 := by
   simp [orderThreeOrbit y hp hm]
 
-#print axioms orderThreeOrbit
 
 def ThreeOrbitOrdinates (L : Line) : Prop :=
   ∃ (π : Equiv.Perm (Fin 3)) (m y : ℚ),
@@ -205,9 +204,6 @@ theorem CyclicPresentation.equalFlexOrbit_of_offsets {L : Line} (P : CyclicPrese
   · change L.point (P.order (π 2)) = shortPoint L.k L.k_ne_zero x y he + T 2
     rw [hmark, hbase]
 
-#print axioms no_equalFlexOrbit
-#print axioms CyclicPresentation.no_equal_two_offsets
-#print axioms CyclicPresentation.equalFlexOrbit_of_offsets
 
 
 /-- The second iterate of order-three translation on the normalized ordinate. -/
@@ -231,7 +227,5 @@ theorem orderThreeIterates (y : ℚ) (hp : y+1 ≠ 0) (hm : y-1 ≠ 0) :
     field_simp
     ring
 
-#print axioms no_threeOrbit
-#print axioms orderThreeIterates
 
 end EffectiveHeights.RankOne

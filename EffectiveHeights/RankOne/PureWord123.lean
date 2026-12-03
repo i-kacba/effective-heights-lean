@@ -128,9 +128,6 @@ theorem only_normalized_trace_123 {t e h : ℚ} (ht : t ≠ 0) (h1 : t+1 ≠ 0) 
         (pp_noRoot t) hzero.symm
     exact ⟨sub_eq_zero.mp ht2,rfl,rfl⟩
 
-#print axioms no_rational_root_of_test
-#print axioms signed_cleared
-#print axioms only_normalized_trace_123
 
 end EffectiveHeights.RankOne.PureWord123
 

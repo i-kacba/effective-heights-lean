@@ -24,6 +24,5 @@ theorem buckets3_2_cover : BucketsCover ((cases 3).map (fun key => key.2.2)) buc
     simpa [show 6+(i.val-6) = i.val by omega] using
       buckets3_2_window6 ⟨i.val-6,hi⟩
 
-#print axioms buckets3_2_cover
 
 end EffectiveHeights.RankOne.Sieve

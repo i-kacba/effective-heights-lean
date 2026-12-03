@@ -261,9 +261,6 @@ theorem parameter_regular {k x y : ℚ} (hk : k ≠ 0) (h : (curve k).Nonsingula
     rw [h2,h4]
     norm_num
 
-#print axioms multiple_coordinates
-#print axioms coordinates_neg
-#print axioms parameter_regular
 
 theorem signed_coordinates {k x y : ℚ} (hk : k ≠ 0) (h : (curve k).Nonsingular x y)
     (hG : InfiniteOrder (Point.some x y h)) {n : ℤ} (hn : n ≠ 0) :
@@ -349,9 +346,6 @@ theorem exceptional_ordinates {k x y : ℚ} (hk : k ≠ 0) (h : (curve k).Nonsin
     rw [hv]
     linear_combination (-5/9 : ℚ) * hs
 
-#print axioms signed_coordinates
-#print axioms pure_packet_trace
-#print axioms exceptional_ordinates
 
 theorem order_two_translation {k x y e : ℚ} (h : (curve k).Nonsingular x y)
     (hT : (curve k).Nonsingular e 0) (hne : x ≠ e) :
@@ -372,6 +366,5 @@ theorem order_two_translation {k x y e : ℚ} (h : (curve k).Nonsingular x y)
   field_simp [sub_ne_zero.mpr hne]
   ring
 
-#print axioms order_two_translation
 
 end EffectiveHeights.RankOne.PureMultiples

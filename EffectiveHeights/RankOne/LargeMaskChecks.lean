@@ -74,7 +74,5 @@ theorem order_three_masks_proved : MaskChecks 3 packedThree := by
     Array.getElem?_eq_getElem i.isLt,Option.getD_some] using
     three_stages ⟨i.val,i.isLt⟩
 
-#print axioms order_two_masks_proved
-#print axioms order_three_masks_proved
 
 end EffectiveHeights.RankOne.Sieve

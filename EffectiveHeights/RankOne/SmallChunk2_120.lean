@@ -20,6 +20,5 @@ set_option maxHeartbeats 0 in
 theorem checked : checkChunk 2 120 10 (table 2) data.toList.flatten = true :=
   checkChunk_batches (n := 9) (by decide +kernel) (by decide +kernel) batches
 
-#print axioms checked
 
 end EffectiveHeights.RankOne.SmallShifted.Chunk2_120

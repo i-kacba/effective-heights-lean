@@ -11,6 +11,5 @@ theorem order_two_masks_at_19 (r : Fin 19) :
     directMaskRowMatches 2 twoAt19 r.val = true := by
   fin_cases r <;> decide +kernel
 
-#print axioms order_two_masks_at_19
 
 end EffectiveHeights.RankOne.Sieve

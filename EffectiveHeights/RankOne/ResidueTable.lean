@@ -95,7 +95,7 @@ theorem table_entry_ordinate {p order : ℕ} [Fact p.Prime] {r kmod : ℤ} {ys :
   have ht : (t : ZMod p) = seedParameter order (r : ZMod p) := by
     by_cases h : order = 2 <;> simp [t,seedParameter,h,ZMod.intCast_mod]
   have hG : ResidueEncoding G g.generator := by
-    apply encode_seed_pair <;> simp [ShiftedSeeds.generator,generatorXY,Int.cast_mul,Int.cast_pow,ht]
+    apply encode_seed_pair <;> simp [generatorXY,Int.cast_mul,Int.cast_pow,ht]
   have hT : ResidueEncoding T g.torsion := by
     by_cases h : order = 2
     · have hT' := encode_seed_pair (h := g.torsionSmooth) (x := -r^2*(t+1)) (y := 0)
@@ -113,7 +113,6 @@ theorem table_entry_ordinate {p order : ℕ} [Fact p.Prime] {r kmod : ℤ} {ys :
   exact ⟨rawY (reduceAdd p nG jT),by simpa [he] using H,
     rawY_encodes (reduceAdd_encodes hnG' hjT')⟩
 
-#print axioms table_entry_ordinate
 
 private theorem affineOrdinate_neg {F : Type*} [Field F] {k : F}
     (P : (shortCurve 0 k).Point) :
@@ -202,6 +201,5 @@ theorem shiftedY_ordinate {p order : ℕ} [Fact p.Prime] {r kmod : ℤ} {ys : Ar
     rw [hneg,affineOrdinate_neg,hv'']
     rfl
 
-#print axioms shiftedY_ordinate
 
 end EffectiveHeights.RankOne.Sieve

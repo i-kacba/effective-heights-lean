@@ -93,7 +93,7 @@ theorem reduceAdd_encodes {p : ℕ} [Fact p.Prime] {k : ZMod p}
               have hYY : (y : ZMod p)^2 = (v : ZMod p)^2 := by
                 have h₁ := hP.1
                 have h₂ := hQ.1
-                simp only [WeierstrassCurve.Affine.equation_iff,shortCurve,zero_mul,zero_add,add_zero] at h₁ h₂
+                simp only [WeierstrassCurve.Affine.equation_iff,shortCurve,zero_mul,add_zero] at h₁ h₂
                 exact h₁.trans h₂.symm
               have hv' : (y : ZMod p) = (v : ZMod p) := by
                 have H : ((y : ZMod p)-(v : ZMod p))*((y : ZMod p)+(v : ZMod p)) = 0 := by
@@ -117,7 +117,7 @@ theorem reduceAdd_encodes {p : ℕ} [Fact p.Prime] {k : ZMod p}
               let z : ℤ := l^2-x-x
               have hX' : ((z % (p : ℤ) : ℤ) : ZMod p) =
                   (shortCurve 0 k).addX x x ((shortCurve 0 k).slope x x y y) := by
-                simp only [z,ZMod.intCast_mod,Int.cast_sub,Int.cast_pow,Int.cast_mul,hl,addX_short,pow_two]
+                simp only [z,ZMod.intCast_mod,Int.cast_sub,Int.cast_mul,hl,addX_short,pow_two]
               have hY' : ((l*(x-z % (p : ℤ))-y : ℤ) : ZMod p) =
                   (shortCurve 0 k).addY x x y ((shortCurve 0 k).slope x x y y) := by
                 simp only [Int.cast_sub,Int.cast_mul,hX',hl,addY_short,addX_short]
@@ -138,7 +138,7 @@ theorem reduceAdd_encodes {p : ℕ} [Fact p.Prime] {k : ZMod p}
             let z : ℤ := l^2-x-u
             have hz : ((z % (p : ℤ) : ℤ) : ZMod p) =
                 (shortCurve 0 k).addX x u ((shortCurve 0 k).slope x u y v) := by
-              simp only [z,ZMod.intCast_mod,Int.cast_sub,Int.cast_pow,Int.cast_mul,hl,addX_short,pow_two]
+              simp only [z,ZMod.intCast_mod,Int.cast_sub,Int.cast_mul,hl,addX_short,pow_two]
             have hy' : ((l*(x-z % (p : ℤ))-y : ℤ) : ZMod p) =
                 (shortCurve 0 k).addY x u y ((shortCurve 0 k).slope x u y v) := by
               simp only [Int.cast_sub,Int.cast_mul,hz,hl,addY_short,addX_short]
@@ -147,6 +147,5 @@ theorem reduceAdd_encodes {p : ℕ} [Fact p.Prime] {k : ZMod p}
               ⟨Int.emod_nonneg _ hp.ne',Int.emod_lt_of_pos _ hp⟩,
               hz,(ZMod.intCast_mod _ _).trans hy'⟩
 
-#print axioms reduceAdd_encodes
 
 end EffectiveHeights.RankOne.Sieve

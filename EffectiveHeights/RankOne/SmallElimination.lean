@@ -327,10 +327,5 @@ theorem exclude_three {L : Line} (P : CyclicPresentation L) (hw : wordIndex P.wo
   obtain ⟨N⟩ := normalize_three P hshift hfam
   exact exclude_normalized (Or.inr rfl) cov hw N
 
-#print axioms ShiftedNormalization.trace
-#print axioms normalize_two
-#print axioms normalize_three
-#print axioms exclude_two
-#print axioms exclude_three
 
 end EffectiveHeights.RankOne.SmallShifted

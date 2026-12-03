@@ -356,14 +356,5 @@ theorem tangent_graph_specializes {F : Type*} [Field F] (r : Fin 6 → Fraction)
   · simpa [v] using (specialize_eq r hF (v 4) (v 3*v 3-2*v 0) (by simpa [v] using h.2.1))
   · simpa [v] using (specialize_eq r hF (v 5) (v 3*(v 0-v 4)-v 1) (by simpa [v] using h.2.2))
 
-#print axioms secant_at_coincident_residues
-#print axioms secant_affine_residues
-#print axioms tangent_affine_residues
-#print axioms specialize_eq
-#print axioms packet_specializes
-#print axioms packet_residues
-#print axioms retains_of_specialization
-#print axioms secant_graph_specializes
-#print axioms tangent_graph_specializes
 
 end EffectiveHeights.ClearedReduction

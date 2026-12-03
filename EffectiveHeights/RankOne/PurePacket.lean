@@ -159,6 +159,5 @@ theorem pureWords_proved (L : Line) (P : CyclicPresentation L)
     · rw [← hC,ec,show (3 : ℤ) = ((3 : ℕ) : ℤ) by rfl,natCast_zsmul]
       exact h2
 
-#print axioms pureWords_proved
 
 end EffectiveHeights.RankOne

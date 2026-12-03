@@ -16,6 +16,5 @@ private theorem checked :
 theorem buckets2_2_cover : BucketsCover ((cases 2).map (fun key => key.2.2)) buckets2_2 :=
   bucketsCover_of_checked checked
 
-#print axioms buckets2_2_cover
 
 end EffectiveHeights.RankOne.Sieve

@@ -70,6 +70,5 @@ theorem order_three_masks_at_67 (r : Fin 67) :
       have hb : savedMask 40 = bits := by simp [savedMask,hrow]
       exact direct_mask_row_from_parts hrow hs (hb ▸ row_40_low) (hb ▸ row_40_high)
 
-#print axioms order_three_masks_at_67
 
 end EffectiveHeights.RankOne.Sieve

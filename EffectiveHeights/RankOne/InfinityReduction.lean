@@ -72,7 +72,6 @@ theorem affine_add_infinity {F : Type*} [Field F] [DecidableEq F]
           rw [hXV,hYV]
           dsimp [L,D]
           field_simp [hD₀,sub_ne_zero.mpr hne.symm]
-          <;> ring
         let C := x + ((a+x^2)*U-2*y)*(U*w) + (b+y^2-x^3)*(U^2*w)^2
         let E := 2*y-(3*x^2+a)*U+(2*x^3-b-y^2)*V
         have hC : HasResidue C u := by
@@ -176,9 +175,5 @@ theorem affine_three_relation_specializes {F : Type*} [Field F] [DecidableEq F]
     · exact hh.elim
   · exact hh.1
 
-#print axioms affine_add_infinity
-#print axioms infinityInputAddition_of_anchor
-#print axioms anchored_word_ordinate_specializes
-#print axioms affine_three_relation_specializes
 
 end EffectiveHeights.ClearedReduction

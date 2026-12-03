@@ -271,11 +271,5 @@ theorem large_three_by_sieve
   candidate_no_packed (Or.inr rfl) maskChecks three_good_primes
     cases_three_count (fun _ => packed_three_empty_at) N hw hi hbox
 
-#print axioms shifted_ordinates_specialize
-#print axioms normalized_trace_allows
-#print axioms normalized_key_mem
-#print axioms parameter_mem
-#print axioms large_two_by_sieve
-#print axioms large_three_by_sieve
 
 end EffectiveHeights.RankOne.Sieve

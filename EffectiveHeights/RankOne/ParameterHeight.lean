@@ -70,10 +70,5 @@ theorem order_three_height_box {q : ℚ} (h : rationalHeight (q^2-1) < 729) :
   have hSq := Nat.pow_le_pow_left (show 39 ≤ rationalHeight q by omega) 2
   omega
 
-#print axioms rationalHeight_pow
-#print axioms rationalHeight_sq_le
-#print axioms packet_height_exp_cap
-#print axioms order_two_height_box
-#print axioms order_three_height_box
 
 end EffectiveHeights.RankOne

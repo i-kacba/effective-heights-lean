@@ -29,6 +29,8 @@ jobs:
             effective-heights-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json', 'EffectiveHeights.lean', 'EffectiveHeights/**/*.lean', 'EffectiveHeights/**/*.data', 'EffectiveHeights/**/*.txt') }}
       - name: Build library on cache miss
         if: steps.library-cache.outputs.cache-hit != 'true'
+        env:
+          LEAN_NUM_THREADS: 2
         run: nice -n 19 lake build --wfail EffectiveHeights
       - name: Save library build
         if: steps.library-cache.outputs.cache-hit != 'true'

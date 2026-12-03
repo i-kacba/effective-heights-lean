@@ -43,7 +43,7 @@ private theorem mordell_smooth {F : Type*} [Field F] {k x y : F}
   refine ⟨?_,?_⟩
   · rw [WeierstrassCurve.Affine.equation_iff]
     simpa [shortCurve] using he
-  · simp only [shortCurve,zero_mul,mul_zero,zero_add,add_zero,zero_sub,neg_ne_zero]
+  · simp only [shortCurve,zero_mul,mul_zero,add_zero,zero_sub,neg_ne_zero]
     by_cases hz : x = 0
     · right
       apply mul_ne_zero h₂
@@ -51,7 +51,7 @@ private theorem mordell_smooth {F : Type*} [Field F] {k x y : F}
       exact hk (by simpa [hz,hy] using he.symm)
     · exact Or.inl (mul_ne_zero h₃ (pow_ne_zero _ hz))
 
-def ShiftedSeeds.of_good {F : Type*} [Field F] {order : ℕ} {q : F}
+theorem ShiftedSeeds.of_good {F : Type*} [Field F] {order : ℕ} {q : F}
     (ho : order=2 ∨ order=3) (h₂ : (2 : F) ≠ 0) (h₃ : (3 : F) ≠ 0)
     (hk : seedCoefficient order q ≠ 0) : ShiftedSeeds order q where
   generatorSmooth := mordell_smooth h₂ h₃ hk (by simp only [generatorXY,seedCoefficient]; ring)
@@ -83,6 +83,5 @@ theorem seed_residues {F : Type*} [Field F] {q : ℚ} {r : F} {order : ℕ}
     · exact ⟨by simpa [torsionXY,h₂] using h₀,
         by simpa [torsionXY,h₂,pow_succ] using ht.times hq₃⟩
 
-#print axioms seed_residues
 
 end EffectiveHeights.RankOne.Sieve

@@ -169,8 +169,5 @@ theorem scale_three_point {q m X Y k : ℚ} {x y : ℚ} (S : Scaling 3 q x y k)
       · simpa [translationRegular,flexOrdinate,hj1] using hreg
       · simpa [threeOffset,translate,hj,hj1,flexOrdinate] using hy
 
-#print axioms scaled_multiple
-#print axioms scale_two_point
-#print axioms scale_three_point
 
 end EffectiveHeights.RankOne.SmallShifted

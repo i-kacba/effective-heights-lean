@@ -189,8 +189,5 @@ theorem ordinate_specializes {order : ℕ} (hm : order=2 ∨ order=3) {n : ℤ} 
   obtain ⟨hV,hvalue⟩ := checked_quotient eP eQ hraw.1
   simpa only [hs,evaluateDenominator,ordinateValue] using And.intro hV (hvalue.trans hraw.2)
 
-#print axioms twoTableChecked
-#print axioms threeTableChecked
-#print axioms ordinate_specializes
 
 end EffectiveHeights.RankOne.SmallShifted

@@ -213,7 +213,7 @@ theorem checked_trace_ne {order : ℕ} {table : Array Ordinate} {cert : Certific
         (poly B).eval q*(poly C).eval q*(poly DA).eval q) ≠ 0 := by
     rw [hn,eval_constant]
     exact mul_ne_zero (mul_ne_zero (by exact_mod_cast hs) hprod) hcancel
-  simp only [hA,hB,hC,ordinateValue]
+  simp only [ordinateValue]
   intro hz
   apply hNum
   field_simp [ha,hb,hc] at hz
@@ -248,7 +248,5 @@ theorem checkChunk_batches {order start count : ℕ} {tab : Array Ordinate}
     exact he
   exact List.all_eq_true.mp (hrows ⟨i,hi'⟩) c (he'.symm ▸ hcl)
 
-#print axioms checked_trace_ne
-#print axioms checked_case_of_mem
 
 end EffectiveHeights.RankOne.SmallShifted

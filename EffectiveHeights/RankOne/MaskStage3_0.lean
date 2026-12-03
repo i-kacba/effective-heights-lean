@@ -20,6 +20,5 @@ theorem maskStage3_0 : StageMaskChecked 3 (sieveStage 3 0) :=
     checkGroupedRow_sound (by decide +kernel) (by decide +kernel) buckets3_0_cover buckets3_1_cover
       buckets3_2_cover (rows r)
 
-#print axioms maskStage3_0
 
 end EffectiveHeights.RankOne.Sieve

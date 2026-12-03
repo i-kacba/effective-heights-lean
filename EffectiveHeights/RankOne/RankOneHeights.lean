@@ -161,8 +161,5 @@ theorem presentation_height_cap (deep : RankOneDeepInputs) {L : Line}
       by simpa [Word.entry,hw',g] using q.2,
       by simpa [Word.entry,hw',g] using r.2⟩
 
-#print axioms gram_coefficients
-#print axioms presentation_in_certificate
-#print axioms presentation_height_cap
 
 end EffectiveHeights.RankOne

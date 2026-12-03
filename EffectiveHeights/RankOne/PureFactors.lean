@@ -239,9 +239,6 @@ theorem checkedRow_root {i : Fin 23} {row : Row} (hm : row ∈ rows[i.val]?.getD
   · exact (h8 (by simpa using hq)).elim
   · exact ⟨by simpa using hq, hw⟩
 
-#print axioms noRoot_of_check
-#print axioms checkedBatch
-#print axioms checkedRow_root
 
 /-! Polynomial identity checker. Using a base greater than the coefficient
 one-norm makes evaluation injective at zero. The convolution below is in
@@ -385,7 +382,6 @@ theorem checkZero_sound {R : Type*} [CommRing R] {e : Expr} (h : checkZero e = t
   rw [Expr.eval_expand]
   exact beq_iff_eq.mp h
 
-#print axioms checkZero_sound
 
 end Identity
 
@@ -559,9 +555,11 @@ theorem evaluate_multiple (t : ℚ) (ht : t ≠ 0) (h1 : t+1 ≠ 0)
     have ec := checkZero_sound Hay t
     have ed := checkZero_sound Hby t
     have eL : (if n=0 then P [0,3] else (P c-P d)*P b).eval t = L := by
-      split <;> simp_all [L,C,D,B,evalCoeffs] <;> ring
+      split <;> simp_all [L,C,D,B,evalCoeffs]
+      all_goals ring
     have eM : (if n=0 then P [2,2] else (P a-P b)*P d).eval t = M := by
-      split <;> simp_all [M,A,B,D,evalCoeffs] <;> ring
+      split <;> simp_all [M,A,B,D,evalCoeffs]
+      all_goals ring
     simp only [eval_sub,sub_eq_zero,eval_mul,eval_add,eL,eM,eval_T,eval_One,eval_P] at ea eb ec ed
     have ex : (t+1)*L*L*B-t*M*M*(A+B)=evalCoeffs t qup * Ap := ea
     have ey : t*M*M*B=evalCoeffs t qup * Bp := eb
@@ -575,14 +573,12 @@ theorem evaluate_multiple (t : ℚ) (ht : t ≠ 0) (h1 : t+1 ≠ 0)
     have ⟨hDp,hy⟩ := quotient_from_identity ez ew (mul_ne_zero hM hBp)
     have hY : Cp/Dp = S*(1-Ap/Bp)-1 := by
       rw [hy, ← hS]
-      field_simp [hM,hBp] <;> ring
+      field_simp [hM,hBp]
     refine ⟨hBp,hDp,?_⟩
     change (ratios t (n+1)) = (Ap/Bp,Cp/Dp)
     rw [hY,hX]
     simp only [ratios,hr,S,A,B,C,D]
 
-#print axioms checkedMultiplication
-#print axioms evaluate_multiple
 
 private def product (a : List Expr) : Expr := a.foldr (·*·) One
 
@@ -735,9 +731,6 @@ theorem normalizedTrace_complete {w : Word} (hw : w ∈ pureWords)
       obtain ⟨ht2,hw123⟩ := checkedRow_root hrow h0 h8 hprod
       exact ⟨hword.symm.trans hw123, ht2⟩
 
-#print axioms checkedTraceBatch
-#print axioms indexedWords
-#print axioms normalizedTrace_complete
 
 end Trace
 

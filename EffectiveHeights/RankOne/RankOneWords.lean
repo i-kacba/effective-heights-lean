@@ -161,11 +161,5 @@ theorem large_word_cap_certificate :
       (fun (a,b,c) => decide (5 ≤ wordUpper a b c ∨ 13 ≤ wordLower a b c)) = true := by
   decide +kernel
 
-#print axioms positive_mem_wordTable
-#print axioms mixed_mem_wordTable
-#print axioms row_certificate
-#print axioms wordTable_eq_certifiedWords
-#print axioms word_certificate_stats
-#print axioms large_word_cap_certificate
 
 end EffectiveHeights.RankOne

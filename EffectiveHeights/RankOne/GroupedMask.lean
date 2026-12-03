@@ -330,6 +330,5 @@ theorem groupedMask_eq (order p : ℕ) (coords : Ordinates) (x y z : List Bucket
           (hC (shiftedY order p ys key.2.2)).mpr ⟨key.2.2,by simp [List.getElem?_map,hk],rfl⟩
         exact ⟨a,ha,b,hb,c,hc',ha'',hb'',hc''',by simpa [ha',hb',hc'',traceTest,allows] using ht⟩
 
-#print axioms groupedMask_eq
 
 end EffectiveHeights.RankOne.Sieve

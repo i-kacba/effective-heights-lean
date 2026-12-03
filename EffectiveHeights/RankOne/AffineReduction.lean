@@ -230,7 +230,7 @@ private theorem smooth_short_dx {F : Type*} [Field F] {b₄ b₆ u v : F}
   apply h.2.elim
   · intro hn
     apply hn
-    simp only [shortCurve,zero_mul,mul_zero,zero_add,add_zero,zero_sub] 
+    simp only [shortCurve,zero_mul,mul_zero,add_zero,zero_sub]
     linear_combination -hz
   · intro hn
     exact hn (by simpa [shortCurve] using hv)
@@ -272,7 +272,7 @@ theorem affineResidue_add_vertical {F : Type*} [Field F] [DecidableEq F]
           cases hQ
           obtain ⟨hx',hy'⟩ := h'
           change HasResidue x' u at hx'
-          simp only [shortCurve,WeierstrassCurve.Affine.negY,zero_mul,zero_sub,sub_zero] at hy'
+          simp only [shortCurve,WeierstrassCurve.Affine.negY,zero_mul,sub_zero] at hy'
           have h₃ : HasResidue (3 : ℚ) (3 : F) := by simpa using residue_int F 3
           have h₂ : HasResidue (2 : ℚ) (2 : F) := by simpa using residue_int F 2
           by_cases hxx : x = x'
@@ -312,7 +312,8 @@ theorem affineResidue_add_vertical {F : Type*} [Field F] [DecidableEq F]
               by_cases hv : -v-v = 0
               · have hder := smooth_short_dx hu (by linear_combination -hv)
                 have hr : HasResidue (x'*x'+x*x'+x*x+a₄) (3*u*u+b₄) := by
-                  convert (((hx'.times hx').plus (hx.times hx')).plus (hx.times hx)).plus ha using 1 <;> ring
+                  convert (((hx'.times hx').plus (hx.times hx')).plus (hx.times hx)).plus ha using 1
+                  ring
                 have hR := hr.rational_ne_zero hder
                 have hdy : y'-y ≠ 0 := fun hz => (mul_ne_zero hdx hR) (by simpa [hz] using heq.symm)
                 refine ⟨hdy,?_⟩
@@ -436,10 +437,5 @@ theorem word_ordinate_specializes {F : Type*} [Field F] [DecidableEq F]
   pointResidue_ordinate (pointResidue_add ha hinf
     (pointResidue_zsmul ha hinf hG n) (pointResidue_nsmul ha hinf hT j)) hy hv
 
-#print axioms shortSmoothSpecializes
-#print axioms affineResidue_add
-#print axioms affineResidue_add_vertical
-#print axioms pointResidue_nsmul
-#print axioms word_ordinate_specializes
 
 end EffectiveHeights.ClearedReduction

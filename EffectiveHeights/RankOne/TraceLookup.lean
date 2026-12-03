@@ -100,6 +100,5 @@ theorem groupedMaskFast_eq (order p : ℕ) (coords : Ordinates) (x y z : List Bu
     rcases kv with ⟨k,ys⟩
     simp [groupedMaskFast,groupedMask,combineMasks,e]
 
-#print axioms traceLookup_eq
 
 end EffectiveHeights.RankOne.Sieve

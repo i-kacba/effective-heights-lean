@@ -234,8 +234,6 @@ theorem pointOrdinate_add_flex {k x y m : ℚ} (hk : k ≠ 0) (hm : m^2 = k)
     if_neg hx, mordell, mul_zero, zero_mul, add_zero, sub_zero, Option.some.injEq]
   convert flex_secant_ordinate hx hp hc using 1; ring
 
-#print axioms Line.ordinate_sum
-#print axioms exceptional_of_ordinates
 
 end EffectiveHeights.RankOne
 
@@ -315,8 +313,6 @@ theorem cyclicSpan_presentation {L : Line} (h : CyclicSpan L)
     intro i
     simpa [reorder_entry] using heq (π i)
 
-#print axioms normalize_indices
-#print axioms cyclicSpan_presentation
 
 end EffectiveHeights.RankOne
 
@@ -371,10 +367,6 @@ theorem order_three_parameter {x y k m : ℚ} (hm : m ≠ 0)
   linarith
 
 
-#print axioms normalize_generator_coordinates
-#print axioms order_two_parameter
-#print axioms order_three_parameter
-#print axioms flex_secant_ordinate
 
 end EffectiveHeights.RankOne
 

@@ -147,9 +147,6 @@ theorem audited_table_chunks (i : Fin 21) :
     checkAudit (auditRows[i.val]?.getD (2,17,0,none,2^64-1)) = true := by
   fin_cases i <;> decide +kernel
 
-#print axioms prefix_length
-#print axioms audit_schedule
-#print axioms audited_table_chunks
 
 end EffectiveHeights.RankOne.Sieve
 
@@ -214,8 +211,6 @@ theorem packed_three_batches (i : Fin 57) :
     (parameterBatch 3 38 i.val 32).all (fun q => packedAfter packedThree 7618 q == 0) = true := by
   fin_cases i <;> decide +kernel
 
-#print axioms packed_two_batches
-#print axioms packed_three_batches
 
 end EffectiveHeights.RankOne.Sieve
 
@@ -252,8 +247,6 @@ theorem all_three_ordinate_rows (i : Fin 13) :
     coordsMatch 3 (coordsThree[i.val]?.getD (0,#[])) = true := by
   fin_cases i <;> decide +kernel
 
-#print axioms all_two_ordinate_rows
-#print axioms all_three_ordinate_rows
 
 end EffectiveHeights.RankOne.Sieve
 
@@ -306,7 +299,6 @@ theorem order_two_first_stage_shape :
       firstTwoMasks.2.size = 17 ∧ firstTwoCoords.2.size = 17 := by
   decide +kernel
 
-#print axioms order_two_first_stage_masks
 
 end EffectiveHeights.RankOne.Sieve
 
@@ -427,9 +419,6 @@ theorem no_packed_three_candidate {q : ℤ × ℕ} {i : ℕ} (hi : i < 7618)
     False :=
   no_packed_candidate_of_empty (stages := packedThree) (q := q) hi keep (packed_three_empty_at hq)
 
-#print axioms packedAfter_sound
-#print axioms no_packed_two_candidate
-#print axioms no_packed_three_candidate
 
 end EffectiveHeights.RankOne.Sieve
 

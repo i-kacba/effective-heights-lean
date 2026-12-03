@@ -31,7 +31,5 @@ theorem rankOne_scalene_line (deep : RankOneDeepInputs) (unprovedMordellTorsionF
   obtain ⟨P⟩ := cyclicSpan_presentation h nontorsion
   exact rankOne_scalene deep unprovedMordellTorsionFamily L P
 
-#print axioms rankOne_scalene
-#print axioms rankOne_scalene_line
 
 end EffectiveHeights.RankOne
