@@ -397,6 +397,7 @@ Dead ends get one sentence and stay in the log.
 - Squares, profile family (unrefereed): strengthened sieve leaves 14,663 profiles of norm at most 74 (three at norm five). Dead end: single-prime local tests of any depth cannot exclude any residual profile (certified good-prime families); a Pell subfamily has local mixed-rank points at every completion.
 - Squares, profile curves (unrefereed): (1,4,5) excluded 3-adically at every height; (0,5,1) descends to a genus-two curve over Q(sqrt 2) of Jacobian rank at least three; (2,3,5), (2,5,3) undetermined (genus-25 quotients, residue discs at 43 remain).
 - Coupled packets, part 4 (unrefereed): torsion-free rank two excluded through Delta = 11 at word bound two, using the rectangle exclusion. Dead end: any fixed finite set of the current prime tests, with the lattice and real inequalities, is passed by an unbounded family of integer configurations; only arguments using all places or the actual rational traces can give the uniform theorem.
+- Rank-two classes 68, 181, 199 refereed (no significant issue): excluded in the coordinate box of radius 1728, hence Z > 10^110,200, 10^454,917, 10^1,378,227 (inputs of the earlier attack). No class is decided at every height.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

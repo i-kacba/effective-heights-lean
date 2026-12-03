@@ -1,0 +1,35 @@
+# Replay of the author's programs (private copy of f494f94, compiled with g++ -O3 -std=c++17)
+# and the referee's fresh-prime full-radius runs (lane 4). '--' lines give wall time.
+== python3 -B run_sieve.py 68 144 --cross-check (15:56:00, load 22.78)
+d=68 radius=144 p=1000159 q=0 pairs=69520 first_hits=4 survivors=4
+4 modular triples agree with direct implementation
+-- 1s
+== python3 -B run_sieve.py 181 144 --cross-check (16:06:25, load 29.03)
+d=181 radius=144 p=1000039 q=0 pairs=210720 first_hits=10 survivors=10
+10 modular triples agree with direct implementation
+-- 2s
+== python3 -B run_sieve.py 199 144 --cross-check (16:06:27, load 29.03)
+d=199 radius=144 p=1002083 q=0 pairs=210720 first_hits=6 survivors=6
+6 modular triples agree with direct implementation
+-- 2s
+== python3 -B run_sieve.py 68 1728 (16:06:29, load 29.03)
+d=68 radius=1728 p=1152921504606848023 q=2305843009213695023 pairs=1533692160 first_hits=1 survivors=1
+((0, -2), (-2, 0), (-1, -1))
+-- 89s
+== lane done 16:07:58
+== python3 -B run_sieve.py 181 1728 (16:06:27, load 29.03)
+d=181 radius=1728 p=1152921504606848023 q=2305843009213695023 pairs=4589843328 first_hits=0 survivors=0
+-- 243s
+== lane done 16:10:30
+== python3 -B run_sieve.py 199 1728 (16:06:28, load 29.03)
+d=199 radius=1728 p=1152921504606848047 q=2305843009213694963 pairs=4589843328 first_hits=0 survivors=0
+-- 247s
+== lane done 16:10:35
+== ./sieve 68 1728 576460752303522263 180747662351132974 288230376151755157 (16:06:30, load 29.03)
+0 -2 -2 0 -1 -1
+d=68 radius=1728 p=576460752303522263 q=288230376151755157 pairs=1533692160 first_hits=1 survivors=1
+-- 89s
+== ./sieve 199 1728 576460752303522761 116335757786248478 288230376151754957 (16:07:59, load 35.53)
+d=199 radius=1728 p=576460752303522761 q=288230376151754957 pairs=4589843328 first_hits=0 survivors=0
+-- 238s
+== lane done 16:11:57

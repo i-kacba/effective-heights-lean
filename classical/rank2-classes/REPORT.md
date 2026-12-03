@@ -1,6 +1,6 @@
 # The three positive rank-two cube classes
 
-**Outcome.** No class is decided at every height. Using the earlier refereed modulo-72 row congruences, an exact lattice search excludes all three classes when all nine basis coordinates have absolute value at most 1,728. For \(181,199\) the search eliminates even a single required transversal. For \(68\) the zero-axis case has no candidate, and the sole surviving packet in the other case has two negative abscissae. Beyond this box the known residue and scalar Gram restrictions still admit unbounded lattice configurations. The open test is exact packet incidence and reconstruction in the remaining configurations.
+**Outcome.** No class is decided at every height. Using the earlier refereed modulo-72 row congruences, an exact lattice search excludes all three classes when both basis coordinates of all nine marks have absolute value at most 1,728. For \(181,199\) the search eliminates even a single required transversal. For \(68\) the zero-axis case has no candidate, and the sole surviving packet in the other case has two negative abscissae. Beyond this box the known residue and scalar Gram restrictions still admit unbounded lattice configurations. The open test is exact packet incidence and reconstruction in the remaining configurations.
 
 ## 1. Certified lattices
 

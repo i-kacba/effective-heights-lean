@@ -1,0 +1,19 @@
+d=68: generators on curve; torsion order 1; ellrank [lower, upper] = [2, 2]; cubic field x^3+1088 class number 1, bnfcertify 1
+   hhat(A)=0.2273084326 hhat(B)=0.3945879904 <A,B>=0.0453278674 regulator=0.0876385621; Gauss-reduced: 1
+   ellsaturation at primes <= 1000: regulator ratio 1.000000 (1 = no index at those primes)
+   second route: lambda0=0.000339, naive bound with doubled constant 39218, 52 listed, 0 with hhat<=lambda0
+   saturation: rounding bound U=0.178138, Silverman C=2.6441, naive bound 283, 24 listed points, 0 with hhat<=U, 0 outside ZA+ZB
+d=181: generators on curve; torsion order 1; ellrank [lower, upper] = [2, 2]; cubic field x^3+2896 class number 12, bnfcertify 1
+   hhat(A)=0.9354223956 hhat(B)=2.1906546766 <A,B>=-0.4245541274 regulator=1.8689412386; Gauss-reduced: 1
+   ellsaturation at primes <= 1000: regulator ratio 1.000000 (1 = no index at those primes)
+   second route: lambda0=0.001565, naive bound with doubled constant 75509, 12 listed, 0 with hhat<=lambda0
+   saturation: rounding bound U=0.993796, Silverman C=2.8072, naive bound 2003, 8 listed points, 2 with hhat<=U, 0 outside ZA+ZB
+d=199: generators on curve; torsion order 1; ellrank [lower, upper] = [2, 2]; cubic field x^3+3184 class number 6, bnfcertify 1
+   hhat(A)=2.8321397045 hhat(B)=4.3201577177 <A,B>=-1.3120140121 regulator=10.5139094342; Gauss-reduced: 1
+   ellsaturation at primes <= 1000: regulator ratio 1.000000 (1 = no index at those primes)
+   second route: lambda0=0.003711, naive bound with doubled constant 80781, 6 listed, 0 with hhat<=lambda0
+   saturation: rounding bound U=2.444081, Silverman C=2.8230, naive bound 37579, 6 listed points, 0 with hhat<=U, 0 outside ZA+ZB
+
+real	0m0.597s
+user	0m0.235s
+sys	0m0.011s

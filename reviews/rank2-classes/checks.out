@@ -1,0 +1,56 @@
+# lattices.gp (PARI/GP 2.17.4)
+d=68: generators on curve; torsion order 1; ellrank [lower, upper] = [2, 2]; cubic field x^3+1088 class number 1, bnfcertify 1
+   hhat(A)=0.2273084326 hhat(B)=0.3945879904 <A,B>=0.0453278674 regulator=0.0876385621; Gauss-reduced: 1
+   ellsaturation at primes <= 1000: regulator ratio 1.000000 (1 = no index at those primes)
+   second route: lambda0=0.000339, naive bound with doubled constant 39218, 52 listed, 0 with hhat<=lambda0
+   saturation: rounding bound U=0.178138, Silverman C=2.6441, naive bound 283, 24 listed points, 0 with hhat<=U, 0 outside ZA+ZB
+d=181: generators on curve; torsion order 1; ellrank [lower, upper] = [2, 2]; cubic field x^3+2896 class number 12, bnfcertify 1
+   hhat(A)=0.9354223956 hhat(B)=2.1906546766 <A,B>=-0.4245541274 regulator=1.8689412386; Gauss-reduced: 1
+   ellsaturation at primes <= 1000: regulator ratio 1.000000 (1 = no index at those primes)
+   second route: lambda0=0.001565, naive bound with doubled constant 75509, 12 listed, 0 with hhat<=lambda0
+   saturation: rounding bound U=0.993796, Silverman C=2.8072, naive bound 2003, 8 listed points, 2 with hhat<=U, 0 outside ZA+ZB
+d=199: generators on curve; torsion order 1; ellrank [lower, upper] = [2, 2]; cubic field x^3+3184 class number 6, bnfcertify 1
+   hhat(A)=2.8321397045 hhat(B)=4.3201577177 <A,B>=-1.3120140121 regulator=10.5139094342; Gauss-reduced: 1
+   ellsaturation at primes <= 1000: regulator ratio 1.000000 (1 = no index at those primes)
+   second route: lambda0=0.003711, naive bound with doubled constant 80781, 6 listed, 0 with hhat<=lambda0
+   saturation: rounding bound U=2.444081, Silverman C=2.8230, naive bound 37579, 6 listed points, 0 with hhat<=U, 0 outside ZA+ZB
+
+real	0m0.597s
+user	0m0.235s
+sys	0m0.011s
+
+# author's lattice_data.py (commit f494f94)
+68 shortest height interval (Fraction(278138313765277, 1228800000000000), Fraction(182732384897, 800000000000)) regulator interval (Fraction(52566428609322847220753274255799, 603979776000000000000000000000000), Fraction(13349817009285601854762682042631, 150994944000000000000000000000000)) additive residue functional at 17 (6, 13)
+68 nonzero-axis packet ((Fraction(-32, 9), Fraction(-872, 27)), (Fraction(32, 1), Fraction(184, 1)), (Fraction(-4, 1), Fraction(32, 1)))
+181 shortest height interval (Fraction(5740883274014669, 6144000000000000), Fraction(5993308772087, 6400000000000)) regulator interval (Fraction(35203395689508816286120787179841, 18874368000000000000000000000000), Fraction(1130939198898238992037512607874471, 603979776000000000000000000000000)) additive residue functional at 181 (85, 59)
+199 shortest height interval (Fraction(5797562459737153, 2048000000000000), Fraction(108783628290107, 38400000000000)) regulator interval (Fraction(2114628171744174294656876469295349, 201326592000000000000000000000000), Fraction(176512375290133470958978952577799, 16777216000000000000000000000000)) additive residue functional at 199 (4, 58)
+
+# direct_enumeration.py d 144 START <compiled author sieve>: 15 primes
+d=68 r=144 p=1500047: 3551744 ordered triples tested, 4 solutions (2 up to negation and order), 0 with opposite marks ; author's sieve: 2 triples; identical sets: True
+   triples: [((-144, 72), (-116, -127), (116, 55)), ((-2, 0), (-1, -1), (0, -2))]
+d=181 r=144 p=1500007: 10782720 ordered triples tested, 16 solutions (8 up to negation and order), 0 with opposite marks ; author's sieve: 8 triples; identical sets: True
+   triples: [((-144, -144), (-31, -18), (103, 90)), ((-144, -72), (1, -9), (143, 81)), ((-144, 72), (-106, 33), (106, 39)), ((-140, -9), (-76, -135), (0, -144)), ((-137, -33), (-79, 33), (0, 144)), ((-134, 114), (-10, 30), (72, -144)), ((-130, 102), (-86, 114), (72, -72)), ((-127, -134), (-72, 72), (-17, -10))]
+d=199 r=144 p=1500019: 10782720 ordered triples tested, 18 solutions (9 up to negation and order), 0 with opposite marks ; author's sieve: 9 triples; identical sets: True
+   triples: [((-144, -72), (-51, 61), (123, 11)), ((-144, 72), (54, -20), (90, 92)), ((-144, 109), (-144, 144), (72, -109)), ((-144, 144), (-140, -63), (68, 63)), ((-139, 120), (-72, -144), (-5, -120)), ((-133, -36), (0, 72), (61, 36)), ((-109, -42), (-72, 0), (-35, -30)), ((-105, -26), (72, 72), (105, -46)), ((-73, -81), (-72, -72), (1, -135))]
+d=68 r=144 p=700001: 3551744 ordered triples tested, 2 solutions (1 up to negation and order), 0 with opposite marks ; author's sieve: 1 triples; identical sets: True
+d=68 r=144 p=2300017: 3551744 ordered triples tested, 8 solutions (4 up to negation and order), 0 with opposite marks ; author's sieve: 4 triples; identical sets: True
+d=68 r=144 p=3100043: 3551744 ordered triples tested, 2 solutions (1 up to negation and order), 0 with opposite marks ; author's sieve: 1 triples; identical sets: True
+d=68 r=144 p=4700023: 3551744 ordered triples tested, 2 solutions (1 up to negation and order), 0 with opposite marks ; author's sieve: 1 triples; identical sets: True
+d=181 r=144 p=700027: 10782720 ordered triples tested, 46 solutions (23 up to negation and order), 0 with opposite marks ; author's sieve: 23 triples; identical sets: True
+d=181 r=144 p=2300003: 10782720 ordered triples tested, 8 solutions (4 up to negation and order), 0 with opposite marks ; author's sieve: 4 triples; identical sets: True
+d=181 r=144 p=3100007: 10782720 ordered triples tested, 4 solutions (2 up to negation and order), 0 with opposite marks ; author's sieve: 2 triples; identical sets: True
+d=181 r=144 p=4700023: 10782720 ordered triples tested, 4 solutions (2 up to negation and order), 0 with opposite marks ; author's sieve: 2 triples; identical sets: True
+d=199 r=144 p=700099: 10782720 ordered triples tested, 62 solutions (31 up to negation and order), 0 with opposite marks ; author's sieve: 31 triples; identical sets: True
+d=199 r=144 p=2300021: 10782720 ordered triples tested, 2 solutions (1 up to negation and order), 0 with opposite marks ; author's sieve: 1 triples; identical sets: True
+d=199 r=144 p=3100043: 10782720 ordered triples tested, 2 solutions (1 up to negation and order), 0 with opposite marks ; author's sieve: 1 triples; identical sets: True
+d=199 r=144 p=4700023: 10782720 ordered triples tested, 12 solutions (6 up to negation and order), 0 with opposite marks ; author's sieve: 6 triples; identical sets: True
+
+# z_bound.py
+d=68: hhat(A) >= 0.22634954; outside mark height >= 507,493.9; log Z >= 253746.6548, Z > 10^110,200 (prior table: 10^413); section-5 threshold q <= 3,383.3
+d=181: hhat(A) >= 0.93438855; outside mark height >= 2,094,974.6; log Z >= 1047486.977, Z > 10^454,917 (prior table: 10^2453); section-5 threshold q <= 13,966.5
+d=199: hhat(A) >= 2.83084104; outside mark height >= 6,346,974.2; log Z >= 3173486.789, Z > 10^1,378,227 (prior table: 10^4850); section-5 threshold q <= 42,313.2
+
+# signed.gp
+d=-68: ellrank bounds [0, 0], torsion order 1, cubic class group certified 1
+d=-181: ellrank bounds [0, 0], torsion order 1, cubic class group certified 1
+d=-199: ellrank bounds [2, 2], torsion order 1, cubic class group certified 1
