@@ -78,7 +78,7 @@ theorem mordell_nonflex_three_forces_torsion {k e f : ℚ} (he : e ≠ 0)
     dsimp [s]
     rw [div_pow,hf₂]
     field_simp [he]
-    <;> ring
+    ring
   have heq : e = 12*s^2 := by linear_combination -12*hs₂
   have hk : k = -432*s^6 := by
     rw [heq] at hx

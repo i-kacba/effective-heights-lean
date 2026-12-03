@@ -15,7 +15,7 @@ theorem mordellEquation_nonsingular {F : Type*} [Field F] {b x y : F}
     (h : (shortCurve 0 b).Equation x y) : (shortCurve 0 b).Nonsingular x y := by
   rw [nonsingular_iff']
   refine ⟨h,?_⟩
-  simp only [shortCurve,zero_mul,mul_zero,zero_add,add_zero,zero_sub,neg_ne_zero]
+  simp only [shortCurve,zero_mul,mul_zero,add_zero,zero_sub,neg_ne_zero]
   by_cases hx : x = 0
   · right
     apply mul_ne_zero h₂

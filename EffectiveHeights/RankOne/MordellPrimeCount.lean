@@ -69,7 +69,7 @@ theorem mordell_order_dvd_large_primes {k : ℚ} (hk : k ≠ 0) (T : MordellPoin
   obtain ⟨B,hB,h⟩ := mordell_order_preserved_large_primes hk T hT hnz
   refine ⟨B,?_⟩
   intro p hp hprime hmod
-  letI : Fact p.Prime := ⟨hprime⟩
+  let : Fact p.Prime := ⟨hprime⟩
   obtain ⟨b,hb,Q,hQ⟩ := h p hp hprime
   rw [← hQ,← mordell_point_count (hB.trans_lt hp) hmod hb]
   exact addOrderOf_dvd_natCard Q
