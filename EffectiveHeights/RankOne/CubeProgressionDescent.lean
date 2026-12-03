@@ -232,7 +232,7 @@ public theorem cube_arithmetic_progression (a b c : ℤ) (hc : c ≠ 0)
   have impossible (n : ℕ) : ∀ u v c : ℤ, c.natAbs=n → c ≠ 0 → v ≠ 0 →
       u*(u^2+3*v^2)=c^3 → False := by
     induction n using Nat.strong_induction_on with
-    | h n ih =>
+    | ind n ih =>
       intro u v c hn hc hv h
       obtain ⟨u',v',c',hlt,hc',hv',h'⟩ := smaller_norm hc hv h
       exact ih c'.natAbs (hn ▸ hlt) u' v' c' rfl hc' hv' h'
