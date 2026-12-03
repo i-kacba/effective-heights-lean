@@ -36,3 +36,4 @@ import EffectiveHeights.SquaresRankTwo.AssemblyKernel
 import EffectiveHeights.SquaresRankTwo.AssemblyShortKernel
 import EffectiveHeights.SquaresRankTwo.NormalizedHeightComparison
 import EffectiveHeights.SquaresRankTwo.AssemblyRankTwoMetric
+import EffectiveHeights.SquaresRankTwo.TauCetiHeight

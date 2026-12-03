@@ -41,11 +41,11 @@ private theorem restriction_eq {p : ℕ} (hp : 0 < p) (k a b : ℤ) (C : List Re
   split
   · simp [filteredMask]
   · by_cases hs : (a+b) % (p : ℤ) = 0
-    · simp only [hs,if_true]
+    · simp only [hs,ite_true]
       by_cases ht : (a*b+k) % (p : ℤ) = 0
       · simp [ht,filteredMask]
       · simp [beq_eq_false_iff_ne.mpr ht,filteredMask]
-    · simp only [hs,if_false,filteredMask_or]
+    · simp only [hs,ite_false,filteredMask_or]
       rw [residueIndex_get C (Int.emod_nonneg _ (by omega)) (Int.emod_lt_of_pos _ (by omega))]
 
 def groupedMaskIndexed (order p : ℕ) (coords : Ordinates) (x y z : List Bucket) : ℕ :=

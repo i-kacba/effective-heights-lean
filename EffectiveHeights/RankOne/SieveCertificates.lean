@@ -323,7 +323,7 @@ theorem packedAfter_sound {stages : Array PackedStage} {count i : ℕ} {q : ℤ 
           subst bits
           simp at hbits
         unfold packedStep
-        rw [if_neg (show (bits == 0) ≠ true from
+        rw [ite_eq_right (show (bits == 0) ≠ true from
           fun h => hb (Eq.mp (Nat.beq_eq_true_eq bits 0) h))]
         cases hm : selectedMask q s with
         | none => exact hbits

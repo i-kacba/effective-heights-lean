@@ -69,7 +69,7 @@ public theorem mordell_one_abscissa_of_cube_arithmetic_progression (euler : Cube
     linear_combination 54*he
   have heq := rational_cubes_eq_of_sum_two euler hsum
   have hy₀ : Y = 0 := by
-    have H := (div_left_inj' hd).mp heq
+    have H := (div_left_inj₀ hd).mp heq
     linarith only [H]
   have hc := (mul_eq_zero.mp ((div_eq_zero_iff.mp hy₀).resolve_right (pow_ne_zero 3 hx))).resolve_left hy
   exact (Odd.strictMono_pow (show Odd 3 by decide)).injective (by linarith only [hc])

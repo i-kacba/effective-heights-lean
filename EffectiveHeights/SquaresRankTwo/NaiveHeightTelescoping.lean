@@ -71,7 +71,7 @@ theorem tendsto_scaledLogHeight (O : DuplicationOrbit) (hc : ∀ i, O.cancellati
       simp only [g, pow_succ, div_pow, one_pow]
       ring
     rw [he]
-    convert h using 1 <;> try rfl
+    convert h using 1
     ring
   have hf₀ (i : ℕ) : 0 ≤ f i := by
     unfold f

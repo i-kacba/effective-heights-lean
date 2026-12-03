@@ -219,7 +219,7 @@ theorem ColumnHermiteBasis.column_sum_le_index {n : ℕ} {L : Submodule ℤ (Fin
       · simpa [H.above_zero i j hij, hij.ne] using hd i
       · simp [d, abs_of_pos (H.diagonal_pos i)]
       · obtain ⟨h₁, h₂⟩ := H.below_reduced i j hji
-        simp only [hji.ne.symm, if_false, zero_add, abs_of_nonneg h₁, d]
+        simp only [hji.ne.symm, ite_false, zero_add, abs_of_nonneg h₁, d]
         omega
     _ = 1 + ∑ i, (d i - 1) := by simp [Finset.sum_add_distrib]
     _ ≤ _ := hindex ▸ one_add_sum_sub_le_prod Finset.univ d hd

@@ -34,7 +34,7 @@ theorem GramHypotheses.seven_cell_rank_four {n : ℕ} {d : GramData n} (h : Gram
     have hf := h.formalFloor a ha
     by_cases hd : 0 < d.discriminant
     · simpa [hd] using hf
-    · rw [if_neg hd] at hf
+    · rw [ite_eq_right hd] at hf
       linarith [Real.log_le_sub_one_of_pos (show (0 : ℝ) < 2 by norm_num)]
   have normalize (i j) (hij : i ≠ j) (cap : ℝ)
       (hp : |d.pairing (Sym2.mk (cells i) (cells j))| ≤ cap) :

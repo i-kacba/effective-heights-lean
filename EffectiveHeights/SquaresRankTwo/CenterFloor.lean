@@ -165,7 +165,7 @@ private theorem noStepPair_sound {values : List ℕ} {d s : ℕ} (h : noStepPair
     (hl : 4 ≤ values.length) (h₁ : d ∈ values) (h₂ : s ∈ values) (h₃ : d+s ∈ values)
     (h₄ : d-s ∈ values) (hs : 0 < s) (hd : s < d) (hne : d ≠ 2*s) : False := by
   unfold noStepPair at h
-  simp only [if_neg (by omega : ¬values.length < 4)] at h
+  simp only [ite_eq_right (by omega : ¬values.length < 4)] at h
   have hh := List.all_eq_true.mp (List.all_eq_true.mp h _ h₁) _ h₂
   simp [hs,hd,hne,h₃,h₄] at hh
 

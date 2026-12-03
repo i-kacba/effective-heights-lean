@@ -539,11 +539,11 @@ theorem evaluate_multiple (t : ℚ) (ht : t ≠ 0) (h1 : t+1 ≠ 0)
     have hM : M ≠ 0 := by
       by_cases h : n = 0
       · exact by simpa [M,h] using h1
-      · exact by simpa only [M, if_neg h] using mul_ne_zero (hAB h) hD
+      · exact by simpa only [M, ite_eq_right h] using mul_ne_zero (hAB h) hD
     have hS : L/M = S := by
       by_cases h : n=0
       · simp [L,M,S,h]
-      · simp only [L,M,S,if_neg h]
+      · simp only [L,M,S,ite_eq_right h]
         have hB' : B ≠ 0 := hB
         have hD' : D ≠ 0 := hD
         rw [div_sub_one hB', div_sub_one hD', div_div_eq_mul_div, div_mul_eq_mul_div₀,
@@ -556,10 +556,10 @@ theorem evaluate_multiple (t : ℚ) (ht : t ≠ 0) (h1 : t+1 ≠ 0)
     have ed := checkZero_sound Hby t
     have eL : (if n=0 then P [0,3] else (P c-P d)*P b).eval t = L := by
       split <;> simp_all [L,C,D,B,evalCoeffs]
-      all_goals ring
+      ring
     have eM : (if n=0 then P [2,2] else (P a-P b)*P d).eval t = M := by
       split <;> simp_all [M,A,B,D,evalCoeffs]
-      all_goals ring
+      ring
     simp only [eval_sub,sub_eq_zero,eval_mul,eval_add,eL,eM,eval_T,eval_One,eval_P] at ea eb ec ed
     have ex : (t+1)*L*L*B-t*M*M*(A+B)=evalCoeffs t qup * Ap := ea
     have ey : t*M*M*B=evalCoeffs t qup * Bp := eb

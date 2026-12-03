@@ -65,7 +65,7 @@ private theorem minorBound (b : Basis (Fin r) ℝ E) (o : Orientation ℝ E (Fin
         rw [heq]
         exact congrArg (fun x : ℝ => o.volumeForm b * x) ((Int.castRingHom ℝ).map_det M).symm
   have hprod : ∏ j, ‖v j‖ ≤ radius ^ r := by
-    simpa using Finset.prod_le_prod (s := Finset.univ)
+    simpa using Finset.prod_le_prod₀ (s := Finset.univ)
       (fun j _ => norm_nonneg (v j)) (fun j _ => hcol j)
   have hh := (o.abs_volumeForm_apply_le v).trans hprod
   rw [heval, abs_mul] at hh

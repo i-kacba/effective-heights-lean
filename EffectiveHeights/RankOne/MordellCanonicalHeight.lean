@@ -134,7 +134,7 @@ private theorem mordellW_floor_step (p : Floor.FractionCoords) (hb : p.2 ≠ 0)
   have hB : B ≠ 0 := mul_ne_zero hb (pow_ne_zero _ hv)
   have hg := Int.gcd_pos_of_ne_zero_right A hB
   change (A/g).gcd (B/g)=1 ∧ B/g ≠ 0 ∧ ((A/g : ℤ) : ℚ)/(B/g : ℤ) = _
-  refine ⟨Int.gcd_ediv_gcd_ediv_gcd hg,Int.ediv_gcd_ne_zero_if_ne_zero_right A hB,?_⟩
+  refine ⟨Int.gcd_ediv_gcd_ediv_gcd hg,Int.ediv_gcd_ne_zero_of_ne_zero_right A hB,?_⟩
   have hg' : g ≠ 0 := Int.ofNat_ne_zero.mpr hg.ne'
   rw [fraction_duplication a b hb hv,← Rat.divInt_eq_div,← Rat.divInt_eq_div]
   rw [← Rat.divInt_mul_right hg',Int.ediv_mul_cancel (Int.gcd_dvd_left A B),

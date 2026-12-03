@@ -87,7 +87,7 @@ theorem reduceAdd_encodes {p : ℕ} [Fact p.Prime] {k : ZMod p}
                 simpa [shortCurve,WeierstrassCurve.Affine.negY] using
                   (eq_neg_of_add_eq_zero_left ((sum_ordinates y v).mp hz))
               rw [Point.add_of_Y_eq rfl hneg]
-              simp only [reduceAdd,eq_self,true_and,if_pos hz]
+              simp only [reduceAdd,eq_self,true_and,ite_eq_left hz]
               trivial
             · have hsum : (y : ZMod p)+(v : ZMod p) ≠ 0 := fun h => hz ((sum_ordinates y v).mpr h)
               have hYY : (y : ZMod p)^2 = (v : ZMod p)^2 := by
@@ -107,7 +107,7 @@ theorem reduceAdd_encodes {p : ℕ} [Fact p.Prime] {k : ZMod p}
                 intro h
                 exact hden (by linear_combination h)
               rw [Point.add_self_of_Y_ne hyn]
-              simp only [reduceAdd,eq_self,true_and,if_neg hz,if_true]
+              simp only [reduceAdd,eq_self,true_and,ite_eq_right hz,ite_true]
               let l : ℤ := (3*x*x * ((2*y) % (p : ℤ)) ^ (p-2)) % (p : ℤ)
               have hl : (l : ZMod p) = (shortCurve 0 k).slope x x y y := by
                 rw [short_slope_tangent hden]
@@ -128,7 +128,7 @@ theorem reduceAdd_encodes {p : ℕ} [Fact p.Prime] {k : ZMod p}
           · have hxu : (x : ZMod p) ≠ (u : ZMod p) := fun h => he ((residue_eq_iff hx hu).mp h)
             have hden : (u : ZMod p)-(x : ZMod p) ≠ 0 := sub_ne_zero.mpr hxu.symm
             rw [Point.add_of_X_ne hxu]
-            simp only [reduceAdd,he,false_and,if_false]
+            simp only [reduceAdd,he,false_and,ite_false]
             let l : ℤ := ((v-y) * ((u-x) % (p : ℤ)) ^ (p-2)) % (p : ℤ)
             have hl : (l : ZMod p) = (shortCurve 0 k).slope x u y v := by
               rw [slope_secant hxu]
