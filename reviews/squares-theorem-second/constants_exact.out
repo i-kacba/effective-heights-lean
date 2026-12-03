@@ -1,0 +1,52 @@
+PASS  T(e)^2 - e^3 = 7e^3-20e^2+16e-4 (identity)
+PASS  7e^3-20e^2+16e-4 > 0 at e=2   value 4
+PASS  T(e)^2 > e^3 for 2 <= e <= 10^6 (integers)
+PASS  H(24) < 11091/10000   [2^5000 < 24^1091]
+PASS  H(23) > 2221/2000     [2^1000 > 23^221]
+PASS  H(23) > 11091/10000   [2^5000 > 23^1091]  (so 24 is the first e for H0)
+PASS  beta(24) < 19/125      [integer comparison]
+PASS  beta(23) > 19/125      (so 24 is the first e for b0)
+PASS  beta(23) > 15253/100000 [integer comparison]
+PASS  H(65) < 11091/10000   [2^5000 < 65^1091]
+PASS  beta(65) < 19/125
+PASS  6^6 > 2^13 (c(infinity) > 0)   46656 > 8192
+PASS  step 1: u = 19/100, b = 121/500   u=19/100, b=121/500
+PASS  step 1: u < 2-u-H0 < H0   19/100 < 7009/10000 < 11091/10000
+PASS  step 1: u(2-u-H0)H0 - 2b^2(1+b) = 22269801/10^10 > 0   value 22269801/10000000000 = 0.0022269801
+PASS  step 1: b*sum 1/(h_i+b) < 1 at the vertex (same statement)   value 0.99595350
+PASS  step 1: 3u <= 2 <= 3H0
+PASS  step 2: F(x0) = 109214991/5000000000 > 0   0.0218429982
+PASS  step 2: F(x1) = 165617313/2000000000000 > 0   8.281e-05
+PASS  step 2: vertex order  x1 < 2-H0 < H0   4269/10000 < 8909/10000 < 11091/10000
+PASS  step 2: 3x <= 2+x <= 3H0 on [x0,x1]
+PASS  step 2: subtracted cubic has positive coefficients (so F'' = -(6c3 x + 2c2) < 0 on x >= 0)   c0..c3 = 103968/1953125, 6194/15625, 22/25, 1/2
+PASS  step 2: expansion of the subtracted cubic (identity)
+PASS  step 2: F > 0 at 10001 equally spaced rational points of [x0,x1]
+PASS  4 H0^2 < 27 x1^2   (<=> 2H0/(sqrt3 x1) < 3)   4.920411 < 4.920577
+PASS  H0/x1 < 4          (rank one: n^2 < 4)   2.5980
+PASS  H0/x1 < 3 as well  (not needed)
+PASS  sharpness: numerator at x_- equals -816514098097/5*10^14   -816514098097/500000000000000
+PASS  sharpness: x_- > 2 B_-
+PASS  sharpness: (2 H_-)^2 > 27 x_-^2   4.932841 > 4.932111
+PASS  [4(2-1/65)(1-1/65)^2]^50 > 2^147
+PASS  (4 sqrt(2/65))^2 = 32/65 < (3/4)^2
+PASS  19^4 < 2^17  (log2(19/4) < 9/4)   130321 < 131072
+PASS  2^6 < 65  (t = log2/L < 1/6 for e >= 65)
+PASS  b-coefficient: (1/4)(9/4) - 147/400 - 1/6 = 17/600
+PASS  b-constant: 23/200 + 1/2 - 3/8 = 6/25
+PASS  u: (3/2 - 46/100)/6 = 13/75, (147/100)/6 = 49/200
+PASS  sec 5: u < 2-u-H < H at t=0
+PASS  sec 5: u < 2-u-H < H at t=1/6
+PASS  sec 5: interpolation reproduces the cubic at 30 further points
+PASS  sec 5: Bernstein coefficients equal the four published fractions   [Fraction(62, 140625), Fraction(130487, 20250000), Fraction(10760929, 972000000), Fraction(324247609, 23328000000)]
+PASS  sec 5: all Bernstein coefficients positive
+PASS  sec 5: cubic > 0 at 6001 rational points of t in [0,1/6]
+PASS  numerical: H(e), beta(e) strictly decreasing for 2 <= e <= 2*10^5
+PASS  numerical: H(e) < H0 and beta(e) < b0 for 24 <= e <= 2*10^5
+PASS  numerical: same at e = 2^k+1, 18 <= k < 3000
+   beta(2^3000) = 0.125035 (limit 1/8)
+PASS  numerical: both spectral steps and the final constant with the exact H(e), beta(e), 65 <= e <= 20000
+PASS  numerical: same for 24 <= e <= 64
+   first e at which the direct test passes: 24
+
+ALL PASS

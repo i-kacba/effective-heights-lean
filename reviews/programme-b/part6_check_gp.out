@@ -1,0 +1,25 @@
+PASS Cayley products: equal on both diagonals of all 18 rectangles and 1 on all 6 transversals (200 random rational grids)
+PASS pair uniqueness, B > 0: products of pairs with a fixed sum are pairwise distinct (20 sums x 399 pairs, B = 1, 108, 6400)
+PASS pair uniqueness, B < 0: the product angle is strictly monotone with total change < 2 Pi (B = -2, -48, -176890)
+  random real positive grids: smallest diagonal-sum separation (period units) = 6.7811861641673166738246007198001610348479690595028273625241237285243447426464319 E-8
+PASS (12a) holds on 300 random real positive grids with nine distinct values
+PASS (12a) also holds on 200 real grids carrying an exact opposite pair in a row
+  archived near-grids: 227 grids, smallest separation = 8.3125826392920538843846730678147052961841144044733804783677900738859461949604862 E-7
+PASS (12a) holds on all archived eight-cube near-grids (real arithmetic)
+PASS control grid with distinct entries passes (12a)
+PASS degenerate grid with two equal rows (repeated entries in every column) violates (12a)
+  climb 1: separation 7.318535602433864935 E-10  same-axis relative gap 2.0877022507773955088 E-7
+  climb 2: separation 3.877730856307358792 E-8  same-axis relative gap 2.087817403173785886 E-6
+  climb 3: separation 8.935621917344184227 E-10  same-axis relative gap 1.6305139509225534555 E-7
+  climb 4: separation 3.534454151501729713 E-10  same-axis relative gap 6.263191870744860202 E-8
+  climb 5: separation 1.4517533151383906489 E-10  same-axis relative gap 3.629193698475404133 E-8
+  climb 6: separation 8.259504168002972431 E-9  same-axis relative gap 2.378423868881490037 E-6
+PASS hill climbing: the separation never becomes small relative to the smallest same-axis relative gap
+PASS (10) is an additive grid with Z11 = Z22; (12b) holds; M11 - k*M22 = (1-k)*M21; k = (P2-P1)/(C2-C1) (200 random rational instances)
+  (12c) at p=5, n=1: [v(Delta), v(s2), depth Z00, depth D_r, depth D_c, depth W] = [6, 3, 1, 3, 3, 6]
+PASS (12c) on Part V configuration (b), n = 1..3: depths n, 3n (and 3n for D_c), W of finite depth >= 6n
+PASS Section 1 table (k = 6, 1+2u, 1+5t; n = 1, 2): same fifteen valuations, v(Delta), s_p, c_p as printed
+PASS 11-adic example, n = 1, 2: the four corner neighbours have order exactly four modulo E_n; corner depth n; v(Delta) = 6n
+PASS lattice family: rows 1,2 x columns 1,2 has equal diagonal sums, and the three free differences between rows 1 and 2 coincide (N = 2..40)
+PASS order-three offsets tau_ij = i*j*T make every rectangle offset nonzero (so (12a) alone does not exclude that torsion assignment)
+ALL PASS

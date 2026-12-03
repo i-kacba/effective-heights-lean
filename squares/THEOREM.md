@@ -16,7 +16,7 @@ Indeed the opposite sums follow from the four lines through the center, each of 
 
 Set \(M_i=m+iS\), \(N_j=m+jD\), \(g_i=\gcd(M_i,D)\), \(g'_j=\gcd(N_j,S)\). The marks \(P_i=(M_i,\pm\sqrt{M_i(M_i^2-D^2)})\) lie on \(E_D:y^2=x^3-D^2x\), and \(Q_j\) are the transposed marks on \(E_S\). Each mark is a rational double. In a line with roots \(a,b,c>0\) in order, \(a^2,b^2,c^2\) of difference \(D\), put \(U=(a+b)(b+c)\), \(V=U(a+c)\). The identities \(U-D=(a+b)(a+c)\), \(U+D=(b+c)(a+c)\) show \((U,V)\in E_D(\mathbf Q)\). Its tangent has slope \(a+b+c\), and \((a+b+c)^2-2U=b^2\). Thus the double has the required abscissa and one of the two ordinate signs. The other sign comes from negating the half-point. The abscissae are distinct on each axis because the other step is nonzero. Sign changes preserve rank.
 
-We use \(\widehat h\sim h(x)/2\) and its bilinear pairing \(\langle\, ,\,\rangle\). Put \(L=\log e\) and
+We use \(\widehat h\sim h(x)/2\) and its bilinear pairing \(\langle\, ,\,\rangle\), normalised so that \(\langle P,P\rangle=\widehat h(P)\). Put \(L=\log e\) and
 \[
  K_D=\tfrac12\log(D/\prod_i g_i),\qquad K_S=\tfrac12\log(S/\prod_j g'_j).
 \]
@@ -50,7 +50,7 @@ We use the formal-group parameter \(z=-x/y\) at \(O\) on an integral Weierstrass
 \[
  [A:B]\longmapsto [(A^2+B^2)^2:4AB(A^2-B^2)] .
 \]
-An odd common prime divisor would divide \(A^2+B^2\) and one of \(A,B,A^2-B^2\), which is impossible for a coprime pair. The dyadic common factor is 4 if \(A,B\) are odd and 1 otherwise. In the first case \(A^2+B^2\equiv2\bmod8\), and the second form is divisible by four. In either case the reduced output has odd numerator and even denominator, including the projective identity. Thus starting at any finite double, every duplication uses the uncancelled forms. At the real place the maximum of the two forms in absolute value is the first form, since their sum and difference are \((A^2\pm2AB-B^2)^2\). Telescoping
+An odd common prime divisor would divide \(A^2+B^2\) and one of \(A,B,A^2-B^2\), which is impossible for a coprime pair. The dyadic common factor is 4 if \(A,B\) are odd and 1 otherwise. In the first case \(A^2+B^2\equiv2\bmod8\), and \(8\mid A^2-B^2\). In either case the reduced output has odd numerator and even denominator, including the projective identity. Thus starting at any finite double, every duplication uses the uncancelled forms. At the real place the maximum of the two forms in absolute value is the first form, since their sum and difference are \((A^2\pm2AB-B^2)^2\). Telescoping
 \(\widehat h(R)=\lim_{\ell\to\infty}4^{-\ell}h(X([2^\ell]R))/2\) gives
 \[
  \widehat h(R)=\tfrac12 h(X(R))+\xi(R),\qquad
@@ -257,7 +257,7 @@ The norm-five and support estimates are additional statements about a single ran
 | --- | --- |
 | Board arithmetic and crossing content | Proved in §1. Several identities are **Lean**, including \(\gcd(g_i,g'_j)=1\) and crossing divisibility. |
 | Halving, duplication, chord identities | Derived in §§1–2. The relevant algebra is **Lean** in [Squares.lean](../EffectiveHeights/Squares.lean) and [SquaresDuplication.lean](../EffectiveHeights/SquaresDuplication.lean). |
-| Canonical height is quadratic and positive definite modulo torsion | **External published theorem.** Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., Ch. VIII, Theorem 9.3. |
+| Canonical height is a quadratic form: existence of the limit, the parallelogram law and bilinearity of the pairing. Nothing more is used: that the marks are not torsion follows from the explicit height floor, and the definiteness needed at rank two is proved in the text by rational approximation (Dirichlet's approximation theorem) | **External published theorem.** Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., Ch. VIII, §9 (Proposition 9.1 and Theorem 9.3). |
 | Formal group and smooth reduction | **External published results.** Silverman, Ch. IV §§1–3 and Ch. VII §2. The specific local consequences are derived in §§2–3. |
 | Height comparison, finite coupling and real-place bound | The derivation in [§2](#canonical-heights-and-the-gram-estimates) includes the stronger real bound used in §5. [Independent review](../reviews/squares-theorem/REVIEW.md#3-4-the-height-machinery). |
 | Trace, diagonal crossing bound, convex vertex test and rank-at-most-two argument | Derived in §2 and [independently reviewed](../reviews/squares-theorem/REVIEW.md#1-1a-the-centre-floor-and-the-threshold). |

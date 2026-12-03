@@ -1,0 +1,11 @@
+  ***   Warning: new maximum stack size = 2000003072 (1907.352 Mbytes).
+  *** polrootspadic: Warning: increasing stack size to 16000000.
+A. 2020 (l, class, prime) tests, l = 3,5,7, all classes, every prime <= 71: each has a Q_p-point on the division cover over a board of nine distinct nonzero p-adic squares (145 of them with p | D, the cusp case)
+B. good primes 5..113 (p != l): 2626 (l, p, class) cases with a unit-cell residue board; 58 have no smooth F_p-point there
+B. of these, 18 are single-support classes; list of all: [[3, 11, [0, 0, 1]], [3, 11, [0, 1, 0]], [3, 11, [1, 0, 0]], [3, 23, [0, 0, 1]], [3, 23, [0, 1, 0]], [3, 23, [1, 0, 0]], [5, 13, [0, 0, 1]], [5, 13, [0, 1, 0]], [5, 13, [0, 1, 2]], [5, 13, [0, 1, 3]], [5, 13, [1, 0, 0]], [5, 13, [1, 0, 2]], [5, 13, [1, 0, 3]], [5, 13, [1, 1, 1]], [5, 13, [1, 1, 4]], [5, 13, [1, 2, 0]], [5, 13, [1, 3, 0]], [5, 13, [1, 4, 1]], [5, 13, [1, 4, 4]], [5, 17, [0, 0, 1]], [5, 17, [0, 1, 0]], [5, 17, [0, 1, 2]], [5, 17, [0, 1, 3]], [5, 17, [1, 0, 0]], [5, 17, [1, 0, 2]], [5, 17, [1, 0, 3]], [5, 17, [1, 1, 1]], [5, 17, [1, 1, 4]], [5, 17, [1, 2, 0]], [5, 17, [1, 3, 0]], [5, 17, [1, 4, 1]], [5, 17, [1, 4, 4]], [5, 19, [0, 0, 1]], [5, 19, [0, 1, 0]], [5, 19, [0, 1, 2]], [5, 19, [0, 1, 3]], [5, 19, [1, 0, 0]], [5, 19, [1, 0, 2]], [5, 19, [1, 0, 3]], [5, 19, [1, 1, 1]], [5, 19, [1, 1, 4]], [5, 19, [1, 2, 0]], [5, 19, [1, 3, 0]], [5, 19, [1, 4, 1]], [5, 19, [1, 4, 4]], [5, 29, [0, 0, 1]], [5, 29, [0, 1, 0]], [5, 29, [0, 1, 2]], [5, 29, [0, 1, 3]], [5, 29, [1, 0, 0]], [5, 29, [1, 0, 2]], [5, 29, [1, 0, 3]], [5, 29, [1, 1, 1]], [5, 29, [1, 1, 4]], [5, 29, [1, 2, 0]], [5, 29, [1, 3, 0]], [5, 29, [1, 4, 1]], [5, 29, [1, 4, 4]]]
+B. every such case has a Q_p-point by construction A (over a board with p | D when the base reduces to O)
+C. real place: real division points of A_a for l = 3, 5, 7 (four classes each, including a single-support class)
+
+real	4m14.793s
+user	2m58.500s
+sys	0m1.238s

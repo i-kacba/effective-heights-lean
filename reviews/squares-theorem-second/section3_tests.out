@@ -1,0 +1,5 @@
+cusp additivity checks: 1984;  secant congruences: 2988;  coefficient tests at shared primes: 24, at good primes: 112;  dependent pairs with a relation found: 24
+height-floor checks: 516;  chi12 on primitive lines: 516, on scaled lines: 219
+
+checks run: 12875, failures: 0
+ALL PASS

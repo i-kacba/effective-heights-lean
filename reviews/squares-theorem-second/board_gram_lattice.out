@@ -1,0 +1,27 @@
+PASS  B0 the space of 3x3 magic squares has dimension 3
+PASS  B0 the displayed layout is magic with all line sums 3m
+PASS  B0 the layout family is 3-dimensional (so it is every magic square)
+PASS  B0 the layout cells are exactly m + iS + jD, i,j in {-1,0,1}
+PASS  B0 nine distinct cells <=> S,D nonzero and |S|/|D| not in {1,2,1/2}; then the four offsets D,S,D+S,|D-S| are distinct and positive
+PASS  B0 a three-term progression of squares modulo 3 has difference 0
+PASS  B0 a three-term progression of squares modulo 4 has difference 0
+PASS  B0 odd squares are 1 mod 8
+PASS  B1 #{X>Y>0 : X^2+Y^2=e^2} = (prod_(p=1 mod 4)(2v_p(e)+1) - 1)/2 for 1 <= e <= 4000
+PASS  B1 the least e with four representations is 65   reps(65) = [(63, 16), (60, 25), (56, 33), (52, 39)]
+PASS  B1 offsets of 65: 2016, 3000, 3696, 4056 (distinct)
+PASS  B1 every offset 2XY >= T(e) (compared as squares) and 2e-1 <= Y^2 < e^2/2, e <= 4000
+PASS  B1 no e <= 64 has four representations (direct)
+PASS  B1 offsets delta with e^2 -+ delta positive squares = {2XY}, e < 400 (direct)
+PASS  B2 contents on one axis pairwise coprime (4000 random triples)
+PASS  B2 gcd(g_i,g'_j)=1, g_i g'_j | cell, g_i^3 prod g'_j | M_i(M_i^2-D^2)
+PASS  B2 D/prod g_i = prod_p p^(min_i (v_p(D)-v_p(M_i))^+)  (K_D is the sum of common depths)
+PASS  G  b*sum 1/(h_i+b) < 1  =>  positive definite (exact, 80464 random matrices incl. extreme signs)
+PASS  G  z'Gz >= (1 - b sum 1/(h_i+b)) sum (h_i+b) z_i^2  and the product form
+PASS  G  boundary example h=2b, off-diagonals -b: singular and b*sum 1/(h+b) = 1
+PASS  G  vertex bound: sum b/(h_i+b) <= value at (u, T-u-H, H) on 65567 random feasible points
+PASS  L  covolume^2 >= (3/4) mu^2 on 12844 random binary forms (exact)
+PASS  L  signed minors give the relation; minor^2 det <= |P_i|^2 |P_j|^2; |c_k| <= 2 max|P|^2/(sqrt3 mu)
+PASS  L  hexagonal lattice attains covolume = (sqrt3/2) mu
+PASS  L  primitive rows with |c_i| <= 2 and even sum have magnitudes (0,1,1) or (1,1,2)   36 rows
+
+ALL PASS

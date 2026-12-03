@@ -400,6 +400,9 @@ Dead ends get one sentence and stay in the log.
 - Rank-two classes 68, 181, 199 refereed (no significant issue): excluded in the coordinate box of radius 1728, hence Z > 10^110,200, 10^454,917, 10^1,378,227 (inputs of the earlier attack). No class is decided at every height.
 - Squares, per-class lattice search (unrefereed): rank zero and one excluded at every height from the Gram inequalities (second route); no board in the 53 rank-two classes with squarefree n <= 1000 through marked coordinate radius 1024.
 - Explicit Habegger, part 5 refereed (no significant issues): at marked rank two with log|d| >= (log Z)/10, log Z < 2*10^24 including points on curves, with no input from the earlier attack. The explicit-constants track is paused here.
+- MILESTONE: second, slower referee pass on squares/THEOREM.md (independent rewrite of the whole proof): complete and correct; three one-line wording repairs applied. The theorem is now refereed twice inside the project.
+- Programme B, part 6 refereed (no clear defect): the rectangle exclusion (12a) holds on every real additive grid with distinct entries along rows and columns; no input from the earlier attack.
+- Squares, division covers refereed: local points at every completion and irregularity zero (negative results); orbifold fibrations over the line not excluded (open).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

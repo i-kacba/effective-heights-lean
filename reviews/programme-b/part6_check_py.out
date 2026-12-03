@@ -1,0 +1,31 @@
+== Section 2: cuts on six labels (rows R0,R1,R2 = labels 0..2, columns C0,C1,C2 = labels 3..5)
+PASS number of set partitions of six labels is the Bell number 203
+PASS 0 <= K <= 2 on every cut and transversal  [2K in [0, 4]]
+PASS max K / D = 1/4 (K <= D/4), with D the individual hits on the prescribed axis  [1/4]
+PASS max K / m = 3/2 when m > 0  [3/2]
+PASS cuts with K > 0 and no complete packet hit: exactly the twelve listed shapes (row axis, all six transversals)  [12 shapes]
+PASS the transposed list for column gaps is the same twelve shapes after transposition
+== Section 2: (8) constants
+PASS three dyadic losses (3/2 each) plus the one in (5): 1 + 3*(3/2) = 11/2
+PASS S - J <= (3/2) * 3 max log W and J <= S/2 give max log W >= S/9
+PASS 27 global flex choices: log U >= log W / 27, so S/243
+== Section 3: (9)
+PASS K_12 <= 144 mu + .354 and 4 K_12 = 576 mu + 1.416
+PASS 10*(6+1+576) = 5830; 10*(1.59+.354+1.416)+.635 = 34.235
+PASS log(4 (gamma_2 Q)^2) < 29 at Q = 500,000 and RHS(500,000) < 500,000, slope < 1  [log = 27.919, RHS = 413755]
+PASS basis floor(gamma_2 * 500,000) = 577,350
+PASS 54 = 6 transversals x 3 centres x 3 phases
+PASS #E(F_11) = 12 for every y^2 = x^3 + c, c != 0 mod 11
+== Section 5: (12d)
+PASS coefficient bound: 6 * gamma_2 * 16 < 112 and 6 sqrt(16 Q) <= 112 Q for Q >= 1  [110.85]
+== Section 6: covering of the complement of (13)
+PASS logs at Q = 500,000: log(4(g2 Q)^2) < 29, log(g2 Q) < 14, log(112 Q) < 18  [27.92, 13.27, 17.84]
+PASS 602 = 576 + 26; 6090 = 10*(7+602); 48.395 = 10*(1.944+2.832)+.635
+PASS 18 equal pairs x (1/2) log(112 Q) = 9 log(112 Q), doubled to 18 in S <= 2 C_fin
+PASS (13) covering at Q = 500,000: RHS < 500,000 and slope < 1  [496474]
+PASS S <= 1800 T: Part II (5) with A = 1800 gives Q < 500,000  [495098]
+PASS C_delta = max(500,000, 339 * 4096) = 1,388,544 at delta = 1/4096
+== Section 6: lower bound on the direct catalogue
+PASS at most (j+1)C(j+1,2) + j excluded choices with j <= 8 existing vectors: below 400  [332]
+PASS (499^2 - 400)^7 > 10^37 and 2*499^2 < 500,000  [5.868e+37]
+ALL PASS

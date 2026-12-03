@@ -1,0 +1,64 @@
+no_board_rank_at_most_two_short_kernel : (ShortRowHeightInput fun B => B.axisRank ≤ 2 ∧ B.transpose.axisRank ≤ 2) →
+  ¬∃ B, Primitive B.m B.D B.S ∧ B.axisRank ≤ 2 ∧ B.transpose.axisRank ≤ 2
+no_board_22_short_kernel : ShortRowHeightInput Board.Rank22 → ¬∃ B, Primitive B.m B.D B.S ∧ B.Rank22
+ShortRowHeightInput : (Board → Prop) → Prop
+center_floor_64 : ∀ (B : Board), 64 < B.e.natAbs
+Board.relation_even : ∀ (B : Board),
+  Primitive B.m B.D B.S → ∀ (r : RelationRow), relationSum B.mark r = 0 → (r 0 + r 1 + r 2) % 2 = 0
+no_progression_axis : ∀ (B : Board) (r : RelationRow), GroupProgressionShape r → relationSum B.mark r ≠ 0
+no_unit_pair_axis : ∀ (B : Board) (r : RelationRow), UnitPairShape r → relationSum B.mark r ≠ 0
+norm_two_shapes : ∀ (r : RelationRow),
+  (∀ (i : Fin 3), (r i).natAbs ≤ 2) →
+    PrimitiveRow r → (r 0 + r 1 + r 2) % 2 = 0 → UnitPairShape r ∨ GroupProgressionShape r
+@no_group_progression : ∀ {b : ℚ},
+  b ≠ 0 →
+    ∀ {A P C : (congruentCurve b).Point},
+      IsDouble P → IsDouble C → A ≠ 0 → P ≠ 0 → C ≠ 0 → X C ≠ X P → InAP (X A) (X P) (X C) → A + C ≠ P + P
+@crossing_content : ∀ {m D S : ℤ},
+  Primitive m D S →
+    ∀ (i j : Fin 3), (content m D S i).Coprime (content m S D j) ∧ ↑(content m D S i * content m S D j) ∣ cell m D S i j
+@contents_pairwise : ∀ {m D S : ℤ},
+  Primitive m D S → Odd m → Even S → ∀ {i j : Fin 3}, i ≠ j → (content m D S i).Coprime (content m D S j)
+Board.modTwo : ∀ (B : Board), Primitive B.m B.D B.S → Odd B.e ∧ 8 ∣ B.D ∧ 8 ∣ B.S
+Board.modThree : ∀ (B : Board), Primitive B.m B.D B.S → ¬3 ∣ B.e ∧ 3 ∣ B.D ∧ 3 ∣ B.S
+'EffectiveHeights.Squares22.no_board_rank_at_most_two_short_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.no_board_22_short_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.center_floor_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.Board.relation_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.no_progression_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.no_unit_pair_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.norm_two_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.crossing_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.contents_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+@congruent_tangent : ∀ {R : Type u_1} [inst : CommRing R] (a b c D : R),
+  D = c ^ 2 - a ^ 2 →
+    D = b ^ 2 - c ^ 2 →
+      have U := (c + a) * (c + b);
+      have V := U * (a + b);
+      have l := a + b + c;
+      V ^ 2 = U ^ 3 - D ^ 2 * U ∧
+        2 * V * l = 3 * U ^ 2 - D ^ 2 ∧ l ^ 2 - 2 * U = c ^ 2 ∧ l * (U - c ^ 2) - V = a * b * c
+doubling_gcd_and_parity : ∀ (A B : ℤ),
+  A.gcd B = 1 →
+    have g := (doublingNumerator A B).gcd (doublingDenominator A B);
+    (g = if Odd A ∧ Odd B then 4 else 1) ∧ Odd (doublingNumerator A B / ↑g) ∧ Even (doublingDenominator A B / ↑g)
+doubling_sup_norm : ∀ (A B : ℝ), max |doublingNumerator A B| |doublingDenominator A B| = doublingNumerator A B
+@doubling_sum : ∀ {R : Type u_1} [inst : CommRing R] (A B : R),
+  doublingNumerator A B + doublingDenominator A B = (A + B) ^ 4 - 4 * A * B ^ 2 * (A + 2 * B)
+@secant_product : ∀ {R : Type u_1} [inst : CommRing R] (x z y w : R),
+  y ^ 2 = x ^ 3 - x →
+    w ^ 2 = z ^ 3 - z →
+      have B := (x + z) * (x * z - 1);
+      have C := 2 * y * w;
+      (B - C) * (B + C) = (x - z) ^ 2 * (x * z + 1) ^ 2
+secant_positive_bound : ∀ (x z y w : ℝ),
+  1 < x → 1 < z → y ^ 2 = x ^ 3 - x → w ^ 2 = z ^ 3 - z → 0 < |2 * y * w| ∧ |2 * y * w| ≤ (x + z) * (x * z - 1)
+'EffectiveHeights.Squares.congruent_tangent' depends on axioms: [propext, Quot.sound]
+'EffectiveHeights.Squares.doubling_gcd_and_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares.doubling_sup_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares.doubling_sum' depends on axioms: [propext, Quot.sound]
+'EffectiveHeights.Squares.secant_product' depends on axioms: [propext, Quot.sound]
+'EffectiveHeights.Squares.secant_positive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares.opposite_axis_depth' depends on axioms: [propext, Classical.choice, Quot.sound]

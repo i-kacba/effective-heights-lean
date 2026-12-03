@@ -1,0 +1,36 @@
+PASS  I1  U-D = (a+b)(a+c)
+PASS  I1  U+D = (b+c)(a+c)
+PASS  I1  V^2 = U^3 - D^2 U
+PASS  I2  3U^2 - D^2 = 2V(a+b+c)   (tangent slope a+b+c)
+PASS  I2  (a+b+c)^2 - 2U = b^2
+PASS  I3  x(2R) = (x^2+D^2)^2/(4y^2) on the curve
+PASS  I3  X(2R) = (A^2+B^2)^2/(4AB(A^2-B^2))
+PASS  I4  (A^2+B^2)^2 + 4AB(A^2-B^2) = (A^2+2AB-B^2)^2
+PASS  I4  (A^2+B^2)^2 - 4AB(A^2-B^2) = (A^2-2AB-B^2)^2
+PASS  I4  (A+B)^4 - (A^2+2AB-B^2)^2 = 4AB^2(A+2B)
+PASS  I5  X(P+Q) (u-v)^2 = b - 2 yp yq
+PASS  I5  X(P-Q) (u-v)^2 = b + 2 yp yq
+PASS  I5  b^2 - 4(u^3-u)(v^3-v) = (u-v)^2 (uv+1)^2
+PASS  I6  Y^2/X^2 = X - 1/X on Y^2 = X^3 - X
+PASS  I6  (u-1/u) - (v-1/v) = (u-v)(1+1/(uv))
+PASS  I7  x(P+Q)/u = (F - J)/(1-r)^2
+PASS  I7  x(P-Q)/u = (F + J)/(1-r)^2
+PASS  I7  J^2 = 4(1-k^2) r (r^2-k^2)
+PASS  I7  F - (1-r)^2 = r(3-k^2) - (1+k^2)
+PASS  I8  prod(h+b) - b*sum prod_{j!=i}(h_j+b) = xyz - b^2(x+y+z) - 2b^3
+PASS  I9  y^2 = x^3 - D^2 x  <=>  y'^2 = x'^3 - (D/4)^2 x'
+PASS  I10 w(z) = z^3 + a z^7 + 2a^2 z^11 + ...
+PASS  I10 F has integer coefficients (in Z[a])
+PASS  I10 F = z1 + z2 + (terms divisible by z1 z2)
+PASS  I10 F(z,-z) = 0 to the computed order (divisible by z1+z2)
+PASS  I10 F/(z1+z2) is a polynomial with constant term 1
+PASS  I10 F(z1,z2) = F(z2,z1)
+PASS  I10 associativity p-adically to the computed order
+PASS  I10 parameter points lie on the curve
+PASS  I10 z(P+Q) = F(z(P),z(Q)) mod p^(NN+1) on p-adic points (p=2,3,5,7, also non-minimal a)
+PASS  I10 v(z(P+Q)) = v(z(P)+z(Q)) on the same points
+PASS  I10 [2]z = 2z + O(z^5), no even terms
+     [2]z = 2*z1 - 12*aa*z1^5 + 44*aa^2*z1^9 + O(z1^10)
+
+checks run: 32, failures: 0
+ALL PASS

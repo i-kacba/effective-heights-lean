@@ -1,0 +1,26 @@
+== TEST H: height comparison for nonzero doubles ==
+doubles tested: 618 (211 with exact iterates);  xi range [2.715493678468508334 E-6, 0.17325680875907660741],  (log 2)/3 = 0.23104906018664843647
+ratio PARI/formula in [2.00000000000000000000000000000000000000, 2.00000000000000000000000000000000000000]  (expected exactly 2)
+non-doubles (comparison not claimed): hhat - h(X)/2 ranges over [-0.17328536792860858582, 0.17328509898808474916] on 2472 points
+== TEST C1: pairs of lines from 2-descent generators (large, mixed rank) ==
+pairs tested so far: 248;  pairs skipped (unequal 2-adic denominators, one line would be even): 620;  relations for parity: 18
+== TEST C2: all pairs among progressions of squares with middle root <= NB, common difference, both odd, coprime ==
+pairs from the exhaustive list: 23
+pairs tested in total: 271;  labellings tested: 813 (of which (-1,1): 271)
+sub-cases exercised (labelling (0,1)):  p|D,p|S: 227;  p|D,p-not-|S units: 467, unequal poles: 223, integral+pole: 1703;  p-not-|D,p|S l=0: 2610, 0<l<s: 22, l>=s: 211;  p=2: 271
+intermediate pair bound: largest |<P,Q>|/bound over all labelled pairs = 0.9967714557462030676
+bound (1) tested on 581 labelled pairs with m > D+S; slack range [0.3543245738177084231, 40.75448233854207587]
+== Bremner's square with seven squares (centre 425^2) ==
+m = 180625, D = 138600 = [2, 3; 3, 2; 5, 2; 7, 1; 11, 1], S = 41496 = [2, 3; 3, 1; 7, 1; 13, 1; 19, 1]
+contents on D: [1, 25, 1], on S: [1, 1, 1]
+K_S = 5.316676158015618061, K_D = 4.310235770434869580, L = 6.052089168924416830,  K_S/L = 0.8784860912682988304, K_D/L = 0.7121897331861170961
+hhat(P_-) = 6.094348632334548474, hhat(P_0) = 4.582830676277973970, <P_-,P_0> = -0.5366173618039884537
+bound (1): 3.358459921675897947;  diagonal window [K_D, L+log(2)/2) = [4.310235770434869580, 6.398662759204389485)
+hhat(Q_-) on E_S = 5.494583651119476150
+== Parker's square: the two progressions 1,29^2,41^2 and 23^2,37^2,47^2 (difference 840) ==
+hhat = 3.540421157187771949, 3.727339285398970102, pairing -1.2426552898168254869
+== TEST G: local identity on arbitrary integral pairs (odd primes not dividing gcd(M,M',D); p=2 when M,M' odd and D even) ==
+sub-cases exercised:  p|D,p|S: 66;  p|D,p-not-|S units: 339, unequal poles: 33, integral+pole: 4058;  p-not-|D,p|S l=0: 3348, 0<l<s: 73, l>=s: 246;  p=2: 12
+
+checks run: 75225, failures: 0
+ALL PASS
