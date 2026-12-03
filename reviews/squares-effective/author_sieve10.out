@@ -1,0 +1,37 @@
+(1, 2, 5) one-axis placements after 19 [(2, 1, 5), (5, 1, 2)]
+(1, 2, 5) one-axis placements after 3 []
+(3, 4, 5) one-axis placements after 19 [(3, 4, 5), (3, 5, 4), (4, 5, 3), (5, 4, 3)]
+(3, 4, 5) one-axis placements after 43 []
+64 13689
+9 8100
+5 5651
+7 5552
+11 4234
+13 4103
+19 1837
+23 1835
+29 1794
+31 1761
+37 1728
+43 522
+47 522
+53 510
+59 282
+61 270
+67 92
+71 92
+79 90
+83 64
+101 64
+103 62
+107 20
+109 14
+127 14
+131 6
+139 2
+149 2
+151 2
+157 2
+163 0
+Pair counts modulo axis exchange 0
+Magnitude profiles among survivors []

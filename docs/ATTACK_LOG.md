@@ -328,6 +328,9 @@ Dead ends get one sentence and stay in the log.
   either proof: the coupled Gram argument with the pair sieve at bound 40 (sieve reproduced by a second
   implementation), and the later sieve-free argument (depth `> 0.4·log e` on both axes, coefficients ≤ 2),
   whose only computational input is the absence of boards with central root ≤ `2^18`.
+- Gram route, part 4 (`classical/gram-cone/PART4.md`, unrefereed): the cell marks are coupled to the mixed Heron and Fermat (gap) marks; for marked rank at most two `√h ≤ √(7q+40) + (2/3)√q`, and every positive board of nine distinct cubes has `q ≥ 1/2`, so no board of marked rank at most two has `q ≤ h/100` on either axis. The general rank-two and rank-three height bounds stay open.
+- REFEREED: the bounded-relation sieve for squares of squares at bounds 40 and 74 (`reviews/squares-effective/REVIEW.md`, different model family): no defects; bound 40 by a checked certificate and an independent stage-by-stage checker, bound 74 by a complete independent replay; the centre floor `e > 2^18` confirmed by a different method. With Heard's rank list the sieve alone excludes both axes of rank two for `e < 10^93`.
+- Stage III: one-page summary with attributions (`general/theorem/SUMMARY.md`) and the gap-mark instance of Theorem 5c (asymptotic; excess exponent 10.54 at `log Z = 10³`). Not yet refereed as revised.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

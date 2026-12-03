@@ -1,0 +1,9 @@
+Verified through e 262144
+Primitive Pythagorean triples 41711
+Centres with an offset 184641 and (centre, offset) pairs 463317
+Distinct positive step pairs tested 1169886
+Boards up to reversal and axis exchange []
+
+real	0m0.705s
+user	0m0.634s
+sys	0m0.036s

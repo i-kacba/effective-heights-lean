@@ -1,0 +1,5 @@
+limit 262144 centres with an offset 184641 (centre, offset) pairs 463317 step pairs tested 1169886 boards []
+
+real	0m3.220s
+user	0m3.017s
+sys	0m0.016s

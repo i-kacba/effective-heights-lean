@@ -1,0 +1,10 @@
+profiles passing the mod-4 and mod-3 test: [(0, 1, 1), (1, 0, 1), (1, 1, 2), (1, 2, 1), (1, 2, 3), (1, 3, 2), (2, 1, 3)]
+(0, 1, 1) nonboundary degrees, multiplicities []
+(1, 0, 1) nonboundary degrees, multiplicities []
+(1, 1, 2) nonboundary degrees, multiplicities [(9, 1)]
+(1, 2, 1) nonboundary degrees, multiplicities [(8, 1)]
+(1, 2, 3) nonboundary degrees, multiplicities [(25, 1)]
+(1, 3, 2) nonboundary degrees, multiplicities [(25, 1)]
+(2, 1, 3) nonboundary degrees, multiplicities [(25, 1)]
+pairs 28 open rational intersections 0
+common nonboundary components: []

@@ -1,0 +1,9 @@
+(1,1,2): sum/product formulas, case A and case B equations verified; ratio case B = 1
+(1,1,2): 3-adic valuation mismatch confirmed on 10058 random samples
+(1,2,3): psi_3 identity; chi_12(abc) = 1 on 36562 primitive progressions
+(1,2,3): sign exhaustion over all 6 orderings and all sign patterns: no admissible pattern
+constants: e>=19: 1.290614 (report 1.291); seventh power: 1.187877 (report 1.188); class only: 1.154701
+corollary table: all 15 rows reproduced
+thresholds: 1.291/41 = 0.03149, 1.188/41 = 0.02898, 2/(41 sqrt 3) = 0.02816
+sieve bound 40: min 4 L_old over admissible classes = 3.3305; a (2,2) board forces log e > 117.910, e > 10^51.21; without Heard's list (min 4 L_old = 1.7727): e > 10^27.19
+sieve bound 74: min 4 L_old over admissible classes = 3.3305; a (2,2) board forces log e > 215.977, e > 10^93.80; without Heard's list (min 4 L_old = 1.7727): e > 10^49.86
