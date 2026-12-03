@@ -1,0 +1,14 @@
+C_E < 8.28970 < 9
+h2 of a root-of-unity lift < 4.9594 < 5, so mu_B(V) <= 45 and h2(V) <= 225 D
+mu_J(X) <= 255258;  H_gr <= 8.2280e+26 < 8.23e26
+e_min = 8.5101e+18;  perturbation loss = 2.7351e+15 < e_min/32;  Delta > 2.6594e+17
+s=6: Siu ratio after rounding >= 38.4226;  m/ratio = 0.93695 < 15/16 = 0.9375: True
+s=7: Siu ratio after rounding >= 49.8497;  m/ratio = 0.84253 < 15/16 = 0.9375: True
+shift threshold (6) = 1.330382e+11 < 1.331e11 < lambda = 2e11 log 2 (> 1.386294e+11)
+s=6: cap on hhat_M < 2.567212e+09 (claimed 2.57e9 / 2.21e9);  log Z < 3.850818e+09
+s=7: cap on hhat_M < 2.200467e+09 (claimed 2.57e9 / 2.21e9);  log Z < 3.300701e+09
+s=6: with the smallest admissible shift lambda = threshold, cap = 2.4637e+09
+s=7: with the smallest admissible shift lambda = threshold, cap = 2.1117e+09
+section 5: geometric section power bound 3e40 confirmed;  candidate box log10 sizes: 212.6 248.03
+section 5: deg_J Z_sigma <= 6.4468e+20 n,  h_J(Z_sigma) <= 8.9373e+31 n
+all section 4 constants confirmed

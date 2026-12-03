@@ -350,8 +350,11 @@ def Word.entry (w : Word) : Fin 3 → ℤ := ![w.1, w.2.1, w.2.2]
 def Word.Normal (w : Word) : Prop :=
   1 ≤ w.1 ∧ w.1 ≤ w.2.1 ∧ (w.2.2 < 0 ∨ w.2.1 ≤ w.2.2)
 
-/-- The normalized rational presentation of a cyclic span modulo torsion.
-The permutation orders the marks with their free indices. -/
+/-- Integer multiples of one nontorsion rational point on the unscaled short
+Mordell model. The same permutation orders the marks and their attached rational
+torsion offsets. No ambient Mordell–Weil rank or primitivity of the generator is
+required. Normalization only sorts the index word and allows a common change of
+sign by changing the generator. -/
 structure CyclicPresentation (L : Line) where
   order : Equiv.Perm (Fin 3)
   generator : MordellPoint L.k
@@ -362,8 +365,12 @@ structure CyclicPresentation (L : Line) where
   offset_torsion : ∀ i, IsTorsion (offset i)
   mark_eq : ∀ i, L.point (order i) = word.entry i • generator + offset i
 
-/-- What the height-theoretic proof imports. The pairing is twice the
-Néron–Tate bilinear pairing, given by polarization. -/
+/-- The height-theoretic inputs for an individual packet, with the half-abscissa
+Néron–Tate convention. The rational Mordell floor is from Packet §3. The lower
+diagonal correction and both bounds for twice the pairing are the outward
+decimal endpoints of the Rank-one referee §1, combining the exact real-place
+endpoints with the finite residual bounds in Gramproof referee §2 and
+its Safe inequalities. The general nine-cell bounds are wider. -/
 structure RankOneDeepInputs where
   height : (k : ℚ) → MordellPoint k → ℝ
   floor : ∀ (k : ℚ), k ≠ 0 → ∀ G : MordellPoint k,
@@ -378,22 +385,25 @@ structure RankOneDeepInputs where
   gram : ∀ (L : Line) (i j k : Fin 3), i ≠ j → i ≠ k → j ≠ k →
     let Q := L.point j
     let R := L.point k
-    ∃ K X ξ : ℝ, 0 ≤ K ∧ (-521588/1000000 : ℝ) ≤ ξ ∧
+    ∃ K X Xω ξ : ℝ, 0 ≤ K ∧ 0 ≤ Xω ∧ Xω ≤ X ∧
+      (-521588/1000000 : ℝ) ≤ ξ ∧ ξ ≤ 366205/1000000 ∧
       height L.k (L.point i) = K + X + ξ ∧
-      -X - 4488378/1000000 ≤ height L.k (Q+R) - height L.k Q - height L.k R ∧
-      height L.k (Q+R) - height L.k Q - height L.k R ≤ 2*X + 2752168/1000000
+      -4488378/1000000 ≤
+        height L.k (Q+R) - height L.k Q - height L.k R - (2*X - 3*Xω) ∧
+      height L.k (Q+R) - height L.k Q - height L.k R - (2*X - 3*Xω) ≤ 2752168/1000000
 
 theorem presentation_coefficients (deep : RankOneDeepInputs) {L : Line}
     (P : CyclicPresentation L) (i j k : Fin 3) (hij : i ≠ j) (hik : i ≠ k) (hjk : j ≠ k) :
     P.word.entry j * P.word.entry k - P.word.entry i ^ 2 ≤ 25 ∧
     -2 * P.word.entry j * P.word.entry k - P.word.entry i ^ 2 ≤ 67 := by
   have hg := deep.floor L.k L.k_ne_zero P.generator P.generator_nontorsion
-  obtain ⟨K,X,ξ,hK,hξ,hdiag,hlo,hhi⟩ := deep.gram L (P.order i) (P.order j) (P.order k)
+  obtain ⟨K,X,Xω,ξ,hK,hω,hωX,hξ,_,hdiag,hlo,hhi⟩ :=
+    deep.gram L (P.order i) (P.order j) (P.order k)
     (P.order.injective.ne hij) (P.order.injective.ne hik) (P.order.injective.ne hjk)
   rw [P.mark_eq i, deep.cyclicHeight _ _ _ _ (P.offset_torsion i)] at hdiag
   simp only [P.mark_eq j, P.mark_eq k,
     deep.cyclicPair _ _ _ _ _ _ (P.offset_torsion j) (P.offset_torsion k)] at hlo hhi
-  exact gram_coefficients hg hK hξ hdiag hlo hhi
+  exact gram_coefficients hg hK hξ hdiag (by linarith [hlo,hωX]) (by linarith [hhi,hω])
 
 theorem presentation_in_certificate (deep : RankOneDeepInputs) {L : Line}
     (P : CyclicPresentation L) :
@@ -454,29 +464,267 @@ theorem no_threeOrbit {L : Line} (h : ThreeOrbitOrdinates L) : False := by
       ring
   exact L.k_ne_zero (by linarith)
 
-/-- Remaining proof obligations on the model, isolated from the height and
-integer-word proofs. Each obligation is detailed in PROOF.md. -/
-structure RankOneEliminationInputs where
-  equalOrbit : ∀ (L : Line) (P : CyclicPresentation L),
-    P.word.1 = P.word.2.1 → P.word.1 = P.word.2.2 → ThreeOrbitOrdinates L
-  pureWords : ∀ (L : Line) (P : CyclicPresentation L), P.word ∈ certifiedWords →
+def shortPoint (k : ℚ) (hk : k ≠ 0) (x y : ℚ) (h : y^2 = x^3+k) :
+    MordellPoint k :=
+  .some x y <| ((mordell k).equation_iff_nonsingular_of_Δ_ne_zero (by
+      rw [mordell_delta]
+      exact mul_ne_zero (by norm_num) (pow_ne_zero _ hk))).mp <| by
+    rw [WeierstrassCurve.Affine.equation_iff]
+    simpa [mordell] using h
+
+def pointOrdinate {k : ℚ} : MordellPoint k → Option ℚ
+  | .zero => none
+  | .some _ y _ => some y
+
+theorem pointOrdinate_cast {k k' : ℚ} (h : k = k') (P : MordellPoint k) :
+    pointOrdinate (cast (congrArg MordellPoint h) P) = pointOrdinate P := by
+  subst k'
+  rfl
+
+private theorem pointOrdinate_castScale {d d' : ℚ} (h : d = d') (P : MordellPoint (16*d)) :
+    pointOrdinate (cast (congrArg (fun e => MordellPoint (16*e)) h) P) = pointOrdinate P := by
+  subst d'
+  rfl
+
+theorem Line.pointOrdinate (L : Line) (i : Fin 3) :
+    RankOne.pointOrdinate (L.point i) = some (L.ordinate i) := by
+  fin_cases i
+  · rfl
+  · simp [Line.point, Line.ordinate]
+    exact pointOrdinate_castScale
+      (packetDiscriminant_rotate (L.a : ℚ) (L.b : ℚ) (L.c : ℚ)) _
+  · simp [Line.point, Line.ordinate]
+    exact pointOrdinate_castScale
+      ((packetDiscriminant_rotate (L.b : ℚ) (L.c : ℚ) (L.a : ℚ)).trans
+        (packetDiscriminant_rotate (L.a : ℚ) (L.b : ℚ) (L.c : ℚ))) _
+
+/-- The ordinate of the secant sum with (0,m), expressed without a division
+by the scaled x-coordinate. The opposite flex is obtained by changing m's sign. -/
+theorem flex_secant_ordinate {x y m : ℚ} (hx : x ≠ 0) (hp : y+m ≠ 0)
+    (h : x^3 = (y-m)*(y+m)) :
+    let slope := (y-m)/x
+    slope*(x-(slope^2-x))-y = m*(y-3*m)/(y+m) := by
+  dsimp
+  have hm : y-m ≠ 0 := by
+    intro he
+    rw [he, zero_mul] at h
+    exact pow_ne_zero _ hx h
+  calc
+    ((y-m)/x)*(x-(((y-m)/x)^2-x))-y = y-2*m-(y-m)^3/x^3 := by
+      field_simp
+      ring
+    _ = y-2*m-(y-m)^2/(y+m) := by rw [h]; field_simp
+    _ = m*(y-3*m)/(y+m) := by field_simp; ring
+
+/-- At an affine non-flex input, Mathlib addition gives the secant formula
+used in the orbit exclusion. -/
+theorem pointOrdinate_add_flex {k x y m : ℚ} (hk : k ≠ 0) (hm : m^2 = k)
+    (hx : x ≠ 0) (h : y^2 = x^3+k) :
+    pointOrdinate (shortPoint k hk x y h + shortPoint k hk 0 m (by simpa using hm)) =
+      some (m*(y-3*m)/(y+m)) := by
+  have hc : x^3 = (y-m)*(y+m) := by nlinarith only [h,hm]
+  have hp : y+m ≠ 0 := by
+    intro hz
+    rw [hz,mul_zero] at hc
+    exact pow_ne_zero _ hx hc
+  unfold shortPoint
+  rw [WeierstrassCurve.Affine.Point.add_of_X_ne hx]
+  simp only [pointOrdinate, WeierstrassCurve.Affine.addY, WeierstrassCurve.Affine.negAddY,
+    WeierstrassCurve.Affine.negY, WeierstrassCurve.Affine.addX, WeierstrassCurve.Affine.slope,
+    if_neg hx, mordell, mul_zero, zero_mul, add_zero, sub_zero, Option.some.injEq]
+  convert flex_secant_ordinate hx hp hc using 1; ring
+
+/-- The arithmetic equal-word condition after a torsion-family identification:
+the three permuted marks are P, P+(0,m), and P+(0,-m) on the same short model. -/
+def EqualFlexOrbit (L : Line) : Prop :=
+  ∃ (π : Equiv.Perm (Fin 3)) (x y m : ℚ) (_ : x ≠ 0)
+    (hm : m^2 = L.k) (h : y^2 = x^3+L.k),
+      L.point (π 0) = shortPoint L.k L.k_ne_zero x y h ∧
+      L.point (π 1) = shortPoint L.k L.k_ne_zero x y h +
+        shortPoint L.k L.k_ne_zero 0 m (by simpa using hm) ∧
+      L.point (π 2) = shortPoint L.k L.k_ne_zero x y h +
+        shortPoint L.k L.k_ne_zero 0 (-m) (by nlinarith only [hm])
+
+theorem equalFlexOrbit_ordinates {L : Line} (h : EqualFlexOrbit L) :
+    ThreeOrbitOrdinates L := by
+  obtain ⟨π,x,y,m,hx,hm,hy,h0,h1,h2⟩ := h
+  have hm0 : m ≠ 0 := fun hz => L.k_ne_zero (by simpa [hz] using hm.symm)
+  have hc : x^3 = (y-m)*(y+m) := by nlinarith only [hy,hm]
+  have hminus : y-m ≠ 0 := by
+    intro hz
+    rw [hz,zero_mul] at hc
+    exact pow_ne_zero _ hx hc
+  have hplus : y+m ≠ 0 := by
+    intro hz
+    rw [hz,mul_zero] at hc
+    exact pow_ne_zero _ hx hc
+  have hmneg : (-m)^2 = L.k := by rw [neg_sq, hm]
+  have hy1 := pointOrdinate_add_flex L.k_ne_zero hm hx hy
+  have hy2 := pointOrdinate_add_flex L.k_ne_zero hmneg hx hy
+  have hy0' := congrArg RankOne.pointOrdinate h0
+  have hy1' := congrArg RankOne.pointOrdinate h1
+  have hy2' := congrArg RankOne.pointOrdinate h2
+  rw [L.pointOrdinate] at hy0'
+  rw [L.pointOrdinate,hy1] at hy1'
+  rw [L.pointOrdinate,hy2] at hy2'
+  refine ⟨π,m,y/m,hm,?_,?_,?_,?_,?_⟩
+  · intro hn
+    field_simp at hn
+    exact hplus (by linarith)
+  · intro hn
+    field_simp at hn
+    exact hminus (by linarith)
+  · have hh : L.ordinate (π 0) = y := Option.some.inj hy0'
+    rw [hh]
+    field_simp
+  · rw [Option.some.inj hy1']
+    apply Eq.symm
+    rw [show (y/m+1) = (y+m)/m by field_simp]
+    field_simp
+  · rw [Option.some.inj hy2']
+    rw [show y + -m = y-m by ring, show (y/m-1) = (y-m)/m by field_simp]
+    rw [show -(y/m)-3 = (-y-3*m)/m by field_simp]
+    field_simp [hm0,hminus]
+    ring
+
+theorem no_equalFlexOrbit {L : Line} (h : EqualFlexOrbit L) : False :=
+  no_threeOrbit (equalFlexOrbit_ordinates h)
+
+theorem Line.point_injective (L : Line) : Function.Injective L.point := by
+  intro i j h
+  by_contra hij
+  obtain ⟨k, hik, hjk⟩ : ∃ k : Fin 3, i ≠ k ∧ j ≠ k := by
+    fin_cases i <;> fin_cases j <;> first | contradiction | decide
+  have ho : L.ordinate i = L.ordinate j := by
+    simpa only [L.pointOrdinate, Option.some.injEq] using congrArg RankOne.pointOrdinate h
+  have hci : (L.coeff i : ℚ)^3 = (L.coeff j : ℚ)^3 := by
+    linarith only [L.ordinate_sum i j k hij hik hjk,
+      L.ordinate_sum j i k (fun e => hij e.symm) hjk hik, ho]
+  have hc : L.coeff i = L.coeff j := by
+    exact_mod_cast (Odd.strictMono_pow (show Odd 3 by decide)).injective hci
+  have hs := L.scalene
+  fin_cases i <;> fin_cases j <;> simp_all [Line.coeff, ne_comm]
+
+theorem CyclicPresentation.equalOffsets_injective {L : Line} (P : CyclicPresentation L)
+    (hab : P.word.1 = P.word.2.1) (hac : P.word.1 = P.word.2.2) :
+    Function.Injective P.offset := by
+  have hword (i : Fin 3) : P.word.entry i = P.word.1 := by
+    fin_cases i <;> simp [Word.entry, ← hab, ← hac]
+  intro i j h
+  apply P.order.injective
+  apply L.point_injective
+  rw [P.mark_eq i, P.mark_eq j, hword i, hword j, h]
+
+theorem CyclicPresentation.no_equal_two_offsets {L : Line} (P : CyclicPresentation L)
+    (hab : P.word.1 = P.word.2.1) (hac : P.word.1 = P.word.2.2)
+    (T : MordellPoint L.k) (hT : ∀ i, P.offset i = 0 ∨ P.offset i = T) : False := by
+  have H := P.equalOffsets_injective hab hac
+  rcases hT 0 with h0 | h0 <;> rcases hT 1 with h1 | h1 <;> rcases hT 2 with h2 | h2
+  all_goals
+    first
+    | exact (by decide : (0 : Fin 3) ≠ 1) (H (h0.trans h1.symm))
+    | exact (by decide : (0 : Fin 3) ≠ 2) (H (h0.trans h2.symm))
+    | exact (by decide : (1 : Fin 3) ≠ 2) (H (h1.trans h2.symm))
+
+private theorem affineMark_cast {a b c d : ℚ} (h : packetDiscriminant a b c = d)
+    (hd : 16*d ≠ 0) :
+    cast (congrArg (fun e => MordellPoint (16*e)) h)
+      (affineMark a b c (by rwa [h])) =
+        shortPoint (16*d) hd (markX b c) (markY a b c) (by
+          rw [← h]
+          exact mark_on_curve a b c) := by
+  subst d
+  rfl
+
+theorem Line.point_affine (L : Line) (i : Fin 3) :
+    ∃ (x y : ℚ), x ≠ 0 ∧ ∃ h : y^2 = x^3+L.k,
+      L.point i = shortPoint L.k L.k_ne_zero x y h := by
+  have ha : (L.a : ℚ) ≠ 0 := by exact_mod_cast L.nonzero.1
+  have hb : (L.b : ℚ) ≠ 0 := by exact_mod_cast L.nonzero.2.1
+  have hc : (L.c : ℚ) ≠ 0 := by exact_mod_cast L.nonzero.2.2
+  have nonzero (b c : ℚ) (hb : b ≠ 0) (hc : c ≠ 0) : markX b c ≠ 0 :=
+    mul_ne_zero (mul_ne_zero (by norm_num) hb) hc
+  fin_cases i
+  · exact ⟨_, _, nonzero _ _ hb hc, mark_on_curve _ _ _, rfl⟩
+  · have h := packetDiscriminant_rotate (L.a : ℚ) (L.b : ℚ) (L.c : ℚ)
+    exact ⟨_, _, nonzero _ _ hc ha, by rw [Line.k, ← h]; exact mark_on_curve _ _ _,
+      affineMark_cast h L.k_ne_zero⟩
+  · have h := (packetDiscriminant_rotate (L.b : ℚ) (L.c : ℚ) (L.a : ℚ)).trans
+      (packetDiscriminant_rotate (L.a : ℚ) (L.b : ℚ) (L.c : ℚ))
+    exact ⟨_, _, nonzero _ _ ha hb, by rw [Line.k, ← h]; exact mark_on_curve _ _ _,
+      affineMark_cast h L.k_ne_zero⟩
+
+theorem CyclicPresentation.equalFlexOrbit_of_offsets {L : Line} (P : CyclicPresentation L)
+    (hab : P.word.1 = P.word.2.1) (hac : P.word.1 = P.word.2.2)
+    (m : ℚ) (hm : m^2 = L.k)
+    (hT : ∀ i, P.offset i = 0 ∨
+      P.offset i = shortPoint L.k L.k_ne_zero 0 m (by simpa using hm) ∨
+      P.offset i = shortPoint L.k L.k_ne_zero 0 (-m) (by nlinarith only [hm])) :
+    EqualFlexOrbit L := by
+  let T : Fin 3 → MordellPoint L.k :=
+    ![0, shortPoint L.k L.k_ne_zero 0 m (by simpa using hm),
+      shortPoint L.k L.k_ne_zero 0 (-m) (by nlinarith only [hm])]
+  have h (i : Fin 3) : ∃ j, P.offset i = T j := by
+    rcases hT i with h0 | h1 | h2
+    · exact ⟨0,h0⟩
+    · exact ⟨1,h1⟩
+    · exact ⟨2,h2⟩
+  choose f hf using h
+  have hf_injective : Function.Injective f := by
+    intro i j e
+    apply P.equalOffsets_injective hab hac
+    rw [hf i,hf j,e]
+  let π := (Equiv.ofBijective f hf_injective.bijective_of_finite).symm
+  have hmark (i : Fin 3) :
+      L.point (P.order (π i)) = P.word.1 • P.generator + T i := by
+    have hword (j : Fin 3) : P.word.entry j = P.word.1 := by
+      fin_cases j <;> simp [Word.entry, ← hab, ← hac]
+    rw [P.mark_eq, hword, hf]
+    change P.word.1 • P.generator + T (π.symm (π i)) = _
+    rw [Equiv.symm_apply_apply]
+  obtain ⟨x,y,hx,he,hp⟩ := L.point_affine (P.order (π 0))
+  have hbase : P.word.1 • P.generator = shortPoint L.k L.k_ne_zero x y he := by
+    simpa [T] using (hmark 0).symm.trans hp
+  refine ⟨π.trans P.order,x,y,m,hx,hm,he,hp,?_,?_⟩
+  · change L.point (P.order (π 1)) = shortPoint L.k L.k_ne_zero x y he + T 1
+    rw [hmark, hbase]
+  · change L.point (P.order (π 2)) = shortPoint L.k L.k_ne_zero x y he + T 2
+    rw [hmark, hbase]
+
+#print axioms pointOrdinate_add_flex
+#print axioms no_equalFlexOrbit
+#print axioms CyclicPresentation.no_equal_two_offsets
+#print axioms CyclicPresentation.equalFlexOrbit_of_offsets
+
+
+/-- Elementary arithmetic and finite obligations still unproved for rational
+packets. See PROOF.md for their sources and the kernel-checked substeps. -/
+structure RankOneElementaryUnproved where
+  unprovedMordellTorsionFamily : ∀ (L : Line) (P : CyclicPresentation L),
+    (∃ T : MordellPoint L.k, ∀ i, P.offset i = 0 ∨ P.offset i = T) ∨
+    (∃ (m : ℚ) (hm : m^2 = L.k), ∀ i, P.offset i = 0 ∨
+      P.offset i = shortPoint L.k L.k_ne_zero 0 m (by simpa using hm) ∨
+      P.offset i = shortPoint L.k L.k_ne_zero 0 (-m) (by nlinarith only [hm]))
+  unprovedPureWords : ∀ (L : Line) (P : CyclicPresentation L), P.word ∈ certifiedWords →
     (∀ i, P.offset i = 0) → ExceptionalOrdinates L
-  smallShifted : ∀ (L : Line) (P : CyclicPresentation L), P.word ∈ certifiedWords →
+  unprovedSmallShifted : ∀ (L : Line) (P : CyclicPresentation L), P.word ∈ certifiedWords →
     wordIndex P.word ≤ 6 → (∃ i, P.offset i ≠ 0) → False
-  largeShifted : ∀ (L : Line) (P : CyclicPresentation L), P.word ∈ certifiedWords →
+  unprovedLargeShifted : ∀ (L : Line) (P : CyclicPresentation L), P.word ∈ certifiedWords →
     7 ≤ wordIndex P.word → (∃ i, P.offset i ≠ 0) → False
 
 /-- The arithmetic classification with the named height and elimination inputs. -/
-theorem rankOne_scalene (deep : RankOneDeepInputs) (elimination : RankOneEliminationInputs)
+theorem rankOne_scalene (deep : RankOneDeepInputs) (elimination : RankOneElementaryUnproved)
     (L : Line) (P : CyclicPresentation L) : Exceptional L := by
   rcases presentation_in_certificate deep P with ⟨hab,hac⟩ | hw
-  · exact (no_threeOrbit (elimination.equalOrbit L P hab hac)).elim
+  · rcases elimination.unprovedMordellTorsionFamily L P with ⟨T,hT⟩ | ⟨m,hm,hT⟩
+    · exact (P.no_equal_two_offsets hab hac T hT).elim
+    · exact (no_equalFlexOrbit (P.equalFlexOrbit_of_offsets hab hac m hm hT)).elim
   · by_cases ht : ∀ i, P.offset i = 0
-    · exact exceptional_of_ordinates (elimination.pureWords L P hw ht)
+    · exact exceptional_of_ordinates (elimination.unprovedPureWords L P hw ht)
     · have hshift : ∃ i, P.offset i ≠ 0 := not_forall.mp ht
       by_cases hi : wordIndex P.word ≤ 6
-      · exact (elimination.smallShifted L P hw hi hshift).elim
-      · exact (elimination.largeShifted L P hw (by omega) hshift).elim
+      · exact (elimination.unprovedSmallShifted L P hw hi hshift).elim
+      · exact (elimination.unprovedLargeShifted L P hw (by omega) hshift).elim
 
 #print axioms Line.ordinate_sum
 #print axioms exceptional_of_ordinates
@@ -561,7 +809,7 @@ theorem cyclicSpan_presentation {L : Line} (h : CyclicSpan L)
     intro i
     simpa [reorder_entry] using heq (π i)
 
-theorem rankOne_scalene_line (deep : RankOneDeepInputs) (elimination : RankOneEliminationInputs)
+theorem rankOne_scalene_line (deep : RankOneDeepInputs) (elimination : RankOneElementaryUnproved)
     (L : Line) (nontorsion : ∀ i, ¬ IsTorsion (L.point i)) (h : CyclicSpan L) :
     Exceptional L := by
   obtain ⟨P⟩ := cyclicSpan_presentation h nontorsion
@@ -628,3 +876,60 @@ theorem orderThreeIterates (y : ℚ) (hp : y+1 ≠ 0) (hm : y-1 ≠ 0) :
 
 end EffectiveHeights.RankOne
 
+
+namespace EffectiveHeights.RankOne
+
+/-- All rational Mordell generators with parameter t admit the same short model
+after a rational scale change. The three equalities specify the scaled x, y and k. -/
+theorem normalize_generator_coordinates {x y k : ℚ} (hk : k ≠ 0) (hx : x ≠ 0)
+    (hy : y ≠ 0) (h : y^2 = x^3+k) :
+    let t := x^3/k
+    ∃ scale : ℚ, scale ≠ 0 ∧
+      scale^2*x = t*(t+1) ∧ scale^3*y = t*(t+1)^2 ∧ scale^6*k = t^2*(t+1)^3 := by
+  dsimp only
+  set t := x^3/k with ht
+  have hx3 : x^3 = k*t := by rw [ht]; field_simp
+  have hy2 : y^2 = k*(t+1) := by rw [h,hx3]; ring
+  have h1 : t+1 ≠ 0 := by
+    intro hz
+    rw [hz,mul_zero] at hy2
+    exact pow_ne_zero _ hy hy2
+  refine ⟨(t+1)*x/y, div_ne_zero (mul_ne_zero h1 hx) hy, ?_, ?_, ?_⟩
+  · calc
+      ((t+1)*x/y)^2*x = ((t+1)^2*x^3)/y^2 := by field_simp
+      _ = t*(t+1) := by rw [hy2,hx3]; field_simp
+  · calc
+      ((t+1)*x/y)^3*y = ((t+1)^3*x^3)/y^2 := by field_simp
+      _ = t*(t+1)^2 := by rw [hy2,hx3]; field_simp
+  · have hy6 : y^6 = (y^2)^3 := by ring
+    have hx6 : x^6 = (x^3)^2 := by ring
+    calc
+      ((t+1)*x/y)^6*k = ((t+1)^6*x^6*k)/y^6 := by field_simp
+      _ = t^2*(t+1)^3 := by
+        rw [hy6,hy2,hx6,hx3]
+        field_simp
+
+theorem order_two_parameter {x k e : ℚ} (hk : k ≠ 0) (he : e^3 = -k) :
+    x^3/k = (-x/e)^3 := by
+  have hne : e ≠ 0 := by
+    intro hz
+    rw [hz, zero_pow (by decide : (3 : ℕ) ≠ 0)] at he
+    exact hk (by linarith)
+  field_simp
+  rw [he]
+  ring
+
+theorem order_three_parameter {x y k m : ℚ} (hm : m ≠ 0)
+    (hk : m^2 = k) (h : y^2 = x^3+k) :
+    x^3/k = (y/m)^2 - 1 := by
+  rw [← hk] at h ⊢
+  field_simp
+  linarith
+
+
+#print axioms normalize_generator_coordinates
+#print axioms order_two_parameter
+#print axioms order_three_parameter
+#print axioms flex_secant_ordinate
+
+end EffectiveHeights.RankOne

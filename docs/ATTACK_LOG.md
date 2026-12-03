@@ -225,6 +225,27 @@ Dead ends get one sentence and stay in the log.
   so it cannot reach the search range 27.6 by itself.
 - Gap marks (`stage0/gap-index/PART2.md`): intersection form and Siu margin 35/531 for the 18-mark system;
   the first statement that reaches cell ranks 4–6 through the gap curves, without a constant.
+- Explicit Habegger, referee's verdict (`reviews/explicit-habegger/`): both parts are correct, and the root
+  transfer `2 log Z ≤ 2ĥ_M + 6 log 3 + 8 log 2` is now proved without prior input. Two limits: the excluded
+  closed set is inexplicit (no physical square is known to avoid it), and the coordinate-orbit bounds of the
+  second report are empty.
+- Dead end: coordinate rounding matrices in the explicit Habegger argument. On the Cayley chart the decoder
+  forces the retained marks to carry about half of the total height, so the selected sectors contain only
+  points of height below 3.85 and no physical square; every square of large height is assigned a mixed
+  matrix. Next attempt: explicit small sections for mixed matrices (in progress).
+- Programme B, second report (`barrier/programme-b/PART2.md`): `S ≤ T` alone gives `h/μ < 2000` in ranks
+  ≤ 6, so the real sector is not an independent exception; the residual problem for ranks 3–6 is exactly
+  the estimate `S ≤ aμ + b`. Membership of a board with nine distinct entries in an exceptional sector
+  stays open. Unrefereed at the time of writing.
+- Instances of the general theorem (`general/theorem/INSTANCES.md`): for cubes, boards of marked rank ≤ 8
+  outside an explicit finite union of relation loci number `O_η(Z^η)`; for squares of squares the same with
+  `E^η`. Unrefereed at the time of writing.
+- Rank-one theorem in Lean (`classical/rank-one/`): more finite steps are kernel-checked (equal indices,
+  the word `(1,2,3)`, emptiness of mask intersections); four elementary obligations remain as named,
+  unproved hypotheses next to the deep height inputs.
+- Dead end: a uniform version of the two-prime argument of the Gram route. In rank two every independent
+  pair of reductions has the same word kernel, so changing the primes cannot produce an eighth short word;
+  the 227 congruence-neighbourhood exclusions stand but do not extend to all squares this way.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

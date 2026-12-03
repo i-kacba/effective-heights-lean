@@ -1,0 +1,18 @@
+A. on the packet: (y_p+y_q) = -(y_p y_q+16)/y_j = -(y_p+4)(y_q+4)/(y_j-4), and r_j r_p r_q = 1
+   zero set of y_p + y_q on the packet (affine): y_p y_q = -16 and y_p = -y_q  =>  (y_p, y_q) = [(-4, 4), (4, -4)] i.e. (P_p, P_q) = (T,-T) or (-T,T)
+B. doubling on the Cayley reading: r(2P) = (2r-1)^3 / (r (2-r)^3), i.e. [U:V] -> [V(2U-V)^3 : U(2V-U)^3]
+   resultant of the two quartic forms (U=1): 19683  -> good reduction away from 3
+   archimedean sup-norm of the image of a unit vector: sampled range [0.5836, 27.0000] within [1/2, 27]
+   3-adic: (2t-1) + 2(2-t) = 3, so the image norm is >= |3|^3; hence -c_- <= 3 hhat_O - h(r) <= c_+
+C. arms identity C^2 + C = 2I + 2J and the projective identity [c_i^2] = [prod_{N[i]} w_j]: ok
+   s=6: selected points satisfy H_I <= 0.01125 H, but every chart point has H <= 2 H_I + 3.758; hence H < 3.8447, 2 log Z < 19.827
+   s=7: selected points satisfy H_I <= 0.01312 H, but every chart point has H <= 2 H_I + 2.505; hence H < 2.5730, 2 log Z < 17.284
+   note: H <= 2 H_I + c means the retained marks carry at least (H - c)/2 of the height on the whole chart,
+         while selection by 40 pi_I requires at most 3s/1600 < 1.4 %: no rank, relation or arithmetic input is used.
+D. bridgeless edge sets of K_3,3 (possible flex supports, incl. empty): 50
+   s=6, omitted matching [0, 4, 8]: non-forest supports 16 (report: 16)
+   s=7, omitted matching [0, 4]: non-forest supports 12 (report: 12)
+E. s=6: first-layer caps  Q=75 complex frames: 6.2285e+07   Q=65 real frames: 4.7880e+07
+E. s=7: first-layer caps  Q=75 complex frames: 2.4437e+07   Q=65 real frames: 1.8436e+07
+F. squares orbit: Siu margin (1/10) 13^4/19^2 = 7.912 > 7; H < 4.8288; 2 log e < 1.1459 < 2 log 2
+all PART2 checks passed

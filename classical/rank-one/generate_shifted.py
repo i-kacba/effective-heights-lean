@@ -123,7 +123,8 @@ def main():
     audit = []
     for order, height in ((2, 8), (3, 38)):
         text = []
-        for p, rows in stages(order, height):
+        prof = dict(stages(order, height))
+        for p, rows in prof.items():
             data = ",\n      ".join(encode_row(r, *row) for r, row in sorted(rows.items()))
             text.append(f"  ({p}, [\n      {data}\n  ])")
             r, (table, mask) = max(
@@ -133,6 +134,35 @@ def main():
             row = encode_row(r, table, mask % 2**64)
             audit.append(f"  ({order}, {p}, " + row[1:])
         output(f"shifted-{order}.data", text)
+        masks = []
+        for p, rows in prof.items():
+            masks.append(" ".join([str(p), *(str(rows[r][1]) if r in rows else "-" for r in range(p))]))
+        payload = "\n".join(masks) + "\n"
+        path = directory / f"masks-{order}.txt"
+        if verify:
+            assert path.read_text() == payload, path.name
+        else:
+            path.write_text(payload)
+        coords = []
+        for p, rows in prof.items():
+            encoded = [str(p)]
+            for r in range(p):
+                if r not in rows:
+                    encoded.append("-")
+                else:
+                    table = rows[r][0]
+                    if table is None:
+                        encoded.append("0")
+                    else:
+                        k, ys = table
+                        encoded.append(str(k + 1 + sum((y + 1) << (7 * (i + 1)) for i, y in enumerate(ys))))
+            coords.append(" ".join(encoded))
+        path = directory / f"coords-{order}.txt"
+        payload = "\n".join(coords) + "\n"
+        if verify:
+            assert path.read_text() == payload, path.name
+        else:
+            path.write_text(payload)
         print(f"Order {order}: exact sieve has zero survivors at {p}.")
     assert len(audit) == 21
     output("shifted-audit.data", audit)

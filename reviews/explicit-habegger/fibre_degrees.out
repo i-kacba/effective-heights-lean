@@ -1,0 +1,15 @@
+i=1 coordinate             K=[0, 1, 3]  degree by point count =    243   formula (1) =    243   ok
+i=1 two units              K=[0, 1, 3]  degree by point count =    486   formula (1) =    486   ok
+i=1 1 and omega            K=[0, 1, 3]  degree by point count =    486   formula (1) =    486   ok
+i=1 1 and -1               K=[0, 1, 3]  degree by point count =    486   formula (1) =    486   ok
+i=1 three terms            K=[0, 1, 3]  degree by point count =    486   formula (1) =    486   ok
+i=1 with a factor 2        K=[0, 1, 3]  degree by point count =   1215   formula (1) =   1215   ok
+i=1 non-cotree partner     K=[0, 1, 3]  degree by point count =    243   formula (1) =    243   ok
+i=2 coordinates            K=[0, 4]  degree by point count =    243   formula (1) =    243   ok
+i=2 mixed                  K=[0, 4]  degree by point count =    729   formula (1) =    729   ok
+i=2 mixed b                K=[1, 3]  degree by point count =    972   formula (1) =    972   ok
+i=3 mixed                  K=[0]  degree by point count =    486   formula (1) =    486   ok
+i=4 mixed                  K=[]  degree by point count =    486   formula (1) =    486   ok
+i=4 mixed b                K=[]  degree by point count =    486   formula (1) =    486   ok
+coordinate 4-projections: 81 dominant, each of degree 243 by point count; M^4 . [V] = 24 * sum = 472392
+ALL OK

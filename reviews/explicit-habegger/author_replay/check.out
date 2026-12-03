@@ -1,0 +1,10 @@
+Coordinate 4-planes: [((0, 12), 36), ((0, 16), 9), ((1, 16), 45), ((1, 18), 36)]; minimum 0
+Coordinate 5-planes: [((0, 32), 9), ((3, 36), 36), ((3, 38), 36), ((4, 42), 36), ((5, 44), 9)]; minimum 0
+Coordinate 6-planes: [((8, 74), 36), ((9, 72), 6), ((11, 80), 36), ((12, 84), 6)]; minimum 4/37
+Coordinate 7-planes: [((21, 132), 18), ((24, 138), 18)]; minimum 7/44
+Mixed matrix 2 x 9: sums S_0,...,S_4 = [81, 144, 51, 0, 0]
+Mixed matrix 6 x 9: sums S_0,...,S_4 = [81, 432, 774, 528, 117]
+Mixed matrix 7 x 9: sums S_0,...,S_4 = [81, 504, 1002, 756, 183]
+s=6, ratio after rounding > 38.422621, candidate box log10(size) = 212.60, top h_M < 2.567e+09
+s=7, ratio after rounding > 49.849672, candidate box log10(size) = 248.03, top h_M < 2.2e+09
+Arithmetic shift threshold < 1.33038e+11; exact inequalities passed.
