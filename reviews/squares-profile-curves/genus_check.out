@@ -1,0 +1,8 @@
+(1, 1, 2) degree 9 CM quotient F(sqrt v, s) mod 32003 genus 1 report formula 1 (87 s)
+(1, 1, 2) degree 9 plane F(d, s) mod 32003 genus 4 report formula 4 (12 s)
+(1, 2, 3) degree 25 CM quotient F(sqrt v, s) mod 32003 genus timeout report formula 7 (1200 s)
+(1, 2, 3) degree 25 plane F(d, s) mod 32003 genus timeout report formula 16 (1200 s)
+(1, 3, 2) degree 25 CM quotient F(sqrt v, s) mod 32003 genus timeout report formula 7 (1200 s)
+(1, 3, 2) degree 25 plane F(d, s) mod 32003 genus timeout report formula 16 (1200 s)
+(1, 3, 4) degree 49 CM quotient F(sqrt v, s) mod 32003 genus timeout report formula 16 (1200 s)
+(1, 3, 4) degree 49 plane F(d, s) mod 32003 genus timeout report formula 34 (1200 s)

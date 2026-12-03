@@ -1,0 +1,56 @@
+== plane.py
+group law: duplication and five three-point identities verified
+(1, 4, 5) content 4 linear factors [('d', 2), ('s', 1)] big factor degree 81 even in d True F(0,0), F_d, F_s = -120 0 -5511 F(0,0) mod 9 = 6 no zero on (3Z_3)^2: True
+(5, 4, 1) content 4 linear factors [('d', 2), ('s', 1)] big factor degree 81 even in d True F(0,0), F_d, F_s = 120 0 -5511 F(0,0) mod 9 = 3 no zero on (3Z_3)^2: True
+(2, 3, 5) content 1 linear factors [('d', 2), ('s', 1)] big factor degree 73 even in d True F(0,0), F_d, F_s = -840 0 -34079 F(0,0) mod 9 = 6 no zero on (3Z_3)^2: False
+(2, 5, 3) content 1 linear factors [('d', 2), ('s', 1)] big factor degree 73 even in d True F(0,0), F_d, F_s = 120 0 769 F(0,0) mod 9 = 3 no zero on (3Z_3)^2: False
+(5, 3, 2) content 1 linear factors [('d', 2), ('s', 1)] big factor degree 73 even in d True F(0,0), F_d, F_s = 840 0 -34079 F(0,0) mod 9 = 3 no zero on (3Z_3)^2: False
+(3, 5, 2) content 1 linear factors [('d', 2), ('s', 1)] big factor degree 73 even in d True F(0,0), F_d, F_s = -120 0 769 F(0,0) mod 9 = 6 no zero on (3Z_3)^2: False
+(1, 4, 5) identical to squares/effective/curves.py factor: True
+(2, 3, 5) identical to squares/effective/curves.py factor: True
+(2, 5, 3) identical to squares/effective/curves.py factor: True
+== table177.py
+table survivors 20349 balanced 1689 excluded by the extra 3-adic digit 177
+norm <= 12: [(1, 4, 5), (1, 10, 11), (4, 7, 11), (4, 11, 7), (5, 2, 7), (7, 1, 8)]
+first by norm: [(1, 4, 5), (5, 2, 7), (7, 1, 8), (1, 10, 11), (4, 7, 11), (4, 11, 7), (5, 13, 8), (11, 2, 13), (5, 11, 16), (5, 16, 11), (4, 13, 17), (8, 19, 11)]
+profile-curves crosscheck set equal: True
+profiles/ (other author) union of residual and removed: 20349 ; its 177-set equal: True
+== zero51.py
+q=3: cells generate 32 classes over Q (constants squares), branch places 27 (= 3q^2: True), Riemann-Hurwitz genus 185, 24q^2-31 = 185
+    middle-cell quotient: deg_T(2B^2-A^2) = 4 (= (q^2-1)/2: True), repeated-root excess 0, multiplicities [1]
+q=5: d R_5(1/d) = (A(d^2)/B(d^2))^2 with the printed A, B
+q=5: cells generate 32 classes over Q (constants squares), branch places 75 (= 3q^2: True), Riemann-Hurwitz genus 569, 24q^2-31 = 569
+    middle-cell quotient: deg_T(2B^2-A^2) = 12 (= (q^2-1)/2: True), repeated-root excess 0, multiplicities [1]
+descent: Res(A,B) = -2^75; 2B^2-A^2 separable; (T,V) = (0,1-2w), (1,8), (4,235-198w) on G
+23-adic: d=+-11 gives s=0 mod 23, nine nonzero square cells, but (A+wB)/eps is a nonsquare under both embeddings
+q=7: cells generate 32 classes over Q (constants squares), branch places 147 (= 3q^2: True), Riemann-Hurwitz genus 1145, 24q^2-31 = 1145
+    middle-cell quotient: deg_T(2B^2-A^2) = 24 (= (q^2-1)/2: True), repeated-root excess 0, multiplicities [1]
+q=9: cells generate 32 classes over Q (constants squares), branch places 243 (= 3q^2: True), Riemann-Hurwitz genus 1913, 24q^2-31 = 1913
+    middle-cell quotient: deg_T(2B^2-A^2) = 40 (= (q^2-1)/2: True), repeated-root excess 0, multiplicities [1]
+== rankG.py
+p, sqrt2, #J, F_3 row: 7 3 (87, (1, 2, 2))
+p, sqrt2, #J, F_3 row: 47 7 (2937, (1, 2, 0))
+p, sqrt2, #J, F_3 row: 79 9 (5289, (1, 0, 2))
+p, sqrt2, #J, F_3 row: 7 4 (55, None)
+split primes < 400 with 3 || #J and a usable root: 16
+    (7, 3, 87, (1, 2, 2))
+    (47, 7, 2937, (1, 2, 0))
+    (79, 9, 5289, (1, 0, 2))
+    (97, 83, 10488, (0, 1, 0))
+    (103, 38, 11622, (1, 2, 1))
+    (103, 65, 8895, (1, 2, 1))
+    (113, 51, 14658, (1, 0, 0))
+    (113, 62, 12894, (1, 1, 0))
+    (137, 106, 20175, (1, 2, 1))
+    (167, 154, 27822, (0, 1, 2))
+    (199, 179, 39153, (1, 1, 2))
+    (233, 148, 55158, (1, 1, 2))
+    (311, 245, 95853, (1, 2, 1))
+    (313, 120, 102876, (0, 1, 1))
+    (359, 19, 127464, (1, 1, 0))
+    (359, 340, 137688, (1, 1, 1))
+rank over F_3 of all rows: 3
+gcd of the two orders over 7: 1
+== discs43.py
+(2, 3, 5) residues (d, s, F_d, F_s, all cells units): [(0, 3, 0, 32, True)] | board residues if endpoints reversed: [(0, 40)]
+(2, 5, 3) residues (d, s, F_d, F_s, all cells units): [(20, 20, 41, 0, True), (23, 20, 2, 0, True)] | board residues if endpoints reversed: [(20, 23), (23, 23)]

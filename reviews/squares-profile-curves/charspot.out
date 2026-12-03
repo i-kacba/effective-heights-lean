@@ -1,0 +1,6 @@
+brute-force L-polynomial equals PARI hyperellcharpoly: True
+factors Z^2 - tZ + 3 with |t|<=3: []
+
+real	0m17.610s
+user	0m10.165s
+sys	0m0.062s

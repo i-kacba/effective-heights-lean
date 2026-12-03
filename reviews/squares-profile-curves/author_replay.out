@@ -1,0 +1,54 @@
+== python3 -B squares/profile-curves/triangles.py
+(1, 4, 5) plane degree 81 gradient factors [2] root/augmented ranks 4 5 witnesses [[23, (2, 10), (8, 10), 396], [23, (2, 10), (15, 10), 41], [23, (2, 10), (21, 10), 280], [29, (2, 5), (5, 9), 82], [29, (2, 5), (16, 20), 74]]
+genera marked/plane/CM/root 121 58 28 949
+constant and linear s -120 -5511
+(2, 3, 5) plane degree 73 gradient factors [2] root/augmented ranks 4 5 witnesses [[23, (5, 3), (10, 3), 401], [23, (5, 3), (13, 3), 148], [23, (5, 3), (18, 3), 440], [29, (2, 5), (3, 12), 187], [29, (2, 5), (10, 3), 3]]
+genera marked/plane/CM/root 109 52 25 853
+constant and linear s -840 -34079
+(2, 5, 3) plane degree 73 gradient factors [2] root/augmented ranks 4 5 witnesses [[23, (5, 3), (10, 3), 401], [23, (5, 3), (10, 8), 402], [23, (5, 3), (13, 3), 148], [23, (5, 3), (13, 8), 146], [23, (5, 3), (18, 3), 440]]
+genera marked/plane/CM/root 109 52 25 853
+constant and linear s 120 769
+exit 0 (5 s)
+== python3 -B squares/profile-curves/five.py
+051 plane degree 25, cover degree 32, components 8, places 75 genus 569
+Frobenius 5 x^10 + 2*x^9 + 5*x^8 + 5*x^6 - 10*x^5 + 25*x^4 + 625*x^2 + 1250*x + 3125 only cyclotomic ratio 1
+Frobenius 7 x^4 + 3*x^3 + 13*x^2 + 21*x + 49 only cyclotomic ratio 1
+certified branch-field class number 1, reduced polynomial x^12 - 4*x^11 - 10*x^10 + 76*x^9 - 137*x^8 + 64*x^7 + 120*x^6 - 280*x^5 + 303*x^4 - 196*x^3 + 82*x^2 - 20*x + 2
+exit 0 (3 s)
+== python3 -B squares/profile-curves/crosscheck.py
+first profiles [(0, 5, 1), (1, 4, 5), (2, 3, 5), (2, 5, 3)] refined exclusions 177
+051 direct multiplication, five square classes, both Frobenius checks passed
+three full plane equations agree with signed group arithmetic at 11, 23, 29
+(2, 3, 5) smooth square discs mod 43 [(0, 3)]
+(2, 5, 3) smooth square discs mod 43 [(20, 20), (23, 20)]
+exit 0 (8 s)
+== python3 -B squares/profile-curves/characters.py
+00001 11 3 KiB 85388
+00010 11 3 KiB 85388
+00011 23 3 KiB 90380
+00101 23 3 KiB 92088
+00111 35 5 KiB 104892
+01001 12 3 KiB 104892
+01010 12 3 KiB 104892
+01011 24 3 KiB 104892
+01100 12 3 KiB 104892
+01101 24 3 KiB 104892
+01110 24 3 KiB 104892
+01111 36 3 KiB 104892
+11001 12 3 KiB 104892
+11010 12 3 KiB 104892
+11011 24 3 KiB 104892
+11101 24 3 KiB 104892
+11111 36 3 KiB 105988
+genus sum 569 certified characters 28
+exit 0 (86 s)
+== python3 -B squares/profile-curves/divisors.py
+prime, sqrt(2), group order, branch, character 7 3 87 5 [1, 2, 2]
+prime, sqrt(2), group order, branch, character 47 7 2937 25 [1, 2, 0]
+prime, sqrt(2), group order, branch, character 79 9 5289 75 [1, 0, 2]
+exit 0 (2 s)
+== gp -fq -s 64M squares/profile-curves/slice.gp
+1 model [0, 0, 0, -128329927777, 3539030139998304] rank [3, 3] generators found [[-288065, 128850072], [-17964512/81, 105871809160/729], [1027422897/49, 32927635899600/343]] torsion [4, [2, 2], [[-371297, 0], [27744, 0]]]
+2 model [0, 0, 0, -25942891149321231071888192737, -890102976633321299449078802416758867069216] rank [1, 3] generators found [] torsion [4, [2, 2], [[-139936088990177, 0], [-36127711300896, 0]]]
+First quotient: five independent classes mod two, two from torsion; rank exactly three.
+exit 0
