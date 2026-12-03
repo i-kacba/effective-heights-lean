@@ -1,0 +1,10 @@
+x(P+Q) = (-2*t^3 - 3*t^2 - 2*t)/(t^4 + 2*t^3 + 2*t^2 + 2*t + 1)   x(P-Q) = (2*t^3 - 3*t^2 + 2*t)/(t^4 - 2*t^3 + 2*t^2 - 2*t + 1)
+Bezout combinations give 1 and t^7
+coefficient sums: 12 12; upper norm = 8
+C = 1.690393, log 6 = 1.791759, exp(24C) = 72^5*9*288^3 = 2^30*3^18 ? 1 ; < 6^24 ? 1
+own certificate: 9 fractions pass; H(x(2P)) at t=1 is 8
+scan |num|,den <= 40: 1958 values of t; dependent at [-1, 1]
+  t=-1: hhat(P)=0.32661734, <P,Q>=-0.32661734
+  t=1: hhat(P)=0.32661734, <P,Q>=0.32661734
+  min regulator elsewhere 0.449026 at t=-2; max |cos angle| 0.324442; min diagonal 0.326617
+PASS

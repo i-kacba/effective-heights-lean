@@ -1,0 +1,8 @@
+PASS: nine reduced fractions, plus the t=1 torsion test (exact integers).
+PARI [2, 17, 4], 9 specializations, 4 points each, 6 duplications
+max |canonical - boundary|                 0.2973769438
+max |canonical - corrected boundary|       6.694165843 e-5
+max |pairing - corrected polarization|     1.312868473 e-5
+max sampled |diagonal - h(t)| or |pairing| 0.2837097996
+proved tail per height                     0.0001740179899
+PASS

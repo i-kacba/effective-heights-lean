@@ -142,6 +142,12 @@ Dead ends get one sentence and stay in the log.
   sector `|d| ≤ Z^{1/160}` is `O(Z^{131/100})` at every rank. Open for ranks 6–8: low-degree relation
   threefolds that dominate every 2×2 frame; such families exist (generic rank 8), so the case is real and
   needs the classification of Programme A.
+- Referee report on the Stage III report: no defects. Confirms that an "exact identity" of the earlier
+  attack (accepted by its internal referee) is false and that the two-sided interval is correct; an
+  audit of downstream uses of the equality is assigned. Novelty, as the referee puts it: the lower bounds
+  are implied by Voutier–Yabuta for two of the three families, and the specialisation bound is the
+  classical lattice lemma; what is new, if anything, lies in the uniform statements for bases of
+  dimension ≥ 2 (in progress).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

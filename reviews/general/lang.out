@@ -1,0 +1,15 @@
+Bezout recipe for X^3+1: L=0.81380 U=0.36620 vs (5): L=0.71278 U=0.36620
+Bezout recipe for X^3+X: L=0.59725 U=0.34657 vs §2: L=0.57762 U=0.34657
+sextic: 4403 parametric points, 154 searched twists with a nontorsion point
+  hhat - h(t)/6 in [-0.48132, 0.32662], Theorem 1 interval [-0.71278, 0.36620]
+  min margin over (10): 0.54909 ; over Voutier-Yabuta log|b|/36 - 0.2262: 0.00475
+quartic: 4404 parametric points, 299 searched twists with a nontorsion point
+  hhat - h(t)/4 in [-0.24897, 0.25959], Theorem 1 interval [-0.57762, 0.34657]
+  min margin over (10): 0.57766 ; over Voutier-Yabuta log|a|/16 - log2/8: 0.00004
+quadratic twists of y^2 = x^3 + (0)x + (1): L_E = 0.71278, U_E = 0.36620 (recipe gives 0.81380, 0.36620)
+  1956 parametric points, 16 searched twists with a nontorsion point
+  hhat - h(x)/2 in [-0.49802, 0.32662], Theorem 1 interval [-0.71278, 0.36620]; min margin over (10): 0.79950
+quadratic twists of y^2 = x^3 + (-1)x + (1): L_E = 1.02581, U_E = 0.41415 (recipe gives 1.02581, 0.41415)
+  1959 parametric points, 18 searched twists with a nontorsion point
+  hhat - h(x)/2 in [-0.61244, 0.32812], Theorem 1 interval [-1.02581, 0.41415]; min margin over (10): 0.76252
+PASS

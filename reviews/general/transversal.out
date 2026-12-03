@@ -1,0 +1,12 @@
+(2,3,4): D = -23
+  direct K+sum X = 1.617343421307, formula (16) = 1.617343421307, earlier identity = 1.473502385081
+  direct - earlier = 0.143841036226, log(4/3)/2 = 0.143841036226
+  interval [log H - log8/6, log H + log5/6] = [1.039721, 1.654534]
+Scan |a|,|b|,|c| <= 14 primitive, abcD != 0: 18632 triples
+  max |direct - (16)| = 1.04 e-76 ; earlier identity wrong on 1698 triples
+  observed range of K+sum X - log H: [-0.346574, 0.268240], claimed [-0.346574, 0.268240]
+Pair test: 2094 lines, 564 type-1 and 1105 type-omega excess primes p>=5
+  residual 2<Pa,Pb> - A_fin - mu_c(inf): D>0 [-1.3923, 0.7468] (claimed in [-1.616,1.092]); D<0 [-1.1884, 0.3229] (claimed in [-1.600,1.060])
+  residual with 2 x_{inf,c} in place of mu_c(inf): [-1.5137, 1.1251] (claimed in [-4.504,2.825])
+  same residual with the type rule inverted: [-6.1959, 4.5722]
+PASS

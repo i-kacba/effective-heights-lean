@@ -1,0 +1,5 @@
+y^2 = x^3 - 97x: rank 2, torsion order 2
+  150 configurations (n=5, r=2): max D/D_* = 0.8374, saturated basis/(s D_*) = 0.2791, exact basis/(s|T|D_*) = 0.2757
+y^2 + y = x^3 - 7x + 6: rank 3, torsion order 1
+  150 configurations (n=6, r=3): max D/D_* = 0.3630, saturated basis/(s D_*) = 0.1172, exact basis/(s|T|D_*) = 0.1172
+PASS
