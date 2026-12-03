@@ -1,0 +1,18 @@
+normalisation: ellheight/2 = 0.25376230841681037970008638996069329305,  h(x(2^6 P))/(2*4^6) = 0.25395983452041146141701522300352312307
+enumerated 318381 points; range of hhat - h_W(t)/6: [-0.46697774560824213889406834224908808733, 0.32661733877148842826007676858839454964]  (SPEC interval [-0.5216, 0.36621])
+points with |hhat - 1/2| < 0.01: 129; closest: 5.8518518579707840204307928688941158475 E-5
+curves admitting a small triple: [-343, 8, 9, 36, 80, 100, 108, 297, 784, 1225]
+least diameter per curve: [[-343, 1317/5000], [8, 1633/5000], [9, 4073/10000], [36, 4999/10000], [80, 3073/10000], [100, 2967/10000], [108, 1501/5000], [297, 933/2000], [784, 4471/10000], [1225, 2067/5000]]
+ordered offset types on B0 = 297: 12
+B0 = -343: root number -1, analytic rank 1, L^(r)(E,1)/r! = 2.9019616070319336743899652221792863068
+B0 = 8: root number -1, analytic rank 1, L^(r)(E,1)/r! = 1.9430318018414541502288458148000229584
+B0 = 9: root number -1, analytic rank 1, L^(r)(E,1)/r! = 2.3761866009283413913365147057165908408
+B0 = 36: root number -1, analytic rank 1, L^(r)(E,1)/r! = 2.3144639468661935049158743280217400242
+B0 = 80: root number -1, analytic rank 1, L^(r)(E,1)/r! = 1.2453986750529236279151961986332411392
+B0 = 100: root number -1, analytic rank 1, L^(r)(E,1)/r! = 2.3172745410172230400488851999571275799
+B0 = 108: root number -1, analytic rank 1, L^(r)(E,1)/r! = 1.7360954879319104704068343093000340768
+B0 = 297: root number 1, analytic rank 2, L^(r)(E,1)/r! = 11.846549567646327345963457325568656995
+B0 = 784: root number -1, analytic rank 1, L^(r)(E,1)/r! = 1.6517711258984358782451466525448353249
+B0 = 1225: root number -1, analytic rank 1, L^(r)(E,1)/r! = 6.3798342481057874791632220625014361654
+two-prime test: admissible type triples at 5: 24, at 23: 0, common: 0
+  without the residue-disc rule (rows may repeat): at 5: 24, at 23: 24, common: 12
