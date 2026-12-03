@@ -1,0 +1,19 @@
+PASS ordinate formulas on 300 random rational grids: y^2=x^3+16D, y_A+y_B=8(rs-AB), y_A-y_B=8T(B-A), off-axis sum -8c^3
+PASS rs = AB forces exact opposites, and the product identity forces equal off-axis marks (400 grids)
+  (a) n=1: v5(Delta)=6 w=v5(s2)=6 depth of 2*Z01 = 3;  (b) n=1: w=3 depth of Z01-Z02 = 3
+PASS (a) n=1..3: nine distinct, one divisible cell, v(Delta)=6n, depth pattern n on corner+block and 0 on its four neighbours, Z01+Z02=O exactly, 2*Z01 of depth 3n, w >= 4n (full doubling credit), every gap has a unit read
+PASS (b) n=1..3: same pattern, Z11=Z22 exactly, Z01-Z02 of depth 3n, w = 3n (both credits in (1) vanish), every gap has a unit read
+PASS u=9,v=4: (a,b,c)=(117,52,133), D = -176890*12^6, points on curve
+PASS u=9,v=4: Z_a + Z_b = Z_c (packet sign convention), semidenominators 3,2,1, gcd 1
+PASS u=9,v=4: S = log 12 = 2.48490664978800031022970947983887884079849082654325995997605 > T = 2.01388055823959220237445863422440512355833824506512549833800; torsion trivial; Gram det of Z_a,Z_b = 3.70995862404563116679455226774979251036940493304390855593438 > 0 (rank exactly two)
+  m=0: j=9705 S=log s=20.3069091983706502327359273430621891853897788466891686860030  T=17.2326347230859491173570601917718436517404390365686486814166  Gram det=210.965832259895479523613475684305701090923355642064556084155
+  m=1: j=513915 S=log s=28.2455403629667494910692118452495894567028201699002180215148  T=25.1712658612719514841905701228397066529987216821970169389688  Gram det=423.869205535606161116938576158304279622585524123487247597915
+  m=2: j=1018125 S=log s=29.6128586301256117002625418200729133778260714890936002506355  T=26.5385841284237910550852341225399909014812725337491749868522  Gram det=467.961284323998430486949143615753993595108988269621407035132
+  m=3: j=1522335 S=log s=30.4174232594437788734428851870143718388852241491788821610866  T=27.3431487577406311223802891170794642808756006012016670141331  Gram det=494.925506418182053631577394069145224555537960685047573054823
+PASS conic family j = 9705 + 30*7^5*m, m = 0..3 (4 with W sixth-power-free): s formula, 7^4||c, F = 0, S > T, |d| < (7jk)^6, v7(d)=2, trivial torsion, relation, rank two, three distinct values
+PASS y^2 = x^3 - 48 (all-equal packet, class -3) has rank one, so an all-equal packet is impossible at rank two
+  conic family m=0: h=19.0082  mu=15.7144  h/mu=1.2096
+  conic family m=1: h=26.9468  mu=22.3299  h/mu=1.2068
+  conic family m=2: h=28.3141  mu=23.4694  h/mu=1.2064
+  conic family m=3: h=29.1187  mu=24.1398  h/mu=1.2063
+ALL PASS
