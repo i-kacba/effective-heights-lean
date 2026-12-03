@@ -20,7 +20,7 @@
        \le\log H_T+(\log 5)/6.
    \]
    The real numerator is \(B_{\max}B_{\rm mid}/B_{\min}\). These inequalities include its middle-minus-minimum term and the finite 2-adic factor. The arithmetic bounds have independent written reviews. Lean checks the consequences modulo the named arithmetic hypotheses. [Specification and status table](../gram-spec/SPEC.md) · [Lean interface](../gram-spec/GramSpec.lean)
-4. **Selected CM-place floor, for all words including nonunit coefficients (prior, refereed).** For \(w\notin\mathcal K\), use the exact finite-point height formula \(H(w)=\sum_{v\text{ of }K} n_v(e_v(w)+\Xi_v(t(w)))\), with \(n_v=[K_v:\mathbb Q_{v_0}]/2\). At each \(p\ge5\) any certified formal depth \(d_v(w)\), between zero and \(e_v(w)\) in logarithmic units, yields
+4. **Selected CM-place floor, for all words including nonunit coefficients (refereed here).** For \(w\notin\mathcal K\), use the exact finite-point height formula \(H(w)=\sum_{v\text{ of }K} n_v(e_v(w)+\Xi_v(t(w)))\), with \(n_v=[K_v:\mathbb Q_{v_0}]/2\). At each \(p\ge5\) any certified formal depth \(d_v(w)\), between zero and \(e_v(w)\) in logarithmic units, yields
    \[
       H(w)\ \ge\sum_{v\mid p,\ p\ge5}n_v d_v(w)-0.677 .
    \]

@@ -157,6 +157,7 @@ def main():
     print('Per-curve lower/upper bounds in ticks:', sorted(survivors.items()))
     assert set(survivors) == {-343,8,9,36,80,100,108,297,784,1225}
     allowed = relaxed = None
+    assert len(types) == 12
     print('B=297 ordered offset pairs:',len(types))
     for p in (5,23):
         local = local_types(297,types,p)
@@ -165,11 +166,13 @@ def main():
         relaxed = liberal if relaxed is None else relaxed&liberal
         before = None if allowed is None else len(allowed)
         allowed = local if allowed is None else allowed&local
+        assert len(allowed) == (24 if p == 5 else 0)
         if before != len(allowed):
             print('prime',p,'surviving row type triples',len(allowed))
         if not allowed:
             break
     assert not allowed
+    assert len(relaxed) == 12
     print('Without the residue-disc injectivity test:',len(relaxed))
 
 

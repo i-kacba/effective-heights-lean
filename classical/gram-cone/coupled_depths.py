@@ -276,6 +276,12 @@ def main():
             explore(m,roots,sorted(primes-{2,3}),counts)
             counts['boards'] += 1
     assert counts['boards'] == 227
+    for n in (3,4):
+        assert counts[f'certified mixed PD {n} with axial edge'] == 227
+        assert counts[f'mixed depths, PD {n} with axial edge'] == 227
+        assert counts[f'mixed depths, PD {n}'] == 227
+        assert counts[f'metric, PD {n} with axial edge'] == 0
+        assert counts[f'metric, PD {n}'] == (227 if n == 3 else 0)
     print('Archived boards:',dict(sorted(counts.items())))
     counts = Counter()
     for p in (5,11,17,23,29,41):
