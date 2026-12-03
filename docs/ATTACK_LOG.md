@@ -316,6 +316,11 @@ Dead ends get one sentence and stay in the log.
   (`reviews/parity/REVIEW-PART3.md`): correct; ranks recomputed in all 1,968 classes; the 733 classes of rank
   0 need no input from the earlier attack, only the 963 classes of rank one do.
 - General theorem, Theorem 5c, referee's verdict (`reviews/general-theorem/REVIEW-5C.md`): no clear defect.
+- Programme A, second report (`barrier/programme-a/PART2.md`): finiteness of rational physical boards for
+  all five-packet systems on the six branches studied; one sector with no rational board at any rank
+  (reduction to Fermat for exponent three); the three-conic locus decomposed. Unrefereed.
+- Dead end inside it: Gröbner bases for the three-conic system over the rationals (no basis after 97
+  minutes); replaced by an exact nested resultant on the Cayley correspondence.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

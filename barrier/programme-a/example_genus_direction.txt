@@ -1,0 +1,7 @@
+R = [[1, 0, 0, 0, 0, -1, -1, 2, -1], [0, 1, 0, 0, 0, 0, 0, 1, 1], [0, 0, 1, 0, 0, -1, -1, 2, -3], [0, 0, 0, 1, 0, -2, 2, 1, 1], [0, 0, 0, 0, 1, -2, -3, 2, -2]]
+order 2, order 3 and order 6 footprints: 1, 1, 1
+timeout 50 seconds, address-space limit 2900 MiB
+origin cone modulo 101, affine dimension 0
+origin cone modulo 107, affine dimension 0
+origin cone modulo 109, affine dimension 0
+exit 0 elapsed 0.013 s peak RSS 15372 KiB

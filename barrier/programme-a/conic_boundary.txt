@@ -1,0 +1,2 @@
+zero cells 1 {'dimension at most one': 9}
+zero cells 2 {'empty': 36}

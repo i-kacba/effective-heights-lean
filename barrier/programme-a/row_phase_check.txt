@@ -1,0 +1,5 @@
+residue degree 4, cubic character row (0, 1)
+residue degree 16, cubic character row (0, 1)
+residue degree 22, cubic character row (0, 1)
+residue degree 22, cubic character row (0, 0)
+the product of the two row-phase radicands is not a cube

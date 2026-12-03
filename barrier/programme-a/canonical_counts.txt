@@ -1,0 +1,4 @@
+four-edge bases 81
+three-row minors by complementary cycle length {0: 3, 4: 18, 6: 6}
+degree 26244
+arithmetic genus 20413

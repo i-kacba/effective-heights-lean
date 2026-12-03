@@ -1,0 +1,14 @@
+prime 97, section None
+first resultant: (25, 25, 0, 40), 3546 terms
+second resultant: (187, 0, 0, 295), x-order 63; residual (120, 0, 0, 290), 19659 terms; elapsed 0.920s
+factor degrees and multiplicities: [((0, 0, 0, 1), 80), ((120, 0, 0, 210), 1)]
+smooth rational point: d=8, linear factor x + 1
+finished in 1.131s, peak RSS 46820 KiB
+prime 107, section None
+first resultant: (25, 25, 0, 40), 3558 terms
+second resultant: (187, 0, 0, 295), x-order 63; residual (120, 0, 0, 290), 19641 terms; elapsed 0.911s
+factor degrees and multiplicities: [((0, 0, 0, 1), 80), ((120, 0, 0, 210), 1)]
+smooth rational point: d=3, linear factor x + 34
+finished in 1.049s, peak RSS 46456 KiB
+prime 97: (total,smooth) by orientation [(180, 180), (66, 66)]; smooth values 123; elliptic upper 117; elapsed 0.029s
+prime 107: (total,smooth) by orientation [(156, 156), (120, 120)]; smooth values 138; elliptic upper 128; elapsed 0.037s

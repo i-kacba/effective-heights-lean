@@ -1,0 +1,8 @@
+characteristic 23 quotient dimension 240
+factor degree, multiplicity, number
+1 1 1
+4 1 1
+16 1 1
+22 1 2
+175 1 1
+squarefree True

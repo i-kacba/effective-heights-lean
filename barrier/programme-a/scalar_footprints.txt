@@ -1,0 +1,2 @@
+full image 5104 493 1
+homogeneous fibre 244 17 1

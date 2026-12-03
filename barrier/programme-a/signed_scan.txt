@@ -1,0 +1,2 @@
+bound 1000 distinct primitive grids up to transpose and permutations 0
+three-conic witnesses up to common sign 0
