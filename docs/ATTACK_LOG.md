@@ -385,6 +385,8 @@ Dead ends get one sentence and stay in the log.
 - REFEREED (adversarial): the sub-power count in the sector (2,3) of magic squares of squares (`reviews/squares-sector23/REVIEW.md`): no defect. Emptiness of the sector remains the target.
 - The three rank-two classes 68, 181, 199 (`classical/rank2-classes/REPORT.md`, unrefereed): excluded for lattice coordinates up to 1,728 by an exact search; not decided at every height.
 - Common finding of two independent lines for cubes at rank two (the exact sieve by pair determinant, and the per-class lattice search): every known scalar and residue constraint admits unbounded lattice configurations; the uniform theorem is reduced to an upper bound for one axial diameter `q` in terms of the lattice minimum, or to a structural exclusion that needs no such bound.
+- Dead end for the main line (`squares/covers/REPORT.md`, unrefereed): the division covers of one axis have points everywhere locally above the distinct chart and irregularity zero, so neither a local obstruction on the covers nor a map to a curve of positive genus can exclude the sector with one axis of rank two.
+- Programme A paused with `barrier/programme-a/PART4.md` (28 of 31 parallel configurations resolved; genus of the residual curve between 298 and 6,733), unrefereed.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
