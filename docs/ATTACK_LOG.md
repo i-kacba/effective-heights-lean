@@ -171,6 +171,11 @@ Dead ends get one sentence and stay in the log.
   in a bounded range of relations, by enumerating integer configurations and solving one polynomial
   equation. With Programme B this is the shape of an effective theorem for the favourable sector: what
   is missing is the range (coefficients up to 112 instead of 2), the torsion case, or a uniform lemma.
+- General theorem, second form (`general/theorem/`, referee assigned): a quantitative statement for families
+  whose invariant-coordinate map has finite fibres (finitely many explicit relation loci plus an
+  exceptional set of size `O(T^η)`), and two counterexamples showing that no such statement holds for
+  arbitrary bases. Next: its instances for cubes and for squares of squares, to be compared with
+  Programme B and the rarity counts.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

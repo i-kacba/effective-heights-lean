@@ -1,0 +1,290 @@
+# Small relations and their loci in families of elliptic twists
+
+**Abstract.** When the height of a twist class is at least a fixed proportion of the height of the parameter, all dependence among independent marked sections is detected by a fixed finite box of integer relations. We give the box and a quadratic degree bound for each relation divisor. When the boundary map has finite fibers, every prescribed exponent η>0 gives a fixed finite union of relation divisors outside a Serre-thin exception with an effective O(T^η) count. On an arbitrary base even a density-zero exception need not suffice, and the set of small classes can be nonthin on a rational surface. On the surfaces of equal sums of two cubes and of two rational right triangles of the same area, an elementary descent and lattice-point count give power-saving exceptional sets, and the remaining dependent pairs are described by explicit group laws of degree at most two in the group coefficients.
+
+**Evidence.** Theorems, propositions and corollaries designated *proved here* are written proofs awaiting independent review. Classical inputs are designated *standard* and cited. The polynomial recovery and reduced-class divisibility are also *Lean-verified*. The example identities and integer checks are independently reproducible with the supplied script. No priority claim is made for the specialization method, the two surfaces or the rank estimates.
+
+## 1. Specialization and the finite union
+
+Let \(U\) be a smooth geometrically integral quasi-projective variety of positive dimension over a number field \(k\), embedded in \(\mathbf P^N\), with projective closure \(B\) of degree \(D_B\). One may take such a dense open in any integral parameter variety and treat its explicitly removed boundary separately. Write \(h_B=h_{\mathbf P^N}|_U,\ H_B=\exp h_B\). Take a nonvanishing regular function \(F\) on \(U\), with inverse regular there, and \(n\ge1\) sections \(P_1,\ldots,P_n\) independent modulo torsion over \(k(U)\). All independence and ranks below are over the integers. For rational points on the rational CM models, conjugating a CM relation gives the same rank criterion as integer dependence, as explained in the preceding Gram paper. Shrink the chart where necessary to evaluate the presentations below. The origin of each twist is the point at infinity. Throughout \(\widehat h\sim h(x)/2\).
+
+| moving equation | fixed equation \(E\) | \(m\) | \(t\) | \(q\) |
+|---|---|---:|---|---:|
+| \(y^2=x^3+F\) | \(Y^2=X^3+1\) | 6 | \(x^3/F\) | 3 |
+| \(y^2=x^3+Fx\) | \(Y^2=X^3+X\) | 4 | \(x^2/F\) | 2 |
+| \(F y^2=x^3+Ax+B_0\) | \(Y^2=X^3+AX+B_0\) | 2 | \(x\) | 1 |
+
+The fixed cubic is nonsingular. Over \(w^m=F\), each \(t=X^q\) for the corresponding fixed-curve mark. Use homogeneous coordinates \([1:0]\) for \(t(O)\). The canonical height is invariant under the origin-preserving untwisting isomorphism (*standard*, functoriality of the canonical height).
+
+**Height constants (proved here using the fixed-curve comparison).** Fix \(L,U_E\) such that
+\[
+ -L\le \widehat h(P)-h(t(P))/(2q)\le U_E .
+ \tag{1}
+\]
+For the first two rows one can take \((L,U_E)=(\log72,\log9)/6\), respectively \((\log32,\log8)/6\). Here and below division of a pair divides both entries. For any fixed short cubic put \(\Phi=(X^4-2AX^2Z^2-8B_0XZ^3+A^2Z^4,4Z(X^3+AXZ^2+B_0Z^3))\). Invert its Sylvester matrix for cubic-coefficient identities \(C_T\Phi_1+D_T\Phi_2=T^7\), \(T=X,Z\). Use coefficient maximum norms at finite places and sums of absolute coefficients at infinity. Let \(u_v\) be the maximum of 1 and the norms of the two quartics, and \(\ell_v\) the maximum of 1 and the norms of the two concatenated coefficient arrays \((C_T,D_T)\). Then \(U_E=\sum n_v\log u_v/6,\ L=\sum n_v\log\ell_v/6\) suffice, for absolute local weights \(n_v\). Indeed \(\log\|\Phi(\xi)\|_v-4\log\|\xi\|_v\in[-\log\ell_v,\log u_v]\) by the identities, and telescoping under doubling supplies the factor \(1/6\). Smoothness makes the resultant nonzero. These constants depend only on the fixed equation and are unchanged by finite field extension. The sharper numerical pairs above have direct proofs on the two charts of the unit sphere. [Fixed-curve comparison and small constants, §§1–2](../gram-formula/REPORT.md)
+
+Represent each \(t_i\) by a pair of forms of common degree \(d_i\) on \(\mathbf P^N\), without simultaneous zero on the admitted chart. For each place let \(c_{iv}\) be the maximum of 1 and the two coefficient norms just defined. Then
+\[
+ \widehat h(P_i(b))\le c_3 h_B(b)+c_4,\qquad
+ c_3=\max_i\frac{d_i}{2q},\qquad
+ c_4=U_E+\max_i\frac{\sum_v n_v\log c_{iv}}{2q}.
+ \tag{2}
+\]
+At \(v\), the log sup norm of the evaluated pair is at most \(d_i\log\|b\|_v+\log c_{iv}\). Summing and applying (1) proves (2). One can take maxima over a specified finite chart list. A different ample height can be used if (2) is established directly for it.
+
+For \(k=\mathbf Q\) let \(d(b)\) be the signed \(m\)-power-free integral representative of \([F(b)]\in\mathbf Q^\times/\mathbf Q^{\times m}\), and put \(x_b=\log|d(b)|\). Write \(t=a/b_1\) with coprime integers and \(b_1>0\). For any nontorsion rational point in the corresponding fiber, the reduced class divides respectively the absolute value of
+\[
+  a^2b_1(a+b_1)^3,\qquad ab_1(a+b_1)^2,\qquad
+  b_1(a^3+Aab_1^2+B_0 b_1^3).
+ \tag{3}
+\]
+For the last row choose an integral short model. To verify (3), the first integer equals \(F(b_1xy/F)^6\), the second equals \(F(b_1y/F)^4\), and the third equals \(F(b_1^2y)^2\), by the curve equations and the definition of \(t\). If a nonzero integer \(N\) equals \(d z^m\) over \(\mathbf Q\) and \(d\) is reduced, then \(v_p(d)\) is the remainder of \(v_p(N)\) modulo \(m\) and \(|d|\mid |N|\). The identities also apply to torsion points when their displayed representatives are nonzero. The omitted points are \(O\), the 2-torsion points with \(y=0\), and for the sextic curve the flexes with \(x=0\). In the quartic case \(x=0\) has \(y=0\).
+
+Thus every nontorsion rational point has \(\widehat h\ge c_1 x_b-c_2\), with the following explicit choices. They follow by bounding each integer in (3) by its archimedean coefficient bound times \(\max(|a|,b_1)^{6,4,4}\), respectively, and using (1).
+
+| \(m\) | \(c_1\) | \(c_2\) |
+|---|---:|---:|
+| 6 | \(1/36\) | \(L+\log(2)/12\) |
+| 4 | \(1/16\) | \(L+\log(2)/8\) |
+| 2 | \(1/8\) | \(L+\log(1+|A|+|B_0|)/8\) |
+
+**Number fields (proved here).** Use \(x_b=\tau_m([F(b)])=\min_{z\in k^\times}h(F(b)z^m)\). The minimum is computable by Northcott enumeration up to \(h(F(b))\) and a power test. The class representatives in the variable \(t\) are \(t^2/(t+1)^3,\ t/(t+1)^2,\ t^3+At+B_0\). Homogenize their numerators and denominators to common degree \(e=3,2,3\) and compute the joint coefficient upper constant \(c\) as in (2). The bound \(x_b\le e h(t)+c\) gives \(c_1=1/(2qe),\ c_2=L+c/(2qe)\). No choice of a principal generator of a power-free ideal is required.
+
+**Theorem 1 (proved here).** For \(\delta>0\) put \(h_0(\delta)=\max(1,2c_2/(c_1\delta))\) and let \(U(\delta)\) consist of \(b\in U(k)\) with \(h_B(b)\ge h_0(\delta)\) and \(x_b\ge\delta h_B(b)\). At a point of marked rank \(0<r<n\) there are \(n-r\) independent words modulo torsion with
+\[
+ \|\lambda\|_\infty\le C(\delta,r)=
+ \left\lfloor\left(\frac{2\gamma_r(c_3+c_4)}{c_1\delta}\right)^{r/2}\right\rfloor .
+ \tag{4}
+\]
+Here \(\gamma_1=1\), and \(\gamma_r\le4\,\operatorname{vol}(B_r(1))^{-2/r}\) may be substituted in every dimension. Rank zero admits the standard unit words. At an individual point one can use the sharper unfloored expression \((\gamma_r(c_3h_B+c_4)/(c_1x_b-c_2))^{r/2}\) when its denominator is positive.
+
+**Proof.** In the free lattice generated by the marks, the maximal squared column norm is at most \(H=c_3h_B+c_4\) and the minimum squared norm is at least \(M=c_1x_b-c_2\ge c_1\delta h_B/2>0\). In coordinates relative to a basis of that lattice choose a nonsingular \(r\)-column minor. Its determinant and all the Cramer replacement minors are bounded in modulus by \(H^{r/2}/(M/\gamma_r)^{r/2}\) by Hadamard and Hermite. Clearing this common denominator produces one independent integral word per nonpivot column. Use \(h_B\ge1\) to obtain (4). These words span the rational relation space. Dividing by the gcd preserves a relation modulo torsion. This is precisely the application of the sibling's Lean theorem with radius \(\sqrt H\), shortest length \(\sqrt M\), and \(g=\sqrt{\gamma_r}\). [Kernel-checked lattice implication with Hermite supplied](../../barrier/programme-b/LatticeLemma.lean) · [Integral-basis refinements](../gram-formula/REPORT.md)
+
+**Theorem 2 (proper closed loci and explicit degree, proved here).** Choose an integer \(e_k\) annihilating the torsion of every rational twist fiber. Over \(\mathbf Q\) take \(e_k=2520\) by Mazur. For a fixed number field take \(N\) from the bounded-degree count in §3 of the Gram paper and put \(e_k=\operatorname{lcm}(1,\ldots,N)\). Indeed the torsion of each fiber injects into points of height zero on the fixed curve of degree at most \(m[k:\mathbf Q]\). Their abscissae have height at most \(2L\), giving the explicit count by bounds on their minimal polynomials. For example, with \(D=m[k:\mathbf Q]\), \(A_0=\lceil 2^D\exp(2D(1+L))\rceil\), one may use \(N=1+2\sum_{j=1}^D j(2A_0+1)^{j+1}\). The same count gives the uniform positive floor \(\mu_0=N^{-2}\) on nontorsion heights by considering \(0,P,\ldots,NP\). [Mazur's torsion theorem](https://doi.org/10.1007/BF02684339) · [Bounded-degree floor and count](../gram-formula/REPORT.md)
+
+For a nonzero word put \(Z_\lambda=([e_k]\sum_i[\lambda_i]P_i)^{-1}(O)\subset U\). Its \(k\)-points are exactly the requested torsion-relation locus \(B_\lambda(k)\). It is proper closed, possibly empty, and its reduced projective closure satisfies
+\[
+ \deg\overline{Z_\lambda}\ \le\
+ \frac{D_B e_k^2}{2q}\Big(\sum_i|\lambda_i|\sqrt{d_i}\Big)^2 .
+ \tag{5}
+\]
+It is the rational locus which has a fixed torsion exponent. The geometric union over all torsion orders can be Zariski dense, as for the identity section parametrized by \(B=E\).
+
+**Proof.** Closedness follows from separatedness, and properness from generic independence. Over \(\bar k\) choose a dominating component of the twist cover of degree \(\nu\le m\). On a smooth projective resolution of its graph take the simultaneous morphisms \(\pi\) to \(B\) and \(f_i\) to \(E\), isomorphic to the cover on the smooth admitted open. Such a graph resolution exists in characteristic zero. Write \(H=\pi^*\mathcal O_B(1)\), \(a=\dim B\). For each integer vector \(z\),
+\[
+ Q(z)=H^{a-1}\cdot(\textstyle\sum_i[z_i]f_i)^*\mathcal O_E(O)
+\]
+is a nonnegative quadratic form. Nonnegativity follows from nefness, and the parallelogram law from the theorem of the square for the symmetric line bundle on \(E\) (equivalently the theorem of the cube applied to the two maps). This also holds for constant maps by using line bundles. The class \(d_i H-2q f_i^*(O)\) is represented by an effective divisor. The two degree-\(d_i\) forms present the map to \(\mathbf P^1\), their common vanishing on the graph is a fixed divisor, and the pole divisor on \(E\) of \(X^q\) is \(2q(O)\). More explicitly, on each chart where one of the two output coordinates of the resolved map is a unit the corresponding ratio of sections is a regular section of this difference bundle. They glue. Consequently \(Q(e_i)\le d_i\nu D_B/(2q)\). The triangle inequality for the semidefinite form bounds \(Q(e_k\lambda)\) by the right side of (5) times \(\nu\). If the pulled-back section is constant it misses \(O\) by independence and the locus is empty. Otherwise its effective zero divisor has intersection \(Q(e_k\lambda)\) with \(H^{a-1}\). Above \(U\) the cover is finite étale and the zero condition is invariant under the untwisting automorphisms. At the generic point of every component of \(Z_\lambda\), the full degree \(\nu\) therefore contributes, with multiplicity at least one. Pushing forward and discarding effective boundary components proves (5). [The square and cube identities for abelian varieties](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
+Taking the finite union over primitive words up to sign in (4), for \(0\le r<n\), proves the finite-list statement. For \(r>0\) each point even lies in an intersection of \(n-r\) independent listed loci. Their equations are obtained by group addition and multiplication on the given family or by division polynomials, with the regular group law resolving exceptional coordinate charts. The coefficients, degree bound and equations are effective from the presentation. Determining the rational points of a positive-dimensional relation divisor is a separate problem.
+
+
+## 2. Thin sets and the obstruction to a universal counting assertion
+
+A subset of \(U(k)\) is *thin* if it is contained in the union of a proper closed subset and the images on \(k\)-points of finitely many generically finite dominant separable covers of degrees at least two with no rational section (use integral covers). We distinguish the set \(\mathrm{Dep}\) of marked rank drops from the set \(\mathrm{Small}_\delta=\{b:x_b<\delta h_B(b)\}\).
+
+**Proposition 3 (standard specialization mechanism, proof included).** The set \(\mathrm{Dep}\) is thin. Choose a prime \(\ell\nmid e_k\) at which the subgroup generated by the generic marks is injective modulo \(\ell\) in \(E_F(k(U))/\ell E_F(k(U))\). Existence follows because the Mordell–Weil group over a field finitely generated over \(\mathbf Q\) is finitely generated, and only the prime divisors of the finite saturation index and generic torsion can interfere. For each nonzero \(a\in(\mathbf Z/\ell)^n\), choose representatives \(0,\ldots,\ell-1\) and take the finite étale division cover
+\[
+ [\ell]Q=\sum_i[a_i]P_i .
+\]
+No component has degree one by the choice of \(\ell\). At a dependent \(b\), divide a nonzero relation modulo torsion by its content, then reduce its coefficients modulo \(\ell\). The specialized torsion point is \(\ell\)-divisible over \(k\) because its order is prime to \(\ell\). Subtracting the \(\ell\)-multiple arising from the lift of the word gives a \(k\)-point of the displayed cover. This proves thinness. A suitable \(\ell\) can be found by testing the finite fiber equations over the explicitly presented function field for a degree-one factor. The rational-point complement of a thin set may itself be empty on a base without the Hilbert property. [Néron (1952)](https://www.numdam.org/item/BSMF_1952__80__101_0/) · [Wong, comparison of Néron, Masser and Silverman](https://arxiv.org/abs/1409.3255)
+
+**Proposition 4 (counterexample, proved here).** For every \(\delta>0\), the small-class set can be nonthin and can contain a positive asymptotic proportion of rational points ordered by height. On \(U=\mathbf G_m^2\) take the Segre height \(H_B(u,v)=H(u)H(v)\), \(F=u^6+1\), and the quadratic-twist marks \((u^2,1),(u^{-2},u^{-3})\). Shrink at the nonrational zeros of \(u^6+1\). Their generic independence follows from the involution \(u\mapsto -u\) on the connected cover \(w^2=u^6+1\), which fixes the first nonconstant map and negates the second. A torsion relation and its transform force both coefficients to vanish. Adding the free coordinate \(v\) preserves independence.
+
+At each fixed \(u\in\mathbf Q^\times\) all but finitely many \(v\) satisfy \(x_b<\delta h_B(u,v)\). This is a nonthin subset of the surface. To see it, suppose that finitely many type-II covers and a proper closed subset contained it. For each cover take the relative algebraic closure of \(\mathbf Q(u)\) in its function field. A nontrivial such extension contributes rational points only over a thin set of \(u\), up to a proper excluded set, by normalization and shrinking the charts. For the other covers the generic \(v\)-fiber is geometrically integral. After removing finitely many \(u\), their restrictions are geometrically integral covers of the \(v\)-line of degree at least two (use generic flatness on finite open charts and geometric integrality of general fibers). Choose a rational \(u\) avoiding all excluded sets by Hilbert irreducibility on the line. In that fiber the original finite union is thin, so cannot contain a cofinite subset of the rational \(v\)-line. This is the fibration argument for Hilbert type. [Bary-Soroker–Fehm–Petersen, proof of Theorem 1.1](https://www.numdam.org/item/10.5802/aif.2899.pdf)
+
+In fact for \(T\to\infty\),
+\[
+ \liminf\frac{\#\{H_B(b)\le T: |d(b)|<H_B(b)^\delta\}}
+                  {\#\{H_B(b)\le T\}}\ \ge\ \min(1,\delta/6).
+ \tag{6}
+\]
+The same lower bound holds with \(T^\delta\) in the numerator. For \(u=a/b_1\) the quadratic class has integral representative \(a^6+b_1^6\), so \(|d|\le2H(u)^6\). Count positive rationals first. Möbius inversion on coprime numerator–denominator pairs gives \(A(Y)=cY^2+O(Y\log(2Y))\), \(c=1/\zeta(2)\), and \(A(j)-A(j-1)\le2j\) for integral \(j\). Partial summation gives \(\sum_{H(u)\le Y}H(u)^{-2}=2c\log Y+O(1)\). For \(0<\alpha<\min(1,\delta/6)\), summing \(A(T/H(u))\) over \(H(u)\le T^\alpha\) now gives \(2c^2\alpha T^2\log T+O(T^2)\). Summing up to \(T\) gives the same expression with \(\alpha=1\). In either case the summed errors are \(O(T\sum_{j\le T}\log(2T/j))=O(T^2)\). Discard \(H_B<T/\log T\) at cost \(o(T^2\log T)\). Every remaining counted pair with \(H(u)\le T^\alpha\) satisfies \(2T^{6\alpha}<H_B^\delta\) eventually. Let \(\alpha\) increase and use sign symmetry to obtain (6). A Veronese re-embedding of sufficiently high degree makes the small-class proportion tend to one for any preassigned \(\delta>0\).
+
+For each fixed reduced class \(d\), its points lift to the fixed equation \(w^m=F/d\). When its cover is geometrically integral of degree \(m>1\), this individual image is thin. Allowing \(d\) to grow gives an infinite union. The arithmetic phrase “close to an \(m\)-th power” here means precisely a small class representative and specifies no archimedean or local distance to a subvariety. Proposition 4 rules out treating that entire union as a universal thin exception with a power-saving count. Proposition 3 alone would allow taking all dependent points as the exception. It gives neither the bounded coefficient box nor a density estimate for an arbitrary height and base.
+
+## 3. A quantitative replacement for families with finite fibers
+
+**Theorem 5 (proved here).** Work over \(\mathbf Q\). Suppose the boundary map \(b\mapsto(t_1,\ldots,t_n)\) has at most \(J\) points in each fiber on the chart. Suppose also that on the represented classes
+\[
+ r_d=\operatorname{rank}E_d(\mathbf Q)\le A+B\,\omega(|d|),
+ \tag{7}
+\]
+with explicit \(A,B\), where \(\omega\) counts distinct primes and \(\omega(1)=0\). Put \(H=c_3\log T+c_4,\ M_d=\max(\mu_0,c_1\log|d|-c_2)\). For any \(D\ge1,\ T\ge2\) a finite explicit counting bound is
+\[
+ \#\{b:H_B(b)\le T,\ |d(b)|\le D\}
+ \le 2J\,16^n
+ \sum_{j=1}^{\lfloor D\rfloor}
+ (1+2\sqrt{H/M_j})^{n(A+B\omega(j))}.
+ \tag{8}
+\]
+Here \(M_j=\max(\mu_0,c_1\log j-c_2)\). In particular for fixed \(\delta,\epsilon>0\) the count at \(D=T^\delta\) is \(O_{\delta,\epsilon}(T^{\delta+\epsilon})\), with effective constants depending on the family. If the admitted chart has \(\gg T^\beta\) rational points of height at most \(T\) with \(\beta>\delta\), this gives a power saving in the relative count. Writing \(\mathcal K_\ell\) for the union of division-cover images from Proposition 3, the thin set
+\[
+ \big(\mathcal K_\ell\cap\mathrm{Small}_\delta\big)\ \cup\
+ \{b:h_B(b)<h_0(\delta)\}
+\]
+then has the same power-saving bound, plus the finite Northcott contribution. Outside it every dependent point lies on the finite explicit union in Theorem 2. The bound (8) even counts all small-class points regardless of dependence.
+
+**Proof.** For a fixed sign and class choose an isomorphism of each moving fiber over \(\mathbf Q\) to its standard twist \(E_d\). The invariant \(t\) is unchanged by the rational rescaling. At most \(J\) base points can give any particular tuple of invariant coordinates. On \(E_d(\mathbf Q)/\mathrm{tors}\), balls of radius \(\sqrt{M_j}/2\) around vectors of norm at most \(\sqrt H\) have disjoint interiors inside the ball of radius \(\sqrt H+\sqrt{M_j}/2\). The resulting volume ratio, times the torsion size (at most 16 by Mazur), gives the point count per mark. The argument includes rank zero. Sum over the two signs to obtain (8).
+
+For effectivity of the power estimate put \(x=\log j,\ L_T=\log T\). There is an explicit \(a_0>0\) with \(M_j\ge a_0(1+x)\), for instance \(\min(c_1/4,\mu_0/(2+2c_2/c_1))\), by splitting at \(x=\max(1,2c_2/c_1)\). Put \(C=2\sqrt{(c_3+c_4/\log2)/a_0}\). For an integer \(P\ge2\), \(\omega(j)\le\pi(P)+x/\log P\). The log of a summand in (8) is at most
+\[
+ n(A+B\pi(P))\log(1+C\sqrt{L_T})
+ +\frac{nBC}{\log P}\sqrt{xL_T}.
+\]
+Indeed \(\log(1+z)\le z\). For \(x\le\delta L_T\) take \(\log P>2nBC\sqrt\delta/\epsilon\). The second term is at most \(\epsilon L_T/2\), and the first is \(O_P(\log(2+L_T))\) and at most \(\epsilon L_T/2\) beyond an effectively computable threshold. This proves the assertion. The elementary finite sum (8) remains valid well below the asymptotic threshold. The finiteness of the boundary fibers is essential, as Proposition 4 illustrates.
+
+
+### 3.1. All three twists over every fixed number field
+
+**Theorem 5a (proved here).** Suppose the map to the listed invariant boundary coordinates has finite fibers of uniformly bounded size \(J\) on the chart. For every \(\eta>0\) one can compute a fixed finite union \(Z\) of proper closed relation loci of degrees bounded by (5), and a Serre-thin exception \(V\subset U(k)\), such that
+\[
+ \mathrm{Dep}\subset Z(k)\cup V,\qquad
+ \#\{b\in V:H_B(b)\le T\}=O_\eta(T^\eta).
+ \tag{9a}
+\]
+The implied constant is effective for the fixed input. In particular any known lower bound \(\gg T^\beta\) for the base gives relative density zero on choosing \(\eta<\beta\). Without such a base lower bound, (9a) is an absolute counting statement. A generically finite boundary map suffices after removing the closed positive-dimensional-fiber locus and treating it separately. The map, removed open and a fiber bound can be determined from the equations by elimination and projective degree bounds. For example, on a quasi-finite chart with all \(d_i\ge1\) every finite fiber has at most \(D_B(\max_i d_i)^{\dim B}\) points, by slicing its defining equations by generic combinations (equivalently affine Bézout for the isolated points, after removing base components). One may always supply a directly proved \(J\).
+
+**Uniform rank estimate.** Use \(x=\tau_m([\alpha])\) and choose a representative of height \(x\). Let \(K_0=k(E[2],\mu_m)\), choose an integral primitive generator \(\theta\) of this fixed field over \(\mathbf Q\), and set \(D=m[K_0:\mathbf Q]\). For \(L'=K_0(\alpha^{1/m})\) we claim a uniform bound
+\[
+ \operatorname{rank} E_\alpha(k)\ \le\ \operatorname{rank} E(L')\ \le A'+B'x
+ \tag{9b}
+\]
+with explicit constants. Let \(S_0\) be the rational primes below primes of \(K_0\) above 2 or of bad reduction of the fixed model, including its nonintegral coefficients. Define
+\[
+ C_0=h(\theta)+\log(2D^2),\qquad
+ a_D=D(D-1)(\log2+2C_0),\qquad b_D=2D(D-1)(D+1)/m.
+\]
+One may take \(A'=2(D(|S_0|+3)+a_D/\log2)\), \(B'=2b_D/\log2\).
+
+Indeed write \(w=\alpha^{1/m}\), so \(h(w)=x/m\). The positive leading coefficient \(c\) of its primitive integral minimal polynomial is at most \(\exp(Dh(w))\). The number \(u=cw\) is integral and has height at most \((D+1)x/m\). Of the integers \(0,\ldots,D^2\), at least one \(j\) makes \(\xi=\theta+ju\) a primitive generator of \(L'\). Indeed each pair of distinct embeddings can forbid at most one \(j\), since the pair \((\theta,u)\) generates \(L'\). Thus \(h(\xi)\le C_0+(D+1)x/m\). Bound each difference of conjugates by twice the product of their moduli truncated below at 1. The discriminant of the integral power basis bounds the field discriminant and gives \(\log|\Delta_{L'}|\le a_D+b_D x\).
+
+All 2-torsion is rational over \(L'\). Away from primes over \(S_0\), the two square classes of the Kummer map of \(E(L')/2E(L')\) are unramified by finite étale division on the good model. For any field \(L'\) of degree at most \(D\) and \(S\) of size at most \(D|S_0|\), the classes with even valuations outside \(S\) have dimension at most \(|S|+D+\log_2 h_{L'}\). This follows by mapping the half-ideal outside \(S\) to the 2-torsion of the \(S\)-ideal class group, with kernel given by \(S\)-units modulo squares. The latter has dimension at most \(D+|S|\) by the unit theorem. Here \(h_{L'}\) is the class number. By Minkowski's bound each ideal class has an integral representative of norm at most \((4/\pi)^{D/2}\sqrt{|\Delta_{L'}|}\). The number of ideals up to \(Y\) is at most \(Y^2\zeta(2)^D\) by the Euler factors of the Dedekind zeta function at 2. Hence \(h_{L'}\le4^D|\Delta_{L'}|\). Applying the square-class bound twice proves (9b). The embedding of the moving fiber into \(E(L')\) only supplies an upper bound on rank. The packing minimum must be taken in \(E_\alpha(k)\), where the lower bound in §1 applies. [Standard Kummer descent](https://doi.org/10.1007/978-0-387-09494-6) · [Minkowski bound and units](https://www.jmilne.org/math/CourseNotes/ANT.pdf)
+
+**Proof of (9a).** Let \(d_k=[k:\mathbf Q]\) and take \(a_0,C\) as in Theorem 5, using the number-field lower bound and the torsion size bound \(N\) from §1 instead of 16. The number of twist classes of \(x\le\delta\log T\) is \(O_k(T^{d_k(d_k+1)\delta})\) with an effective constant. Assign to each a representative in \(k\) of that height, and count primitive minimal polynomials of degree at most \(d_k\), whose coefficients have modulus at most \(2^{d_k}T^{d_k\delta}\). Each polynomial has at most \(d_k\) roots. Over \(\mathbf Q\) one may instead index by signed \(m\)-power-free integers with \(|d|\le T^\delta\), use \(x=\log|d|\) in the floor, use \(\tau_m\le x\) in (9b), and replace \(d_k(d_k+1)\) by 1.
+
+For every such class the logarithm of the number of possible marked tuples is at most
+\[
+ n\log N+nA'\log(1+C\sqrt{\log T}) + n B' C\sqrt{\delta}\log T .
+\]
+This follows as in (8) from (9b) and \(x/\sqrt{1+x}\le\sqrt x\). Multiply by \(J\) to count base points. Choose
+\[
+ 0<\delta\le\min\left(1,\frac{\eta}{3d_k(d_k+1)},
+                  \left(\frac{\eta}{3(1+nB'C)}\right)^2\right).
+\]
+The logarithm term is absorbed in the remaining \(\eta\log T/3\), effectively, proving \(O_\eta(T^\eta)\) even for **all** class-small points in this range. Let \(\mathcal K_\ell\) be the finite union of rational images of the division covers of Proposition 3. Take \(V=(\mathcal K_\ell\cap\mathrm{Small}_\delta)\cup\{h_B<h_0(\delta)\}\), which is defined independently of knowing the rank of the specialized marks. The first set is both thin and bounded by the count just proved, and the second is a finite enumerable set. Theorems 1–2 give \(Z\) explicitly. This proves (9a). All complexity estimates are for a fixed base, presentation and field.
+
+**The role of the fiber assumption (counterexample, proved here).** Even if one allows *any* exceptional set, the relative density-zero version of (9a) fails on arbitrary bases. Use the genuine congruent-pair surface \(S\) in §5. It contains a Zariski-dense set of dependent rational pairs of fixed class 5. Indeed \(G=(-4,6)\) on \(Y^2=X^3-25X\) has infinite order. Its double has nonintegral abscissa \(1681/144\), while rational torsion points of this integral short equation have integral coordinates by Nagell–Lutz. Pairs \(([i]G,[j]G)\) with nonzero \(i,j\) are Zariski dense in the product of two curves. Map to \(S\) by \(x=X_1/5,\ z=X_2/5,\ w=5(Y_1/25)(Y_2/25)\). This dominant map places both marks in the cyclic group on the fixed twist, and \(f(x)=5(Y_1/25)^2\). Thus the asserted dependence and class statements hold.
+
+Embed \(S\) into some \(\mathbf P^N\), form \(S\times\mathbf P^1\), and pull the same generically independent marks back along the first projection. Use the Segre–Veronese height \(H_S(s)^K H(v)\) with \(2K>N+1\). The total number of rational points up to \(T\) is \(O(T^2)\), since \(\sum_s H_S(s)^{-2K}<\infty\) by the elementary count \(O(Y^{N+1})\) on \(\mathbf P^N(\mathbf Q)\). Given any finite union \(Z\) of proper closed subsets of the product, some \(s\) in the Zariski-dense set just constructed has vertical fiber not contained in \(Z\). This follows also from openness of projection of the nonempty complement. Outside finitely many points of that fiber all its rational points are dependent and outside \(Z\), giving \(\gg_Z T^2\). Any exception containing them has positive lower relative density, even though \(\mathrm{Dep}\) is Serre-thin. This disproves the unrestricted density conclusion independently of how “small class” is defined.
+
+## 4. Two representations of an integer as a sum of two cubes
+
+Let \(S\subset\mathbf P^3\) be the Fermat cubic surface \(a^3+b^3=c^3+e^3\). Use the chart \(e(a^3+b^3)\ne0\) and its ordinary logarithmic projective height \(h\). Put \(D=(a^3+b^3)/e^3\), \(F=-432D^2\), and \(d=\mathrm{red}_6(F)\). On the affine cubic \(s^3+t^3=D\) the origin is \([1:-1:0]\). The two representations \((a/e,b/e),(c/e,1)\) give marks \(P,Q\) on the same sextic twist through
+\[
+ (s,t)\longmapsto
+ (X,Y)=\left(\frac{12D}{s+t},\frac{36D(s-t)}{s+t}\right).
+ \tag{9}
+\]
+Substitution and the inverse \(s=(36D+Y)/(6X),\ t=(36D-Y)/(6X)\) verify the pointed birational isomorphism of smooth elliptic curves. On the cover obtained by adjoining a cube root of \(D\), normalization sends the two representations to two points of \(C_1:s^3+t^3=1\). Conversely a general pair in \(C_1^2\) determines the surface point by projectivizing its four coordinates, with three simultaneous cube-root choices over \(\bar{\mathbf Q}\). Thus the marked maps are independent projections after passing to this cover and identifying the constants. In particular these sections vary in two independent directions.
+
+The first boundary coordinate in the convention of §1 is
+\[
+ X^3/F=-4(a^2-ab+b^2)/(a+b)^2,
+\]
+and the second uses \(c,e\). Thus (2) gives \(H\le h/3+A_1\), \(A_1=(\log12+\log9)/6\), and (3) gives \(M\ge \log|d|/36-A_2\), \(A_2=\log72/6+\log2/12\). The boundary map has fiber size at most \(J=12\) on the admitted chart. Each ratio \([a:b],[c:e]\) has at most two values for a fixed boundary coordinate, and the relative scaling of the two pairs has at most three values.
+
+**Corollary 6 (proved here).** Suppose \(h\ge192\) and \(\log|d|\ge3h/2\). The pair is dependent if and only if the two representations agree up to interchange, or one equals the double of the other up to interchange. For two distinct unordered representations with all four entries positive, the two marks are independent. If \(h\ge40,\ \log|d|\ge4h\), even signed dependent pairs must agree up to interchange. Among *all* chart points of multiplicative height at most \(T\), the number of dependent pairs off the displayed relation curves is \(O_\epsilon(T^{3/2+\epsilon})\). The total number of chart points is \(\gg T^2\). This last lower bound includes diagonal representations and makes no counting assertion about the strictly positive distinct chamber alone.
+
+**Proof of the finite list.** In the first range
+\[
+ 9M-H\ge h/24-9A_2-A_1>0
+\]
+(the strict inequality already holds at 192). In the second, \(4M-H\ge h/9-4A_2-A_1>0\). There is no rational torsion except \(O\) in either range. The lower bound from (3) applies even to torsion with \(XY\ne0\) and would force \(\log|d|\le36A_2\). An affine point with \(X=0\) cannot be rational since \(F<0\). For \(Y=0\), \(-F\) is a cube and has square class 3, so its unique sixth-power-free representative is 27. Thus \(d=-27\), excluded. Both marks are affine, so their rank is positive. In rank one \(\gamma_1=1\) and (4) in its pointwise version gives sup norm at most 2, respectively 1. Up to overall sign the primitive sup-norm-two words are the coordinate axes and the slopes \((1,\pm1),(1,\pm2),(2,\pm1)\). The axes have no zero here.
+
+For explicit equations let \(\iota(s,t)=(t,s)\). The doubling map on \(C_D\) is
+\[
+ \psi(s,t)=
+ \left(\frac{-t(2s^3+t^3)}{s^3-t^3},\frac{s(s^3+2t^3)}{s^3-t^3}\right).
+ \tag{10}
+\]
+Indeed inversion interchanges the coordinates. Intersect the tangent \(s^2u+t^2v=D\), parametrized by \((u,v)=(s+t^2z,t-s^2z)\), with \(u^3+v^3=D\). The third intersection gives the two coordinates in (10) in reverse order. Thus the curves are the graphs of identity, \(\iota,\psi,\iota\psi\) and the reverses of the last two. They are actual equations on the original projective coordinates. Homogeneity of (10) gives, for its doubling graph,
+\[
+ c(a^3-b^3)=-b(2a^3+b^3),\qquad e(a^3-b^3)=a(a^3+2b^3).
+\]
+Use the analogous swaps and reversals. The case \(s=t\) gives 2-torsion and has already been excluded. Each graph relation implies dependence wherever defined. For unequal positive \(s,t\) the two entries of (10) have opposite signs, proving the positive assertion.
+
+**Proof of the count.** The curve \(Y^2=X^3-432D^2\) has CM by \(\mathbf Z[\omega]\) over \(K=\mathbf Q(\omega)\) and its degree-three endomorphism \(\alpha=1-\omega\) has rational kernel there. The two affine kernel points are \((0,\pm12\sqrt{-3}D)\). The same holds for the reduced coefficient \(d\) by rational isomorphism. Let \(\mathcal S\) consist of primes of \(K\) above \(6d\). The Kummer image of \(E(K)/\alpha E(K)\) in \(H^1(K,E[\alpha])=K^\times/K^{\times3}\) is unramified away from \(\mathcal S\). At such a prime the elliptic model has good reduction, \(\alpha\) is finite étale and the preimage of a section extends to a finite étale torsor. Since \(K\) contains \(\mu_3\) and the residue characteristic is not 3, the valuations of an unramified Kummer class are multiples of 3 there. The Eisenstein integers are a PID with six units, so these classes have dimension at most \(|\mathcal S|+1\) over \(\mathbf F_3\), generated by uniformizers at \(\mathcal S\) and unit classes. The free \(\mathbf Z[\omega]\)-module after quotienting torsion has rank \(r_K/2\) where \(r_K\) is the integral rank. Its quotient by \(\alpha\) has dimension \(r_K/2\) and is an image of \(E(K)/\alpha E(K)\). It follows that
+\[
+ r_d\le r_K\le 2(|\mathcal S|+1)\le 10+4\omega(|d|).
+\]
+This is the elementary one-isogeny descent bound, sufficient even with its slack. Apply (8) with \(J=12,n=2,\delta=3/2,A=10,B=4\). The removed points of height \(h<192\) form a finite, explicitly enumerable set. The diagonal line \([a:b:a:b]\) in the chart supplies \(\gg T^2\) rational points. For explicit Serre-thin covers in Proposition 3 take \(\ell=11\). On the geometric cover \(C_1^2\) a generic division would induce a rational map to the elliptic curve, extending to a morphism. Restriction to each factor would divide \([a_i]\) by 11 in the endomorphism ring, forcing \(11\mid a_i\). Also \(11\nmid2520\). [Standard isogeny descent, Chapter X](https://doi.org/10.1007/978-0-387-09494-6) · [Satgé on cubic Selmer groups](https://doi.org/10.1016/0022-314X(86)90075-2)
+
+For a concrete point of the large-height sector take the prime \(p=2^{521}-1\) and the diagonal pair \((1,p-1),(1,p-1)\) in integer coordinates. The prime has valuation one in \(1+(p-1)^3=p(p^2-3p+3)\) and does not divide \(p-1\). Hence \(p^2\mid |d|\) and the first sector inequality holds. The script certifies primality and the valuations. Section 6 gives a strictly positive, unordered-distinct pair in this sector. The small distinct positive example \(1^3+12^3=9^3+10^3\) checks the charts but lies below the height cutoff. [Symbolic and arithmetic checks](surfaces.gp)
+
+## 5. Pairs of right triangles of the same area
+
+Write \(f(x)=x^3-x\). Take the surface \(w^2=f(x)f(z)\) on the affine chart \(f(x)f(z)\ne0\), with
+\[
+ F=f(x),\qquad P=(x,1),\quad Q=(z,w/f(x))\quad\text{on }Fy^2=X^3-X .
+\]
+This is the common-sign quotient of \(E^2\), \(E:Y^2=X^3-X\), on this chart. On the quadratic cover the two fixed-curve points are \((x,\sqrt{f(x)}),(z,w/\sqrt{f(x)})\), hence the independent product projections. The invariant boundary map \((x,z)\) has fiber size at most 2. The height \(h=h(x)+h(z)\) is the Segre height of these boundary coordinates, an ample pullback on the finite normalized compactification over \((\mathbf P^1)^2\). Write \(d\) for the signed square-free class of \(F\). On a fixed fiber the substitution gives the congruent-number curve \(Y^2=X^3-d^2X\). A point with \(Y\ne0\) gives a rational right triangle of area \(|d|\) by taking absolute side lengths \((X^2-d^2)/Y,\ 2dX/Y,\ (X^2+d^2)/Y\). Conversely a triangle of area \(|d|\) yields such a point by the usual chord parametrization of the circle, or \(X=|d|(C+A)/B,\ Y=2d^2(C+A)/B^2\) for legs \(A,B\), hypotenuse \(C\). Thus pairs of such triangles supply the surface parameters up to the conventional symmetries.
+
+**Sharper height constants (proved here).** The fixed duplication map is \(((X^2+Z^2)^2,4XZ(X^2-Z^2))\). For a real rational abscissa on the normalized sup-unit sphere the first coordinate is at least 1 and both coordinates have absolute value at most 4. At 2, by symmetry use a unit coordinate 1 and a second coordinate \(u\). If \(|1+u^2|\ge|2|\) the first coordinate is at least \(|2|^2\), and otherwise \(|u|=1,\ |1-u^2|=|2|\). This gives a lower bound \(|2|^3\). All odd primes have good reduction. Consequently (1) holds with \(L=\log8/6,\ U_E=\log4/6\) for rational twist points, whose fixed abscissae are rational. If \(x=a/b\) in lowest terms, \(|d|\mid |ab(a^2-b^2)|\le H(x)^4\), and the same is true for \(z\). Therefore
+\[
+ M\ge \log|d|/8-L,\qquad
+ H\le h/2-\log|d|/8+U_E .
+ \tag{11}
+\]
+The second inequality uses \(\max(h(x),h(z))=h-\min(h(x),h(z))\). For (8) one may simply use \(H=h/2+U_E\).
+
+Define
+\[
+ \mathcal A(t)=\{t,-1/t,(t+1)/(t-1),(1-t)/(t+1)\},\qquad
+ g(t)=\frac{(t^2+1)^2}{4t(t^2-1)} .
+\]
+
+**Corollary 7 (proved here).** If \(h\ge32,\ \log|d|\ge h/2\), the pair is dependent exactly when
+\[
+ z\in\mathcal A(x)\quad \text{or}\quad z\in\mathcal A(g(x))\quad
+ \text{or}\quad x\in\mathcal A(g(z))
+ \tag{12}
+\]
+where all functions are read projectively. If \(h\ge16,\ \log|d|\ge h\), only \(z\in\mathcal A(x)\) is possible. Among chart points of multiplicative height at most \(T\), the dependent points outside (12) number \(O_\epsilon(T^{1/2+\epsilon})\). There are \(\gg T\) chart points overall, including the diagonal.
+
+**Proof.** From (11), \(9M-H\ge h/8-9L-U_E>0\) in the first case, and \(4M-H\ge h/8-4L-U_E>0\) in the second. In either range \(\log|d|>8L\). Any rational torsion point with nonzero ordinate would violate the lower bound (3), which is valid at every such point. Hence the rational torsion consists precisely of \(O\) and the three points with abscissae \(0,1,-1\) in the twist model. Both marks are nontorsion on the chart. As in §4 the rank-one words have norm at most 2 or 1. Translation by \((e,0)\), \(e=0,1,-1\), replaces the invariant abscissa \(t\) by \(e+f'(e)/(t-e)\), giving exactly the three nonidentity functions in \(\mathcal A\). Negation leaves \(t\) unchanged, and doubling gives \(g(t)\). Two elliptic points have the same abscissa exactly when they agree up to sign. This proves both implications of (12), also when one of the displayed signs exchanges the two lifts of \(w\). Use the projective charts at removable divisors. In the two large-class ranges a doubled nontorsion point cannot be a point of order two.
+
+For the count, \(Y^2=X(X-d)(X+d)\) has all of \(E[2]\) rational and good reduction outside \(2d\). The two Kummer square classes of a rational point are unramified outside these primes by the same étale argument as in §4. Rational square classes supported there have dimension at most \(1+\omega(2|d|)\), including the sign. Thus \(r_d\le 2(1+\omega(2|d|))\le4+2\omega(|d|)\). Apply (8) with \(J=2,n=2,\delta=1/2,A=4,B=2\). The diagonal \(z=x,\ w=f(x)\) gives \(\gg T\) points since \(H_B=H(x)^2\). Here again \(\ell=11\) gives explicit division covers, by restriction to the two factors upstairs in \(E^2\). With \(x=z=2^{521}-1\) the valuation of \(f(x)\) at that prime is one, proving the first sector is nonempty at large height. Two nontrivial inputs for the area-34 charts are \((-2,48),(-16,120)\) on \(Y^2=X^3-34^2X\). [Heath-Brown on congruent-number Selmer groups](https://doi.org/10.1007/BF01231285) · [Symbolic checks](surfaces.gp)
+
+
+## 6. Exact nontrivial inputs
+
+**Taxicab pair (proved here with the finite integer tests in the script).** Let \(p=2^{521}-1,\ p'=p+888,\ t=p'/p,\ R=6/5,\ k=R^2,\ K=(k^3-1)/3\). Put
+\[
+ u=(t+K/t)/2,\quad v=(t-K/t)/(2R),\quad
+ (a,b,c,e)=((1+u)/2,(1-u)/2,(k+v)/2,(k-v)/2).
+\]
+Since \(u^2-kv^2=K\), expansion gives \(D_0=a^3+b^3=c^3+e^3\). Both representations are positive and unordered-distinct. The script certifies primality of \(p,p'\), verifies \(v_p(D_0)=v_{p'}(D_0)=-2\), and reduces the four coordinates to a primitive integral vector of height \(H\) satisfying \(H>2^{300}\) and \(H^3<(pp')^4\). Since \(F=-432D_0^2/e^6\), the two valuations of the reduced class are both 2 modulo 6 and hence exactly 2. Thus \(|d|\ge(pp')^2>H^{3/2}\). Corollary 6 proves that these two marks are independent, with no factorization of \(D_0\) or Mordell–Weil rank computation. [Exact inputs and verification](surfaces.gp)
+
+**Congruent pair (proved here with exact factorization).** Set \(t=10000,\ x=(t^2+2)/(t^2-1),\ z=x+1,\ w=x(x+1)t(x-1)\). The equation \((x-1)(x+2)=t^2(x-1)^2\) gives \(w^2=f(x)f(z)\). In lowest terms
+\[
+ x=33333334/33333333,\quad z=66666667/33333333,\quad
+ H_B=2222222277777778,\quad d=74074075185185174074074 .
+\]
+The class is the square-free part of \(3(t^2+2)(2t^2+1)(t^2-1)\). Its prime factorization before square-free reduction has exponents \(1,5,1,1,1,1,1,1,1,1\) at \(2,3,11,19,73,101,137,739,1187,66666667\), respectively. Thus \(|d|\ge H_B>2^{48}\), and \(z\) is none of the four elements of \(\mathcal A(x)\). Corollary 7 proves that the two marks are independent. [Exact inputs and verification](surfaces.gp)
+
+## 7. Precedents, scope and reproducibility
+
+**Standard and previously established.** Néron's specialization theorem and Hilbert irreducibility supply a thin exceptional set for injectivity in their usual rational-parameter setting. Proposition 3 records the division-cover argument for a fixed independent subgroup. Silverman's theorem over a base curve compares the specialized canonical height divided by a degree-one base height with the function-field height at large base height. Positive definiteness on a chosen subgroup then gives injectivity at large height. A higher-dimensional base can have dependent points of unbounded height, but dimension alone does not force that behavior. Masser (1989) proves a quantitative almost-all injectivity result. In the formulation reported by Wong for fixed ground field, the exceptional parameters of logarithmic height at most \(h\) lie on a hypersurface of degree polynomial in \(h\) which does not contain the base. We checked Masser's publisher abstract and the account in Wong. The 1989 primary full text could not be obtained from the publisher or JSTOR, so we attribute this formulation to Wong and make no claim about Masser's original numerical exponent. [Néron](https://doi.org/10.24033/bsmf.1427) · [Silverman](https://doi.org/10.1515/crll.1983.342.197) · [Masser (1989)](https://doi.org/10.1090/S0002-9947-1989-0974783-6) · [Wong, introduction](https://arxiv.org/abs/1409.3255)
+
+Masser's *Linear relations on algebraic groups* and its application by Barroero–Capuano already bound generators of the specialized relation lattice using a height upper bound and a positive height minimum. The slopes \(1/36,1/16\) are available from the sharper Voutier–Yabuta theorems on the sextic and quartic families. We use the binary forms (3) as uniform elementary inputs. Stewart–Top study lower bounds for the number of twists with large ambient rank, and Heath-Brown studies congruent-number Selmer averages. Those questions count twist classes or ambient ranks. Our count is for base points with a specified list of marked coordinates and explicitly bounded relation divisors. Our use of quasi-finiteness, pointwise rank estimates and a class cutoff is given in full so its hypotheses and strength can be compared independently. In particular (9a) is about a **fixed** finite list after \(\eta\) is chosen, and is compatible with infinitely many dependent points of unbounded height on that list. Comparison with the literature does not establish priority for (9a) or the surface applications. [Barroero–Capuano, proof of Lemma 6.1](https://arxiv.org/abs/1412.3252) · [Voutier–Yabuta, sextic](https://doi.org/10.4064/aa7761-2-2016) · [Voutier–Yabuta, quartic](https://doi.org/10.1142/S1793042113500176) · [Stewart–Top](https://doi.org/10.1090/S0894-0347-1995-1290234-5) · [Related project novelty audit](../../literature/novelty-audit/REPORT.md)
+
+**Verification.** The standalone Lean file proves the three field identities, a valuation-remainder divisibility lemma for a signed power-free representative, and its three integer-valued corollaries. Each declaration has an axiom audit. The file assumes the curve and coordinate equations, the nonzero factors specified in the statements, and the precise reduced-exponent condition. It needs no roots of unity for these polynomial identities. The separate lattice formalization assumes a positive shortest length, positive Hermite parameter, nonzero pivot determinant and its stated Hermite inequality. Here it is applied only at \(r\ge1,\ M>0\). The geometric, specialization and counting results above are written proofs. Run both checks from the repository root.
+
+~~~sh
+nice -n 19 ~/.elan/bin/lake env lean general/theorem/TwistClass.lean
+nice -n 19 gp -fq general/theorem/surfaces.gp </dev/null
+~~~
+
+[Standalone Lean proofs](TwistClass.lean) · [Independent integer and polynomial checks](surfaces.gp) · [Referee report on the fixed-curve Gram paper](../../reviews/general/REVIEW.md)
+
