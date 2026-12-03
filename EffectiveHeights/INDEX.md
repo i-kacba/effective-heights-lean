@@ -25,3 +25,5 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.packet_conic_relation` | On `a² + ab + b² = c(a+b)`, the first two marks sum to the third. | Lean-verified | — |
 | `EffectiveHeights.packet_conic_parametrization` | The conic parametrization and its factored packet discriminant. | Lean-verified | — |
 | `EffectiveHeights.packet_quartic_order_three` | On `(a² + ab + b²)² = (a+b)c³`, the chord sum has exact order three. | Lean-verified | — |
+| `EffectiveHeights.cube_gap_card` | For `g ≠ 0`, positive integral root pairs with cube difference `g` form a finite type of cardinality at most the number of positive divisors of `\|g\|`. | Lean-verified | — |
+| `EffectiveHeights.common_cube_rows_card` | Two distinct offsets in an additive integer table with injective row levels share at most that many positive cube rows. | Lean-verified | — |
