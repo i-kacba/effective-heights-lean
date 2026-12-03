@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Ring
 
-/-! The packet identities are from the same owner’s earlier attack on semi-magic squares of cubes. -/
+/-! The packet identities are from the same owner's earlier attack on semi-magic squares of cubes. -/
 
 namespace EffectiveHeights
 
@@ -33,6 +33,12 @@ theorem mark_pair_relation (a b c : R) :
 def cubicDiscriminant (A B C E : R) : R :=
   B ^ 2 * C ^ 2 - 4 * A * C ^ 3 - 4 * B ^ 3 * E - 27 * A ^ 2 * E ^ 2 +
     18 * A * B * C * E
+
+theorem restricted_fermat_cubic (a b c u v : R) :
+    (c * u) ^ 3 + (c * v) ^ 3 + (-a * u - b * v) ^ 3 =
+      (c ^ 3 - a ^ 3) * u ^ 3 + (-3 * a ^ 2 * b) * u ^ 2 * v +
+        (-3 * a * b ^ 2) * u * v ^ 2 + (c ^ 3 - b ^ 3) * v ^ 3 := by
+  ring
 
 /-- The chart `x = cU`, `y = cV`, `z = -aU - bV` parametrizes the line over a
 field when `c ≠ 0`. Its restricted Fermat cubic has discriminant `-27 c⁶ D`. -/

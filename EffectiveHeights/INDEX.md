@@ -8,4 +8,16 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.mark_on_curve` | The first mark satisfies the packet curve equation over a commutative ring. | Lean-verified | — |
 | `EffectiveHeights.cyclic_marks_on_curve` | The other two marks satisfy the same equation. | Lean-verified | — |
 | `EffectiveHeights.mark_pair_relation` | The sum of pairwise products of the three ordinates is `−16D`. | Lean-verified | — |
+| `EffectiveHeights.restricted_fermat_cubic` | Coefficients of the Fermat cubic in the line chart. | Lean-verified | — |
 | `EffectiveHeights.restricted_fermat_discriminant` | In the line chart `(cU,cV,−aU−bV)`, the binary cubic has discriminant `−27 c⁶ D`. | Lean-verified | — |
+| `EffectiveHeights.repeatedMinimum_iff` | The three inequalities defining a repeated minimum give exactly the three possible positions of the tied minima. | Lean-verified | — |
+| `EffectiveHeights.depth_repeated_minimum` | The ordinate relation on a common Mordell model forces two equal minimal depths for any multiplicative valuation. | Lean-verified | — |
+| `EffectiveHeights.packet_depth_repeated_minimum` | The three packet depths have a repeated minimum whenever `16D ≠ 0`. | Lean-verified | — |
+| `EffectiveHeights.grid_support_classification` | Kernel enumeration of all 512 subsets. A proper subset whose complement meets no transversal exactly once is empty, contained in one row or column, a transversal, or a corner with its opposite block. | Lean-verified | — |
+| `EffectiveHeights.grid_depth_support` | Repeated minima on the transversals give the classified shapes above any attained threshold. | Lean-verified | — |
+| `EffectiveHeights.grid_excess_support` | The union of the transversal excess supports agrees with the support above the global minimum, with a possible omission of the corner in the corner-and-block case. | Lean-verified | — |
+| `EffectiveHeights.corner_without_transversal_excess` | A depth array with repeated transversal minima has a corner above the global minimum that is absent from the union of transversal excess supports. | Lean-verified | — |
+| `EffectiveHeights.line_packet_discriminant` | Every transversal packet on the additive cube grid has the same discriminant. | Lean-verified | — |
+| `EffectiveHeights.line_mark_x` | A packet mark's abscissa agrees with the cell abscissa, independent of the transversal. | Lean-verified | — |
+| `EffectiveHeights.cube_grid_repeated_minima` | The common cell depths have a repeated minimum on each transversal. | Lean-verified | — |
+| `EffectiveHeights.cube_grid_depth_support` | At any multiplicative valuation, the additive cube grid's support above the minimum has one of the classified shapes when the common curve constant is nonzero. | Lean-verified | — |
