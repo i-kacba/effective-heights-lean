@@ -1,0 +1,35 @@
+OK   E13 is W^2 = f13(T)/pi under X = pi T, Y = pi^2 W: X^3 + a2 X^2 + a4 X + a6 = pi^3 f13(X/pi)
+OK   f13 has constant term pi = 3-2i and f17 has constant term rho = 1+4i
+OK   quartic coefficients are f17/rho
+OK   s = -2+4i+16X/rho^2, q = 64Y/rho^3: q^2 - cubic17(s) = (64/rho^3)^2 (Y^2 - X(X^2 + i rho^2 X - i rho^3))
+OK   cubic -> quartic: W^2 - f17(T)/rho vanishes modulo q^2 - cubic17(s)
+OK   quartic -> cubic: q^2 - cubic17(s) vanishes modulo W^2 - f17(T)/rho, and the T-formula returns T
+OK   G13, G17, tau are on their curves; G13 and G17 have infinite order; torsion orders 1 and 2
+OK   T13(+-G13) = 0; T17(O) = T17(Q) = 0 with Q = tau - G17; Q has (s,q) = (-6-12i, -32-8i)
+OK   T17(Q - P) = T17(P) on four sample points (the involution of the degree-two map)
+     E13: v_5(disc) = [0, 0], #E~(F_5) = [5, 5], order of G~ = [5, 5], z([5]G) mod 25 = [20, 10], h = z/5 mod 5 = [4, 2]
+OK   E13: good reduction at both places, sizes and orders as in PART5, v(z([M]G)) = 1 at both places
+     E17: v_5(disc) = [0, 0], #E~(F_5) = [8, 4], order of G~ = [4, 4], z([4]G) mod 25 = [5, 10], h = z/5 mod 5 = [1, 2]
+OK   E17: good reduction at both places, sizes and orders as in PART5, v(z([M]G)) = 1 at both places
+OK   E17 at the place of size 4 (i = 3 mod 5): tau~ has order 2, G~ + tau~ has order 4 (so neither G~ nor G~ + tau~ is a double there); at the size-8 place: 2, 4
+OK   invariant differentials start 1 + 0 z + a2 z^2 (a1 = a3 = 0) and are even
+     E13: log z([M]G) at the two places has valuations [1, 1]; lambda/5 mod 5 = [4, 2]
+        [0]G: residues ["inf", "inf"]: chart ["inv", "inv"]; v_5 of the k-coefficients 0..23: [+oo, +oo, 2, 43, 4, 45, 5, 46, 7, 48, 8, 49, 10, 51, 12, 52, 13, 54, 15, 56, 16, 57, 18, 59]; min 2, attained last at k^2; F/5^2 mod 5 up to k^2: [0, 0, 1]; series agrees with exact values at k = 1,2,-1 to 5^20
+        [1]G: residues [0, 0]: chart ["T", "T"]; v_5 of the k-coefficients 0..23: [+oo, 1, 2, 3, 4, 4, 5, 6, 7, 8, 8, 9, 10, 11, 12, 12, 13, 14, 15, 16, 16, 17, 18, 19]; min 1, attained last at k^1; F/5^1 mod 5 up to k^1: [0, 4]; series agrees with exact values at k = 1,2,-1 to 5^19
+        [-1]G: residues [0, 0]: chart ["T", "T"]; v_5 of the k-coefficients 0..23: [+oo, 1, 2, 3, 4, 4, 5, 6, 7, 8, 8, 9, 10, 11, 12, 12, 13, 14, 15, 16, 16, 17, 18, 19]; min 1, attained last at k^1; F/5^1 mod 5 up to k^1: [0, 1]; series agrees with exact values at k = 1,2,-1 to 5^19
+        [2]G: residues [1, 3]: residues differ: no K-point with rational T in this class
+        [-2]G: residues [1, 3]: residues differ: no K-point with rational T in this class
+     E17: log z([M]G) at the two places has valuations [1, 1]; lambda/5 mod 5 = [1, 2]
+        [0]G: residues [0, 0]: chart ["T", "T"]; v_5 of the k-coefficients 0..23: [+oo, 1, 2, 3, 4, 6, 5, 6, 7, 8, 8, 9, 10, 12, 12, 12, 13, 14, 15, 16, 16, 18, 18, 19]; min 1, attained last at k^1; F/5^1 mod 5 up to k^1: [0, 1]; series agrees with exact values at k = 1,2,-1 to 5^19
+        [1]G: residues [1, 0]: residues differ: no K-point with rational T in this class
+        [2]G: residues [3, 4]: residues differ: no K-point with rational T in this class
+        [-1]G: residues ["inf", 4]: residues differ: no K-point with rational T in this class
+        tau + [0]G: residues ["inf", 4]: residues differ: no K-point with rational T in this class
+        tau + [1]G: residues [3, 4]: residues differ: no K-point with rational T in this class
+        tau + [2]G: residues [1, 0]: residues differ: no K-point with rational T in this class
+        tau + [-1]G: residues [0, 0]: chart ["T", "T"]; v_5 of the k-coefficients 0..23: [+oo, 1, 2, 3, 4, 6, 5, 6, 7, 8, 8, 9, 10, 12, 12, 12, 13, 14, 15, 16, 16, 18, 18, 19]; min 1, attained last at k^1; F/5^1 mod 5 up to k^1: [0, 4]; series agrees with exact values at k = 1,2,-1 to 5^19
+     equal-residue classes [class, e, Strassmann N, leading residue]: E13 [["[0]G", 2, 2, 1], ["[1]G", 1, 1, 4], ["[-1]G", 1, 1, 1]]; E17 [["[0]G", 1, 1, 1], ["tau + [-1]G", 1, 1, 4]]
+OK   E13: exactly the classes O, G, -G have equal residues; e = 2, 1, 1; Strassmann N = 2, 1, 1; F/5^e = k^2, 4k, k mod 5
+OK   E17: exactly the classes O and Q = tau - G have equal residues; e = 1, 1; Strassmann N = 1, 1; F/5 = k, 4k mod 5
+OK   in every equal-residue class the coefficients below the Strassmann index are 0 mod 5 after division by 5^e
+part5_chabauty.gp: all checks passed

@@ -1,0 +1,11 @@
+     [2]P = [0, -2*w + 3], [2]Q = [-2*w + 3, -10*w + 2]
+OK   P, Q on E13*; [2]P = (0, +-pi) and [2]Q = (pi, +-(2-10i)) (points with T = 0 and T = 1)
+OK   none of P, Q, P+Q is divisible by 2 in E(K) (ellisdivisible: [0, 0, 0]); E(K)[2] = 0 (elltors 1), so E(K)/2E(K) has dimension >= 2 and rank >= 2
+     with Sel_2 of dimension 2 (part5_selmer13.out, reciprocal curve), rank E13*(K) = 2 exactly
+     (1,0,41): columns built, degree 420 (608 ms)
+OK   f29 is monic, Eisenstein at pi = f29(0) = -5+2i (norm 29), and divides U - iV
+OK   (1,0,41): factor degrees of the middle column over Q(i): [7, 7, 203, 203] (PART7: 7, 7, 203, 203) (1210 ms)
+OK   (0,5,7): U + sqrt2 V has degree 18 and 1 irreducible factor over Q(i, sqrt2) (PART7: 18, irreducible) (2 ms)
+     L = K[T]/f29: degree 14, class group [] (bnfcertify: certified), 1 prime(s) over 1+i, 1 over pi (314 ms)
+OK   p = 29: b_L = e + s_L + c_L = 7 + 2 + 0 = 9, so rank <= b_L - 3 = 6 (PART7: 6)
+part67_checks.gp: all checks passed

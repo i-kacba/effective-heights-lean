@@ -1,0 +1,22 @@
+OK   f13: monic, Eisenstein at its constant term (3, -2) (norm 13, a prime)
+OK   f17: monic, Eisenstein at its constant term (1, 4) (norm 17, a prime)
+     residue roots of f(d^2) at the primes over ell (r = image of i; d mod ell):
+       f13, ell = 13: {5: [], 8: [0]}
+       f13, ell = 17: {4: [], 13: []}
+       f13, ell = 29: {12: [], 17: []}
+       f17, ell = 13: {5: [], 8: []}
+       f17, ell = 17: {4: [0], 13: []}
+       f17, ell = 29: {12: [], 17: []}
+OK   f13(d^2) has no residue root at either prime over 17 or over 29 (PART5 §3 table)
+OK   f17(d^2) has no residue root at either prime over 13 (PART5 §3 table)
+     at the conjugate prime 3+2i, f13(d^2) has residue roots d = []; at 1-4i, f17(d^2) has d = []
+OK   f13: at 1+i the value f(d^2) (d in 8Z_2) is a square times kappa only for kappa = f(0) among the Gaussian classes 1, i, f(0), i f(0) (square test mod 64: {'1': False, 'i': False, 'f(0)': True, 'i f(0)': False})
+OK   f17: at 1+i the value f(d^2) (d in 8Z_2) is a square times kappa only for kappa = f(0) among the Gaussian classes 1, i, f(0), i f(0) (square test mod 64: {'1': False, 'i': False, 'f(0)': True, 'i f(0)': False})
+     square-boundary endpoint pairs of norm <= 500: 62; in the two families: (7,0,17) c=13=13, (7,0,23) c=17=17, (1,0,239) c=169=13, (199,0,241) c=221=13*17, (31,0,311) c=221=13*17, (79,0,401) c=289=17, (217,0,487) c=377=13*29, (193,0,497) c=377=13*29
+     pairs with 13 | c or 17 | c outside the families (not claimed by PART5): (47,0,79) c=65, (23,0,89) c=65, (71,0,97) c=85, (41,0,113) c=85, (287,0,359) c=325, (49,0,457) c=325
+OK   the 8 rows marked excluded in Part 5 are exactly the family members (none excluded in Part 4)
+OK   CSV factor norm and extra primes agree with the factorisation of c on all 8 endpoint rows
+OK   the new CSV keeps all 233 rows and every Part 4 column of second-descent-500.csv unchanged
+     norm <= 500: {'remaining after these descents': 204, 'excluded in Part 4': 21, 'excluded at every height in Part 5': 8}; norm <= 74: {'remaining after these descents': 29, 'excluded in Part 4': 2, 'excluded at every height in Part 5': 2}
+OK   statuses consistent with Part 4 verdicts; remaining 204 of 233 (500) and 29 of 33 (74); 212 - 8 = 204, 31 - 2 = 29
+part5_families.py: all checks passed

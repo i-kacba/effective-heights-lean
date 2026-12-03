@@ -1,0 +1,7 @@
+rows in the table: 29
+OK   (0, 5, 7): derived boundary direct ('1', '73'), degrees 18:1 (sum 18), smallest genus 8; table ('1', '73', 'direct', '18:1', '8')
+OK   (0, 7, 17): derived boundary reversed ('-191', '529'), degrees 84:1 (sum 84), smallest genus 41; table ('-191', '529', 'reversed only', '84:1', '41')
+OK   (0, 49, 41): derived boundary reversed ('3121', '961'), degrees 1020:1 (sum 1020), smallest genus 509; table ('3121', '961', 'reversed only', '1020:1', '509')
+OK   (1, 0, 41): derived boundary endpoint mean ('841', '841'), degrees 7:2 203:2 (sum 420), smallest genus 3, c = 29; table ('841', '841', 'endpoint mean', '7:2 203:2', '3')
+OK   (17, 0, 73): derived boundary endpoint mean ('2809', '2809'), degrees 13:2 689:2 (sum 1404), smallest genus 6, c = 53; table ('2809', '2809', 'endpoint mean', '13:2 689:2', '6')
+part6_rows.py: all checks passed

@@ -1,0 +1,157 @@
+OK   norm 13 direct: point [0, Mod(-12*w + 5, w^2 + 1)] is on the curve and of infinite order; torsion trivial
+OK   norm 13 direct: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+     S_K = primes over [-w - 1, 3*w + 2]; L(S,2) has dimension 5 (2 fundamental units, torsion of order 4, 2 primes in S_L: [e,f] = [[2, 3], [3, 1]])
+OK   norm 13 direct: local Kummer image at the prime -w - 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (1000 abscissae)
+OK   norm 13 direct: local Kummer image at the prime 3*w + 2 spanned: dimension 0 = dim E(K_v)[2] + [K_v:Q_2]-term = 0 (0 abscissae)
+OK   norm 13 direct: the class x(G) - beta of the global point lies in the computed local image at -w - 1
+OK   norm 13 direct: the class x(G) - beta of the global point lies in the computed local image at 3*w + 2
+OK   norm 13 direct: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+        norm-square class [0, 0, 0, 0, 0]: in the local image at [-w - 1, 3*w + 2]: [1, 1]
+        norm-square class [0, 0, 1, 0, 0]: in the local image at [-w - 1, 3*w + 2]: [0, 1]
+        norm-square class [0, 1, 0, 0, 0]: in the local image at [-w - 1, 3*w + 2]: [0, 1]
+        norm-square class [0, 1, 1, 0, 0]: in the local image at [-w - 1, 3*w + 2]: [1, 1]
+OK   norm 13 direct: 2-Selmer group has 2 elements; (0, pi^2) = [2]H with H = [12*w - 5, 40*w + 96], so the known point has trivial class and H gives the other: Selmer rank 1, Mordell-Weil rank exactly 1
+OK   norm 13 reciprocal: point [0, Mod(-2*w + 3, w^2 + 1)] is on the curve and of infinite order; torsion trivial
+OK   norm 13 reciprocal: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+     S_K = primes over [-w - 1, 3*w + 2]; L(S,2) has dimension 5 (2 fundamental units, torsion of order 4, 2 primes in S_L: [e,f] = [[2, 3], [3, 1]])
+OK   norm 13 reciprocal: local Kummer image at the prime -w - 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (664 abscissae)
+OK   norm 13 reciprocal: local Kummer image at the prime 3*w + 2 spanned: dimension 0 = dim E(K_v)[2] + [K_v:Q_2]-term = 0 (0 abscissae)
+OK   norm 13 reciprocal: the class x(G) - beta of the global point lies in the computed local image at -w - 1
+OK   norm 13 reciprocal: the class x(G) - beta of the global point lies in the computed local image at 3*w + 2
+OK   norm 13 reciprocal: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+        norm-square class [0, 0, 0, 0, 0]: in the local image at [-w - 1, 3*w + 2]: [1, 1]
+        norm-square class [0, 1, 1, 0, 0]: in the local image at [-w - 1, 3*w + 2]: [1, 1]
+        norm-square class [1, 0, 1, 0, 0]: in the local image at [-w - 1, 3*w + 2]: [1, 1]
+        norm-square class [1, 1, 0, 0, 0]: in the local image at [-w - 1, 3*w + 2]: [1, 1]
+     norm 13 reciprocal: 2-Selmer group has 4 elements; ellrootno = 1 (reported, not asserted)
+OK   base change [0, -1, 1]: point [-1, 1] is on the curve and of infinite order; torsion trivial
+OK   base change [0, -1, 1]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, -1, 1]: local Kummer image at the prime -w - 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (182 abscissae)
+OK   base change [0, -1, 1]: local Kummer image at the prime 23 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1019 abscissae)
+OK   base change [0, -1, 1]: the class x(G) - beta of the global point lies in the computed local image at -w - 1
+OK   base change [0, -1, 1]: the class x(G) - beta of the global point lies in the computed local image at 23
+OK   base change [0, -1, 1]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + -1 x + 1: rank over K = 1 + 0 = 1; my 2-Selmer dimension over K = 1
+OK   base change [0, 0, 2]: point [-1, 1] is on the curve and of infinite order; torsion trivial
+OK   base change [0, 0, 2]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, 0, 2]: local Kummer image at the prime w - 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (367 abscissae)
+OK   base change [0, 0, 2]: local Kummer image at the prime 3 spanned: dimension 0 = dim E(K_v)[2] + [K_v:Q_2]-term = 0 (0 abscissae)
+OK   base change [0, 0, 2]: the class x(G) - beta of the global point lies in the computed local image at w - 1
+OK   base change [0, 0, 2]: the class x(G) - beta of the global point lies in the computed local image at 3
+OK   base change [0, 0, 2]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + 0 x + 2: rank over K = 1 + 1 = 2; my 2-Selmer dimension over K = 2
+OK   base change [0, -2, 2]: point [1, 1] is on the curve and of infinite order; torsion trivial
+OK   base change [0, -2, 2]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, -2, 2]: local Kummer image at the prime -w - 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (310 abscissae)
+OK   base change [0, -2, 2]: local Kummer image at the prime 19 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1015 abscissae)
+OK   base change [0, -2, 2]: the class x(G) - beta of the global point lies in the computed local image at -w - 1
+OK   base change [0, -2, 2]: the class x(G) - beta of the global point lies in the computed local image at 19
+OK   base change [0, -2, 2]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + -2 x + 2: rank over K = 1 + 0 = 1; my 2-Selmer dimension over K = 1
+OK   base change [1, -1, 1]: point [0, 1] is on the curve and of infinite order; torsion trivial
+OK   base change [1, -1, 1]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [1, -1, 1]: local Kummer image at the prime w - 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (198 abscissae)
+OK   base change [1, -1, 1]: local Kummer image at the prime 11 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1017 abscissae)
+OK   base change [1, -1, 1]: the class x(G) - beta of the global point lies in the computed local image at w - 1
+OK   base change [1, -1, 1]: the class x(G) - beta of the global point lies in the computed local image at 11
+OK   base change [1, -1, 1]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 1 x^2 + -1 x + 1: rank over K = 1 + 1 = 2; my 2-Selmer dimension over K = 2
+OK   base change [0, 3, -1]: point [0, Mod(w, w^2 + 1)] is on the curve and of infinite order; torsion trivial
+OK   base change [0, 3, -1]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, 3, -1]: local Kummer image at the prime -w + 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (170 abscissae)
+OK   base change [0, 3, -1]: local Kummer image at the prime 3 spanned: dimension 0 = dim E(K_v)[2] + [K_v:Q_2]-term = 0 (0 abscissae)
+OK   base change [0, 3, -1]: local Kummer image at the prime w - 2 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (85 abscissae)
+OK   base change [0, 3, -1]: local Kummer image at the prime -w - 2 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (85 abscissae)
+OK   base change [0, 3, -1]: the class x(G) - beta of the global point lies in the computed local image at -w + 1
+OK   base change [0, 3, -1]: the class x(G) - beta of the global point lies in the computed local image at 3
+OK   base change [0, 3, -1]: the class x(G) - beta of the global point lies in the computed local image at w - 2
+OK   base change [0, 3, -1]: the class x(G) - beta of the global point lies in the computed local image at -w - 2
+OK   base change [0, 3, -1]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + 3 x + -1: rank over K = 0 + 1 = 1; my 2-Selmer dimension over K = 1
+OK   base change [0, -4, 5]: point [-5, Mod(10*w, w^2 + 1)] is on the curve and of infinite order; torsion trivial
+OK   base change [0, -4, 5]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, -4, 5]: local Kummer image at the prime -w - 1 spanned: dimension 3 = dim E(K_v)[2] + [K_v:Q_2]-term = 3 (1000 abscissae)
+OK   base change [0, -4, 5]: local Kummer image at the prime 419 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1015 abscissae)
+OK   base change [0, -4, 5]: the class x(G) - beta of the global point lies in the computed local image at -w - 1
+OK   base change [0, -4, 5]: the class x(G) - beta of the global point lies in the computed local image at 419
+OK   base change [0, -4, 5]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + -4 x + 5: rank over K = 0 + 1 = 1; my 2-Selmer dimension over K = 1
+OK   base change [0, -3, 3]: point [-2, 1] is on the curve and of infinite order; torsion trivial
+OK   base change [0, -3, 3]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, -3, 3]: local Kummer image at the prime w - 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (198 abscissae)
+OK   base change [0, -3, 3]: local Kummer image at the prime 3 spanned: dimension 0 = dim E(K_v)[2] + [K_v:Q_2]-term = 0 (0 abscissae)
+OK   base change [0, -3, 3]: local Kummer image at the prime -w + 2 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (796 abscissae)
+OK   base change [0, -3, 3]: local Kummer image at the prime w + 2 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (804 abscissae)
+OK   base change [0, -3, 3]: the class x(G) - beta of the global point lies in the computed local image at w - 1
+OK   base change [0, -3, 3]: the class x(G) - beta of the global point lies in the computed local image at 3
+OK   base change [0, -3, 3]: the class x(G) - beta of the global point lies in the computed local image at -w + 2
+OK   base change [0, -3, 3]: the class x(G) - beta of the global point lies in the computed local image at w + 2
+OK   base change [0, -3, 3]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + -3 x + 3: rank over K = 1 + 1 = 2; my 2-Selmer dimension over K = 2
+OK   base change [0, 5, 1]: point [0, 1] is on the curve and of infinite order; torsion trivial
+OK   base change [0, 5, 1]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, 5, 1]: local Kummer image at the prime w + 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (198 abscissae)
+OK   base change [0, 5, 1]: local Kummer image at the prime w - 4 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (862 abscissae)
+OK   base change [0, 5, 1]: local Kummer image at the prime w + 4 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (868 abscissae)
+OK   base change [0, 5, 1]: local Kummer image at the prime 31 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1015 abscissae)
+OK   base change [0, 5, 1]: the class x(G) - beta of the global point lies in the computed local image at w + 1
+OK   base change [0, 5, 1]: the class x(G) - beta of the global point lies in the computed local image at w - 4
+OK   base change [0, 5, 1]: the class x(G) - beta of the global point lies in the computed local image at w + 4
+OK   base change [0, 5, 1]: the class x(G) - beta of the global point lies in the computed local image at 31
+OK   base change [0, 5, 1]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + 5 x + 1: rank over K = 1 + 0 = 1; my 2-Selmer dimension over K = 1
+OK   base change [0, -1, 3]: point [2, 3] is on the curve and of infinite order; torsion trivial
+OK   base change [0, -1, 3]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, -1, 3]: local Kummer image at the prime w + 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (544 abscissae)
+OK   base change [0, -1, 3]: local Kummer image at the prime 239 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1015 abscissae)
+OK   base change [0, -1, 3]: the class x(G) - beta of the global point lies in the computed local image at w + 1
+OK   base change [0, -1, 3]: the class x(G) - beta of the global point lies in the computed local image at 239
+OK   base change [0, -1, 3]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + -1 x + 3: rank over K = 1 + 0 = 1; my 2-Selmer dimension over K = 1
+OK   base change [1, 0, 3]: point [-2, Mod(w, w^2 + 1)] is on the curve and of infinite order; torsion trivial
+OK   base change [1, 0, 3]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [1, 0, 3]: local Kummer image at the prime -w - 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (536 abscissae)
+OK   base change [1, 0, 3]: local Kummer image at the prime 3 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (885 abscissae)
+OK   base change [1, 0, 3]: local Kummer image at the prime -2*w - 1 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (816 abscissae)
+OK   base change [1, 0, 3]: local Kummer image at the prime 2*w - 1 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (810 abscissae)
+OK   base change [1, 0, 3]: local Kummer image at the prime w - 4 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1016 abscissae)
+OK   base change [1, 0, 3]: local Kummer image at the prime w + 4 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1017 abscissae)
+OK   base change [1, 0, 3]: the class x(G) - beta of the global point lies in the computed local image at -w - 1
+OK   base change [1, 0, 3]: the class x(G) - beta of the global point lies in the computed local image at 3
+OK   base change [1, 0, 3]: the class x(G) - beta of the global point lies in the computed local image at -2*w - 1
+OK   base change [1, 0, 3]: the class x(G) - beta of the global point lies in the computed local image at 2*w - 1
+OK   base change [1, 0, 3]: the class x(G) - beta of the global point lies in the computed local image at w - 4
+OK   base change [1, 0, 3]: the class x(G) - beta of the global point lies in the computed local image at w + 4
+OK   base change [1, 0, 3]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 1 x^2 + 0 x + 3: rank over K = 0 + 1 = 1; my 2-Selmer dimension over K = 1
+OK   base change [0, -5, 7]: point [-2, 3] is on the curve and of infinite order; torsion trivial
+OK   base change [0, -5, 7]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, -5, 7]: local Kummer image at the prime w - 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (170 abscissae)
+OK   base change [0, -5, 7]: local Kummer image at the prime 823 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1015 abscissae)
+OK   base change [0, -5, 7]: the class x(G) - beta of the global point lies in the computed local image at w - 1
+OK   base change [0, -5, 7]: the class x(G) - beta of the global point lies in the computed local image at 823
+OK   base change [0, -5, 7]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + -5 x + 7: rank over K = 1 + 0 = 1; my 2-Selmer dimension over K = 1
+OK   base change [1, -2, 3]: point [-3, Mod(3*w, w^2 + 1)] is on the curve and of infinite order; torsion trivial
+OK   base change [1, -2, 3]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [1, -2, 3]: local Kummer image at the prime -w + 1 spanned: dimension 2 = dim E(K_v)[2] + [K_v:Q_2]-term = 2 (508 abscissae)
+OK   base change [1, -2, 3]: local Kummer image at the prime 3 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (924 abscissae)
+OK   base change [1, -2, 3]: local Kummer image at the prime -3*w - 10 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (85 abscissae)
+OK   base change [1, -2, 3]: local Kummer image at the prime 3*w - 10 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (85 abscissae)
+OK   base change [1, -2, 3]: the class x(G) - beta of the global point lies in the computed local image at -w + 1
+OK   base change [1, -2, 3]: the class x(G) - beta of the global point lies in the computed local image at 3
+OK   base change [1, -2, 3]: the class x(G) - beta of the global point lies in the computed local image at -3*w - 10
+OK   base change [1, -2, 3]: the class x(G) - beta of the global point lies in the computed local image at 3*w - 10
+OK   base change [1, -2, 3]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 1 x^2 + -2 x + 3: rank over K = 0 + 1 = 1; my 2-Selmer dimension over K = 1
+OK   base change [0, 4, -3]: point [3, 6] is on the curve and of infinite order; torsion trivial
+OK   base change [0, 4, -3]: L = K[u]/g has class number 1 and bnfcertify(L) = 1
+OK   base change [0, 4, -3]: local Kummer image at the prime -w - 1 spanned: dimension 3 = dim E(K_v)[2] + [K_v:Q_2]-term = 3 (664 abscissae)
+OK   base change [0, 4, -3]: local Kummer image at the prime 499 spanned: dimension 1 = dim E(K_v)[2] + [K_v:Q_2]-term = 1 (1019 abscissae)
+OK   base change [0, 4, -3]: the class x(G) - beta of the global point lies in the computed local image at -w - 1
+OK   base change [0, 4, -3]: the class x(G) - beta of the global point lies in the computed local image at 499
+OK   base change [0, 4, -3]: x(G) - beta is in the enumerated norm-square subspace of L(S,2)
+     base change of y^2 = x^3 + 0 x^2 + 4 x + -3: rank over K = 1 + 0 = 1; my 2-Selmer dimension over K = 1
+OK   validation: on all 13 base-change curves the 2-Selmer dimension is >= the certified rank over K and of the same parity
+OK   own local square tests agree with nfislocalpower wherever both apply (38015 tests, 0 disagreements; 395 dyadic tests in validation fields with several primes over 2 left to nfislocalpower)
+part5_selmer13.gp: all checks passed

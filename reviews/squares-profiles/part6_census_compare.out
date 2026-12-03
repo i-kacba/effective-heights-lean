@@ -1,0 +1,8 @@
+author's lists: baseline 14663, (2^11,3^6) 14634, (2^12,3^7) 14630; two-support entries 103, 103, 103
+OK   nested lists 14,663 > 14,634 > 14,630, two-support entries 103 in all three
+OK   (2^11,3^6): author's removed set equals the referee's (29)
+OK   (2^12,3^6), referee: 30 removed = the 29 above plus (35,22,51), all inside the author's (2^12,3^7) removals
+author's (2^12,3^7) removals not replayed by the referee: [(16, 23, 47), (32, 19, 41), (55, 47, 62)]
+removed between the two precisions: [(16, 23, 47), (32, 19, 41), (35, 22, 51), (55, 47, 62)]
+OK   these are (32,19,41), (16,23,47), (35,22,51), (55,47,62), all of full support
+part6_census_compare.py: all checks passed
