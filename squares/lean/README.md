@@ -1,11 +1,11 @@
 # Lean formalisation of the two rank-two axes
 
-`no_board_rank_at_most_two_of_axis_height_bounds` excludes a primitive
-oriented board whose two marked ranks are at most two, given a symmetric
-biadditive pairing and the height estimates below. The kernel derives the
-two depth bounds from the Gram tests, handles ranks zero and one, and
-constructs the rank-two form and its short relation. It uses the checked
-finite centre floor `center_floor_64`.
+`no_board_rank_at_most_two_of_local_height` excludes a primitive oriented
+board whose two marked ranks are at most two. It takes the standard height
+properties in `CongruentHeightSpec` and two local estimates per axis. The
+normalised comparison, polar pairing and both diagonal bounds follow from the
+standard properties on the pinned Mathlib. The downstream Gram and lattice
+proofs use the checked finite centre floor `center_floor_64`.
 
 `EffectiveHeights.Squares22.no_board_22_of_rankTwo_metric` derives the
 norm-two relation from an explicit marked-lattice metric and a coupled depth
@@ -127,7 +127,7 @@ the premise of the older short-row assembly.
 
 `normalizedAbscissa` uses the reduced pair for `x/d` and `[1 : 0]` at infinity.
 The tangent formula gives the homogeneous duplication map, including the
-vertical tangent case. The exact gcd theorem in `SquaresDuplication` removes
+vertical tangent case. The exact gcd theorem in `CongruentDuplicationForms` removes
 4 for two odd inputs and 1 otherwise. Every reduced output has odd numerator
 and even denominator, so every step starting at a double removes 1. The sum
 and difference of the forms are squares and the numerator dominates the
@@ -141,16 +141,21 @@ double `R` as the convergent series `Σᵢ log(1+wᵢ²)/4^(i+1)` and bounds it 
 `normalizedDoublingOrbit hd R`. The parity lemma gives its unit cancellations
 and `normalized_abscissa_logHeight_bound` allows the ordinary abscissa in the
 limit using the fixed height bound `h(d)`.
-The one remaining lemma for this comparison is that the chosen canonical
-height of `R` is the limit of `rationalLogHeight (((2^n : ℕ) • R).xRep 0) /
-(2 * 4^n)` as `n → ∞`.
-Here `rationalLogHeight` is the log of the maximum of the absolute reduced
-numerator and denominator. For the finite representative `[x : 1]`, use
-Mathlib's `Rat.logHeight₁_eq_log_max` and `Height.logHeight₁_eq_logHeight`
-to identify it with the ordinary `x`-height. At infinity `[1 : 0]` both heights
-are zero. With the full `x`-height convention, take half the library's limit.
-The sharper upper bound from `log(A+B)` remains part of establishing the
-diagonal cap below. [Written height comparison](../THEOREM.md#canonical-heights-and-the-gram-estimates)
+
+`IsDoublingHeight h` means that `h R` is the limit of
+`ordinaryXHeight ((2^n : ℕ) • R) / (2 * 4^n)` at every point. `ordinaryXHeight`
+is the log of the maximum of the absolute reduced numerator and denominator
+of `x`, with height zero at infinity. `CongruentHeightSpec.isDoublingHeight`
+identifies the ordinary abscissa sequence using the bridge's naive-height
+formula. `IsDoublingHeight.tendsto_normalized` then identifies the limit of
+the normalised abscissa sequence, including infinity and finite 2-torsion.
+Shifting the limit gives `h (P+P) = 4*h P`. For every point,
+`IsDoublingHeight.comparison` bounds
+`h − h(X)/2` in `[−log(2)/4, log(2)/3]`. For the ordinary abscissa, the two
+endpoints widen by `h(d)/2` each. On doubles the sharper identity above gives
+the interval `[0, log(2)/3]` relative to `h(X)/2`. The strict `log(A+B)` upper
+bound uses the first strict decrease of the scaled log of the coordinate sum.
+[Written height comparison](../THEOREM.md#canonical-heights-and-the-gram-estimates)
 
 ### Metric and depth premises
 
@@ -194,52 +199,83 @@ standard forms E1–E3. [Rewritten proof](../../reviews/squares-theorem-second/P
 
 ### Current height inputs
 
-The new assembly uses the following interface, with
-`MarkedPairing.height P = pair P P`.
+The headline and its exact premises are in `AssemblyCanonicalHeight.lean`.
 
 ```lean
-structure MarkedPairing (B : Board) where
-  pair : MarkedLattice B →+ MarkedLattice B →+ ℝ
-  symmetric : ∀ P Q, pair P Q = pair Q P
+structure CongruentHeightSpec {d : ℚ} (naive h : (congruentCurve d).Point → ℝ) : Prop where
+  naiveFormula : naive 0 = 0 ∧
+    ∀ (x y : ℚ) (H : (congruentCurve d).Nonsingular x y),
+      naive (.some x y H) = Real.log ((max x.num.natAbs x.den : ℕ) : ℝ)
+  doublingLimit : ∀ P, Tendsto (scaledDoubling naive P) atTop (𝓝 (h P))
+  quadratic : ∃ q : QuadraticMap ℤ (congruentCurve d).Point ℝ, ∀ P, q P = h P
+  torsion : ∀ P, h P = 0 ↔ IsOfFinAddOrder P
 
-structure AxisHeightBounds (B : Board) extends MarkedPairing B where
-  lower : ∀ P ≠ 0, B.firstAxisDepth ≤ toMarkedPairing.height P
-  diagonalLower : ∀ i, Real.log (B.midReal i / B.contentReal i)/2 ≤
-    toMarkedPairing.height (B.markInLattice i)
-  diagonalUpper : ∀ i, toMarkedPairing.height (B.markInLattice i) <
-    B.logCenter + Real.log 2/2
+structure AxisLocalHeightBounds (B : Board)
+    (h : (congruentCurve (B.D : ℚ)).Point → ℝ) : Prop where
+  lower : ∀ P : MarkedLattice B, P ≠ 0 → B.firstAxisDepth ≤ h P.val
   offDiagonal : ∀ i j, i ≠ j →
-    |pair (B.markInLattice i) (B.markInLattice j)| ≤
+    |heightPolarization h (B.mark i) (B.mark j)| ≤
       B.transpose.firstAxisDepth/2 + Real.log (6*(B.e:ℝ)^2/B.S)/4 - Real.log 2/6
 
-structure TwoAxisHeightBounds : Prop where
-  axis : ∀ B : Board, Primitive B.m B.D B.S → Nonempty (AxisHeightBounds B)
+structure CongruentLocalHeightInputs
+    (height : (d : ℚ) → (congruentCurve d).Point → ℝ) : Prop where
+  axis : ∀ B : Board, Primitive B.m B.D B.S → AxisLocalHeightBounds B (height (B.D : ℚ))
+
+theorem no_board_rank_at_most_two_of_local_height
+    {naive height : (d : ℚ) → (congruentCurve d).Point → ℝ}
+    (bridge : ∀ d : ℚ, d ≠ 0 → CongruentHeightSpec (naive d) (height d))
+    (I : CongruentLocalHeightInputs height) :
+    ¬ ∃ B : Board, Primitive B.m B.D B.S ∧ B.axisRank ≤ 2 ∧ B.transpose.axisRank ≤ 2
 ```
 
-By applying `axis` to the transposed board, the assembly gets both
-pairings and both sets of estimates. The remaining fields correspond to
-E1 restricted to the marked subgroup, Lemma 3.5(2), the two sides of
-Lemma 3.4, and Corollary 4.6 respectively. The kernel now derives (5.1)
-and Proposition 5.4 from these estimates.
+The assembly obtains the second axis by transposing the board.
+`heightPolarization h P Q` is `(h (P+Q) − h (P−Q))/4`. The adapter
+`axisHeightBounds_of_local` works for any `h` satisfying the bridge spec.
+`scaledDoubling naive P n` is `naive ((2^n : ℕ) • P) / (2 * 4^n)`.
+The experiment's `congruent_canonical_height` on `lean-pin-experiment`
+has exactly the four field types with `naive := fun P => P.naiveHeight`
+and `h := squaresHeight`. Its conjunction can be unpacked to build
+`⟨hnaive, hlim, hquadratic, htorsion⟩`. The torsion field matches that
+bridge, and the assembly uses the other three fields.
+[Experiment bridge](https://github.com/i-kacba/effective-heights-lean/blob/lean-pin-experiment/EffectiveHeights/SquaresRankTwo/TauCetiHeight.lean)
 
-A canonical-height library should supply the half-scaled doubling limit
-and symmetric bilinear pairing. The existing limit comparison then gives
-the normalised abscissa comparison, and the mark-doubling lemma makes it
-applicable on this board. Finishing the diagonal estimates needs the
-identification of the reduced coordinates with `M_i/g_i, D/g_i` and the
-orbit argument using the checked strict quartic bound for their sum.
-For the lower bound on the subgroup, the local library has to identify
-positive pole depth with the filtration on the integral model
-`Y² = X³ − X` after adjoining `√D` and preserve that depth under all
-integer combinations. The main remaining family-specific proof is the
-odd-prime case split and the dyadic calculation for the sum and
-difference of two marks. These use the formal addition law, good
-reduction, and a rational height decomposition with matching valuation
-normalisations. The height normalisation is a small adapter to an existing
-library. The diagonal estimates need a short orbit argument. The valuation
-transport, rational height decomposition, and primewise pairing are the
-substantial remaining formalisation. The current Lean headline therefore
-still takes the displayed height inequalities. [Lemmas 3.2–3.6 and §4](../../reviews/squares-theorem-second/PROOF-REWRITTEN.md#3-canonical-heights-of-doubles-and-of-the-marks)
+| Former `AxisHeightBounds` field | Rewritten proof and external inputs | Lean status |
+| --- | --- | --- |
+| `pair`, `symmetric` | E1. The proof uses the polarisation identity in §0.2 and Lemma 4.1. | `CongruentHeightSpec.parallelogram` follows from the quadratic map. `quadratic_height_polarization` identifies the quarter-difference with half that map's `polarBilin`. This is symmetric and has diagonal `h`. |
+| `diagonalLower`, `diagonalUpper` | Lemmas 1.4 and 3.1–3.4, using E1's doubling limit. | `Board.diagonal_height_bounds` identifies the reduced pair `(Mᵢ/gᵢ,D/gᵢ)` and proves both inequalities, including `h(Pᵢ) < log((Mᵢ+D)/gᵢ)/2`. |
+| `lower` | Lemmas 2.1(4), 2.2(1), 3.2(3), and 3.5. E1 supplies the doubling limit. E2 supplies filtration on the integral model. | Remains as `AxisLocalHeightBounds.lower`. The denominator-to-height inequality for nonzero doubles is proved. |
+| `offDiagonal` | Lemma 4.1, Propositions 4.2, 4.3, 4.5 and Corollaries 4.4, 4.6. E1 supplies the quadratic map and doubling limit. E2 supplies local addition. The written proof uses E3 in Lemma 2.2(4). | Remains as `AxisLocalHeightBounds.offDiagonal`. The polarisation, double correction and real numerator estimate are proved. |
+
+For `lower`, the local interface should put each positive-depth cut
+`{R | δₚ(R) ≥ r}` in an additive subgroup, with depth `∞` at infinity
+and `δₚ(R) = max(0, −vₚ(X(R)))/2` elsewhere. Use the integral curve
+`Y² = X³ − X` over `ℚₚ(√D)`, with valuation extended so `v(p) = 1`, including
+at 2. Identify the cut with the filtration in the parameter `−X/Y`,
+transport it along the curve isomorphism, and sum the common depths to
+`K_D`. The height comparison then gives the floor for nonzero marked
+combinations, since the marks are doubles.
+
+For `offDiagonal`, the local interface needs valuations of `τ(P) ± τ(Q)`
+for poles, the chord-slope formula for integral points, and the mixed
+pole/integral case. The odd-prime case split gives `|Aₚ|` equal to the common
+depth of the other axis times `log p`. The prime 2 subtracts
+`(1 − v₂(i−j)/2) log 2`. The global argument decomposes the rational height
+into these finite terms and the real term, applies the real chord bound, and
+uses the correction difference from Lemma 3.2 to recover Corollary 4.6.
+The integral-plus-pole case also follows directly from the pole subgroup in
+E2, since translation by a member preserves the complement.
+
+The external canonical-height bridge reduces the quadraticity and comparison
+inputs to a few lines of adapter code. A scratch check on the old pin verifies
+that the bridge's conjunction builds the spec directly. Proving the same spec
+at the old pin would take roughly 300–450 lines for this curve family, including
+the projective addition/subtraction identity behind the bounded naive-height
+defect, convergence, quadraticity and the torsion criterion. Given E2–E3 in the form above,
+expect a few hundred lines for the filtration, denominator product and floor,
+and several hundred more for the primewise pairing and its real-place assembly.
+Those estimates apply with or without a canonical-height library. Supplying
+E2–E3 requires a separate formal-group/reduction development or direct local
+proofs from the group law. [Lemmas 2.1–3.6 and §4](../../reviews/squares-theorem-second/PROOF-REWRITTEN.md#2-local-facts)
 
 The board interface assumes the positive oriented additive normal form.
 The kernel gives the four positive distinct offsets, their Pythagorean
@@ -387,6 +423,9 @@ the resulting rational isomorphisms.
 | `binary_det_pos_of_integer_floor`, `marked_finite`, `MarkedPairing.torsionFree_of_floor`, `MarkedPairing.gram_not_positive_of_rank_le_two` | The uniform lower bound gives positive determinant by Dirichlet and excludes torsion. Finite generation and marked rank at most two give a Gram null vector. | Kernel-checked |
 | `TwoAxisHeightBounds` | The marked pairing and four height estimates before forming the Gram envelope. | Hypotheses |
 | `AxisHeightBounds.envelope`, `coupling_of_axis_height_bounds`, `short_row_of_two_axis_height_bounds`, `no_board_rank_at_most_two_of_axis_height_bounds` | Derives the Gram bounds, coupled depth inequality and short row for rank at most two, and excludes that sector. | Kernel-checked modulo `TwoAxisHeightBounds` |
+| `CongruentHeightSpec`, `CongruentLocalHeightInputs` | The canonical-height bridge and the two local inequalities on each axis. | Hypotheses |
+| `IsDoublingHeight.comparison`, `Board.diagonal_height_bounds` | Explicit naive-height comparison and both mark diagonals from the half-scaled doubling limit. | Kernel-checked |
+| `quadratic_height_polarization`, `axisHeightBounds_of_local`, `no_board_rank_at_most_two_of_local_height` | The polar pairing and the rank-at-most-two exclusion from the bridge and local bounds. | Kernel-checked modulo the stated inputs |
 | `no_board_from_offsets`, `offsetsAt_mem`, `center_chunk_of_check` | A checked interval rules out every board with centre in that interval. | Kernel-checked |
 | `center_checks_1_512` through `center_checks_7681_8192`, `center_floor_kernel_8192` | The contiguous finite search through centre 8192. | Kernel-checked |
 
@@ -434,14 +473,15 @@ when replacing the integrated assembly.
 | `DyadicParity` | 7.595 s | 1,533,856 |
 | `AssemblyShortKernel` | 3.370 s | 1,494,304 |
 
-With `EffectiveHeights.SquaresDuplication`, `EffectiveHeights.SquaresRankTwo.Reduction`
-and `EffectiveHeights.SquaresRankTwo.AssemblyShortKernel` built, check the
+With `EffectiveHeights.SquaresRankTwo.Reduction` and
+`EffectiveHeights.SquaresRankTwo.AssemblyShortKernel` built, check the
 new files in the following order. At integration, rewrite the unqualified
 imports between these files to the chosen library namespace.
 
 ```bash
-for name in DuplicationOrbit NormalizedDuplication NaiveHeightTelescoping \
+for name in DuplicationOrbit CongruentDuplicationForms NormalizedDuplication NaiveHeightTelescoping \
   RationalHeightRescaling NormalizedHeightComparison RankTwoLattice AssemblyRankTwoMetric; do
+  if [ "$(free -g | awk '/^Mem:/ { print $7 }')" -lt 4 ]; then exit 1; fi
   nice -n 19 "$HOME/.elan/bin/lake" env lean -j1 -M 2500 \
     -o "squares/lean/.build/$name.olean" "squares/lean/$name.lean" || exit
 done
@@ -450,10 +490,11 @@ done
 | Height and lattice file | Elapsed | Peak RSS (KiB) |
 | --- | ---: | ---: |
 | `DuplicationOrbit` | 7.574 s | 849,856 |
-| `NormalizedDuplication` | 12.799 s | 2,430,708 |
+| `CongruentDuplicationForms` | 20.409 s | 960,364 |
+| `NormalizedDuplication` | 21.503 s | 1,313,288 |
 | `NaiveHeightTelescoping` | 29.803 s | 1,380,864 |
-| `RationalHeightRescaling` | 33.558 s | 1,228,672 |
-| `NormalizedHeightComparison` | 35.647 s | 2,390,432 |
+| `RationalHeightRescaling` | 22.945 s | 1,302,340 |
+| `NormalizedHeightComparison` | 8.222 s | 1,533,368 |
 | `RankTwoLattice` | 21.694 s | 1,208,764 |
 | `AssemblyRankTwoMetric` | 8.953 s | 1,515,528 |
 
@@ -484,6 +525,34 @@ done
 | `AxisHeightBounds` | 47.463 s | 1,435,700 |
 | `AssemblyHeightBounds` | 148.609 s | 1,209,644 |
 | `RealChordBounds` | 27.706 s | 1,312,908 |
+
+After those prerequisites, check the height comparison and local-height assembly
+in this order. The new files use Lean's module system and the pinned Mathlib
+cache.
+
+```bash
+for name in HeightLimits CongruentHeight AbscissaSum QuarticLimit HeightUpper BoardMarkHeight \
+  HeightPolarization AssemblyCanonicalHeight; do
+  if [ "$(free -g | awk '/^Mem:/ { print $7 }')" -lt 4 ]; then exit 1; fi
+  nice -n 19 "$HOME/.elan/bin/lake" env lean -j1 -M 2450 \
+    -o "squares/lean/.build/$name.olean" "squares/lean/$name.lean" || exit
+done
+```
+
+| Height bridge and assembly file | Elapsed | Peak RSS (KiB) |
+| --- | ---: | ---: |
+| `HeightLimits` | 1.800 s | 1,555,788 |
+| `CongruentHeight` | 2.965 s | 1,567,028 |
+| `AbscissaSum` | 3.132 s | 1,308,060 |
+| `QuarticLimit` | 1.810 s | 1,552,212 |
+| `HeightUpper` | 2.295 s | 1,529,108 |
+| `BoardMarkHeight` | 3.022 s | 1,559,852 |
+| `HeightPolarization` | 4.351 s | 1,497,244 |
+| `AssemblyCanonicalHeight` | 3.566 s | 1,521,292 |
+
+Peak RSS was measured per process using `wait4` on Lean 4.33.1 with Mathlib
+v4.33.1. In the first table, `CongruentDuplicationForms` carries the integer
+coprimality proof in a module-system file for the standalone imports.
 
 Earlier standalone measurements are in bytes for RSS. The original norm-four
 run used five stages.
@@ -574,6 +643,14 @@ The norm-23 measurements above are from the earlier run of the same
 used for the norm-four cover.
 
 ## Axiom audit
+
+The audit in the height modules reports only `propext`, `Classical.choice`
+and `Quot.sound` for `CongruentHeightSpec.isDoublingHeight`,
+`IsDoublingHeight.comparison`, `Board.diagonal_height_bounds`,
+`quadratic_height_polarization`, `CongruentHeightSpec.parallelogram`,
+`axisHeightBounds_of_local` and `no_board_rank_at_most_two_of_local_height`.
+The standard bridge properties and the two local inequalities enter through
+the theorem parameters above.
 
 ```text
 'Squares22.crossing_content' depends on axioms: [propext, Classical.choice, Quot.sound]

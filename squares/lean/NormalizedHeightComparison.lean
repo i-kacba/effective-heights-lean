@@ -1,6 +1,10 @@
-import NormalizedDuplication
-import NaiveHeightTelescoping
-import RationalHeightRescaling
+module
+
+public import NormalizedDuplication
+public import NaiveHeightTelescoping
+public import RationalHeightRescaling
+
+public section
 
 namespace EffectiveHeights.Squares22
 

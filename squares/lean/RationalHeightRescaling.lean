@@ -17,10 +17,14 @@ def rationalLogHeight (q : ℚ) : ℝ :=
 
 private def rationalSize (q : ℚ) : ℕ := max q.num.natAbs q.den
 
-private theorem rationalLogHeight_eq (q : ℚ) : rationalLogHeight q = Real.log (rationalSize q) := by
-  rw [rationalLogHeight, rationalSize, Nat.cast_max, Int.cast_natCast,
+theorem rationalLogHeight_eq_log_max (q : ℚ) :
+    rationalLogHeight q = Real.log ((max q.num.natAbs q.den : ℕ) : ℝ) := by
+  rw [rationalLogHeight, Nat.cast_max, Int.cast_natCast,
     abs_of_nonneg (show (0 : ℝ) ≤ (q.den : ℝ) from Nat.cast_nonneg _), ← Int.cast_abs,
     ← Int.natCast_natAbs, Int.cast_natCast]
+
+private theorem rationalLogHeight_eq (q : ℚ) : rationalLogHeight q = Real.log (rationalSize q) :=
+  rationalLogHeight_eq_log_max q
 
 private theorem rationalSize_pos (q : ℚ) : 0 < rationalSize q := q.pos.trans_le (le_max_right ..)
 

@@ -1,15 +1,17 @@
-import DuplicationOrbit
-import EffectiveHeights.SquaresDuplication
-import EffectiveHeights.SquaresRankTwo.Reduction
+module
+
+public import DuplicationOrbit
+public import CongruentDuplicationForms
+public import EffectiveHeights.SquaresRankTwo.Reduction
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Linarith
 
+@[expose] public section
 
 namespace EffectiveHeights.Squares22
 
 open WeierstrassCurve.Affine WeierstrassCurve.Affine.Point
-open EffectiveHeights.Squares (doublingNumerator doublingDenominator doubling_gcd_and_parity
-  doubling_sup_norm)
 
 /-- Reduced homogeneous coordinates of `x/d`, with positive denominator at
 finite points and `[1 : 0]` at infinity. -/
@@ -215,7 +217,7 @@ theorem duplicationCancellation_eq {d : ℚ} (P : (congruentCurve d).Point) :
       if Odd (normalizedAbscissa P).1 ∧ Odd (normalizedAbscissa P).2 then 4 else 1 := by
   exact (doubling_gcd_and_parity _ _ (normalizedAbscissa_coprime P)).1
 
-private theorem abscissaSize_pos {d : ℚ} (P : (congruentCurve d).Point) : 0 < abscissaSize P := by
+theorem abscissaSize_pos {d : ℚ} (P : (congruentCurve d).Point) : 0 < abscissaSize P := by
   have h := normalizedAbscissa_coprime P
   by_contra! hz
   have h₁ : (normalizedAbscissa P).1 = 0 := by
@@ -224,7 +226,7 @@ private theorem abscissaSize_pos {d : ℚ} (P : (congruentCurve d).Point) : 0 < 
     exact_mod_cast abs_nonpos_iff.mp ((le_max_right _ _).trans hz)
   simp [h₁,h₂] at h
 
-private theorem abscissaRatio_bounds {d : ℚ} (P : (congruentCurve d).Point) :
+theorem abscissaRatio_bounds {d : ℚ} (P : (congruentCurve d).Point) :
     0 ≤ abscissaRatio P ∧ abscissaRatio P ≤ 1 := by
   refine ⟨div_nonneg (le_min (abs_nonneg _) (abs_nonneg _)) (abscissaSize_pos P).le, ?_⟩
   apply (div_le_one (abscissaSize_pos P)).mpr
@@ -298,8 +300,8 @@ end EffectiveHeights.Squares22
 #print axioms EffectiveHeights.Squares22.normalizedAbscissa_double_parity
 #print axioms EffectiveHeights.Squares22.doubling_forms_sq
 #print axioms EffectiveHeights.Squares22.doubling_common_prime_eq_two
-#print axioms EffectiveHeights.Squares.doubling_gcd_and_parity
-#print axioms EffectiveHeights.Squares.doubling_sup_norm
+#print axioms EffectiveHeights.Squares22.doubling_gcd_and_parity
+#print axioms EffectiveHeights.Squares22.doubling_sup_norm
 #print axioms EffectiveHeights.Squares22.duplicationCancellation_eq
 #print axioms EffectiveHeights.Squares22.normalizedDoublingOrbit
 #print axioms EffectiveHeights.Squares22.normalizedDoublingOrbit_uncancelled
