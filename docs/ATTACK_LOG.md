@@ -129,6 +129,10 @@ Dead ends get one sentence and stay in the log.
   bound for the class bounds the height in this sector. Effective, astronomically far from the search
   range. Open: small classes (a conjectural uniform lower bound for the third eigenvalue of the Gram
   matrix), and the same for rank three (`classical/rank3-effective/`).
+- Referee report on `exotic/generic/`: the any-rank finiteness on planes with four concurrent cell lines
+  is correct as stated (no twists arise: the auxiliary genus-ten curve is defined over `Q` from the actual
+  cell forms). Limits made explicit: finiteness plane by plane, no uniformity; for squares of squares the
+  analogue would need five concurrent lines and at most three occur.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

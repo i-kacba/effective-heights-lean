@@ -1,0 +1,8 @@
+('2 rays', '-', 'no positive k (certified)') 18
+('2 rays', 'forced repeat', 'no positive k (certified)') 480
+('2 rays', 'forced repeat', 'positive k exists') 12
+('3 rays', '-', 'no positive k (certified)') 516
+('3 rays', 'forced repeat', 'no positive k (certified)') 17370
+('3 rays', 'forced repeat', 'positive k exists') 264
+labelings tested: 18660
+survivors (would contradict the lemma): 0
