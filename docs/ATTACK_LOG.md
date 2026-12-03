@@ -138,6 +138,10 @@ Dead ends get one sentence and stay in the log.
   `3.32·10^9` (rank ≤ 2), on a dense open set whose complement is not yet explicit. Sixteen orders of
   magnitude below the large-class route, eight above the search range. Next: explicit sections in place
   of existence statements, the descent on their supports, and the decomposition of the constant.
+- Rarity extended (`exotic/rarity/PART2.md`, referee queued): rank ≤ 5 gives `O(Z^{32/25})`; the small-class
+  sector `|d| ≤ Z^{1/160}` is `O(Z^{131/100})` at every rank. Open for ranks 6–8: low-degree relation
+  threefolds that dominate every 2×2 frame; such families exist (generic rank 8), so the case is real and
+  needs the classification of Programme A.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
