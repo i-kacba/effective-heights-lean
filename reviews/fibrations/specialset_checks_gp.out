@@ -1,0 +1,15 @@
+A. flats of the K_{3,3} arrangement by [codim r, cells m, contains a zero rectangle]: [[1, 1, 0], 9; [2, 2, 0], 36; [3, 3, 0], 48; [3, 4, 1], 9; [4, 4, 0], 9; [4, 5, 1], 9; [4, 6, 1], 6]
+A. discrepancies [3r-2m-1, r, m]: [[-1, 4, 6], [0, 3, 4], [1, 2, 2], [1, 4, 5], [2, 3, 3], [3, 4, 4]]
+A. Jacobian rank deficiency <=> zero rectangle: checked on all 202 equality patterns
+B. M11 = M22: 8 distinct planes; max cells on a line 3, at a point 5
+B. residual hyperplane coefficient 2n/3 - d - 1 - c n = 4/15
+B. P1 = P2: 6 distinct planes; flats [r,m]: [[1, 1], [2, 2], [3, 3], [3, 4]]
+C. distinct forms 8, dependent triples 1 ([[[1, 0, 0, 0], [0, 1, 0, 0], [9, -1, 0, 0]]]), dependent quadruples 0
+C. values at (1,3,15,24): [1, 3, 15, 6, 8, 20, 24, 26, 38]
+C. random rational planes through the point with 8 lines, one triple, no fourfold point: 30 of 30
+D. D(s) for Q=(0,10,100), P=(s,s+1,s+3): -3*s^4 + 424*s^3 - 4258*s^2 - 14680*s + 994009
+D. real roots s > 101: [130.30227332556021698569203268852795803]~
+D. D = e2^2 - 4 J e3 verified symbolically; degree 2 in p1
+E. distinct zero lines among the nine forms: 6
+E. lines whose restriction of the Fermat cubic is a constant times a cube (flex tangents): 6
+E. value discriminant at (H,T,U)=(1,0,-1): 4
