@@ -23,3 +23,5 @@ import EffectiveHeights.CubicExclusions
 import EffectiveHeights.HermiteBasis
 import EffectiveHeights.TwistClass
 import EffectiveHeights.TwistPacking
+import EffectiveHeights.CrossingFermat
+import EffectiveHeights.GramTwoPlace

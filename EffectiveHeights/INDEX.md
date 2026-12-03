@@ -102,3 +102,13 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.TwistClass.quadratic_dvd` | Divisibility by the reduced quadratic twist parameter. | Lean-verified | — |
 | `EffectiveHeights.TwistPacking.separatedBall` | The ball-volume bound for a separated finite subset of a real normed vector space. | Lean-verified | — |
 | `EffectiveHeights.TwistPacking.countTuples` | Bounds the number of tuples from a finite alphabet and a uniform fibre bound. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.crossing_covariant_identity` | The Hessian and cubic covariant satisfy `J² + 3F² = 4H³` over any commutative ring. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.crossing_remaining_factor` | The residual cubic factor has no rational root, by reduction modulo two of a reduced fraction. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.crossing_mordell_abscissa` | Every rational affine point on `y² = x³ - 432` has abscissa 12 by exponent-three Fermat. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.crossing_cubic_eq_three_iff` | The binary cubic `F = 3` has exactly the rational pairs `(2,1)`, `(-1,1)` and `(-1,-2)`. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.crossing_affine_shape_eq` | A rational solution of the crossing affine shape equation has `t = 1` and `r ∈ {0,1}`. | Lean-verified | — |
+| `EffectiveHeights.GramTwoPlace.divisible` | A word in both independent finite kernels has evaluation divisible by the common prime in both coordinates. | Lean-verified modulo named hypotheses | `Data.pFactors`, `Data.qFactors`, `Data.independentRows`. |
+| `EffectiveHeights.GramTwoPlace.eightWords` | Eight independent short words in both finite kernels force `(ℓ/N)² ≤ h/μ` in rank two. | Lean-verified modulo named hypotheses | `Data.agreement`, `Data.rankTwo`, the two independent finite maps, and `Data.heightMultiple`, `Data.minimum`, `Data.triangleBound`. |
+| `EffectiveHeights.GramTwoPlace.dimensionOfWordImages` | The images of `d` independent words under evaluation of rank `r` have dimension at least `d + r - 9`. | Lean-verified | — |
+| `EffectiveHeights.GramTwoPlace.eightWordsRankThree` | The squared rank-three bound from the area inequality for eight words. | Lean-verified modulo named hypotheses | `hermite` and `area`. |
+| `EffectiveHeights.GramTwoPlace.nineWordsRankThree` | The cubed rank-three bound from the volume inequality for nine words. | Lean-verified modulo named hypotheses | `hermite` and `volume`. |
