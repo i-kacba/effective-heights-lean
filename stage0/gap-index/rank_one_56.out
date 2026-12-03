@@ -1,0 +1,4 @@
+independent Weierstrass addition and exact relation controls passed
+height 100000000000000000000000000000000000000000000000000000000 shard 0 / 1 indices 4 to 36 ratio bound 5879
+{'generator ratios': 21018334, 'generator ratios passing height': 7331765, 'cyclic triples': 3180328, 'two-row candidates': 100619, 'perpendicular pair tests': 301857} boards: 0
+ordered candidate sha256 ef413d1c5cbbbaed0d1cf049a3bd779cd6a6345f9ff498a8395e60c142c1d3b7

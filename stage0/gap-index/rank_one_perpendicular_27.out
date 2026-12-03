@@ -1,0 +1,3 @@
+height 1000000000000000000000000000 shard 0 / 1 indices 3 to 25 ratio bound 1892
+{'generator ratios': 2177302, 'generator ratios passing height': 759737, 'cyclic triples': 27438, 'two-row candidates': 672, 'perpendicular pair tests': 2016} boards: 0
+ordered candidate sha256 70ff7c9590ae0402eadb1784639dd585429d36e506b239478119276eb3f6d201
