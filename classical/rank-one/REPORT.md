@@ -1,12 +1,34 @@
 # Rank-one standalone handoff
 
-The kernel checked all 422 outstanding mask rows and the specialization of the selected ordinates. `rankOne_scalene_line` takes `RankOneDeepInputs` and `unprovedMordellTorsionFamily : MordellTorsionFamily`. [Proof and exact dependencies](PROOF.md#classification-dependencies)
+`rankOne_scalene_line` takes `RankOneDeepInputs` and one fixed-curve fact, `MordellOneAbscissa`. The latter states that a rational affine point with both coordinates nonzero on \(y^2=x^3+1\) has \(x=2\). Cremona curve 36a1 has rank zero and torsion order six, which gives this fact from its six displayed rational points. It is an explicit Lean premise. [Dependencies](PROOF.md#classification-dependencies) · [Fixed-curve argument and references](TORSION.md)
 
-- The grouped mask checker verifies column coverage, the indexed trace lookup, and every stored row. The independent enumeration agrees at 17 and 19 for the 770 order-two and 2,860 order-three cases through index eight. [Checker and replay](generate_mask_buckets.py)
-- The rational chord formulas and signed residue lookups are interpreted by actual Mathlib point operations. The infinity chart proofs depend only on the short Weierstrass equation and an affine anchor. The squares sieve can share the relation lemma under the chart conditions listed in the proof. [Reusable point-law proof](InfinityReduction.lean)
-- The small certificate chunks and both complete mask tables passed kernel checks. The final `#print axioms` output for the classification, the large elimination and the two full mask theorems lists `[propext, Classical.choice, Quot.sound]`. [Axiom audit and replay commands](PROOF.md#axiom-audit)
+## Torsion verification
 
-The largest mask chunk measured 2.65 GiB. Splitting its four-row window further gave essentially the same peak, so the four-row files are kept. The standalone `RankOne.lean` replay passed at 2.44 GiB on macOS and 2.71 GiB on Linux. No sources were moved into the Lake project.
+- `MordellPrimeReduction.lean` preserves the order of the given cyclic subgroup at all sufficiently large primes. `MordellPrimeCount.lean` counts \(p+1\) points at primes \(p\equiv2\pmod3\). `MordellOrderArithmetic.lean` applies Mathlib's Dirichlet theorem, and `MordellTorsionOrder.lean` proves that every rational torsion point is killed by six. These are Lean-verified.
+- `MordellSmallOrders.lean` checks the affine equations for orders two and three. `MordellNonflexThree.lean` checks the exclusion of nonflex three-torsion using Mathlib's exponent-three Fermat theorem. `MordellTorsionFamily.lean` checks the three offset alternatives modulo `MordellOneAbscissa`.
+- `TORSION.md` gives the argument and the remaining work for a Lean proof of the fixed-curve fact. The two-isogeny descent there is a written route.
+- The new headline and every audited torsion declaration report `[propext, Classical.choice, Quot.sound]`. The focused replay reused the existing sieve imports. The heavy Mathlib imports exceeded the resident-memory target. The last two checks ran in a scope capped at 2,450 MiB of charged memory and the headline’s process RSS peaked at 2.75 GiB. [Measured costs](PROOF.md#rational-torsion-and-headline-replay)
+
+From the repository root, with the pinned Mathlib cache available, replay the standalone files and print their dependency order with
+
+```sh
+python3 -B classical/rank-one/check_standalone.py --plan RankOne
+python3 -B classical/rank-one/check_standalone.py RankOne
+```
+
+Existing files edited in this round:
+
+- `RankOne.lean` imports `MordellTorsionFamily`, takes `MordellOneAbscissa` in both headline declarations and constructs `MordellTorsionFamily` from `mordellTorsionFamily_of_one` before entering the elimination branches.
+- `PROOF.md` updates the equal-index explanation, §7, the outstanding statement list, the declaration index, the axiom audit, the checking costs, the replay order, and the final input table.
+- `REPORT.md` adds the torsion handoff and retains the earlier sieve measurements below.
+
+## Earlier sieve verification
+
+The kernel checked all 422 mask rows outstanding at the start of the previous round and the specialization of the selected ordinates. The grouped mask checker verifies column coverage, the indexed trace lookup, and every stored row. The independent enumeration agrees at 17 and 19 for the 770 order-two and 2,860 order-three cases through index eight. [Checker and replay](generate_mask_buckets.py)
+
+The rational chord formulas and signed residue lookups use actual Mathlib point operations. The infinity chart proof uses the short Weierstrass equation and an affine anchor. The squares sieve can share the relation lemma under the chart conditions listed in the proof. [Reusable point-law proof](InfinityReduction.lean)
+
+The earlier axiom audit for the small chunks, both full mask tables, and large elimination reported `[propext, Classical.choice, Quot.sound]`. The largest mask chunk measured 2.65 GiB. Splitting its four-row window further gave essentially the same peak. The earlier standalone headline replay passed at 2.44 GiB on macOS and 2.71 GiB on Linux.
 
 ## Per-file checking costs
 
