@@ -1,0 +1,16 @@
+curves: 50 with one generator found, 15 with two
+P1. boards with two full parallel lines: pairs of doubles 908; board-like primitive readings 1269; marks tested 2538
+    crossing inequality and (3): all hold; min of h_i - (log S - 2K_S - log(1-(D/M_i)^2))/6 = 9.323100943291640817 E-5
+    pair bound h_i + h_j >= K_D + (1/2)log(M_i M_j/D): min slack = 0.0017100885965549656644
+    (1) with 6m/S on the 480 readings with m > S + D: max |G_ij|/bound = 0.9995069808840982739, min slack = 0.2912532739005192979
+P2. triples of doubles of rank <= 2 with equal 2-adic depth: 737 (max |det G|/(h1 h2 h3) = 1.6419516195089212968 E-76)
+    pairwise Gram bound: min of beta_ab - |<P_a,P_b>| = 0.07852885310051884828
+    (4) with b = max beta_ab and the true heights: min of b sum 1/(h_k+b) = 1.4523123438697766065 (must be >= 1)
+    (4) with b = max beta_ab and the lower bounds (1/2)log(M_k/g_k): min = 1.4537886964504468559
+    (4) with the exact pairings: min = 1.0421308187103586682 (sharp value 1)
+    parity: primitive relations tested 555, all with even coefficient sum; of norm <= 2: 67
+P3. central progressions: 67333; step^2 >= 4(2e-1)(e-1)^2 in all, with equality in 159
+    step^2 <= 2^(149/50) e^3 (the constant of the report, claimed only for e > 2^18) occurs 8 times, largest e = 145
+P4. relations P - Q, P, P + Q among doubles: 9112 triples; v_3(D/x(P)) > 0 and v_3(z) even in all;
+    both chord identities exact; predicted 3-adic valuations in all (6720 with v_3(z) >= 0, 2392 with v_3(z) <= -2); no triple has its abscissae in arithmetic progression
+ALL CHECKS PASSED

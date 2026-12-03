@@ -1,0 +1,13 @@
+FINAL bound 23 lemmas none: survivors 77587 after p = 700
+FINAL bound 23 lemmas cusp,depth,order: survivors 16424 after p = 700
+FINAL bound 23 lemmas depth,order,secant: survivors 65025 after p = 700
+FINAL bound 23 lemmas cusp,order,secant: survivors 0 after p = 523
+FINAL bound 23 lemmas cusp,depth,secant: survivors 0 after p = 523
+FINAL bound 23 lemmas depth,secant: survivors 65025 after p = 700
+FINAL bound 23 lemmas depth: survivors 77587 after p = 700
+FINAL bound 23 lemmas secant: survivors 65025 after p = 700
+FINAL bound 23 lemmas cusp,secant: survivors 0 after p = 523
+--- with the profile (1,1,2) NOT excluded beforehand (fourth argument keep-112):
+profiles occurring in surviving pairs: 29 [(0, 5, 1), (0, 5, 7), (0, 13, 7), (0, 13, 17), (0, 17, 7), (0, 17, 23), (1, 0, 7), (1, 2, 1), (1, 5, 14), (1, 10, 7), (1, 10, 21), (1, 15, 14)]
+FINAL bound 23 lemmas cusp,depth,order,secant: survivors 57 after p = 700
+    all 57 surviving pairs contain the profile (1, 2, 1); the pair ((1,2,1),(1,2,1)) is among them

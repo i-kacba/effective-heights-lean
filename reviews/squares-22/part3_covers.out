@@ -1,0 +1,16 @@
+p = 1741 (all pairs); E(F_p) = [60, 30]; chart points with nine square cells: 6244 (105.6% of the count expected for eight independent square conditions)
+   control (random points, both signs): [1936, 2089, 2089, 1933, 2046, 1964, 1933, 1964, 2046]
+   classes hit by A_a: at least 9 of 9 for each of the 13 directions
+   largest relative deviation of a class frequency from 1/9: 4.9% over the ten directions, 12.5% over all thirteen; sampling noise alone would give about 3.8%
+   joint classes of (P_-, P_0, P_+) in (Z/3)^6 that occur: 729 of 729; frequencies between 0.35 and 1.40 times uniform
+p = 2749 (all pairs); E(F_p) = [444, 6]; chart points with nine square cells: 13100 (88.8% of the count expected for eight independent square conditions)
+   control (random points, both signs): [1774, 2093, 2093, 2104, 1930, 1986, 2104, 1986, 1930]
+   classes hit by A_a: at least 9 of 9 for each of the 13 directions
+   largest relative deviation of a class frequency from 1/9: 2.6% over the ten directions, 6.1% over all thirteen; sampling noise alone would give about 2.6%
+   joint classes of (P_-, P_0, P_+) in (Z/3)^6 that occur: 729 of 729; frequencies between 0.78 and 1.45 times uniform
+p = 30241 (9000000 random pairs); E(F_p) = [624, 48]; chart points with nine square cells: 33825 (96.2% of the count expected for eight independent square conditions)
+   control (random points, both signs): [2154, 1916, 1916, 2019, 1887, 2101, 2019, 2101, 1887]
+   classes hit by A_a: at least 9 of 9 for each of the 13 directions
+   largest relative deviation of a class frequency from 1/9: 1.6% over the ten directions, 6.7% over all thirteen; sampling noise alone would give about 1.6%
+   joint classes of (P_-, P_0, P_+) in (Z/3)^6 that occur: 729 of 729; frequencies between 0.80 and 1.33 times uniform
+ALL 13 CLASS MAPS SURJECTIVE AT EACH PRIME; ALL 729 JOINT CLASSES OCCUR

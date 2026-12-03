@@ -1,0 +1,21 @@
+progressions of three squares generated: 67333
+E. PARI ellheight/2 lies in the exact duplication enclosure for 7 marks (largest enclosure width 8.447196418179609956 E-5): normalisation hhat ~ h(x)/2 confirmed
+D. central progressions tested: 67333; min of step^2/e^3 = 4.608000000000000000 (the argument needs > 1; the proof gives > 1, the prior Lean statement > 2)
+A. crosses available: 203434; tested: 5911; by (i,j): [2030, 545, 1080; 568, 340, 73; 1085, 72, 118]
+   min of hhat(P_i)+hhat(Q_j) - (L - log(2)/2) = 0.3467404283722158573 at [m,D,S,i,j] = [303589465, 303548256, 41160, 1, -1]
+   min of (hhat(P_i)+hhat(Q_j)) / (L - log(2)/2) = 1.0339357276248958563
+B. curves with points: 65 (50 with one generator found, 15 with two); pairs of doubles: 2637; board-like readings tested: 1225 (890 as neighbours, 335 as end marks); readings skipped (even middle or 8 not dividing S): 4049; tested readings with gcd(m,D,S) > 1: 0
+   (5): |sum_p A_p| <= K_S - (1 - v_2(i-j)/2) log 2 in every reading; equality in 303 readings
+   prime-by-prime checks: 39412 (17817 with nonzero mass)
+   max pairing remainder |R| = 0.08664059594088187980   (bound used: log(2)/6 = 0.11552453009332421824)
+   max of |A_inf| - (1/2)log(2(u+v)/|u-v|) = -0.002072505639964078707 (must be <= 0)
+   max of |2G_ij| / (right side of (6), exact form) = 0.9998660849973316070; min slack = 0.16077485996071887708
+C. seven-square board: m = 425^2, D = 138600, S = 41496; square cells: 7; gcd(m,D,S) = 1; D > e^(3/2): 1, S > e^(3/2): 1
+   genuine D-axis marks (i=-1,0,1): [1, 1, 0]; genuine S-axis marks (j=-1,0,1): [1, 0, 0]
+   (2) for (i,j) = (-1,-1): hhat(P)+hhat(Q) = 11.588932283454024624 > L - log(2)/2 = 5.705515578644444175
+   (2) for (i,j) = (0,-1): hhat(P)+hhat(Q) = 10.077414327397450120 > L - log(2)/2 = 5.705515578644444175
+   K_S = 5.316676158015618061 = 0.8784860912682988304 L;  K_D = 4.310235770434869580 = 0.7121897331861170961 L
+   (6) for D-axis marks -1,0: |G_ij| = 0.5366173618039884537 <= L/8 + K_S/2 + c = 3.747264562337050666
+        heights: 6.094348632334548474, 4.582830676277973970; (3) threshold 3L/8 = 2.269533438346656311
+F. Schur step on 200000 random matrices: max of h / (2b^2/(a-b)) = 1.0000000000000000000 (sharp value 1)
+ALL CHECKS PASSED

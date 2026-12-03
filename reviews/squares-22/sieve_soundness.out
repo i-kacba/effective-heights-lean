@@ -1,0 +1,18 @@
+p-adic boards: 315
+board type     relations  accepted  rejected     random vectors accepted    rejected by transposed predicate
+dyadic              5481      5481         0               440 / 12000                                  4214
+generic              744       744         0               955 / 4800                                    543
+pD                  3227      3227         0              1500 / 11200                                  1294
+pD-pS              10291     10291         0              1907 / 12800                                     0
+pD-ppS              1100      1100         0              1006 / 6400                                      0
+pS                 25589     25589         0              9542 / 22400                                 19084
+ppD                 3227      3227         0              1514 / 11200                                  1294
+ppD-pS              5156      5156         0               984 / 6400                                      0
+ppD-ppS             1099      1099         0               983 / 6400                                      0
+ppS                 2703      2703         0              4785 / 11198                                  1940
+ppS-2tors            433       433         0              2007 / 4000                                    179
+sing-2tors           250       250         0              1453 / 2400                                    128
+sing-cusp            370       370         0              2896 / 4800                                    158
+sing-good            158       158         0              2473 / 4000                                     71
+triadic            15720     15720         0              2176 / 6000                                   4850
+total relations: 75548 ; rejected: 0

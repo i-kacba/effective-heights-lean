@@ -1,0 +1,7 @@
+limit on the centre root: 262144
+centres with at least one offset: 184641 ; (centre, offset) pairs: 463317
+largest offset set: 67 at e = 160225
+step pairs S < D, D != 2S tested: 1172763
+pairs (c, a) of offsets with c - a an offset (seven squares in an hourglass): 0
+controls passed: True
+boards: []

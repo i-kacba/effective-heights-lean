@@ -1,0 +1,36 @@
+A. step bound: 4(2-1/e)(1-1/e)^2 > 79/10 > 2^(149/50) at e = 2^18 (the left side increases with e): True
+   b(t) = 6/25 + (257/2400) t, u(t) = 13/75 + (149/600) t, H(t) = 1 + t/2: as printed
+   Bernstein coefficients of u v H - 2 b^2 (1+b) on [0, 1/18]: 62/140625, 281/486000, 1462933/2799360000, 415610647/1612431360000
+   equal to the four fractions printed in the report: True ; all positive: True
+   vertex-rule conditions on the whole interval: True ; relative margin of (5) at t = 0: 0.003076923076923077
+   the same with 1/5 in place of 23/100: all Bernstein coefficients positive: True ; relative margin at t = 0: 0.1715909090909091
+B. two axes (diagonals (x, 2 - 37/36, 37/36), b = 131/1000 + y/2):
+   (x, y) = (0.23, 0.3): x y z = 0.229823 > b^2 (x+y+z) + 2 b^3 = 0.220459; reciprocal sum = 0.988828 < 1: True
+   (x, y) = (0.3, 0.35): x y z = 0.299769 > b^2 (x+y+z) + 2 b^3 = 0.272668; reciprocal sum = 0.973769 < 1: True
+   (x, y) = (0.35, 0.4): x y z = 0.349730 > b^2 (x+y+z) + 2 b^3 = 0.329998; reciprocal sum = 0.983637 < 1: True
+   (x, y) = (0.2, 0.25): x y z = 0.199846 > b^2 (x+y+z) + 2 b^3 = 0.177734; reciprocal sum = 0.969246 < 1: True
+   (x, y) = (0.25, 0.3): x y z = 0.249807 > b^2 (x+y+z) + 2 b^3 = 0.222038; reciprocal sum = 0.968116 < 1: True
+   coefficient bound: ((2/sqrt 3)(37/36)/(2/5))^2 = 8.80272633744856 < 9: True
+   rank one: (37/36)/(2/5) = 2.5694444444444446 < 4, so all |n_i| = 1: True
+C. vertex rule on random feasible diagonals: max of (reciprocal sum)/(value at the vertex) = 0.998838 (<= 1)
+   spectral test on 200000 random Gram matrices of rank two: min of b sum 1/(h_i+b) = 1.001490 (>= 1); hexagonal lattice: 1.000000
+D. primitive profiles (|l_-|, |l_0|, |l_+|) of sup-norm <= 2, up to reversal of the axis:
+   (0, 0, 1): coefficient sum odd for every choice of signs: excluded at 2
+   (0, 1, 0): coefficient sum odd for every choice of signs: excluded at 2
+   (0, 1, 1): two marks equal up to sign: their abscissae differ
+   (0, 1, 2): coefficient sum odd for every choice of signs: excluded at 2
+   (0, 2, 1): coefficient sum odd for every choice of signs: excluded at 2
+   (1, 0, 1): two marks equal up to sign: their abscissae differ
+   (1, 0, 2): coefficient sum odd for every choice of signs: excluded at 2
+   (1, 1, 1): coefficient sum odd for every choice of signs: excluded at 2
+   (1, 1, 2): group progression: excluded 3-adically
+   (1, 2, 1): group progression: excluded 3-adically
+   (1, 2, 2): coefficient sum odd for every choice of signs: excluded at 2
+   (2, 1, 2): coefficient sum odd for every choice of signs: excluded at 2
+   profiles listed: 12
+E. section 2: (2/sqrt 3)(37/36)/(23/100) = 5.159893710148829 < 5.16: True
+   shifted test for G_S - (L/10) I when K_D <= L/20: 628458/703901 = 0.8928215757613641 < 1: True ; equals the printed 628458/703901: True
+F. with re-optimised constants the two-axis argument closes for L > 3.18, i.e. e > 24; at the floor L = 18 log 2 the iteration reaches K > 0.544 L (needed: > 0.396 L)
+G. offsets: at most 2 for e <= 64 (four are needed); 4 for e = 65
+   for every e >= 65: off-diagonal cap y/2 + 2069/14400 , height cap 13/12 ; step 1 at 19/100 and the chain 19/100 -> 23/100 -> 7/25 -> 33/100 -> 37/100 -> 2/5 -> 21/50 close: True ; coefficients < 3: True
+ALL CHECKS PASSED

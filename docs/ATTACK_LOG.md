@@ -323,6 +323,11 @@ Dead ends get one sentence and stay in the log.
   minutes); replaced by an exact nested resultant on the Cayley correspondence.
 - Span-two curves, third report, referee's verdict (`reviews/exceptional/REVIEW-PART4.md`): no significant
   issue; degree ≥ 27 for every physical span-two curve; the sieve at norm 7 is sound within its stated class.
+- RESOLVED, the claim under audit above: no magic square of nine distinct positive squares has both axes
+  of rank two. The adversarial audit (`reviews/squares-22/REVIEW.md`, `REVIEW-PART3.md`) could not break
+  either proof: the coupled Gram argument with the pair sieve at bound 40 (sieve reproduced by a second
+  implementation), and the later sieve-free argument (depth `> 0.4·log e` on both axes, coefficients ≤ 2),
+  whose only computational input is the absence of boards with central root ≤ `2^18`.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

@@ -1,0 +1,31 @@
+bound 74 ; primitive profiles 176213 ; after the preliminary tests 57843
+p =   2: configurations   256, removed  12286, left  45557  [  10.7s]
+p =   3: configurations     9, removed  12241, left  33316  [  11.0s]
+p =  11: configurations     5, removed    217, left  33099  [  11.3s]
+p =  19: configurations     9, removed   5236, left  27863  [  11.7s]
+p =  43: configurations    25, removed   4120, left  23743  [  12.5s]
+p =  67: configurations    41, removed   2886, left  20857  [  13.5s]
+p = 107: configurations    81, removed     26, left  20831  [  14.2s]
+p = 139: configurations   129, removed    158, left  20673  [  14.9s]
+p = 163: configurations   153, removed    221, left  20452  [  16.7s]
+p = 211: configurations   257, removed     43, left  20409  [  19.3s]
+p = 283: configurations   401, removed     46, left  20363  [  23.3s]
+p = 307: configurations   545, removed      5, left  20358  [  24.5s]
+p = 331: configurations   593, removed      5, left  20353  [  28.4s]
+p = 379: configurations   665, removed      2, left  20351  [  30.7s]
+p = 523: configurations  1345, removed      2, left  20349  [  40.8s]
+survivors: 20349
+primes that remove a profile: [2, 3, 11, 19, 43, 67, 107, 139, 163, 211, 283, 307, 331, 379, 523]
+every prime = 1 mod 4 accepts all remaining profiles at (0,1,0), every prime = 7 mod 8 at (1,1,0): True
+smallest survivors: [(1, 3, 2), (1, 3, 4), (3, 1, 4), (0, 5, 1), (1, 4, 5), (2, 3, 5), (2, 5, 3), (1, 6, 5)]
+  norm <=  8: primitive    308, survivors    27
+  norm <= 10: primitive    549, survivors    50
+  norm <= 12: primitive    908, survivors    83
+  norm <= 16: primitive   2037, survivors   197
+  norm <= 23: primitive   5903, survivors   614
+  norm <= 40: primitive  28658, survivors  3078
+  norm <= 56: primitive  77219, survivors  8626
+  norm <= 74: primitive 176213, survivors 20349
+rows in the report's table: 176213 ; rows here: 176213 ; rows that differ (preliminary reason, first prime or survival): 0 []
+configuration counts at the removing primes agree: True {'str': 138719, 'int': 37494}
+elapsed 129.6s
