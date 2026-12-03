@@ -1,0 +1,3 @@
+SYSTEM degree 4 lead 2, 240s, 3.5 GiB
+{"stage": "entries", "degree": 4, "lead": 2, "equation": "r^2*t^2 + r*t^3*c0 + t^4*c1 + r^3*c2 + r^2*t*c3 + r*t^2*c4 + t^3*c5 + r^2*c6 + r*t*c7 + t^2*c8 + r*c9 + t*c10 + c11"}
+EXIT 124

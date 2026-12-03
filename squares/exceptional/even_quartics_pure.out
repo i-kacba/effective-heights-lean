@@ -1,0 +1,15 @@
+{"stage": "start", "case": "center", "odd": [], "lead": 0}
+{"stage": "fibre constraint", "level": 3}
+{"stage": "fibre constraint", "level": 5}
+{"status": "unresolved family", "template": ["u0*u1 - u1^2 + s", "-2*u0*u1 + 2*u1^2 + u0 - 2*s", "-u0*u1 + 2*u1^2 - 2*s", "u0*u1 - u1^2 - u0 + s + 1", "u0^2 - 3*u0*u1 + 2*u1^2 - u0 + 2*u1 - 2*s", "s"], "ideal": ["u0^2*u1^2 - 4*u0*u1^3 + 4*u1^4 - 4*u1^2*s - u0^2 + 4*u0*u1 - 4*u1^2 + 4*s", "u0^3 - 5*u0^2*u1 + 8*u0*u1^2 - 4*u1^3 - u0^2 + 4*u0*u1 - 4*u1^2 - 4*u0*s + 4*u1*s + 4*s", "u0^2*s - 4*u0*u1*s + 4*u1^2*s - 1/4*u0^2 + u0*u1 - u1^2 - 4*s^2 + s"]}
+{"status": "rank at least five", "plane": "2*r^4 - r^2*t^2 - r^2 + t^2"}
+{"status": "reducible quartic", "plane": "r^4"}
+{"status": "reducible quartic", "plane": "r^4 - 2*r^2 + 1"}
+{"status": "reducible quartic", "plane": "r^2*t^2"}
+{"stage": "complete", "case": "center", "odd": [], "lead": 0}
+{"stage": "start", "case": "center", "odd": [], "lead": 1}
+{"status": "reducible family"}
+{"status": "reducible quartic", "plane": "1/4*r^4 - 1/2*r^2*t^2 + 1/4*t^4"}
+{"stage": "complete", "case": "center", "odd": [], "lead": 1}
+{"stage": "start", "case": "center", "odd": [], "lead": 2}
+{"stage": "complete", "case": "center", "odd": [], "lead": 2}
