@@ -1,0 +1,23 @@
+A. board over t=1/3, common sum 48385; moving cells s, s+999, 47385-s, 46657-s: ok
+A. primes p<=5000, p=1 mod 3, with no affine point: [61, 211]
+A. genus 10 (three conditions), genus 55 (four conditions): ok
+B. disc f = [2, 2; 3, 6; 761, 1]
+B. Frobenius polynomial at 13 irreducible, no root-of-unity ratios; Frob^n irreducible for all 108 n with phi(n)<=56 (largest 210)
+B. #J(F_7) = [3, 1; 7, 3; 13, 1], #J(F_13) = [3, 2; 8311, 1], gcd 3
+B. points t = 0, 1, 1/3, -1/3 on the curve: ok
+C. values at (1,2,11): [1, 11, 3, 2, 12, 4, 49, 59, 51]
+C. cubic (-493*y - 965*z)*x^2 + (1817*y^2 + 18098*z*y - 475*z^2)*x + (6319*z*y^2 + 14579*z^2*y) smooth; Jacobian j = 593259502079643322218408828421480054629562393369/174351483202436659198973953963682841377700, torsion 2
+C. d_j (j=1..6) = [1, 2, 2, 3, 3, 4]   [Halphen index 2 predicts 1,2,2,3,3,4]
+C. period of 3H - sum p_i on the cubic: nonzero, order exactly 2 (chord-tangent)
+C. control plane of the first report (infinite period): d_j = 1 for j = 1..8 (rank modulo 10^9+7)
+D. Jacobians of diagonal and Fermat cubics: models confirmed by ellisisom
+D. quotient identities (genus two, involution, Weierstrass model [0,9,0,-6(k-2),(k-2)^2]): ok
+D. S = [0, 46657, 47385]: Fermat ranks [2, 2, 2, 4], heights of the images of P - I_+ in E(K): ["21.514", "19.859", "21.507"] -> lower bound 13
+D. S = [-999, 46657, 47385]: Fermat ranks [1, 1, 2, 2], heights of the images of P - I_+ in E(K): ["16.018", "16.989", "15.326"] -> lower bound 9
+D. S = [-999, 0, 47385]: Fermat ranks [2, 1, 2, 3], heights of the images of P - I_+ in E(K): ["4.417", "8.143", "6.556"] -> lower bound 11
+D. S = [-999, 0, 46657]: Fermat ranks [2, 1, 2, 3], heights of the images of P - I_+ in E(K): ["31.163", "31.163", "31.169"] -> lower bound 11
+D. c = -999: radicand 91, rank E(Q) = 1 (analytic rank 1)
+D. c = 46657: radicand 28, rank E(Q) = 1 (analytic rank 1)
+D. c = 47385: radicand 5957, rank E(Q) = 0 (analytic rank 0)
+E. torsion of X^3+Y^3=d: Z/3 (d=1), Z/2 (d=2), trivial otherwise, all cube-free d<=200; proven rank 0 for cube-free d<=20: [1, 2, 3, 4, 5, 10, 11, 14, 18]
+real	0m9.996s

@@ -1,0 +1,10 @@
+p 7 counts [20, 50, 362, 2238] Frobenius polynomial (X^8 first) [1, 12, 72, 294, 895, 2058, 3528, 4116, 2401] P(1) = 13377
+p 13 counts [26, 176, 2396, 27660] Frobenius polynomial (X^8 first) [1, 12, 75, 390, 1651, 5070, 12675, 26364, 28561] P(1) = 74799
+p 23 quadratics q with f - q^3 = const*square: 6 F2-rank of character rows 3
+p 29 quadratics q with f - q^3 = const*square: 0 F2-rank of character rows 0
+p 31 quadratics q with f - q^3 = const*square: 0 F2-rank of character rows 0
+p 43 quadratics q with f - q^3 = const*square: 2 F2-rank of character rows 2
+joint F2-rank over all primes: 4
+descent lemma violations for |u|,v <= 300: 0
+brute force |u|,v <= 1500 rational (t,h): [(Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 3), Fraction(-8, 9)), (Fraction(0, 1), Fraction(0, 1)), (Fraction(1, 3), Fraction(10, 9)), (Fraction(1, 1), Fraction(2, 1))]
+own descent search, max(|u|,v) <= 1000000000 exact tests 3285 rational (t,h): [(Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 3), Fraction(-8, 9)), (Fraction(0, 1), Fraction(0, 1)), (Fraction(1, 3), Fraction(10, 9)), (Fraction(1, 1), Fraction(2, 1))]

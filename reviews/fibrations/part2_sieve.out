@@ -1,0 +1,27 @@
+# control: planted point N/D = 4/7
+shifts: 121813 -113581 957752
+CRT primes (affine count): 229(3) 109(3)  modulus 24961
+filter primes: 103(3) 457(6) 283(6) 223(6) 157(6) 463(9) 829(12) 127(6) 751(12) 433(12) 421(12) 199(9)
+SOLUTION N=4 D=7 roots: 347 -339 690
+denominators 300, CRT candidates 85, passed filters 42, exact tests 1, solutions 1
+# control: three conditions s, s+999, 46657-s (known s = 1)
+shifts: 999 -46657
+CRT primes (affine count): 109(9) 229(18) 157(15)  modulus 3918877
+filter primes: 103(12) 277(24) 307(27) 193(21) 283(27) 397(33) 337(30) 181(21) 139(18) 199(24) 151(21) 439(42)
+SOLUTION N=1 D=1 roots: 10 -36
+denominators 2000, CRT candidates 57225, passed filters 2000, exact tests 1, solutions 1
+# claim: multiples of 61*211 up to 1e8
+shifts: 999 -46657 -47385
+CRT primes (affine count): 109(3) 199(6) 193(6) 157(6) 139(6)  modulus 91358999749
+filter primes: 103(6) 283(9) 277(9) 241(9) 229(9) 409(12) 181(9) 577(15) 163(9) 307(12) 487(15) 643(18)
+denominators 7769, CRT candidates 1207275, passed filters 0, exact tests 0, solutions 0
+# every denominator up to 1e6 (no use of 61, 211)
+shifts: 999 -46657 -47385
+CRT primes (affine count): 109(3) 199(6) 193(6) 157(6)  modulus 657258991
+filter primes: 139(6) 103(6) 283(9) 277(9) 241(9) 229(9) 409(12) 181(9) 577(15) 163(9) 307(12) 487(15)
+denominators 1000000, CRT candidates 37309702, passed filters 0, exact tests 0, solutions 0
+# extension: multiples of 61*211 up to 1e9
+shifts: 999 -46657 -47385
+CRT primes (affine count): 109(3) 199(6) 193(6) 157(6) 139(6)  modulus 91358999749
+filter primes: 103(6) 283(9) 277(9) 241(9) 229(9) 409(12) 181(9) 577(15) 163(9) 307(12) 487(15) 643(18)
+denominators 77694, CRT candidates 141922255, passed filters 0, exact tests 0, solutions 0

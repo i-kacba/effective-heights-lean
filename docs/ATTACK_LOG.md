@@ -287,6 +287,8 @@ Dead ends get one sentence and stay in the log.
 - Parity and Mordell–Weil searches, referee's verdict (`reviews/parity/`): no defect changes a result; the
   exclusion on the classes 68, 181, 199 is replayed and re-implemented; one proof in the first report used
   the wrong layout (statement true, proof repaired by the referee).
+- Special loci, second report, referee's verdict (`reviews/fibrations/REVIEW-PART2.md`): no significant
+  issue; the Ramanujan-line sieve re-implemented independently and extended to largest root `3.6·10^10`.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

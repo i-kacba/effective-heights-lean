@@ -1,0 +1,3 @@
+grids 227 joint gap-class ranks {6: 227}
+rectangle determinants/permanents in classes (1, 2, 3, 4, 5, 10, 11, 14) : []
+nearest: row 164 rows/cols (0, 2, 0, 2) d 3 k 395120244 product 185058526036674483844966224 difference 166346622505872 relative 8.989e-13
