@@ -1,5 +1,10 @@
 # Lean formalisation of the two rank-two axes
 
+`EffectiveHeights.Squares22.no_board_22_of_rankTwo_metric` derives the
+norm-two relation from an explicit marked-lattice metric and a coupled depth
+bound. The reduced duplication map, normalized naïve height comparison,
+and rank-two lattice bound each have separate kernel proofs.
+
 `EffectiveHeights.Squares22.no_board_22_short_kernel` excludes a primitive
 oriented board with both marked ranks equal to two, given only the existence
 of one short relation from heights. The kernel checks the centre floor,
@@ -74,21 +79,21 @@ for `sector = Board.Rank22`. `Board.relation_even` discharges the former
 progression. The integrated `no_unit_pair_axis` and `no_progression_axis`
 exclude these shapes.
 
-The steps supplying `ShortRowHeightInput` in the written argument are
+The steps supplying `ShortRowHeightInput` in the written argument are as follows.
 
-1. Section 4 compares the height of a nonzero double to half the normalized
+1. The height comparison in §2 compares the height of a nonzero double to half the normalized
    abscissa height, with error in `[0, (log 2)/3]`. Positivity gives a
    torsion-free marked lattice. Its common finite pole depth gives
    `μ ≥ K_D`, and likewise on the other axis. The mark bound is
    `K_D ≤ h_i < L + (log 2)/2`, with `L = log e`.
-2. Section 4 gives `Σ h_i > 2L + K_D` from the product of the middles and
+2. The Gram estimates in §2 give `Σ h_i > 2L + K_D` from the product of the middles and
    `h_i ≥ (log S − 2K_S)/6` from crossing divisibility. The finite
    pairing mass is at most `K_S − (log 2)/2`, the real term is at most
    `(log(6m/S))/2`, and the polarization correction is at most
    `(log 2)/6`. Dividing the bound on `2⟨P_i,P_j⟩` by two gives
-   `|⟨P_i,P_j⟩| ≤ K_S/2 + log(6m/S)/4 − (log 2)/6`. Section 1 uses
+   `|⟨P_i,P_j⟩| ≤ K_S/2 + log(6m/S)/4 − (log 2)/6`. The spectral test uses
    these inequalities and their transposes.
-3. Section 1(a) bounds both steps below by `T(e) = 2(e−1)√(2e−1) ≥ e^(3/2)`.
+3. Section 1 bounds both steps below by `T(e) = 2(e−1)√(2e−1) ≥ e^(3/2)`.
    For `e ≥ 24`, the normalized diagonal cap is `H = 11091/10000` and
    the residual pairing cap is `B = 19/125`. The first Gram positivity
    test at `x₀ = 9/50` forces both `K/L > x₀` when both Grams are singular.
@@ -96,7 +101,7 @@ The steps supplying `ShortRowHeightInput` in the written argument are
    `x H (2−H) − (B+x/2)²(2+2x+2B)` and its positive endpoint values on
    `[x₀, x₁]`, where `x₁ = 4269/10000`. On the axis opposite the lesser
    depth, this forces both depths above `x₁ L`.
-4. Section 1(b) bounds the rank-two lattice covolume below by `√3 μ/2`.
+4. The rank-two argument in §2 bounds the lattice covolume below by `√3 μ/2`.
    Each pair area is smaller than `H L` and equals the absolute integral
    minor times that covolume. Dividing the signed minors by their gcd
    gives a primitive relation of norm smaller than `2H/(√3 x₁) < 3`.
@@ -110,6 +115,70 @@ for each mark multiple. Two such multiples give an exact unit-pair
 relation. Positivity excludes rank zero. These analytic deductions remain
 part of the premise in the rank-at-most-two version.
 [Written inequalities and rank argument](../THEOREM.md#1-the-two-audit-remarks) · [Height derivation](../THEOREM.md#4-the-theorem)
+
+### Duplication and height comparison
+
+`normalizedAbscissa` uses the reduced pair for `x/d` and `[1 : 0]` at infinity.
+The tangent formula gives the homogeneous duplication map, including the
+vertical tangent case. The exact gcd theorem in `SquaresDuplication` removes
+4 for two odd inputs and 1 otherwise. Every reduced output has odd numerator
+and even denominator, so every step starting at a double removes 1. The sum
+and difference of the forms are squares and the numerator dominates the
+absolute denominator. The finite recurrence for the full height `h` has gain
+`2 log(1+w²) − log g`. For `h/2` the gain is `log(1+w²) − (log g)/2`, where
+`g` is the exact gcd for that step.
+
+`double_height_comparison_of_limit` computes the correction for a rational
+double `R` as the convergent series `Σᵢ log(1+wᵢ²)/4^(i+1)` and bounds it in
+`[0, log(2)/3]`. It applies `DuplicationOrbit.height_comparison_of_limit` to
+`normalizedDoublingOrbit hd R`. The parity lemma gives its unit cancellations
+and `normalized_abscissa_logHeight_bound` allows the ordinary abscissa in the
+limit using the fixed height bound `h(d)`.
+The one remaining lemma for this comparison is that the chosen canonical
+height of `R` is the limit of `rationalLogHeight (((2^n : ℕ) • R).xRep 0) /
+(2 * 4^n)` as `n → ∞`.
+Here `rationalLogHeight` is the log of the maximum of the absolute reduced
+numerator and denominator. For the finite representative `[x : 1]`, use
+Mathlib's `Rat.logHeight₁_eq_log_max` and `Height.logHeight₁_eq_logHeight`
+to identify it with the ordinary `x`-height. At infinity `[1 : 0]` both heights
+are zero. With the full `x`-height convention, take half the library's limit.
+The sharper upper bound from `log(A+B)` remains part of establishing the
+diagonal cap below. [Written height comparison](../THEOREM.md#canonical-heights-and-the-gram-estimates)
+
+### Metric and depth premises
+
+`RankTwoMetricInputs` is an alternative to supplying `ShortRowHeightInput
+Board.Rank22` directly. Both fields apply to a primitive board with both
+marked ranks two and `e ≥ 24`. Write `L = log e` and let `K_D` be
+`log(D / ∏ᵢ gcd(M_i,D)) / 2`, as in §1.
+
+- `markedForm` provides `coordinates`, an additive isomorphism from the
+  actual subgroup generated by the first three marks to `ℤ²`, and `form`,
+  a symmetric binary real form with positive first diagonal and positive
+  determinant. Its `upper` field bounds the squared length of each mark
+  by `(11091/10000)L`. Its `lower` field bounds the squared length of every
+  nonzero integral vector below by `K_D`. The written proof obtains the
+  isomorphism from finite generation, rank two and torsion-freeness of
+  the marked subgroup, the form from the canonical pairing and its height
+  floor, the upper bound from the diagonal estimate and cap, and the lower
+  bound from preservation of the common pole depths and height comparison.
+- `coupledDepth` supplies `(4269/10000)L < K_D`. This is the numerical
+  consequence of the two singular-Gram tests in §2. Proving the primewise
+  coupling and real-place pairing bound, and obtaining this inequality via
+  the spectral test, are steps for discharging this field.
+
+The kernel finds a shortest vector and extends it to an integral basis via
+Bézout. Rounding the second vector's projection gives `det ≥ 3μ²/4`, where
+`μ` is any nonnegative lower bound on nonzero squared lengths. Signed minors
+divided by their gcd give a primitive relation. For `μ > 0`, every primitive
+relation of three vectors spanning rank two has its coefficients bounded by
+`2H/(√3 μ)` when the squared lengths are at most `H`. The assembly takes
+`μ = K_D` and `H = (11091/10000)L` and checks `4(11091/10000)² <
+27(4269/10000)²`. This yields integer coefficients of magnitude at most two
+and the existing short-row contradiction applies. The rank-at-most-two
+assembly still uses its existing premise. [Written metric and depth arguments](../THEOREM.md#spectral-test-and-the-centre-threshold)
+
+### Centre floor
 
 The centre floor is an independent kernel search over Euclidean parameters.
 Each chunk obtains the possible hypotenuses from the divisor pairs of its
@@ -216,6 +285,15 @@ the resulting rational isomorphisms.
 | `shortAddCoordinates_scale`, `shortAddCoordinates_affine` | Projective homogeneity and agreement with Mathlib's affine sum outside vertical lines. | Kernel-checked |
 | `dyadic_chart_neg`, `dyadic_chart_add`, `dyadic_chart_add_mod_four`, `dyadic_relation_even`, `Board.relation_even` | Integral chart closure, residue additivity, the scaled congruence modulo four, and even coefficient sums of exact relations on primitive boards. | Kernel-checked |
 | `no_board_22_short_kernel`, `no_board_rank_at_most_two_short_kernel` | Primitive-board exclusions when the two marked ranks equal two or are at most two, respectively. | Kernel-checked modulo `ShortRowHeightInput` |
+| `doubling_forms_sq`, `doubling_sup_norm`, `doubling_gcd_and_parity`, `doubling_common_prime_eq_two` | Square and sup-norm identities, exact gcd and parity, and the absence of a common odd prime. | Kernel-checked |
+| `normalizedAbscissa_double_cross`, `normalizedAbscissa_double_factor`, `normalizedAbscissa_double_parity`, `duplicationCancellation_eq` | Homogeneous duplication, exact sign-adjusted cancellation factor and parity for rational Weierstrass points. | Kernel-checked |
+| `normalizedDoublingOrbit`, `normalizedDoublingOrbit_uncancelled` | Size recurrence of the actual reduced orbit, with unit gcd at every step from an even denominator. | Kernel-checked |
+| `logHeight_step`, `halfLogHeight_step`, `logHeight_telescope`, `tendsto_scaledLogHeight`, `tendsto_of_bounded_height_difference` | The two logarithmic recurrences, finite telescoping with exact cancellation, convergence on an uncancelled orbit, and invariance of the limit under bounded changes to the unscaled height. | Kernel-checked |
+| `rationalLogHeight_rescale` | The height of the scaling factor bounds the change in rational naïve height. | Kernel-checked |
+| `normalized_abscissa_logHeight_bound`, `height_comparison_of_limit`, `double_height_comparison_of_limit` | A fixed bound for rescaling the abscissa, and the explicit comparison for any value supplied by the ordinary doubling limit. | Kernel-checked |
+| `rankTwo_det_lower`, `rankTwo_primitive_relation_bound`, `rankTwo_exists_primitive_relation` | Covolume bound and the bound and existence of a primitive integral relation. | Kernel-checked |
+| `MarkedRankTwoForm`, `RankTwoMetricInputs` | Exact marked-lattice metric with height bounds, and the coupled depth estimate. | Hypotheses |
+| `shortRowHeightInput_of_rankTwo_metric`, `no_board_22_of_rankTwo_metric` | The metric and depth imply the short row and exclude a primitive board in the `(2,2)` sector. | Kernel-checked modulo `RankTwoMetricInputs` |
 | `no_board_from_offsets`, `offsetsAt_mem`, `center_chunk_of_check` | A checked interval rules out every board with centre in that interval. | Kernel-checked |
 | `center_checks_1_512` through `center_checks_7681_8192`, `center_floor_kernel_8192` | The contiguous finite search through centre 8192. | Kernel-checked |
 
@@ -262,6 +340,29 @@ when replacing the integrated assembly.
 | `DyadicAddition` | 4.329 s | 1,473,412 |
 | `DyadicParity` | 7.595 s | 1,533,856 |
 | `AssemblyShortKernel` | 3.370 s | 1,494,304 |
+
+With `EffectiveHeights.SquaresDuplication`, `EffectiveHeights.SquaresRankTwo.Reduction`
+and `EffectiveHeights.SquaresRankTwo.AssemblyShortKernel` built, check the
+new files in the following order. At integration, rewrite the unqualified
+imports between these files to the chosen library namespace.
+
+```bash
+for name in DuplicationOrbit NormalizedDuplication NaiveHeightTelescoping \
+  RationalHeightRescaling NormalizedHeightComparison RankTwoLattice AssemblyRankTwoMetric; do
+  nice -n 19 "$HOME/.elan/bin/lake" env lean -j1 -M 2500 \
+    -o "squares/lean/.build/$name.olean" "squares/lean/$name.lean" || exit
+done
+```
+
+| Height and lattice file | Elapsed | Peak RSS (KiB) |
+| --- | ---: | ---: |
+| `DuplicationOrbit` | 7.574 s | 849,856 |
+| `NormalizedDuplication` | 12.799 s | 2,430,708 |
+| `NaiveHeightTelescoping` | 29.803 s | 1,380,864 |
+| `RationalHeightRescaling` | 33.558 s | 1,228,672 |
+| `NormalizedHeightComparison` | 35.647 s | 2,390,432 |
+| `RankTwoLattice` | 21.694 s | 1,208,764 |
+| `AssemblyRankTwoMetric` | 8.953 s | 1,515,528 |
 
 Earlier standalone measurements are in bytes for RSS. The original norm-four
 run used five stages.
@@ -446,3 +547,50 @@ Lean 4.33.1's `native_decide` records the compiler evaluation as a generated
 per-proof axiom. Direct `Lean.ofReduceBool` reflection records both that
 axiom and `Lean.trustCompiler` on the centre check. The kernel-only files
 import neither reflected evaluation.
+
+```text
+'EffectiveHeights.Squares22.normalizedAbscissa_double_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.normalizedAbscissa_double_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.normalizedAbscissa_double_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.doubling_forms_sq' depends on axioms: [propext, Quot.sound]
+'EffectiveHeights.Squares22.doubling_common_prime_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares.doubling_gcd_and_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares.doubling_sup_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.duplicationCancellation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.normalizedDoublingOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.normalizedDoublingOrbit_uncancelled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.DuplicationOrbit.logHeight_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.DuplicationOrbit.halfLogHeight_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.DuplicationOrbit.logHeight_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.DuplicationOrbit.tendsto_scaledLogHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.DuplicationOrbit.tendsto_of_bounded_height_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.DuplicationOrbit.height_comparison_of_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.rationalLogHeight_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveHeights.Squares22.normalized_abscissa_logHeight_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.double_height_comparison_of_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.BinaryLatticeForm.rankTwo_det_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.BinaryLatticeForm.rankTwo_primitive_relation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.BinaryLatticeForm.rankTwo_exists_primitive_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.shortRowHeightInput_of_rankTwo_metric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveHeights.Squares22.no_board_22_of_rankTwo_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
