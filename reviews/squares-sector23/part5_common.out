@@ -1,0 +1,32 @@
+== profile (2,3,5) ==
+   target O, H = -1, p = 7321: root u = 571, v_p(f_b at the lift) = 1; 7321-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   target O, H = -1, p = 1310999: root u = 549565, v_p(f_b at the lift) = 1; 1310999-adic board: D = 7, nine distinct nonzero square cells, valuations (1,1)
+   target O, H = 1, p = 7321: root u = 6750, v_p(f_b at the lift) = 1; 7321-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   target O, H = 1, p = 1310999: root u = 761434, v_p(f_b at the lift) = 1; 1310999-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   column O: primes above 5 dividing a resultant: [13, 59, 349, 1021, 7321, 9349, 190979, 1310999]; with one cell character: [7321, 1310999] (PART5: [7321, 1310999])
+   column 0: primes above 5 dividing a resultant: [11, 239, 1021, 3433, 107339, 278689, 1471321]; with one cell character: [] (PART5: [])
+   target 1, H = -1, p = 517249: root u = 432366, v_p(f_b at the lift) = 1; 517249-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   target 1, H = 1, p = 521041: root u = 400906, v_p(f_b at the lift) = 1; 521041-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   column 1: primes above 5 dividing a resultant: [37, 151, 479, 1789, 10799, 517249, 521041, 1211761, 11045953, 1008349804440001]; with one cell character: [517249, 521041] (PART5: [517249, 521041])
+   target -1, H = -1, p = 521041: root u = 120135, v_p(f_b at the lift) = 1; 521041-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   target -1, H = 1, p = 517249: root u = 84883, v_p(f_b at the lift) = 1; 517249-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   column -1: primes above 5 dividing a resultant: [37, 151, 479, 1789, 10799, 517249, 521041, 1211761, 11045953, 1008349804440001]; with one cell character: [517249, 521041] (PART5: [517249, 521041])
+   column O before the cell condition = the eight primes of the full-support review: 1
+   8 admissible residue points, a p-adic board built on each
+== profile (2,5,3) ==
+   target O, H = -1, p = 521041: root u = 497199, v_p(f_b at the lift) = 1; 521041-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   target O, H = 1, p = 521041: root u = 23842, v_p(f_b at the lift) = 1; 521041-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   column O: primes above 5 dividing a resultant: [37, 151, 479, 1021, 1789, 3433, 107339, 521041]; with one cell character: [521041] (PART5: [521041])
+   target 0, H = -1, p = 517249: root u = 211592, v_p(f_b at the lift) = 1; 517249-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   target 0, H = 1, p = 517249: root u = 305657, v_p(f_b at the lift) = 1; 517249-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   column 0: primes above 5 dividing a resultant: [13, 59, 1021, 10799, 190979, 517249, 1211761]; with one cell character: [517249] (PART5: [517249])
+   target 1, H = 1, p = 7321: root u = 2420, v_p(f_b at the lift) = 1; 7321-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   target 1, H = 1, p = 1310999: root u = 284753, v_p(f_b at the lift) = 1; 1310999-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   column 1: primes above 5 dividing a resultant: [11, 239, 349, 7321, 9349, 278689, 1310999, 1471321, 11045953, 1008349804440001]; with one cell character: [7321, 1310999] (PART5: [7321, 1310999])
+   target -1, H = -1, p = 7321: root u = 4901, v_p(f_b at the lift) = 1; 7321-adic board: D = 1, nine distinct nonzero square cells, valuations (1,1)
+   target -1, H = -1, p = 1310999: root u = 1026246, v_p(f_b at the lift) = 1; 1310999-adic board: D = 7, nine distinct nonzero square cells, valuations (1,1)
+   column -1: primes above 5 dividing a resultant: [11, 239, 349, 7321, 9349, 278689, 1310999, 1471321, 11045953, 1008349804440001]; with one cell character: [7321, 1310999] (PART5: [7321, 1310999])
+   column O before the cell condition = the eight primes of the full-support review: 1
+   8 admissible residue points, a p-adic board built on each
+== at 5: psi_3 and the three A_{3,h} are units at all six points of P^1(F_5) (18 values); A_{5,h}, psi_5 have no common zero ==
+ALL PASS

@@ -1,0 +1,15 @@
+== 1. The two simultaneous witnesses ==
+   (2,3,5), p = 122201 = 1 mod 8, (u, v, D) = [23764, 63094, 3]: nine distinct nonzero square cells; signs [-1, -1]; gradient [22169, 17675]; all nine F nonsquare; all 10 menu primes squares mod p
+      lift: v = 1814480730522935 mod p^3 with u = 23764; relation to depth 9; nine nonzero square cells and nine nonsquare units F in Q_p
+   (2,5,3), p = 339841 = 1 mod 8, (u, v, D) = [7777, 92000, 1]: nine distinct nonzero square cells; signs [1, 1]; gradient [211042, 226291]; all nine F nonsquare; all 11 menu primes squares mod p
+      lift: v = 29495586926598425 mod p^3 with u = 7777; relation to depth 9; nine nonzero square cells and nine nonsquare units F in Q_p
+== 2. The twelve certificates with v_p(F_k) = 1 ==
+   12 residue points (h = -1, 0; three conics; two profiles): relation, nine distinct nonzero square cells, F_k = 0,
+   unit saturated entries, transversality, prime outside the eight and the sharp lists: 12 checked;
+   on each, a strict p-adic point of the relation curve with v_p(F_k) = 1 was built
+== 3. The twist lists of section 3 ==
+   (2,3,5): split in Q(sqrt 2): [7321, 1310999], soluble real conics 16 of 1024; split in Q(i): [13, 349, 1021, 7321, 9349], soluble Gaussian conics 64 of 1024
+      square classes in the quadratic rings: 8192 real, 32768 Gaussian
+   (2,5,3): split in Q(sqrt 2): [151, 479, 3433, 521041], soluble real conics 64 of 1024; split in Q(i): [37, 1021, 1789, 3433, 521041], soluble Gaussian conics 64 of 1024
+      square classes in the quadratic rings: 32768 real, 32768 Gaussian
+ALL PASS

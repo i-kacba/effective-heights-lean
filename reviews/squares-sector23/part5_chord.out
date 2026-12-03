@@ -1,0 +1,40 @@
+== 1. Rational chords on the diagonal S = 0: W = [2]P, [a]P, [-(a+2)]P ==
+   D = 24, multiples [2, 1, -3]: b has 8 digits, L = 1738561399, L mod 4 = 3; sums of two squares verified: 42
+   D = 24, multiples [2, 3, -5]: b has 27 digits, L = 4086668951888522643716161699, L mod 4 = 3; sums of two squares verified: 42
+   D = 24, multiples [2, -5, 3]: b has 27 digits, L = 4086668951888522643716161699, L mod 4 = 3; sums of two squares verified: 42
+   D = 24, multiples [2, 5, -7]: b has 57 digits, L = 59 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 120, multiples [2, 1, -3]: b has 12 digits, L = 107880182130967, L mod 4 = 3; sums of two squares verified: 42
+   D = 120, multiples [2, 3, -5]: b has 40 digits, L = 43 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 120, multiples [2, -5, 3]: b has 40 digits, L = 43 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 120, multiples [2, 5, -7]: b has 88 digits, L = 90 digits, L mod 4 = 3; sums of two squares verified: 0 (42 too large to factor)
+   D = 240, multiples [2, 1, -3]: b has 14 digits, L = 3069746998470727, L mod 4 = 3; sums of two squares verified: 42
+   D = 240, multiples [2, 3, -5]: b has 45 digits, L = 47 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 240, multiples [2, -5, 3]: b has 45 digits, L = 47 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 240, multiples [2, 5, -7]: b has 97 digits, L = 99 digits, L mod 4 = 3; sums of two squares verified: 0 (42 too large to factor)
+   D = 336, multiples [2, 1, -3]: b has 16 digits, L = 291024685990235239, L mod 4 = 3; sums of two squares verified: 42
+   D = 336, multiples [2, 3, -5]: b has 51 digits, L = 53 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 336, multiples [2, -5, 3]: b has 51 digits, L = 53 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 336, multiples [2, 5, -7]: b has 108 digits, L = 110 digits, L mod 4 = 3; sums of two squares verified: 0 (42 too large to factor)
+   D = 840, multiples [2, 1, -3]: b has 18 digits, L = 30597089596787493367, L mod 4 = 3; sums of two squares verified: 42
+   D = 840, multiples [2, 3, -5]: b has 57 digits, L = 59 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 840, multiples [2, -5, 3]: b has 57 digits, L = 59 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 840, multiples [2, 5, -7]: b has 122 digits, L = 124 digits, L mod 4 = 3; sums of two squares verified: 0 (42 too large to factor)
+   D = 840, multiples [2, 1, -3]: b has 16 digits, L = 2820447285822265687, L mod 4 = 3; sums of two squares verified: 42
+   D = 840, multiples [2, 3, -5]: b has 53 digits, L = 56 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 840, multiples [2, -5, 3]: b has 53 digits, L = 56 digits, L mod 4 = 3; sums of two squares verified: 42
+   D = 840, multiples [2, 5, -7]: b has 115 digits, L = 117 digits, L mod 4 = 3; sums of two squares verified: 0 (42 too large to factor)
+   the values b, L of the report at D = 24, (2,3,-5) are reproduced; in every case sign(slope) chi_4(b/2) chi_4(y(P)) = -1
+== 2. Chords of independent doubles on the rank-two curve E_34 (Gaussian norms only) ==
+   E_34, 1A, 1B, and minus their sum: b has 6 digits, L = 9020181, L mod 4 = 1; sums of two squares verified: 42
+   E_34, 1A, -1B, and minus their sum: b has 4 digits, L = 37951, L mod 4 = 3; sums of two squares verified: 42
+   E_34, 2A, 1B, and minus their sum: b has 23 digits, L = 363728892436085271705691, L mod 4 = 3; sums of two squares verified: 42
+   E_34, 1A, 2B, and minus their sum: b has 19 digits, L = 74393175430816298827, L mod 4 = 3; sums of two squares verified: 42
+   E_34, 3A, -1B, and minus their sum: b has 43 digits, L = 45 digits, L mod 4 = 1; sums of two squares verified: 42
+== 3. The primes of the depth report ==
+   (2,3,5) at 43 (43 | D, S/m = 3): multiplied abscissae [21, 24, 38] (in units of m), their sum a square;
+      L^2 - u_i^2 = u_j^2 + u_k^2 = b^2 m [19, 16, 2] are units: 43 divides none of the six L +- u_i
+   (2,5,3) at 11 (11 | S, D/m = 3): the common reduction has order 3; [2], [5], [3] of it: ["finite", "finite", "O"]
+   (2,5,3) at 11 (11 | S, D/m = 8): the common reduction has order 3; [2], [5], [3] of it: ["finite", "finite", "O"]
+      order 3: the last multiple is O, so 11 | b, u_+ is a unit and 11 | u_-, u_0: v_11(L^2 - u_+^2) is even by itself;
+      order 6: the last multiple is 2-torsion, 11 divides one shifted u_+ only. No condition arises in either case.
+ALL PASS
