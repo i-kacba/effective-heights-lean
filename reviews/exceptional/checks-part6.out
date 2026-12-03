@@ -1,0 +1,35 @@
+# Author's replay: part5_boundary.py at commit cf1c99d (private copy, with sector_bounds.py)
+{'matching of size 0': 1, 'matching of size 1': 9, 'single full packet': 6, 'matching of size 2': 18, 'two full packets': 9, 'matching of size 3': 6, 'full array': 1}
+gap witness: 53 13520 maximum and sum of squares
+Part 4 lattice witness fails at centres: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+Maximum number of torsion targets per direction and offset: 2709504
+
+# part6_checks.py (referee, own code)
+(1) pole supports with no two-pole packet: {'matching 0': 1, 'matching 1': 9, 'matching 2': 18, 'one full packet': 6, 'matching 3': 6, 'row and column': 9, 'full array': 1}  total 50
+(2) projective Fermat cubic points: F_7 9  F_13 9  (7, 13 = 1 mod 3)
+(3) formal group of y^2 = x^3 + 16: y = -t^-3 (1 + ...), regular factor integral with only t^(6j); invariant differential integral; log exponents [1, 7, 13, 19, 25, 31] ...; strict gain at p = 5, depth 1/6, for every exponent up to 43 ; at p = 7 the t^7 term has v = 7/6 - 1 = 1/6: no strict gain
+(4) target choices: 54  max N(delta) with |minor| <= 112: 50176  total bound 2709504
+    kernel sizes on E(F_727)^2 versus N(det): [((2, 0), 4, 4), ((-2, 0), 4, 4), ((2, 1), 3, 3), ((0, 2), 4, 4), ((2, -2), 12, 12), ((3, 0), 9, 9), ((0, 1), 1, 1)]
+    PART4 lattice witness: sum of N(delta) over the 54 choices = 50730
+(5) witness, admissible phase pairs per centre: without unit test [0, 0, 0, 0, 0, 0, 0, 0, 0]  with unit test [0, 0, 0, 0, 0, 0, 0, 0, 0]
+(6) constants:
+    M = 19682
+    dA = 4572756
+    DC = 1524252
+    h2 = 542571217668
+    B_sec2 = 2066823217668
+    B_target = 2067070146492
+    logH_extreme = 1.2400939306e+13
+    prop_const = -0.0397207708399
+    first_margin = 0.191328289347
+    word_cap = 679
+    spread_const_equal = True
+    M0 = 384.365211334
+    local = 2334.63611135
+    targets = 2709504
+    S_bound = 5.6007348302e+18
+    total_lt = 7.670003e+19
+    logZ = 7.96500054e+20
+    small_prime_charges = {2: mpf('6.7979404129749304710259775936504157061655856701036566'), 3: mpf('7.2034055210830948530039907091147648427375760935661473'), 7: mpf('12.209586464829970323217490944384478276180171071486795')}
+    charge_cap = 14.0013459341
+all assertions passed

@@ -370,6 +370,7 @@ Dead ends get one sentence and stay in the log.
 - `squares/THEOREM.md` reordered after its review (theorem first, proof in dependency order, history at the end; two sentences added for the two citation repairs). The reviewed text is commit `848cb32`; a check of the reordered text against it is under way.
 - REFEREED: class table, part 6 (`reviews/parity/REVIEW-PART6.md`): no significant issue; `Z > 5·10^13` for every class with `|d| ≤ 3000` now has no input from the earlier attack. The class table is complete for this range.
 - Stage III, squares instance (`general/theorem/SQUARES-INSTANCE.md`): what the general theorem says for squares once both axes cannot be dependent; counts for exactly one dependent axis by restriction of refereed counts.
+- REFEREED (conditional): span-two curves, part 5 (`reviews/exceptional/REVIEW-PART6.md`): no mathematical error; `S + ρ < 8·10^19 + 6R` holds conditionally on §§2–3 of the fifth explicit-Habegger report (still unrefereed); `R = 0` is a hypothesis on the point, not a property of the curve.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
