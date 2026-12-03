@@ -29,6 +29,15 @@ Dead ends get one sentence and stay in the log.
   terms of the step class). Next: the anomalous curves through physical points and an effective roadmap
   for the (2,2) sector (`squares/exceptional/`).
 - Own heavy-compute slot built and smoke-tested (one job at a time, single thread, 3 GiB).
+- Referee report on the count of marks: the prior claims are correct as stated (nine independent
+  sections, integral basis over `Q(X)`, Albanese multiplicities of the gap covers).
+- First new statements of this attack, both awaiting referees: a counting bound `O(Z^{4/3+ε})` for
+  additive grids of distinct positive cubes, and rank criteria (rank ≥ 3, rank ≥ 4) for squares
+  dominated by the common depth (`exotic/wildcard/`).
+- Dead end: the leading-order Gram model of the earlier attack cannot exclude rank two by itself. Exact
+  rank-two (and rank-three) solutions of the model exist; no infeasibility certificate can exist. Next
+  attempt: constraints the model omits (compatibility of exact relations across blocks, torsion bounds
+  on Mordell curves, phase-sensitive floors), `classical/gram-cone/`.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
