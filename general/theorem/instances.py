@@ -1,4 +1,4 @@
-"""Exact checks for the coefficient menus and the two reconstruction formulas."""
+"""Compute explicit counting constants and check the coefficient and reconstruction formulas."""
 from fractions import Fraction as Q
 from math import isqrt, prod
 
@@ -7,6 +7,52 @@ def cube_cutoff(eta):
     while 10 * (129 + 12 * j) > 9 * eta * 2**j:
         j += 1
     return j
+
+def packing_constant_power(scale, degree, slack):
+    """Least h with 1 + scale * sqrt(degree / (2 * slack)) <= 2**h."""
+    h = 0
+    while 2 * slack * (2**h - 1)**2 < scale**2 * degree:
+        h += 1
+    return h
+
+
+def exception_constants(eta):
+    """Exponents of two in the effective cube and square prefactors."""
+    j = cube_cutoff(eta)
+    cube_slack = eta - Q(129 + 12*j, 2**j)
+    cube_h = packing_constant_power(49, 64, cube_slack)
+    delta = eta / 2
+    s = 1
+    while (s - 1)**2 * delta < 16:
+        s += 1
+    prime_cutoff = s**5
+    degree = 8 + 4*((prime_cutoff + 1)//2)
+    square_slack = eta - 9*delta/5
+    square_h = packing_constant_power(4, degree, square_slack)
+    return 12 + 64*cube_h, 5 + degree*square_h
+
+
+def exponential_interval(x, terms=24):
+    """Bound exp(x) by its Taylor sum and a geometric bound for the tail."""
+    term = total = Q(1)
+    for k in range(1, terms + 1):
+        term *= x / k
+        total += term
+    first_omitted = term * x / (terms + 1)
+    assert 0 < x < terms + 2
+    return total, total + first_omitted / (1 - x / (terms + 2))
+
+
+def theta_estimates():
+    # 3.14 < pi < 22/7 and sqrt(3) > 1.73 on the two reduced CM periods.
+    assert Q(173, 100)**2 < 3
+    assert exponential_interval(Q(314, 100)*Q(173, 100))[0] > 200
+    assert exponential_interval(Q(44, 7))[1] < 600
+    assert Q(99, 100)**24 > Q(1, 2)
+    assert exponential_interval(Q(278, 100))[0] > 16
+    assert Q(1, 2) + 96*Q(278, 100) < 268
+    assert 3*268 < 1024 and 2**34 * 1024 * 4608 < 2**57
+
 
 def hermite_bound(r, ratio):
     # gamma_r^r for 1 <= r <= 8
@@ -65,6 +111,10 @@ if __name__ == "__main__":
     for eta in (Q(1), Q(1, 10), Q(1, 100)):
         j = cube_cutoff(eta)
         print(f"eta={eta}, cube delta=1/{2**j}, cube B4={hermite_bound(4, 339*2**j):,}")
+    for eta in (Q(1, 10), Q(1, 100)):
+        cube, square = exception_constants(eta)
+        print(f"eta={eta}: cube C=2^{cube:,}, square C=2^{square:,}")
+    theta_estimates()
     pb = [hermite_bound(r, 97) for r in (4, 5, 6)]
     assert pb == [18818, 262104, 4215456]
     print("Programme B box", pb)
