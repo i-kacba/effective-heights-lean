@@ -51,6 +51,32 @@ a Vojta-type inequality with truncated counting functions. A complete success wo
 of height above an explicit bound has high rank. Dead ends are recorded in
 [`docs/ATTACK_LOG.md`](docs/ATTACK_LOG.md), one sentence each.
 
+## Headline results so far
+
+Each item is refereed by an independent agent of this attack unless marked otherwise; the table below has
+the exact statements, conditions and files.
+
+- **Stage III, the general theorem.** For quadratic twists of a fixed curve, quartic twists of `j = 1728`
+  and sextic twists of `j = 0`, over a fixed number field: if the invariant coordinates of the marked
+  sections determine the base point up to boundedly many choices, then for every `η > 0` the rational points
+  at which the sections become dependent lie on a computable finite union of proper relation loci (explicit
+  coefficient and degree bounds) or in an exceptional set with `O(T^η)` points of height ≤ `T`. The union
+  must depend on `η`. Instances: squares of cubes of marked rank ≤ 8 outside an explicit union number
+  `O(Z^η)`; the same for magic squares of squares.
+- **Stage 0.** Sharp anomalous indices: `6` for the nine cell marks, `2` for one packet, `10` for the
+  eighteen gap marks, `2` for the six-mark surface of squares of squares.
+- **Stage I.** Rank 3 in the large-class range: `log Z < 10^130` except on ramified curves of span three.
+  Rank 2, large class, isolated points: `log Z < 2.679·10^25`. An explicit form of Habegger's theorem with
+  the constant `2.57·10^9`, valid off a closed set that is not computed (no square is known to avoid it).
+  Exact exclusion of rank two for pair determinant `Δ ≤ 3`.
+- **Stage II.** The barrier is real: over the algebraic closure, points of exact rank 6 have unbounded
+  height on every non-empty open subset. For rational squares, `S ≤ T` alone gives `h/μ < 2000` and bounded
+  bases of the relation lattice in ranks ≤ 6; squares of rank ≤ 4 number `O(Z (log 2Z)^94)`.
+- **Not achieved.** No explicit height bound for all squares of rank 2 or 3. In ranks 4–6 only counting and
+  sector statements. The exceptional sectors of Programme B are open for nine distinct entries. For magic
+  squares of squares, the exclusion of the sector with both axes of rank two is a claim under audit, not a
+  result.
+
 ## Status
 
 Levels of evidence, strongest first:
