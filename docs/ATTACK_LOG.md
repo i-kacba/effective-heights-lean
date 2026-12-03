@@ -93,6 +93,10 @@ Dead ends get one sentence and stay in the log.
   the proposal of the internal brief was right in substance, with the exceptional sectors now precise
   ("scale not explained by common poles" and "real closeness to the discriminant sextic"). Next: those
   two sectors (`barrier/programme-b/PART2.md`).
+- Dead end: "the small-class set of a twist family is thin" as part of the general theorem. It is false for
+  every `δ > 0` already on `P¹×P¹` with the class constant along one ruling (positive lower density). Next
+  attempt: state the general theorem on the class-dominant region only, and treat fibrations of constant
+  class separately (`general/theorem/`).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
