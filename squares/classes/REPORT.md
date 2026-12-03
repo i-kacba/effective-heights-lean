@@ -36,7 +36,7 @@ For \(H=\max(|a|,|b|)\) the new maximum before cancellation is at most \(4H^4\).
 
 **Proved here.** For a finite nontorsion half \(P=(u,v)\), the abscissa \(x=x(2P)\) satisfies
 \[
- x=\left(\frac{u^2+n^2}{2v}\right)^2,qquad
+ x=\left(\frac{u^2+n^2}{2v}\right)^2,\qquad
  x\pm n=\left(\frac{u^2\pm 2nu-n^2}{2v}\right)^2 .
 \]
 In particular \(x>n\), since equality requires \(u/n\) to be an irrational root of \(t^2-2t-1=0\). Three such distinct abscissae in arithmetic progression \(m-s,m,m+s\) supply all nine positive rational squares \(m+is+jn\), \(i,j\in\{-1,0,1\}\). If two cells coincide, then \(s/n\in\{1/2,1,2\}\) and the entries include four distinct rational squares in arithmetic progression, impossible by Fermat's four-squares theorem. The nine entries can therefore be placed in the magic layout of Theorem §1. A common denominator of their rational roots scales them to integer squares and changes \(n\) to a step in the same squarefree class. Conversely the board supplies exactly such an abscissa progression. [Magic layout](../THEOREM.md#1-board-marks-and-centre) · [Fermat's four-squares theorem](https://doi.org/10.4171/RMI/754)
