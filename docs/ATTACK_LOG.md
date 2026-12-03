@@ -88,6 +88,11 @@ Dead ends get one sentence and stay in the log.
   families, and a pointwise specialisation theorem bounding relation coefficients by `(γ_r H/M)^{r/2}`;
   one family solved completely as a test. On a one-dimensional base this sits next to Silverman's
   specialisation theorem; the new content is expected for bases of dimension ≥ 2 (`general/theorem/`).
+- Programme B checked and made explicit (`barrier/programme-b/`, referee assigned): `h/μ < 97` in a sector
+  defined by two inequalities, hence absolutely bounded relation coefficients there (18,818 at rank 4);
+  the proposal of the internal brief was right in substance, with the exceptional sectors now precise
+  ("scale not explained by common poles" and "real closeness to the discriminant sextic"). Next: those
+  two sectors (`barrier/programme-b/PART2.md`).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
