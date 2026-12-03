@@ -1,0 +1,8 @@
+middle column replays agree on every first obstruction: [(0, 42), (2, 30), (5, 3), (7, 9), (17, 2), (31, 9), (127, 2), (151, 2), (223, 2), (271, 1), (281, 1)]
+three column replays agree on every first obstruction: [(0, 33), (2, 30), (5, 3), (7, 20), (17, 6), (23, 1), (31, 5), (73, 2), (103, 1), (127, 1), (151, 1)]
+Canonical profiles compared: 103
+Actual square d=0 boundary: 30
+Surviving with only the alternate expression square: [(0, 7, 17), (0, 23, 65), (0, 49, 41)]
+Excluded despite an alternate square expression: [(0, 1, 29), (0, 47, 37)]
+Surviving: [(0, 5, 1), (0, 5, 7), (0, 7, 17), (0, 13, 7), (0, 13, 17), (0, 17, 7), (0, 17, 23), (0, 23, 65), (0, 25, 17), (0, 25, 31), (0, 29, 1), (0, 29, 41), (0, 37, 23), (0, 37, 47), (0, 41, 31), (0, 41, 49), (0, 49, 41), (0, 53, 17), (0, 53, 73), (0, 61, 49), (0, 61, 71), (0, 65, 23), (0, 65, 47), (0, 73, 7), (1, 0, 7), (1, 0, 41), (7, 0, 17), (7, 0, 23), (17, 0, 31), (17, 0, 73), (23, 0, 47), (31, 0, 49), (49, 0, 71)]
+Independent check of allowed (0,q,1) classes modulo 28 at 7: [1, 5, 13, 15, 23, 27]

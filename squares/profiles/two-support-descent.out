@@ -1,0 +1,13 @@
+051-shape (0, 5, 1) mod28 5 middle None three None
+051-shape (0, 29, 1) mod28 1 middle None three None
+051-shape (0, 31, 1) mod28 3 middle None three 7
+051-shape (0, 35, 1) mod28 7 middle 31 three 7
+051-shape (0, 59, 1) mod28 3 middle 31 three 7
+051-shape (0, 61, 1) mod28 5 middle 127 three 127
+051-shape (0, 71, 1) mod28 15 middle 281 three 151
+q only: classes excluded mod28 by this p=7 argument [9, 19]
+q only: all classes allowed mod28 at p=7 with three columns [1, 5, 13, 15, 23, 27]
+Middle-column first obstructions [(0, 42), (2, 30), (5, 3), (7, 9), (17, 2), (31, 9), (127, 2), (151, 2), (223, 2), (271, 1), (281, 1)]
+Three-column first obstructions [(0, 33), (2, 30), (5, 3), (7, 20), (17, 6), (23, 1), (31, 5), (73, 2), (103, 1), (127, 1), (151, 1)]
+Three-column survivors: [(0, 5, 1), (0, 5, 7), (1, 0, 7), (0, 13, 7), (0, 7, 17), (0, 13, 17), (0, 17, 7), (7, 0, 17), (0, 17, 23), (7, 0, 23), (0, 25, 17), (0, 29, 1), (0, 25, 31), (17, 0, 31), (0, 37, 23), (0, 29, 41), (0, 41, 31), (1, 0, 41), (0, 37, 47), (23, 0, 47), (0, 41, 49), (0, 49, 41), (31, 0, 49), (0, 53, 17), (0, 61, 49), (0, 23, 65), (0, 65, 23), (0, 65, 47), (0, 61, 71), (49, 0, 71), (0, 53, 73), (0, 73, 7), (17, 0, 73)]
+Survivors without square boundary: [(0, 7, 17), (0, 49, 41), (0, 23, 65)]
