@@ -1,6 +1,6 @@
 # An all-place rank-two estimate away from dependent preferred sums
 
-**Evidence.** Written argument, not independently refereed. The determinant method originates in the same owner's earlier attacks. The additions here are a single threshold for the entire grid, the extension across finite twist primes and the real place, and the explicit bound in the resulting sector. The proof uses the prior scalar Gram referee's safe intervals and the prior refereed uniform rational nontorsion height floor \(0.074\). It uses neither the same-axis Gram formula nor the problematic unrestricted lower bound for identity words.
+**Evidence.** Written argument, independently refereed. [Part 1 referee, §3](../../reviews/gram-cone/REVIEW.md) The determinant method originates in the same owner's earlier attacks. The additions here are a single threshold for the entire grid, the extension across finite twist primes and the real place, and the explicit bound in the resulting sector. The proof uses the prior scalar Gram referee's safe intervals and the prior refereed uniform rational nontorsion height floor \(0.074\). It uses neither the same-axis Gram formula nor the problematic unrestricted lower bound for identity words.
 
 On a distinct positive rational cube grid let \(h=\max_c\widehat h(P_c)\). Assume the nine rational marks span rank two modulo torsion. For a finite prime measure depths \(e=(1/6)(-v_p(t))^+\) in valuation units; multiply by \(\log p\) when summing. At infinity take \(e=(1/6)\log^+|t|\). Write \(s_v=\max_c e_v(c)-\min_c e_v(c)\). Set \(S=s_\infty+\sum_p s_p\log p\). At each place with nonconstant depths choose a largest gap \(\Delta_v\) between successive sorted values. Then \(s_v\le8\Delta_v\). A crossing transversal has exactly one mark above the gap; call that mark its pole and its other two marks its low pair. At infinity a gap at most \(\delta=\log(2+\sqrt8)/6\) may simply be discarded into the stated constant.
 
@@ -12,7 +12,7 @@ Define
        +16\sum_{p=2,3,5,7}{\log p\over p-1}+8\log3+
          16\{\log(12(1+2000000 h))+2\}+6.
 \]
-Then **\(h\le 2B+F(h)\)**. In particular **\(B=0\) implies \(h<600000\)**. Above that height an explicit quantity \((h-F(h))/2\) must lie on exceptional places. The exceptional alternatives include places with exact proportionalities, and cannot be dropped. No lower bound is used for a word that is the identity.
+Then **\(h\le 2B+F(h)\)**. In particular **\(B=0\) implies \(h<600000\)**. This sector condition can be checked on a supplied square given its lattice and valuations. No positive distinct rational square is known to satisfy it. Above that height an explicit quantity \((h-F(h))/2\) must lie on exceptional places. The exceptional alternatives include places with exact proportionalities, and cannot be dropped. No lower bound is used for a word that is the identity.
 
 ### 1. A singular packet bounds the common depth
 
@@ -79,7 +79,7 @@ If \(d_Q\le\log(12L)+2\) then \(\Delta_\infty\le\log(12L)+2\). Otherwise the thr
 \]
 This gives the same bound on \(\Delta_\infty\). It also dominates \(\delta\) for a discarded small real gap. Combining the estimates proves the stated formula. At \(h=600000\) the right-hand function \(F\) is \(<518000\); for \(h\ge600000\) its derivative is at most \((16\cdot1431+16)/h<0.039\). For a coarse check of the first comparison the outward upper bounds \(46\) and \(33\) on the first and real logarithms already give \(F(600000)<528000\), enough for the asserted height cap. Direct evaluation gives approximately \(517249.42\).
 
-For \(B=0\), the corrected scalar inequalities give \(\log H_T\le3(h+0.5216)+\log(8)/6<1800002\) for every primitive packet. To compare to the search in the **root scale**, the earlier attacks give \(Z^3<12(H_1H_2)^6\) for an admissible pair of packet positions of a primitive grid. Thus \(2\log Z<8(1800002)+(2/3)\log12<14400018\). Neither bound reaches \(2\log(10^6)\simeq27.63\). The step converting the root scale uses that prior two-line reconstruction theorem. No cap for an isolated rank-two packet is asserted.
+For \(B=0\), the corrected scalar inequalities give \(\log H_T\le3(h+0.5216)+\log(8)/6<1800002\) for every primitive packet. The **prior** two-line reconstruction, kernel-checked in the earlier cube attack, gives \(Z^3<12(H_1H_2)^6\) for an admissible pair of packet positions of a primitive grid. Thus \(2\log Z<8(1800002)+(2/3)\log12<14400018\). Neither bound reaches \(2\log(10^6)\simeq27.63\). The step converting the root scale uses that prior two-line reconstruction theorem. No cap for an isolated rank-two packet is asserted.
 
 **Remaining obstruction.** A largest-gap layer carrying a proportionality among all its preferred sums can have macroscopic mass. The six-word condition in the [main report](REPORT.md) rules out one concrete allocation on this branch. Checking more places without addressing these exact dependencies will not give a uniform bound.
 

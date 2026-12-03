@@ -1,6 +1,6 @@
 # Classification of the row-constant rank-two part of the pure-atom model
 
-**Written proof, awaiting review.** In the 499 pure-atom model with floors for **all** Eisenstein words and its wordwise hard/never-zero rules, suppose \(v_{ij}=w_i\) and \(\dim_{\mathbb R}\langle w_i\rangle=2\). Up to scaling, orthogonal transformation and row permutation the only solutions are
+**Written proof, independently refereed. [Classification review](../../reviews/gram-cone/REVIEW.md)** In the 499 pure-atom model with floors for **all** Eisenstein words and its wordwise hard/never-zero rules, suppose \(v_{ij}=w_i\) and \(\dim_{\mathbb R}\langle w_i\rangle=2\). Up to scaling, orthogonal transformation and row permutation the only solutions are
 \[
  (w_1,w_2,w_3)=(e,e,e+f)\quad\text{or}\quad (0,e,f),\qquad (e,f)\ \text{orthonormal}.
 \]

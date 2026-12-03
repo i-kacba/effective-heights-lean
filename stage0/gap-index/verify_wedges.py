@@ -5,12 +5,12 @@ from itertools import combinations
 from math import prod
 
 
-PRIME = 1009
+PRIME = 1_000_003
 VERTICES = range(6)
 EDGES = tuple(combinations(VERTICES, 2))
 PIVOT = (0, 3)
 EDGE_INDEX = {e: k for k, e in enumerate(e for e in EDGES if e != PIVOT)}
-POINT = (1, 2, 4, 0, -4, -11)
+POINT = (1, 418790, 914039, 0, 818133, 526924)
 
 
 def char_mask(edges):
@@ -179,6 +179,7 @@ def embeddings():
 if __name__ == '__main__':
     import sys
 
+    expected = {'joint33': 29979, 'joint44': 112554, 'joint50': 172689}
     for name, (coords, target) in embeddings().items():
         if sys.argv[1:] and name not in sys.argv[1:]:
             continue
@@ -187,3 +188,5 @@ if __name__ == '__main__':
         if example:
             print('  surviving set:', tuple(list(coords)[i] for i in example), flush=True)
         assert survivors[-1] == 0
+        if name in expected:
+            assert count == expected[name]

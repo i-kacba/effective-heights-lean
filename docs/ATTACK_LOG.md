@@ -217,6 +217,14 @@ Dead ends get one sentence and stay in the log.
   axes into the regime covered by the exact sieve). An adversarial audit by another model family has been
   started (`reviews/squares-22/`); the inputs it rests on (the squares Gram formula, the sieve) are
   themselves still under review. Nothing is claimed in the status table until the audits are back.
+- Referee report on the fibrations report: all claims correct; the "Fermat exclusion" is Euler's theorem for
+  exponent three in disguise and the finiteness statement leaves a non-empty explicit list (one residual
+  line contains Ramanujan's taxicab identity and an undecided genus-ten curve).
+- Gram route, verdict on its reach (`classical/gram-cone/PART2.md`): sectoral cap 40,000; exact residue-sector
+  exclusions of rank ≤ 3; and a limit: the scalar argument cannot go below about 48.94 on the root scale,
+  so it cannot reach the search range 27.6 by itself.
+- Gap marks (`stage0/gap-index/PART2.md`): intersection form and Siu margin 35/531 for the 18-mark system;
+  the first statement that reaches cell ranks 4–6 through the gap curves, without a constant.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
