@@ -1,0 +1,54 @@
+# part5_small_checks.py
+section 3 constants: {'cap': 11, 'S_lt': 254043, 'p_max': 112, 'deg': 508084, 'segre': 1524252, 'root': 4064672, 'genus': 381061, 'field_over_K': 18817, 'absolute': 112902, 'v_cap': 225, 'word': 42340}
+admissible ray partitions: 8202  largest ray multiplicity: 4
+pivot hexagon: max |det| = 4
+Latin (1,2),(2,1),(2,0) boards: pass, fail = (260, 252)
+gap witness: {'max_minor': 53, 'S': 13520, 'gcd': 1, 'distinct_slopes': 9, 'max_row_height': 53, 'max_entry': 7, 'circulation': True}
+nonunit integer pivot orbits by |det|: {'mixed': {3: 3, 4: 6}, 'all-same': {3: 3, 4: 6}, 'parallel +2': {2: 2, 3: 2, 4: 1}, 'parallel -2': {2: 2, 3: 2, 4: 1}}
+all assertions passed
+
+# part5_e6_reference_check.py 700
+p = 727, #E(F_p) = 684, |E[6](F_p)| = 36, coefficient norm <= 7
+ramified+ tau=O    : 648 smooth points (0 singular), 11520 labels, 5984 hashed candidates, 0 brute-force pairs, 2 surviving triples; only literal triple and inverse: True
+ramified+ tau=T    : 606 smooth points (0 singular), 11520 labels, 2109 hashed candidates, 0 brute-force pairs, 2 surviving triples; only literal triple and inverse: True
+ramified+ tau=T2   : 610 smooth points (0 singular), 11520 labels, 1949 hashed candidates, 0 brute-force pairs, 2 surviving triples; only literal triple and inverse: True
+ramified+ tau=T+T2 : 632 smooth points (0 singular), 11520 labels, 5889 hashed candidates, 0 brute-force pairs, 2 surviving triples; only literal triple and inverse: True
+ramified+ tau=S3   : 642 smooth points (0 singular), 11520 labels, 2057 hashed candidates, 0 brute-force pairs, 2 surviving triples; only literal triple and inverse: True
+ramified+ tau=S3+T2: 646 smooth points (0 singular), 11520 labels, 2044 hashed candidates, 0 brute-force pairs, 2 surviving triples; only literal triple and inverse: True
+peak memory (MB): 332
+-- 57s
+
+# part5_nonunit_lift_check.py 700
+p = 727, #E(F_p) = 684; pivot a = (-2, -1), b = (-1, 1), c = a - b = (-1, -2), det = -3
+pivot shifts (O, O), tau = O   : 48 smooth witnesses with 9 lifts each, 14 rows, 168 labels, 2 surviving triples; only literal triple and inverse: True
+pivot shifts (O, O), tau = T   : 66 smooth witnesses with 9 lifts each, 14 rows, 168 labels, 2 surviving triples; only literal triple and inverse: True
+pivot shifts (O, O), tau = T2  : 22 smooth witnesses with 9 lifts each, 14 rows, 168 labels, 2 surviving triples; only literal triple and inverse: True
+pivot shifts (O, O), tau = T+T2: 51 smooth witnesses with 9 lifts each, 14 rows, 168 labels, 2 surviving triples; only literal triple and inverse: True
+pivot shifts (O, T), tau = O   : 72 smooth witnesses with 9 lifts each, 14 rows, 168 labels, 2 surviving triples; only literal triple and inverse: True
+pivot shifts (O, T), tau = T   : 66 smooth witnesses with 9 lifts each, 14 rows, 168 labels, 2 surviving triples; only literal triple and inverse: True
+pivot shifts (O, T), tau = T2  : 66 smooth witnesses with 9 lifts each, 14 rows, 168 labels, 2 surviving triples; only literal triple and inverse: True
+pivot shifts (O, T), tau = T+T2: 51 smooth witnesses with 9 lifts each, 14 rows, 168 labels, 2 surviving triples; only literal triple and inverse: True
+peak memory (MB): 97
+
+# part5_pivot_box_check.py <copy> 1,3,4
+B = 1, reference None: 19 distinct boxes directly, 19 from pivot_boxes; equal: True
+B = 1, reference ((1, 0), (1, 0)): 9 distinct boxes directly, 9 from pivot_boxes; equal: True
+B = 1, reference ((-2, 0), (-1, 0)): 1 distinct boxes directly, 1 from pivot_boxes; equal: True
+B = 1, reference ((1, -1), (-1, 0)): 3 distinct boxes directly, 3 from pivot_boxes; equal: True
+B = 3, reference None: 55 distinct boxes directly, 55 from pivot_boxes; equal: True
+B = 3, reference ((1, 0), (1, 0)): 27 distinct boxes directly, 27 from pivot_boxes; equal: True
+B = 3, reference ((-2, 0), (-1, 0)): 11 distinct boxes directly, 11 from pivot_boxes; equal: True
+B = 3, reference ((1, -1), (-1, 0)): 13 distinct boxes directly, 13 from pivot_boxes; equal: True
+B = 4, reference None: 145 distinct boxes directly, 145 from pivot_boxes; equal: True
+B = 4, reference ((1, 0), (1, 0)): 81 distinct boxes directly, 81 from pivot_boxes; equal: True
+B = 4, reference ((-2, 0), (-1, 0)): 31 distinct boxes directly, 31 from pivot_boxes; equal: True
+B = 4, reference ((1, -1), (-1, 0)): 39 distinct boxes directly, 39 from pivot_boxes; equal: True
+all assertions passed
+
+# part5_pivot_box_check.py <copy> 7
+B = 7, reference None: 433 distinct boxes directly, 433 from pivot_boxes; equal: True
+B = 7, reference ((1, 0), (1, 0)): 243 distinct boxes directly, 243 from pivot_boxes; equal: True
+B = 7, reference ((-2, 0), (-1, 0)): 101 distinct boxes directly, 101 from pivot_boxes; equal: True
+B = 7, reference ((1, -1), (-1, 0)): 133 distinct boxes directly, 133 from pivot_boxes; equal: True
+all assertions passed
+-- 195s
