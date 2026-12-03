@@ -1,0 +1,11 @@
+13 p=5 M= 5 formal depths from z/p: [4, 2]
+  residue chart exponent / coefficient: 2 1 confirmed at k=1,2
+  residue chart exponent / coefficient: 1 4 confirmed at k=1,2
+  residue chart exponent / coefficient: 1 1 confirmed at k=1,2
+17 p=5 M= 4 formal depths from z/p: [1, 2]
+  residue chart exponent / coefficient: 1 1 confirmed at k=1,2
+  residue chart exponent / coefficient: 1 4 confirmed at k=1,2
+norm 13 factor after T=d^2 has no residue root at 17
+norm 13 factor after T=d^2 has no residue root at 29
+norm 17 factor after T=d^2 has no residue root at 13
+Both reciprocal curves have T=1, which fails the base square condition

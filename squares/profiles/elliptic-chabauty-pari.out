@@ -1,0 +1,10 @@
+13 PARI residue classes: [(0, 0, 'inf'), (0, 1, 0), (0, 4, 0)]
+13 PARI coefficients and saturation depth: [20, 10] [(2, 1), (1, 4), (1, 1)]
+17 PARI residue classes: [(0, 0, 0), (1, 3, 0)]
+17 PARI coefficients and saturation depth: [5, 10] [(1, 1), (1, 4)]
+norm 13 factor after T=d^2 has no residue root at 17 i-> 4
+norm 13 factor after T=d^2 has no residue root at 17 i-> 13
+norm 13 factor after T=d^2 has no residue root at 29 i-> 12
+norm 13 factor after T=d^2 has no residue root at 29 i-> 17
+norm 17 factor after T=d^2 has no residue root at 13 i-> 5
+norm 17 factor after T=d^2 has no residue root at 13 i-> 8
