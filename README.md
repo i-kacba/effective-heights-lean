@@ -117,10 +117,11 @@ row in the status table; "refereed" means refereed inside this project (see the 
   relation norm. Five mechanisms tried on the two profiles have excluded neither (two descents, a depth
   test, quotients of genus below 25, fibrations); the log records what each one did.
 - Refereed in a first pass since: every endpoint profile `(a,0,b)` with `(a² + b²)/2 = c²` and `5 ∣ c` is
-  excluded at every height, and so are the adjacent profiles `(0,319,289)` and `(0,449,359)`; the size model
-  of the depth reports is feasible for every admissible full-support word.
-- First steps on resuming: (1) referee the reports left unrefereed (the local solubility of the triangles;
-  the last parts of the profile census, whose reviews were in progress at the pause);
+  excluded at every height, and so are the adjacent profiles `(0,319,289)` and `(0,449,359)` and the
+  endpoint profiles with `c = 13^r·17^s·29^t` (`r ≥ 1`) or `c = 17^s` (`s ≥ 1`); the size model of the depth
+  reports is feasible for every admissible full-support word.
+- First steps on resuming: (1) referee the one report left unrefereed, the local solubility of the triangles
+  at every place, and give the first-pass exclusions their second pass;
   (2) a global argument on one explicit curve: the smallest open members are `(0,5,7)` (a genus-17
   quotient, or a genus-8 descent over a real quadratic field), `(0,13,7)`, `(1,0,41)`, `(0,29,1)` (genus
   209), and the two triangles (genus 25); (3) the correct law for `(0,q,1)`: the indices 3401, 6161, 8399
