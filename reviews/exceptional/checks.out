@@ -1,0 +1,36 @@
+### remond_bound.py
+threshold tau(phi) = max(0, s - rk phi) satisfies Remond (*) for s = 6, 7 and all ranks
+L^4.V = 472392, Segre degree 38263752, first cut 2L.(3L)^3.V = 25509168
+boundary cuts: origin 1417176, flexes 2834352 (both below the first cut)
+modified Lemma 2.5 constant: g (deg X)^(1 + 2^dim X) <= (deg X)^13 for dim X <= 3, deg X >= 2
+exponent (p nu + 1)^2 = 1110916 (Remond's own nu = 2^9 would give 1720009729)
+M = 25509168^1110916 = 10^8.2282e+06
+  s = 6, h = 1: coefficients up to 10^8.228e+06, matrices to scan ~ 10^1.185e+09
+  s = 6, h = 2: coefficients up to 10^1.646e+07, matrices to scan ~ 10^2.074e+09
+  s = 6, h = 3: coefficients up to 10^2.468e+07, matrices to scan ~ 10^2.666e+09
+  s = 6, h = 4: coefficients up to 10^3.291e+07, matrices to scan ~ 10^2.962e+09
+  s = 6, h = 5: coefficients up to 10^4.114e+07, matrices to scan ~ 10^2.962e+09
+  s = 7, h = 1: coefficients up to 10^8.228e+06, matrices to scan ~ 10^1.185e+09
+  s = 7, h = 2: coefficients up to 10^1.646e+07, matrices to scan ~ 10^2.074e+09
+  s = 7, h = 3: coefficients up to 10^2.468e+07, matrices to scan ~ 10^2.666e+09
+  s = 7, h = 4: coefficients up to 10^3.291e+07, matrices to scan ~ 10^2.962e+09
+all assertions passed
+### normal_matrix_fp.py
+three random F_p points of V (root-grid parametrisation):
+  incidence rows * diag(1/x) annihilate the 4-dimensional tangent space
+  rank [J; C diag(x)] = 5 + rank d(q_C|V) for 180 random CM quotient matrices
+  (c_i/c_j)^2 = prod_k (x_k/4)^{a_k} with a = (B+I)(e_i - e_j) for all 36 pairs
+a symbolic 9 x 9 minor is multi-affine in x_1..x_9 (total degree 4)
+all assertions passed
+### cross_certificate.py
+rank distribution over F_3 of the nine three-arm rows (all 4^9 choices): {6: 252, 7: 11868, 8: 121428, 9: 128596}
+minimum rank 6 >= 6: no choice fits in a rank-four direction (at most 5 relations)
+all assertions passed
+### span_two_checks.py
+slice identities verified; radicand over the b-line = 64 (b^3-k^2)(b^3-k)/(k^2 (1-k)^2)
+  discriminant of (b^3-k^2)(b^3-k): 729*k**12*(k - 1)**6
+kappa matching: k' in {1/k, k} ; t(1/z) = -t(z) at k = -1
+distinct-bags lemma: unique solution A_i = X_i X_pi(i) for both 3-cycles; pair-sum formula ok
+Hermitian step checked on 200 random packets
+section 6 completions: positive distinct semi-magic, prescribed paired products, in 40 trials
+all assertions passed

@@ -1,0 +1,52 @@
+### matroid_table.py
+grid: minimal image dimension by q = [0, 1, 2, 2, 3, 3, 4, 4, 4, 4]
+grid: sharp index s0 = 6
+grid: minimal coset dimension through a very general point, d = 1..4: [4, 6, 8, 9]
+grid: characters primitive: True  pairwise non-proportional: True
+grid: dominant 4-coordinate projections: 81  |det| values: [0, 1]
+grid: spanning trees (matrix-tree theorem): 81
+grid: L^4.[W] = 472392  Segre (3L)^4.[W] = 38263752
+packet: minimal image dimension by q = [0, 1, 2, 2]
+packet: sharp index s0 = 2  coset spans: [2, 3]
+packet: L^2.[S] = 18  Segre (3L)^2.[S] = 162
+all assertions passed
+### jacobian_fp.py
+point found after 10518 trials: rank J = 4, six packet equations hold, tangent-form matroid = character matroid, dominant 4-projections = 81
+point found after 402482 trials: rank J = 4, six packet equations hold, tangent-form matroid = character matroid, dominant 4-projections = 81
+point found after 4169 trials: rank J = 4, six packet equations hold, tangent-form matroid = character matroid, dominant 4-projections = 81
+coordinate quotients: minimal ranks [0, 1, 2, 2, 3, 3, 4, 4, 4, 4] reproduced from the Jacobian
+358 random Eisenstein quotient matrices of full rank: 0 mismatches between Jacobian rank and common-independent-set value
+  minimal observed rank, dense     : [1, 2, 3, 4, 4, 4, 4, 4, 4]
+  minimal observed rank, sparse    : [1, 2, 3, 4, 4, 4, 4, 4, 4]
+  minimal observed rank, structured: [1, 2, 3, 4, 4, 4, 4, 4, 4]
+  minimal observed rank, repeated  : [1, 2, 3, 3, 4, 4, 4, 4, 4]
+  table (q = 1..9)               : [1, 2, 2, 3, 3, 4, 4, 4, 4]
+all assertions passed
+### frozen_cross.py
+physical grid P = (20, 21, 25) Q = (0, 2, 9) : all 9 frozen crosses have four distinct private branch values, Kummer group (Z/3)^4, genus 82 (Riemann-Hurwitz and subcover sum), L-degree 108
+valuation matrix (rows 0, inf, four private points) for the last cross: [[1, 1, 1, 1], [1, 1, 1, 1], [-2, 0, 0, 0], [0, -2, 0, 0], [0, 0, -2, 0], [0, 0, 0, -2]]
+physical grid P = (7, 11, 30) Q = (0, 1, 3) : genus 82
+physical grid P = (100, 113, 129) Q = (-5, 4, 50) : genus 82
+non-physical grid P = (20, 21, 25) Q = (0, 0, 9) : (Kummer rank, genus, L-degree) over the 9 crosses: [(3, Fraction(19, 1), 36), (4, Fraction(82, 1), 108)]
+non-physical grid P = (20, 20, 25) Q = (0, 0, 9) : (Kummer rank, genus, L-degree) over the 9 crosses: [(2, Fraction(4, 1), 12), (3, Fraction(19, 1), 36), (4, Fraction(82, 1), 108)]
+adjacency structure: adjacent cycle edges have opposite exponents and meet at a vertex whose third edge is frozen; opposite edges share a row or column
+F_p frozen cross: lies on W (six packet equations), rank of the four restricted invariant differentials at 8 points = 4
+all assertions passed
+### packet_check.py
+pair-projection points with a one-dimensional fibre: ['(-4, 4)', '(4, -4)']
+15 curves: {'coordinate lines': (6, 1), 'graphs': (9, 2)}
+Moebius images of 4 and -4: (-4, 4) (and inf -> -t0, finite)
+y at T : 256*z**6 + 64*z**3 + 4
+y at -T: -256*z**6 + 64*z**3 - 4
+y at O (leading): -1/z**3
+grid boundary: alternating T/-T on the 6-cycle [(0, 0), (1, 2), (0, 1), (1, 0), (0, 2), (1, 1)] leaves a coordinate E_0^3 inside W
+all assertions passed
+### viada_bound.py
+C(E) < 5.51713;  C0(3,25,26) < 13.9685;  C0(2,1,26) < 18.4405
+h2(S) < 20475.9
+Viada constants as printed:  A < 10^23.546,  t < 10^52.112,  hhat(P) < 10^64.956
+report constants:            A < 10^18.877,  t < 10^42.775,  hhat(P) < 10^55.759
+ratio of the A constants (printed / report): 46656.0  (= 6^6 = 46656 up to the different rational bounds for pi and sqrt 3)
+corrected rigorous upper bound: hhat(P) < 10^65 (Viada normalisation)
+  (same with the report-level coarse constants except pi, sqrt 3: 10^65.097)
+all assertions passed

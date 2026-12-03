@@ -202,6 +202,13 @@ Dead ends get one sentence and stay in the log.
   attack's strongest statement about one of the two motivating problems so far.
 - Exceptional curves for cubes (`classical/exceptional/PART2.md`): the Latin direction is settled (six
   curves over 2,568 torsion offsets, none physical); any physical span-two curve has degree ≥ 24.
+- Stage 0 is refereed: index 6 for the nine marks and 2 for the packet stand, recomputed independently by a
+  referee of another model family. Standing caveat, now in the README: nothing shows that physical grids
+  lie in the open set at index 6. The same referee confirms the exact description of the exceptional
+  sets and that at index 7 only span-two curves through physical points remain; the index-6 analogue
+  rests on earlier lemmas that were never reviewed.
+- Rarity is refereed (both parts): rank ≤ 4 and rank ≤ 5 counts and the small-class sector stand, with
+  their dependence on prior geometric exclusions spelled out; the statements are purely asymptotic.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
