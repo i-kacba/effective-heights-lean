@@ -1,0 +1,22 @@
+Crossing-point counts by number of incident lines: [(2, 12), (3, 8)]
+Conic pencils by number of products of two cell lines: [(0, 678), (1, 772), (2, 78)]
+Example base: ((0, 0, 1), (0, 1, -1), (1, -2, -1), (1, -1, -1))
+Double fibre: ((1, 0, 0), (1, 0, 1))
+Full root fibre (multiplicity, component count): [(2, 212), (4, 32)]
+Sign quotient fibre (multiplicity, component count): [(2, 12), (3, 2), (4, 1)]
+Fixed row-pole orbit formulas checked at 3, 5 and 7.
+
+real	0m1.598s
+user	0m1.290s
+sys	0m0.028s
+Crossing-point counts by number of incident lines: [(2, 12), (3, 8)]
+Conic pencils by number of products of two cell lines: [(0, 1042), (1, 1500), (2, 234)]
+Example base: ((0, 0, 1), (0, 1, -1), (1, -2, -1), (1, -1, -1))
+Double fibre: ((1, 0, 0), (1, 0, 1))
+Full root fibre (multiplicity, component count): [(2, 212), (4, 32)]
+Sign quotient fibre (multiplicity, component count): [(2, 12), (3, 2), (4, 1)]
+Fixed row-pole orbit formulas checked at 3, 5 and 7.
+
+real	0m3.145s
+user	0m2.328s
+sys	0m0.019s

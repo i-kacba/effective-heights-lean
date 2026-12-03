@@ -1,0 +1,6 @@
+crossings: {3: 8, 2: 12}; four-point conic pencils: 2776; by number of cell-line degenerate members: {0: 1042, 1: 1500, 2: 234}
+nine-root surface: Stein degrees over the 2776 pencils {1: 2542, 2: 234}; classical double fibres: 1500; largest orbifold canonical degree (gcd or min): -3/2
+nine-root surface, 48 line pencils (20 crossings, 27 points on single cell lines, 1 generic): classical double fibres 0; largest orbifold canonical degree -2
+example pencil t = m(m+D)/((2m+S)(2m+S+D)) on the rank-two quotient: Stein degree 1, fibre t = 0 has gcd 1, min 2, arc multiplicities [2, 3, 4, 5, 6, 7]...
+400 random (sign quotient, conic pencil) pairs and as many line pencils: largest orbifold canonical degree -1; fibres with gcd 1 and min 2 met: 2
+ALL PASS
