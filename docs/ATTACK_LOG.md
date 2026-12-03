@@ -5,6 +5,16 @@ Dead ends get one sentence and stay in the log.
 
 ## 2026-12-03
 
-- Attack opened. Tracks started in parallel: literature review; review of the two prior attacks (kept
-  private, unpublished); Lean infrastructure; classical track (T1, T2); general statement (T3); second
-  test case (T5); exotic approaches.
+- Attack opened. Tracks started in parallel: literature review; review of the two prior attacks; Lean
+  infrastructure; classical track; general statement; second test case; exotic approaches.
+- Mission revised on the owner's decision. The threshold "rank deficiency at least `dim V`" was wrong for
+  the nine cell points: the sharp anomalous index is claimed to be 6, not 4, so classical bounded height
+  reaches rank at most 3 and ranks 4–6 form a barrier where rationality must be used. Work reorganised
+  into stages 0 (recompute the indices), I (explicit bounds for rank ≤ 3), II (the barrier: programmes A
+  and B), III (a specialisation theorem for twist families). Results of the earlier attacks may now be
+  published here, labelled as prior work.
+- Second wave of tracks: anomalous index of the gap embedding; referees for three unrefereed prior
+  reports (count of marks, same-axis pairings, rank 2 by the Gram route); programmes A and B.
+- Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
+  missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
+  solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

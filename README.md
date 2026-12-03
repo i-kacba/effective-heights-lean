@@ -1,8 +1,8 @@
 # effective-heights-lean
 
-Explicit height bounds for low-rank rational points on subvarieties of powers of CM elliptic curves,
-developed with Lean 4 verification from the first day. Test cases: 3×3 semi-magic squares of cubes and
-3×3 magic squares of squares.
+**Beyond the complementary-dimension barrier: effective height bounds on twisted powers of elliptic
+curves.** Developed with Lean 4 verification from the first day. Test cases: 3×3 semi-magic squares of
+cubes and 3×3 magic squares of squares.
 
 Started 3 Dec 2026. This is a live attack log, not a finished paper: the status table below is the
 authoritative summary and is updated as work lands.
@@ -12,26 +12,42 @@ License: Apache-2.0.
 
 ## Goal
 
-The goal is **not** to solve a magic square. It is a general, unconditional theorem of arithmetic geometry:
+The goal is **not** to solve a magic square. It is a general, unconditional theorem of arithmetic geometry
+about families of twists of a CM elliptic curve with marked sections.
 
-> Let `E` be an elliptic curve with complex multiplication and `V ⊂ E^n` an irreducible subvariety of
-> dimension `k`. A point `P ∈ V` whose `n` coordinates span an `End(E)`-module of rank `r` lies in an
-> algebraic subgroup of codimension `n − r`. **Target:** if `n − r ≥ k` and `P` lies outside an explicitly
-> described exceptional locus, then `ĥ(P) ≤ C(V)` with an explicit, small constant `C(V)`.
+Setting. Let `E` be an elliptic curve with complex multiplication and `V ⊂ E^n` an irreducible subvariety.
+A point of `V` whose `n` coordinates span an `End(E)`-module of rank `r` lies in an algebraic subgroup of
+codimension `n − r`. Bounded height on the complement of the anomalous locus is known qualitatively
+(Habegger, Rémond, Bombieri–Masser–Zannier, Maurin) and explicitly in some cases (Viada and coauthors).
+Canonical heights are invariant under twisting, so a bound over the algebraic closure applies to every
+twist at once; this is how such statements reach Diophantine problems in which every solution lives on its
+own twist.
 
-Bounded height in this situation is known qualitatively (Habegger, Rémond, Bombieri–Masser–Zannier, Maurin)
-and explicitly in some cases of small relative codimension (Checcoli–Veneziano–Viada, Hubschmid–Viada). What
-is sought here is an explicit mechanism with small constants in higher relative codimension, for varieties
-with a cyclic cover whose Albanese variety is a power of a CM curve. Canonical heights are invariant under
-twisting, so a bound over the algebraic closure applies to every twist at once; this is how such a theorem
-reaches Diophantine problems in which every solution lives on its own twist.
+The range of these theorems is governed by the **sharp anomalous index** `s0` of the embedding (the least
+`s` for which the complement of the `s`-anomalous locus is non-empty), not by `dim V`: they reach rank at
+most `n − s0`. For the nine cell points of a square of cubes (`n = 9`, `dim V = 4`) the index is `6`, not
+`4`, so the classical range is rank at most 3.
+
+The work is organised in stages:
+
+- **Stage 0 — facts first.** Recompute the anomalous index of every embedding used (nine cells, gap
+  curves, their join, the surface of the squares problem); referee the count of independent marks.
+- **Stage I — explicit bounds inside the classical range** (rank ≤ 3 for the cells), with constants small
+  enough to be compared with published exhaustive searches.
+- **Stage II — the barrier** (ranks 4, 5, 6 for the cells). Over the algebraic closure heights are
+  unbounded here, so any result must use rationality. Programme A: fix a saturated lattice `R` of
+  relations among the marks and classify the components of the corresponding locus (finiteness for fixed
+  `R` by Faltings). Programme B: bound the coefficients of `R` uniformly for rational points, from
+  geometry of numbers and Lang-type lower bounds for heights on one twist.
+- **Stage III — the general theorem.** A specialisation theorem for families of twists of a CM curve with
+  marked sections: relations among the specialised sections at a rational point are bounded in terms of
+  (height of the point) / (log of the twist class), with absolute constants.
 
 ### Scope, stated plainly
 
-Height methods of this kind reach rank at most `n − dim V`. Points of higher rank ("generic" solutions)
-escape. A complete success of this programme would show that every magic square of height above an explicit
-bound is generic; it would **not** exclude generic squares, for which the missing tool is a Vojta-type
-inequality with truncated counting functions. Dead ends are recorded in
+Nothing here reaches "generic" squares, in which all marks are independent; for those the missing tool is
+a Vojta-type inequality with truncated counting functions. A complete success would show that every square
+of height above an explicit bound has high rank. Dead ends are recorded in
 [`docs/ATTACK_LOG.md`](docs/ATTACK_LOG.md), one sentence each.
 
 ## Status
@@ -41,20 +57,36 @@ Levels of evidence, strongest first:
 1. **Lean** — kernel-checked, no `sorry`, axioms limited to `propext`, `Classical.choice`, `Quot.sound`.
 2. **Lean mod H** — kernel-checked modulo explicitly named hypotheses (deep inputs such as Néron–Tate
    heights or Mordell–Weil are never hidden; each result carries a `#print axioms` audit).
-3. **Refereed** — written proof, checked by an independent agent.
-4. **Numerical** — checked numerically only. A numerically observed bound is never promoted to a proven one.
-5. **Conditional** — depends on a stated conjecture.
-6. **Open**.
+3. **Refereed** — written proof, checked by an independent agent *of this attack*.
+4. **Prior** — stated in the same owner's earlier attacks; where it was refereed there, this is said, but
+   it does not count as refereed here until re-checked.
+5. **Numerical** — checked numerically only. A numerically observed bound is never promoted to a proven one.
+6. **Conditional** — depends on a stated conjecture.
+7. **Open**.
 
-| ID | Statement | Level | Where |
-|---|---|---|---|
-| T1 | Packet surface in `E^3` (one transversal of the cube grid): structure of points of rank 1 and 2 | Open here; rank 1 is settled in prior unpublished work by the same owner (review pending) | — |
-| T2 | Grid fourfold in `E^9`: explicit height bound for squares whose nine cell points span rank ≤ 2, then ≤ 5 | Open | — |
-| T3 | General Gram formula: for isotrivial fibrations `y² = x³ + F`, `y² = x³ + Fx`, the Néron–Tate Gram matrix of the marks is a sum of local terms read from boundary divisors; rank deficiency then bounds the height | Open | — |
-| T4 | Products of different twists: bounded height when the total rank deficiency is at least `dim V` | Open | — |
-| T5 | The same for magic squares of squares (quadratic twists) | Open | — |
+The column `s0` says whether the statement depends on an anomalous index and whether that index has been
+recomputed here.
 
-Nothing in this repository is claimed as proven yet.
+| Stage | Statement | Level | `s0` | Where |
+|---|---|---|---|---|
+| 0 | Anomalous index of the nine-cell embedding of the fourfold of squares of cubes in `E^9` is `6` | Prior; independent recomputation in progress | — | `classical/geometry/` |
+| 0 | Anomalous index of the packet surface (one transversal) in `E^3` | In progress | — | `classical/geometry/` |
+| 0 | Anomalous index of the gap-curve embedding (eighteen points on Fermat-type twists); prior claim `10` | Prior, unchecked; recomputation in progress | — | `stage0/gap-index/` |
+| 0 | Anomalous index of the surface of magic squares of squares in the product of its axis curves | In progress | — | `squares/` |
+| 0 | The grid curve has exactly nine independent sections over the function field of the variety | Prior, unrefereed; referee in progress | — | `reviews/multiplicity/` |
+| I | Transversal Gram formula: Néron–Tate pairings of the three marks of a line as sums of local terms with uniform error | Prior (refereed there) | no | — |
+| I | Same-axis pairings, completing the 9×9 Gram matrix | Prior, unrefereed; referee in progress | no | `reviews/sameaxis/` |
+| I | Rank 1: no scalene packet is cyclic except `(1,−2,−3)`, hence rank ≥ 2 for every square of distinct positive cubes | Prior (refereed there) | no | — |
+| I | Rank 2: explicit height bound for squares | Open (the Gram route of the earlier attack did not close; referee in progress) | index 6: not yet recomputed | `classical/gram-cone/`, `reviews/gramrank2/` |
+| I | Rank 3: explicit height bound for squares | Open | index 6: not yet recomputed | `classical/gram-cone/` |
+| I | Rank-2 packets: the curves of lines with a given relation among the three marks | In progress | no | `classical/packet-rank2/` |
+| II | Programme A: components of the relation loci for ranks 4–6 | Open | — | `barrier/programme-a/` |
+| II | Programme B: relation coefficients of rational squares are bounded absolutely outside two explicit regimes | Open (proposal, unchecked) | — | `barrier/programme-b/` |
+| III | General Gram formula for isotrivial families `y² = x³ + F`, `y² = x³ + Fx`, quadratic twists | Open | — | `general/gram-formula/` |
+| III | Specialisation theorem with absolute constants for twist families | Open | — | `general/gram-formula/` |
+| — | Magic squares of squares as second test case | In progress | — | `squares/` |
+
+Nothing in this repository is claimed as proven by this attack yet.
 
 ## Layout
 
@@ -62,17 +94,19 @@ Nothing in this repository is claimed as proven yet.
 |---|---|
 | `EffectiveHeights/` | Lean 4 library (Lake project at the repository root, pinned Mathlib) |
 | `literature/` | Literature review: precise statements, hypotheses and constants of the results this work builds on |
-| `classical/` | Classical track: T1, T2 |
-| `general/` | The general statement T3, T4 |
-| `squares/` | Second test case T5 |
+| `stage0/` | Anomalous indices and counts of marks |
+| `classical/` | Stage I: packets, the grid fourfold, the Gram cone |
+| `barrier/` | Stage II: programmes A and B |
+| `general/` | Stage III: the general statements |
+| `squares/` | Second test case |
 | `exotic/` | Unconventional approaches; each subfolder reports concrete, checkable statements |
-| `reviews/` | Independent reviews of this repository's own claims |
+| `reviews/` | Independent referee reports |
 | `docs/ATTACK_LOG.md` | Chronological log, including dead ends |
 
 Each track folder has a `REPORT.md` and the scripts that reproduce its computations.
 
 ## Relation to prior work
 
-Two earlier attacks by the same owner (semi-magic squares of cubes; magic squares of squares) are unpublished.
-Their results are used here as inputs and are described only by statement; their files are not part of this
-repository.
+Two earlier attacks by the same owner (semi-magic squares of cubes; magic squares of squares) are
+unpublished. Their results are used here as inputs, credited as such, and carry the level **Prior** until
+they have been re-checked by this attack.
