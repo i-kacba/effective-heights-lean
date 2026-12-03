@@ -1,5 +1,7 @@
 name: Lean
-on: [push]
+on:
+  push:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -20,7 +22,10 @@ jobs:
         with:
           build: false
           use-mathlib-cache: true
+          use-github-cache: ${{ github.event_name == 'push' }}
+      # Manual runs build the library from scratch using the pinned Mathlib cache.
       - name: Restore library build
+        if: github.event_name == 'push'
         id: library-cache
         uses: actions/cache/restore@v5
         with:
@@ -36,7 +41,7 @@ jobs:
           LEAN_NUM_THREADS: 2
         run: nice -n 19 lake build --wfail EffectiveHeights
       - name: Save library build
-        if: steps.library-cache.outputs.cache-hit != 'true'
+        if: github.event_name == 'push' && steps.library-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v5
         with:
           path: .lake/build
