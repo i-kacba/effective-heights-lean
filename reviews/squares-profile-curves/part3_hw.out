@@ -1,0 +1,21 @@
+HW formula vs point counts, random bidegree-(3,2) curves mod 11: 6/6 agree
+HW formula vs point counts, random bidegree-(3,2) curves mod 13: 6/6 agree
+b=-2: derived F_b of bidegree (14,6) with 88 terms
+b=1: derived F_b of bidegree (14,6) with 88 terms
+b=-2: identical (up to sign) to the author's model: True
+b=1: identical (up to sign) to the author's model: True
+J(U) b=-2 p=193: retained degrees [2, 8, 15] (sum 25)
+J(U) b=-2 p=241: retained degrees [4, 21] (sum 25)
+J(U) b=-2: possible proper subfactor dimensions <= 12: []
+J(U) b=1 p=257: retained degrees [25] (sum 25)
+J(U) b=1: possible proper subfactor dimensions <= 12: []
+character 011 b=-2 p=73: retained degrees [25] (sum 25)
+character 011 b=-2: possible proper subfactor dimensions <= 12: []
+character 011 b=1 p=17: retained degrees [3, 8, 14] (sum 25)
+character 011 b=1 p=41: retained degrees [5, 20] (sum 25)
+character 011 b=1: possible proper subfactor dimensions <= 12: []
+peak RSS MiB 1479
+
+real	11m30.825s
+user	10m52.505s
+sys	0m10.510s

@@ -1,0 +1,9 @@
+profile (2, 3, 5), board disc with d in [43, 215, 301] (other coordinate ~ 3): images (t,u) mod 43 and on-model test: [(0, 13, True)]
+profile (2, 5, 3), board disc with s in [20, 63, 407] (other coordinate ~ 20): images (t,u) mod 43 and on-model test: [(21, 9, True)]
+profile (2, 5, 3), board disc with s in [20, 106, 493] (other coordinate ~ 23): images (t,u) mod 43 and on-model test: [(21, 9, True)]
+
+real	0m18.895s
+user	0m17.827s
+sys	0m0.130s
+b -2 (t,u) (0, 13) F mod 43 0 gradient (2, 4)
+b 1 (t,u) (21, 9) F mod 43 0 gradient (14, 35)

@@ -1,0 +1,213 @@
+== python -B part3_sextic.py
+profile weight -2 bidegree 14 6
+S6 witnesses 17 12 15
+profile weight 1 bidegree 14 6
+S6 witnesses 17 2 6
+peak RSS MiB 27
+exit 0 (1 s)
+== python -B part3_check.py
+-2 discriminant, cycle types and good branch reductions agree
+-2 193 [2, 8, 15] all 66 coefficients agree
+-2 241 [4, 21] all 66 coefficients agree
+1 discriminant, cycle types and good branch reductions agree
+1 257 [25] all 66 coefficients agree
+peak RSS MiB 233
+exit 0 (5 s)
+== python -B part3_groups.py
+1 [(25, 1)]
+2 [(50, 1), (51, 1), (52, 5)]
+4 [(102, 2), (103, 1), (104, 8), (105, 6), (106, 14)]
+8 [(208, 1), (209, 2), (210, 4), (211, 12), (212, 11), (213, 9), (214, 8)]
+16 [(423, 3), (424, 4), (425, 3), (427, 9)]
+32 [(853, 1)]
+106 subgroups
+peak RSS MiB 11
+exit 0 (0 s)
+== python -B part3_certificates.py
+-2 linear (0, 0, 1) 97 [8, 8, 11]
+-2 linear (0, 0, 1) 193 [7, 20]
+possible proper dimensions []
+-2 linear (0, 1, 0) 137 [26]
+possible proper dimensions []
+-2 linear (0, 1, 1) 73 [25]
+possible proper dimensions []
+-2 linear (1, 0, 0) 257 [3, 24]
+-2 linear (1, 0, 0) 401 [4, 23]
+possible proper dimensions []
+-2 linear (1, 0, 1) 97 [9, 18]
+-2 linear (1, 0, 1) 193 [4, 4, 7, 12]
+possible proper dimensions []
+-2 linear (1, 1, 0) 193 [9, 18]
+-2 linear (1, 1, 0) 337 [2, 6, 8, 11]
+possible proper dimensions []
+-2 linear (1, 1, 1) 41 [6, 6, 15]
+-2 linear (1, 1, 1) 137 [3, 5, 19]
+possible proper dimensions []
+-2 nonlinear (None, 1) 137 [9, 44]
+-2 nonlinear (None, 1) 193 [2, 4, 8, 11, 28]
+possible proper dimensions []
+-2 nonlinear (0, 1) 73 [6, 21, 27]
+-2 nonlinear (0, 1) 137 [2, 14, 19, 19]
+-2 nonlinear (0, 1) 233 [2, 4, 10, 38]
+possible proper dimensions []
+-2 nonlinear (1, None) 353 [24, 28]
+-2 nonlinear (1, None) 31 [2, 5, 45]
+possible proper dimensions []
+-2 nonlinear (1, 0) 137 [2, 2, 7, 8, 9, 26]
+-2 nonlinear (1, 0) 193 [3, 3, 6, 42]
+-2 nonlinear (1, 0) 11 [4, 50]
+possible proper dimensions []
+-2 nonlinear (1, 1) 73 [7, 10, 16, 21]
+-2 nonlinear (1, 1) 233 [4, 7, 43]
+-2 nonlinear (1, 1) 313 [3, 11, 40]
+possible proper dimensions []
+-2 nonlinear (1, -1) 41 [2, 18, 34]
+-2 nonlinear (1, -1) 73 [25, 29]
+possible proper dimensions []
+1 linear (0, 0, 1) 97 [27]
+possible proper dimensions []
+1 linear (0, 1, 0) 137 [26]
+possible proper dimensions []
+1 linear (0, 1, 1) 17 [3, 8, 14]
+1 linear (0, 1, 1) 41 [5, 20]
+possible proper dimensions []
+1 linear (1, 0, 0) 41 [27]
+possible proper dimensions []
+1 linear (1, 0, 1) 17 [27]
+possible proper dimensions []
+1 linear (1, 1, 0) 17 [2, 6, 19]
+1 linear (1, 1, 0) 41 [3, 24]
+possible proper dimensions []
+1 linear (1, 1, 1) 89 [2, 4, 21]
+1 linear (1, 1, 1) 113 [2, 12, 13]
+1 linear (1, 1, 1) 257 [3, 12, 12]
+possible proper dimensions []
+1 nonlinear (None, 1) 73 [4, 11, 12, 26]
+1 nonlinear (None, 1) 233 [3, 20, 30]
+1 nonlinear (None, 1) 313 [2, 2, 2, 4, 5, 5, 33]
+possible proper dimensions []
+1 nonlinear (0, 1) 233 [54]
+possible proper dimensions []
+1 nonlinear (1, None) 281 [52]
+possible proper dimensions []
+1 nonlinear (1, 0) 137 [18, 36]
+1 nonlinear (1, 0) 233 [2, 3, 49]
+possible proper dimensions []
+1 nonlinear (1, 1) 73 [21, 33]
+1 nonlinear (1, 1) 137 [3, 4, 6, 41]
+possible proper dimensions []
+1 nonlinear (1, -1) 193 [2, 52]
+1 nonlinear (1, -1) 233 [10, 44]
+possible proper dimensions []
+peak RSS MiB 780
+exit 0 (116 s)
+== python -B part3_certificates.py --check
+-2 linear (0, 0, 1) 97 [8, 8, 11]
+-2 linear (0, 0, 1) 193 [7, 20]
+possible proper dimensions []
+-2 linear (0, 1, 0) 137 [26]
+possible proper dimensions []
+-2 linear (0, 1, 1) 73 [25]
+possible proper dimensions []
+-2 linear (1, 0, 0) 257 [3, 24]
+-2 linear (1, 0, 0) 401 [4, 23]
+possible proper dimensions []
+-2 linear (1, 0, 1) 97 [9, 18]
+-2 linear (1, 0, 1) 193 [4, 4, 7, 12]
+possible proper dimensions []
+-2 linear (1, 1, 0) 193 [9, 18]
+-2 linear (1, 1, 0) 337 [2, 6, 8, 11]
+possible proper dimensions []
+-2 linear (1, 1, 1) 41 [6, 6, 15]
+-2 linear (1, 1, 1) 137 [3, 5, 19]
+possible proper dimensions []
+-2 nonlinear (None, 1) 137 [9, 44]
+-2 nonlinear (None, 1) 193 [2, 4, 8, 11, 28]
+possible proper dimensions []
+-2 nonlinear (0, 1) 73 [6, 21, 27]
+-2 nonlinear (0, 1) 137 [2, 14, 19, 19]
+-2 nonlinear (0, 1) 233 [2, 4, 10, 38]
+possible proper dimensions []
+-2 nonlinear (1, None) 353 [24, 28]
+-2 nonlinear (1, None) 31 [5, 45]
+possible proper dimensions []
+-2 nonlinear (1, 0) 137 [2, 2, 7, 8, 9, 26]
+-2 nonlinear (1, 0) 193 [3, 3, 6, 42]
+-2 nonlinear (1, 0) 11 [4, 50]
+possible proper dimensions []
+-2 nonlinear (1, 1) 73 [7, 10, 16, 21]
+-2 nonlinear (1, 1) 233 [4, 7, 43]
+-2 nonlinear (1, 1) 313 [3, 11, 40]
+possible proper dimensions []
+-2 nonlinear (1, -1) 41 [18, 34]
+-2 nonlinear (1, -1) 73 [25, 29]
+possible proper dimensions []
+1 linear (0, 0, 1) 97 [27]
+possible proper dimensions []
+1 linear (0, 1, 0) 137 [26]
+possible proper dimensions []
+1 linear (0, 1, 1) 17 [3, 8, 14]
+1 linear (0, 1, 1) 41 [5, 20]
+possible proper dimensions []
+1 linear (1, 0, 0) 41 [27]
+possible proper dimensions []
+1 linear (1, 0, 1) 17 [27]
+possible proper dimensions []
+1 linear (1, 1, 0) 17 [2, 6, 19]
+1 linear (1, 1, 0) 41 [3, 24]
+possible proper dimensions []
+1 linear (1, 1, 1) 89 [2, 4, 21]
+1 linear (1, 1, 1) 113 [2, 12, 13]
+1 linear (1, 1, 1) 257 [3, 12, 12]
+possible proper dimensions []
+1 nonlinear (None, 1) 73 [4, 11, 12, 26]
+1 nonlinear (None, 1) 233 [3, 20, 30]
+1 nonlinear (None, 1) 313 [2, 2, 2, 4, 5, 5, 33]
+possible proper dimensions []
+1 nonlinear (0, 1) 233 [54]
+possible proper dimensions []
+1 nonlinear (1, None) 281 [52]
+possible proper dimensions []
+1 nonlinear (1, 0) 137 [18, 36]
+1 nonlinear (1, 0) 233 [2, 3, 49]
+possible proper dimensions []
+1 nonlinear (1, 1) 73 [21, 33]
+1 nonlinear (1, 1) 137 [3, 4, 6, 41]
+possible proper dimensions []
+1 nonlinear (1, -1) 193 [2, 52]
+1 nonlinear (1, -1) 233 [10, 44]
+possible proper dimensions []
+peak RSS MiB 623
+exit 0 (78 s)
+== python -B part3_distinct.py
+-2 14 distinct isogeny classes
+1 14 distinct isogeny classes
+peak RSS MiB 52
+exit 0 (8 s)
+== python -B part3_discs.py
+-2 (0, 3) (0, 13) gradient 2 4
+1 (20, 20) (21, 9) gradient 14 35
+1 (23, 20) (21, 9) gradient 14 35
+peak RSS MiB 25
+exit 0 (0 s)
+== python -B part3_two.py
+(0, 5, 7) 72 17 8 541 4096 65281
+(1, 0, 7) 48 11 5 12637 256 65536
+(0, 13, 7) 216 53 26 33758 16 256
+(0, 7, 17) 336 83 41 51575 65281 65536
+(0, 13, 17) 456 113 56 20254 4096 65281
+(0, 17, 7) 336 83 41 48123 65281 65536
+(7, 0, 17) 336 83 41 65009 65281 65536
+norm <= 6 [(0, 5, 1), (1, 6, 5), (2, 3, 5), (2, 5, 3)]
+peak RSS MiB 40
+exit 0 (0 s)
+== python -B part3_two_check.py
+7 5 17 541 4096
+7 1 11 12637 256
+7 13 53 33758 16
+17 7 83 51575 65281
+17 13 113 20254 4096
+7 17 83 48123 65281
+17 7 83 65009 65281
+peak RSS MiB 23
+exit 0 (0 s)
