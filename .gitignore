@@ -3,6 +3,9 @@
 
 # Lean / Lake
 .lake/
+# local build outputs of standalone Lean files
+.build/
+.lean-check/
 
 # Python
 __pycache__/
