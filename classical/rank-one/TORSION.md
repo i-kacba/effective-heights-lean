@@ -1,6 +1,6 @@
 # Rational torsion in the rank-one packet proof
 
-The required conclusion is `∀ (L : Line) (P : CyclicPresentation L), OffsetFamily L P`. The proof uses the order bound for the three offsets, the affine formulas at orders two and three, and exclusions of two fixed coefficient classes.
+The required conclusion is `∀ (L : Line) (P : CyclicPresentation L), OffsetFamily L P`. The proof uses the order bound for the three offsets, the affine formulas at orders two and three, and exclusions of two fixed coefficient classes. [Library assembly](../../EffectiveHeights/RankOne/RankOne.lean) · [Replay](PROOF.md#replay)
 
 ## Order at large primes
 
@@ -44,4 +44,4 @@ In Mathlib's PID of Eisenstein integers, the two conjugate factors are coprime. 
 - If \(3\nmid u\), coprimality gives \(u=t^3\), \(u^2+3v^2=w^3\) and \(c=tw\). The cube calculation gives three pairwise coprime factors \(e-3f,e,e+3f\) with product \(t^3\). Each is a cube. The resulting nonconstant progression has nonzero middle term \(e\), whose cube root has absolute value at most \(|e|<w\le |c|\).
 - If \(3\mid u\), the norm equation gives \(c=3d\) and \(u=9s\). Then \(s(v^2+27s^2)=d^3\), with coprime factors. Write \(s=t^3\), \(v^2+3(3t^3)^2=w^3\) and \(d=tw\). Apply the cube calculation to \(v,3t^3\). The three pairwise coprime factors \(f-e,f,f+e\) have product \((-t)^3\). This progression has middle root of absolute value at most \(|f|<w\le |c|\), again nonzero.
 
-In each case the smaller progression gives a smaller solution of the norm equation. `cube_arithmetic_progression` closes the descent by strong induction on \(|c|\).
+In each case the smaller progression gives a smaller solution of the norm equation. `cube_arithmetic_progression` closes the descent by strong induction on \(|c|\). [Cube norm](../../EffectiveHeights/RankOne/EisensteinCubeNorm.lean) · [Descent](../../EffectiveHeights/RankOne/CubeProgressionDescent.lean) · [Abscissa classification](../../EffectiveHeights/RankOne/MordellOne.lean)

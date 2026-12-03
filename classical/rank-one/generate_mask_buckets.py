@@ -124,7 +124,7 @@ def cross_check(words, cases, order):
 def column_source(order, col):
     identity = f"{order}_{col}"
     proj = ("Prod.fst", "(fun key => key.2.1)", "(fun key => key.2.2)")[col]
-    header = f"""import GroupedMaskData
+    header = f"""import EffectiveHeights.RankOne.GroupedMaskData
 
 namespace EffectiveHeights.RankOne.Sieve
 
@@ -145,7 +145,6 @@ theorem buckets{identity}_cover : BucketsCover ((cases {order}).map {proj}) buck
   bucketsCover_of_checked checked
 """
         return {f"MaskBuckets{identity}.lean": header + body + f"""
-#print axioms buckets{identity}_cover
 
 end EffectiveHeights.RankOne.Sieve
 """}
@@ -165,8 +164,8 @@ end EffectiveHeights.RankOne.Sieve
     out = {f"MaskBuckets{identity}Data.lean": data}
     for start in range(0, 8, 2):
         name = f"MaskBuckets{identity}W{start}"
-        out[name+".lean"] = f"""import MaskBuckets{identity}Data
-import GroupedMaskWindows
+        out[name+".lean"] = f"""import EffectiveHeights.RankOne.MaskBuckets{identity}Data
+import EffectiveHeights.RankOne.GroupedMaskWindows
 
 namespace EffectiveHeights.RankOne.Sieve
 
@@ -181,7 +180,8 @@ theorem buckets{identity}_window{start} (i : Fin 2) :
 
 end EffectiveHeights.RankOne.Sieve
 """
-    imports = "".join(f"import MaskBuckets{identity}W{start}\n" for start in range(0, 8, 2))
+    imports = "".join(f"import EffectiveHeights.RankOne.MaskBuckets{identity}W{start}\n"
+                      for start in range(0, 8, 2))
     bounds = "".join(f"""  · have hi : i.val-{start} < 2 := by omega
     simpa [show {start}+(i.val-{start}) = i.val by omega] using
       buckets{identity}_window{start} ⟨i.val-{start},hi⟩
@@ -196,7 +196,6 @@ theorem buckets{identity}_cover : BucketsCover ((cases {order}).map {proj}) buck
   rcases (show i.val < 2 ∨ (2 ≤ i.val ∧ i.val < 4) ∨ (4 ≤ i.val ∧ i.val < 6) ∨ 6 ≤ i.val
     by omega) with h | h | h | h
 {bounds}
-#print axioms buckets{identity}_cover
 
 end EffectiveHeights.RankOne.Sieve
 """
@@ -205,9 +204,9 @@ end EffectiveHeights.RankOne.Sieve
 
 def stage_source(order, stage, prime):
     prefix = f"{order}_{stage}"
-    return f"""import MaskBuckets{order}_0
-import MaskBuckets{order}_1
-import MaskBuckets{order}_2
+    return f"""import EffectiveHeights.RankOne.MaskBuckets{order}_0
+import EffectiveHeights.RankOne.MaskBuckets{order}_1
+import EffectiveHeights.RankOne.MaskBuckets{order}_2
 
 namespace EffectiveHeights.RankOne.Sieve
 
@@ -227,7 +226,6 @@ theorem maskStage{prefix} : StageMaskChecked {order} (sieveStage {order} {stage}
     checkGroupedRow_sound (by decide +kernel) (by decide +kernel) buckets{order}_0_cover buckets{order}_1_cover
       buckets{order}_2_cover (rows r)
 
-#print axioms maskStage{prefix}
 
 end EffectiveHeights.RankOne.Sieve
 """
@@ -253,8 +251,9 @@ end EffectiveHeights.RankOne.Sieve
         size = min(width, prime - start)
         stops = f"r.val < {start+size}" if not start else f"({start} ≤ r.val ∧ r.val < {start+size})"
         alternatives.append(stops)
-        imports.append(f"import {name}R{start}")
-        sources[f"{name}R{start}.lean"] = f"""import {name}Data
+        imports.append(f"import EffectiveHeights.RankOne.{name}R{start}")
+        tactics = "fin_cases i\n  decide +kernel" if size == 1 else "fin_cases i <;> decide +kernel"
+        sources[f"{name}R{start}.lean"] = f"""import EffectiveHeights.RankOne.{name}Data
 
 namespace EffectiveHeights.RankOne.Sieve
 
@@ -263,7 +262,7 @@ set_option maxRecDepth 65536 in
 set_option maxHeartbeats 0 in
 theorem maskRows{prefix}_{start} (i : Fin {size}) :
     {check.replace("INDEX", f"({start}+i.val)")} := by
-  fin_cases i <;> decide +kernel
+  {tactics}
 
 end EffectiveHeights.RankOne.Sieve
 """
@@ -292,10 +291,11 @@ def main():
     parser.add_argument("--lean-files", action="store_true")
     args = parser.parse_args()
     directory = Path(__file__).parent
+    lean_directory = directory.parents[1] / "EffectiveHeights" / "RankOne"
     words = [tuple(w) for row in ast.literal_eval((directory / "words.data").read_text())
              for w in row if max(map(abs, w)) >= 7]
     def output(name, text):
-        path = directory / name
+        path = (lean_directory if name.endswith(".lean") else directory) / name
         if args.check:
             assert path.read_text() == text, path
         else:

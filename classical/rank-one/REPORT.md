@@ -1,6 +1,6 @@
-# Rank-one standalone handoff
+# Rank-one verification report
 
-`rankOne_scalene_line` takes a three-field `RankOneDeepInputs` for a primitive scalene line with nontorsion marks and cyclic span modulo torsion. The fields give a real-valued quadratic height, its half-abscissa canonical limit, and the two packet Gram inequalities. [Exact statements and sources](PROOF.md#classification-dependencies)
+`rankOne_scalene_line` takes a three-field `RankOneDeepInputs` for a primitive scalene line with nontorsion marks and cyclic span modulo torsion. The fields give a real-valued quadratic height, its half-abscissa canonical limit, and the two packet Gram inequalities. [Library theorem](../../EffectiveHeights/RankOne/RankOne.lean) · [Exact statements and sources](PROOF.md#classification-dependencies)
 
 ## Height input verification
 
@@ -12,26 +12,21 @@
 
 - `MordellOne.lean` reduces the rational abscissa statement to three integer cubes in arithmetic progression with nonzero middle term. `EisensteinCubeNorm.lean` proves the cube-norm factorization and `CubeProgressionDescent.lean` proves the integer statement by descent on the absolute value of the middle cube root. [Mathematical proof](TORSION.md#the-curve-of-coefficient-one)
 - `RankOne.lean` applies the resulting abscissa theorem to construct `mordellTorsionFamily_proved`. For the positive sixth-power class the classification uses only that the generator would be torsion. The negative class of coefficient −432 was already handled using Mathlib’s exponent-three Fermat theorem.
-- The focused replay reused the existing sieve imports. The new declarations and both headline audits report `[propext, Classical.choice, Quot.sound]`. The final headline peaked at 2.84 GiB RSS under a 2,450 MiB scope limit on charged memory. [Measured costs](PROOF.md#rational-torsion-and-headline-replay)
+- The historical fixed-curve replay reused the existing sieve imports. The new declarations and both headline audits report `[propext, Classical.choice, Quot.sound]`. The headline at that revision peaked at 2.84 GiB RSS under a 2,450 MiB scope limit on charged memory. [Measured module costs](PROOF.md#rational-torsion-replay)
 
-From the repository root, with the pinned Mathlib cache available, replay the standalone files and print their dependency order with
+From the repository root, with the pinned Mathlib cache available, build the library and check the recorded axiom audit.
 
 ```sh
-python3 -B classical/rank-one/check_standalone.py --plan RankOne
-python3 -B classical/rank-one/check_standalone.py RankOne
+nice -n 19 scripts/check.sh
 ```
 
-The new source files are `QuadraticHeight.lean`, `RationalDuplicationHeight.lean`, and `MordellCanonicalHeight.lean`. Existing edits in this round are
-
-- `RankOneHeights.lean` now imports `MordellCanonicalHeight`, defines `gram_bounds_of_local`, replaces the fields of `RankOneDeepInputs`, and derives the former inputs as theorems. `presentation_scaled_bounds` consumes the two projected Gram bounds. The module audits the new dependencies.
-- `PROOF.md` updates the height proof, outstanding statements, declaration index, axiom audit, checking costs, import order, and classification dependency table.
-- `REPORT.md` adds the height handoff while retaining the fixed-curve and sieve evidence.
+The rank-one sources now live under `EffectiveHeights/RankOne/`. The retained generators reproduce the arithmetic data and generated Lean modules. [Sources](../../EffectiveHeights/RankOne) · [Replay](PROOF.md#replay)
 
 ## Earlier sieve verification
 
 The kernel checked all 422 mask rows outstanding at the start of the previous round and the specialization of the selected ordinates. The grouped mask checker verifies column coverage, the indexed trace lookup, and every stored row. The independent enumeration agrees at 17 and 19 for the 770 order-two and 2,860 order-three cases through index eight. [Checker and replay](generate_mask_buckets.py)
 
-The rational chord formulas and signed residue lookups use actual Mathlib point operations. The infinity chart proof uses the short Weierstrass equation and an affine anchor. The squares sieve can share the relation lemma under the chart conditions listed in the proof. [Reusable point-law proof](InfinityReduction.lean)
+The rational chord formulas and signed residue lookups use actual Mathlib point operations. The infinity chart proof uses the short Weierstrass equation and an affine anchor. The squares sieve can share the relation lemma under the chart conditions listed in the proof. [Reusable point-law proof](../../EffectiveHeights/RankOne/InfinityReduction.lean)
 
 The earlier axiom audit for the small chunks, both full mask tables, and large elimination reported `[propext, Classical.choice, Quot.sound]`. The largest mask chunk measured 2.65 GiB. Splitting its four-row window further gave essentially the same peak. The earlier standalone headline replay passed at 2.44 GiB on macOS and 2.71 GiB on Linux.
 

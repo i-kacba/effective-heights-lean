@@ -46,7 +46,7 @@ The word counts and all four elimination branches are from *Referee report on cy
 
 For reduced \(W=a/b\), the normalized duplication has homogeneous coordinates \(a(a-2b)^3,b(4a+b)^3\). Their common divisor divides \(729\), and the archimedean maximum is at least \(\max(|a|,b)^4/8\). Lean telescopes the resulting loss \(3\log18\) and uses the half-abscissa limit to prove \(H(W)\le18\exp(6g)\). Rescaling \((x,k)\mapsto(s^2x,s^6k)\) preserves \(W\), and the proof applies directly to the original rational coefficient. Submultiplicativity gives \(H(t)\le4H(W)\).
 
-If \(g\le37/500\), then \(H(W)\le28\) since \(18\exp(111/250)\le18(8/5)<29\). The four excluded values \(0,-1,2,-1/4\) force torsion. For every other reduced fraction in the box, the checked certificate gives \(H(W([32]G))\ge2^{666}\). Applying the comparison again and using \(18\le2^5\) gives \(661\log 2\le6\cdot4^5g\), a contradiction. Lean checks the interpretation of all five rational iterates as actual point doublings. [Height floor and comparison](MordellCanonicalHeight.lean)
+If \(g\le37/500\), then \(H(W)\le28\) since \(18\exp(111/250)\le18(8/5)<29\). The four excluded values \(0,-1,2,-1/4\) force torsion. For every other reduced fraction in the box, the checked certificate gives \(H(W([32]G))\ge2^{666}\). Applying the comparison again and using \(18\le2^5\) gives \(661\log 2\le6\cdot4^5g\), a contradiction. Lean checks the interpretation of all five rational iterates as actual point doublings. [Height floor and comparison](../../EffectiveHeights/RankOne/MordellCanonicalHeight.lean)
 
 ### 4. Certifying the pure trace calculation
 
@@ -139,7 +139,7 @@ def AmbientUniformFloor {P : Type*} (nontorsion : P → Prop) (height : P → �
 
 ## Lean declaration index
 
-The files below are standalone. Their dependencies are compiled to a local import directory in the replay. The level is for the exact Lean statement, including any named arithmetic inputs.
+The levels below apply to the exact Lean statements, including any named arithmetic inputs. Lake builds these modules through the library entry point. [Rank-one sources](../../EffectiveHeights/RankOne) · [Library audit index](../../EffectiveHeights/INDEX.md)
 
 | File | Main declarations | Level |
 |---|---|---|
@@ -334,24 +334,18 @@ nice -n 19 python3 -B classical/rank-one/generate_small_kernel.py --check --lean
 nice -n 19 python3 -B classical/rank-one/generate_shifted.py --check
 ~~~
 
-Replay the grouped case buckets and their independent cross-check, then compile the standalone imports in order on Linux.
+Replay the grouped case buckets and their independent cross-check, compare the certificates used by Lean with the retained data, and build and audit the library. Both generators with `--lean-files` target the library modules.
 
 ~~~sh
 nice -n 19 python3 -B classical/rank-one/generate_mask_buckets.py --check --lean-files
-python3 -B classical/rank-one/check_standalone.py --plan
-python3 -B classical/rank-one/check_standalone.py
+for certificate in EffectiveHeights/RankOne/*.data EffectiveHeights/RankOne/*.txt; do
+  cmp "$certificate" "classical/rank-one/${certificate##*/}" || exit
+done
+lake exe cache get
+nice -n 19 scripts/check.sh
 ~~~
 
-The standalone import order is fixed.
-
-1. `HeightFloor`, `PureWord123`, `RankOneWords`, `RankOneCore`, `ParameterHeight`, `MordellSmallOrders`, `QuadraticHeight`, `RationalDuplicationHeight`, `MordellCanonicalHeight`, `RankOneHeights`, `RankOneOrbit`.
-2. `PureMultiples`, `PureFactors`, `PurePacket`, `SmallShifted`, `SmallOrdinate`, `SmallPoint`, `SmallElimination`. Then the `SmallChunk2_*` and `SmallChunk3_*` modules in numeric start-index order, followed by `SmallVerifiedRanges`.
-3. `SieveCertificates`, `ClearedReduction`, `LargeMask`, `AffineReduction`, `InfinityReduction`, `ShiftedSeeds`, `ResidueAddition`, `ResidueTable`, `RationalWord`, `LargeReduction`.
-4. `LargeMaskTwo19`, `LargeMaskTwo43`, `LargeMaskThree67`, `GroupedMask`, `TraceLookup`, `MaskArrayLookup`, `GroupedMaskData`. The order-two column and stage modules follow. Next come the order-three columns and stages, with `GroupedMaskWindows` before the first column window. Each column's data and windows precede its coverage lemma. Each stage's data and row chunks precede its coverage lemma.
-5. `LargeMaskChecks`, `LargeShifted`.
-6. `MordellPrimeReduction`, `MordellPrimeCount`, `MordellOrderArithmetic`, `MordellTorsionOrder`, `MordellNonflexThree`, `MordellTorsionFamily`, `EisensteinCubeNorm`, `CubeProgressionDescent`, `MordellOne`, `RankOne`.
-
-The `--plan` command expands this order to individual generated modules. The script keeps the standalone sources in this directory and the compiled imports under `.lean-check`. It runs one niced Lean process at a time and reports elapsed time and peak resident memory through `wait4`.
+For a focused build, use `lake build --wfail EffectiveHeights.RankOne.RankOne`.
 
 ## Classification dependencies
 
