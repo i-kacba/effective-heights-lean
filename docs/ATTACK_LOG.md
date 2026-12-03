@@ -102,6 +102,15 @@ Dead ends get one sentence and stay in the log.
   in the sector of two rank-two axes via character orthogonality and Riemann–Roch. Dead end: Viada's
   Proposition 5.1 directly on the surface (`6 < 4·2`); it is used on the support curves in `E⁵` instead.
   Next: evaluate the bound; complete the list of anomalous curves.
+- Gram cone finished (`classical/gram-cone/`, referee assigned). Verdict on the earlier route: the
+  leading-order model cannot exclude rank two (two exact solutions) nor rank three (an explicit family);
+  what real squares satisfy beyond the model is a common kernel of exact relations and floors for
+  Eisenstein-coefficient combinations. A sectoral explicit bound exists (600,000 on the canonical height),
+  four orders of magnitude from the target. Next attempt: the complete model with integer vectors in `Z²`
+  and exact certificates (`classical/gram-cone/PART2.md`).
+- Programme A, first report (`barrier/programme-a/`, referee assigned): geometry of the first relation loci;
+  dead end for now: Gröbner decompositions over `Q` within seconds; next: runs with real time budgets
+  and a uniform genus bound for curves in `W_R`.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
