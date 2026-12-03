@@ -1,0 +1,19 @@
+D1 good B = 1             survivors: [[[4, 0], [4, 0]]]
+D1 good B = 2             survivors: [[[2, 0], [2, 0]], [[3, 2], [2, 0]], [[3, 3], [2, 0]], [[4, 1], [0]], [[4, 4], [0]]]
+D1 bad inversion (v=3)    survivors: [[[4, 0], [4, 0]]]
+D1 bad flex/origin (v=2,4) survivors: []
+D1 all four tables agree with the report; in every nonzero survivor x(U) is a unit and 2V = O mod 5
+D2 slope [1, 0]: six packet cubics mod 5 = [0, 2, 0, 0, 0, 2]
+D2 slope [0, 1]: six packet cubics mod 5 = [2, 0, 2, 3, 3, 3]
+D2 slope [1, 1]: six packet cubics mod 5 = [2, 1, 3, 0, 4, 2]
+D2 slope [2, 1]: six packet cubics mod 5 = [3, 1, 0, 0, 2, 2]
+D2 slope [3, 1]: six packet cubics mod 5 = [0, 2, 3, 3, 2, 0]
+D2 slope [4, 1]: six packet cubics mod 5 = [3, 1, 2, 4, 4, 3]
+D2 slopes with all six cubics zero: 0
+D3 v_5(B) = 0: 1549 random 5-adic points, modes seen ["flex", "formal", "twotors", "unit-other"]
+D3 v_5(B) = 1: 664 random 5-adic points, modes seen ["formal"]
+D3 v_5(B) = 2: 1531 random 5-adic points, modes seen ["flex", "formal"]
+D3 v_5(B) = 3: 734 random 5-adic points, modes seen ["formal", "twotors"]
+D3 v_5(B) = 4: 1360 random 5-adic points, modes seen ["flex", "formal"]
+D3 v_5(B) = 5: 656 random 5-adic points, modes seen ["formal"]
+D4 good reduction, all surviving modes, B in {1,4,6,9,11} and {2,3,7,8,12}: 90 lifted pairs, 0 failures of v(f(U)f(-U-4V)-1) = d0, v(f(6V)-1) = 3 d0
