@@ -1,0 +1,6 @@
+C_E < 8.28970;  C_0(4,2,3^9-1) < 13642.856 (< 13700)
+sum p^2 <= 254042;  d_A <= 4572756;  D_V = 38263752
+h_2(P) <= 2.468988e+18;  hhat_M <= 8.229960e+17;  log Z < 8.229960e+17
+single minors: |p_ij| <= (2/sqrt 3)(h/mu) < 112.01, so |p_ij| <= 112
+sanity: max over 2000 random configurations of sum p^2 / (27 (h/mu)^2) = 0.3407 <= 1
+headline chain confirmed

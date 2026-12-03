@@ -1,0 +1,9 @@
+(0, 0, 0, 0, 0, 0, 1, 1, 0) inert obstruction 5
+(0, 0, 0, 1, 1, 0, 1, 1, 0) inert obstruction 5
+(0, 1, 1, 0, 1, 0, 0, 1, 0) inert obstruction 5
+(1, 1, 1, 1, 0, 0, 0, 1, 0) inert obstruction 5
+order-two rational shifts rejected by real test / left: 124 4
+
+real	0m1.294s
+user	0m1.229s
+sys	0m0.009s

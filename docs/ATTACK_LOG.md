@@ -371,6 +371,7 @@ Dead ends get one sentence and stay in the log.
 - REFEREED: class table, part 6 (`reviews/parity/REVIEW-PART6.md`): no significant issue; `Z > 5·10^13` for every class with `|d| ≤ 3000` now has no input from the earlier attack. The class table is complete for this range.
 - Stage III, squares instance (`general/theorem/SQUARES-INSTANCE.md`): what the general theorem says for squares once both axes cannot be dependent; counts for exactly one dependent axis by restriction of refereed counts.
 - REFEREED (conditional): span-two curves, part 5 (`reviews/exceptional/REVIEW-PART6.md`): no mathematical error; `S + ρ < 8·10^19 + 6R` holds conditionally on §§2–3 of the fifth explicit-Habegger report (still unrefereed); `R = 0` is a hypothesis on the point, not a property of the curve.
+- REFEREED: explicit Habegger, part 4 (`reviews/explicit-habegger/REVIEW-PART4.md`): no significant issue; isolated points of marked rank two in the sector `h/μ < 97` have `log Z < 8.24·10^17`; a bound, not an exclusion, and conditional on the sector constant. Two independent confirmations in characteristic zero did not finish in 36 minutes and are recorded as not done.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

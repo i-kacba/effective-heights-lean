@@ -1,0 +1,4 @@
+1. b^2 - 1 = z^3(a^2 - 1) with b = 1 + t(a-1) gives a(t^2 - z^3) = t^2 - 2t + z^3 (after dividing by a - 1)
+   t^2 = z^3 forces 2t^2 - 2t = 0, i.e. t in {0, 1}
+2. y(P + T2) = -3y/(1 + x)^2 on y^2 = x^3 + 1 with T2 = (-1, 0): ok
+3. norm A^3 + g B^3 + g^2 C^3 - 3gABC: ok

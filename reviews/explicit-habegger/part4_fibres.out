@@ -1,0 +1,4 @@
+board part3 offsets None: basis labels ((2, 0), (2, 0), (2, 2), (1, 0), (0, -2), (1, 1), (0, 2), (-2, -2), (0, 1)); 19 variables; char 1000003: DIM -1  (DIM -1 = empty open scheme)
+board witness offsets None: basis labels ((0, 1), (0, 2), (1, 0), (1, 3), (2, 2), (1, 1), (2, 4), (2, 3), (1, 2)); 34 variables; char 1000003: no result:   (DIM -1 = empty open scheme)
+board survivor offsets None: basis labels ((2, 2), (1, 0), (1, 2), (0, -2), (1, 0), (-1, -1), (-2, -3), (2, 4), (0, 2)); 31 variables; char 1000003: no result:   (DIM -1 = empty open scheme)
+board part3 offsets (0,0,0,0,0,0,0,0,0): basis labels ((2, 0), (2, 0), (2, 2), (1, 0), (0, -2), (1, 1), (0, 2), (-2, -2), (0, 1)); 19 variables; char 1000037: DIM -1  (DIM -1 = empty open scheme)

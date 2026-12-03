@@ -1,0 +1,5 @@
+first inert prime excluding each of the 128 order-two shift vectors: {5: 121, None: 7}
+   real-log survivor (0, 0, 0, 0, 0, 0, 1, 1, 0) -> excluded at 5
+   real-log survivor (0, 0, 0, 1, 1, 0, 1, 1, 0) -> excluded at 5
+   real-log survivor (0, 1, 1, 0, 1, 0, 0, 1, 0) -> excluded at 5
+   real-log survivor (1, 1, 1, 1, 0, 0, 0, 1, 0) -> excluded at 5
