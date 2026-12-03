@@ -1,0 +1,10 @@
+p=5 D=5 word [1, -7, 6]: S found with v_p(S)=1, v_p(Delta)=1, nine cells squares: 1
+p=7 D=7 word [1, -9, 8]: S found with v_p(S)=1, v_p(Delta)=1, nine cells squares: 1
+p=11 D=11 word [1, -13, 12]: S found with v_p(S)=1, v_p(Delta)=1, nine cells squares: 1
+p=13 D=13 word [1, -15, 14]: S found with v_p(S)=1, v_p(Delta)=1, nine cells squares: 1
+p=17 D=17 word [1, -19, 18]: S found with v_p(S)=1, v_p(Delta)=1, nine cells squares: 1
+p=19 D=19 word [1, -21, 20]: S found with v_p(S)=1, v_p(Delta)=1, nine cells squares: 1
+p=23 D=23 word [1, -25, 24]: S found with v_p(S)=1, v_p(Delta)=1, nine cells squares: 1
+p=29 D=29 word [1, -31, 30]: S found with v_p(S)=1, v_p(Delta)=1, nine cells squares: 1
+p=31 D=31 word [1, -33, 32]: S found with v_p(S)=1, v_p(Delta)=1, nine cells squares: 1
+p=2 D=8 word [1, -6, 5]: S found with v_p(S)=3, v_p(Delta)=2, nine cells squares: 1

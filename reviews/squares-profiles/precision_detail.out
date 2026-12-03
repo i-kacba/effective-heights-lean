@@ -1,0 +1,37 @@
+--- removed by 2-adic 2^11
+(11, 26, 27): words passing at 2 base [(11, 26, 27)] -> high []; at 3: [(-11, 26, 27), (-11, 26, -27)]; no word passes at 2
+(13, 2, 27): words passing at 2 base [(-13, 2, 27)] -> high []; at 3: [(13, 2, 27), (13, 2, -27)]; no word passes at 2
+(35, 18, 37): words passing at 2 base [(35, 18, -37)] -> high []; at 3: [(35, 18, 37), (-35, 18, -37)]; no word passes at 2
+(23, 38, 33): words passing at 2 base [(-23, 38, 33)] -> high []; at 3: [(-23, 38, 33), (-23, 38, -33)]; no word passes at 2
+(23, 2, 39): words passing at 2 base [(23, 2, 39)] -> high []; at 3: [(-23, 2, 39), (-23, 2, -39)]; no word passes at 2
+(27, 46, 35): words passing at 2 base [(-27, 46, -35)] -> high []; at 3: [(27, 46, 35), (-27, 46, 35)]; no word passes at 2
+(1, 18, 47): words passing at 2 base [(-1, 18, 47)] -> high []; at 3: [(1, 18, 47), (-1, 18, -47)]; no word passes at 2
+(7, 6, 49): words passing at 2 base [(-7, 6, 49)] -> high []; at 3: [(7, 6, -49), (-7, 6, 49)]; no word passes at 2
+(11, 50, 45): words passing at 2 base [(11, 50, -45)] -> high []; at 3: [(-11, 50, 45), (-11, 50, -45)]; no word passes at 2
+(33, 50, 47): words passing at 2 base [(-33, 50, 47)] -> high []; at 3: [(33, 50, -47), (-33, 50, -47)]; no word passes at 2
+(35, 34, 53): words passing at 2 base [(35, 34, -53)] -> high []; at 3: [(-35, 34, -53)]; no word passes at 2
+(17, 54, 23): words passing at 2 base [(17, 54, -23)] -> high []; at 3: [(17, 54, -23), (-17, 54, 23)]; no word passes at 2
+(49, 54, 55): words passing at 2 base [(49, 54, -55)] -> high []; at 3: [(49, 54, -55), (-49, 54, 55)]; no word passes at 2
+(9, 58, 31): words passing at 2 base [(-9, 58, 31)] -> high []; at 3: [(9, 58, -31), (-9, 58, -31)]; no word passes at 2
+(49, 58, 57): words passing at 2 base [(-49, 58, -57)] -> high []; at 3: [(-49, 58, 57), (-49, 58, -57)]; no word passes at 2
+(43, 38, 59): words passing at 2 base [(-43, 38, -59)] -> high []; at 3: [(-43, 38, 59)]; no word passes at 2
+(53, 58, 59): words passing at 2 base [(-53, 58, 59)] -> high []; at 3: [(-53, 58, -59)]; no word passes at 2
+(3, 62, 53): words passing at 2 base [(-3, 62, 53)] -> high []; at 3: [(3, 62, -53), (-3, 62, -53)]; no word passes at 2
+(47, 46, 63): words passing at 2 base [(-47, 46, -63)] -> high []; at 3: [(47, 46, 63), (47, 46, -63)]; no word passes at 2
+(19, 22, 67): words passing at 2 base [(-19, 22, -67)] -> high []; at 3: [(19, 22, 67)]; no word passes at 2
+(29, 14, 69): words passing at 2 base [(29, 14, 69)] -> high []; at 3: [(-29, 14, 69), (-29, 14, -69)]; no word passes at 2
+single-place exclusions: 21 of 21
+--- removed by 3-adic 3^6
+(23, 1, 32): words passing at 3 base [(-23, 1, -32)] -> high []; at 2: [(23, 1, 32), (23, 1, -32)]; no word passes at 3
+(19, 47, 26): words passing at 3 base [(-19, 47, 26)] -> high []; at 2: [(19, 47, 26), (19, 47, -26)]; no word passes at 3
+(52, 5, 61): words passing at 3 base [(-52, 5, -61)] -> high []; at 2: [(52, 5, -61), (-52, 5, -61)]; no word passes at 3
+(1, 43, 64): words passing at 3 base [(1, 43, 64)] -> high []; at 2: [(1, 43, 64), (1, 43, -64)]; no word passes at 3
+(2, 13, 65): words passing at 3 base [(-2, 13, -65)] -> high []; at 2: [(2, 13, 65), (-2, 13, 65)]; no word passes at 3
+(53, 65, 64): words passing at 3 base [(53, 65, -64)] -> high []; at 2: [(-53, 65, 64), (-53, 65, -64)]; no word passes at 3
+(22, 19, 67): words passing at 3 base [(22, 19, 67)] -> high []; at 2: [(22, 19, 67), (-22, 19, 67)]; no word passes at 3
+(26, 61, 73): words passing at 3 base [(-26, 61, 73)] -> high []; at 2: [(26, 61, 73), (-26, 61, 73)]; no word passes at 3
+single-place exclusions: 8 of 8
+p=2: 512 chart representatives x 3 marks: group-law log vs series log mismatches: 0
+p=3: 729 chart representatives x 3 marks: group-law log vs series log mismatches: 0
+p=2: log mod p^11 independent of the lift of (d, s) mod 4096: failures 0 of 300
+p=3: log mod p^6 independent of the lift of (d, s) mod 729: failures 0 of 300

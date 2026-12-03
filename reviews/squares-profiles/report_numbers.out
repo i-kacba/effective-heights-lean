@@ -1,0 +1,9 @@
+§1: every original survivor has two odd coefficients, two signed sums = 0 mod 4, and (nonzero mod 3, sums = 0 mod 3) in {(2,2),(3,1)}: verified on 20349
+§1 counts (zero signed sum, zero coefficient, equal endpoints, square 2(a^2+c^2)-b^2 incl. 0, excl. 0):
+   original (1689, 159, 30, 3105, 3099)  residual (1503, 103, 13, 2730, 2724)
+§3: zero-sum digit at 3 on the original mod-9 table removes 177 of 20349; (1,4,5) among them: True; lowest norms: [(1, 4, 5), (5, 2, 7), (7, 1, 8), (1, 10, 11), (4, 7, 11), (4, 11, 7)]
+§3: zero-sum digit at 2 on the original dyadic table removes 0
+§4: A recomputed for all 14663 residual profiles; mismatches: 0; R exponents agree
+§4: centre floors recomputed by integer bisection on 205 rows (all norm-5, the extreme norm-74 rows): agree
+    norm 5 floors: ['1525', '1525', '1525']; norm 74 range: 50-digit 1540... to 57-digit 2033...
+[exited with code 0]

@@ -1,0 +1,4 @@
+A. cusp valuations v(O), v(V) as stated: 84 random cases at 2 and 3
+B. good-prime valuations v(O) = s, v(V) = 2s (>= 2s+1 at critical residues): 340 cases, 71 critical
+C. torsion degeneration: z(P_i - T) = (common unit) u_i mod p^(depth+1): 491 cases
+D. conic criterion 2(a^2+c^2)-b^2 square <=> line meets conic: 19762 (p,a,b,c); all triples for p <= 19, 400 random for 23 <= p <= 61

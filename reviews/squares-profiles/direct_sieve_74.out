@@ -1,0 +1,9 @@
+referee survivors 14663, author residual 14663, profiles examined 176161
+EXACT AGREEMENT (norm <= 74): True
+  norm <= 12: referee 56, author 56
+  norm <= 20: referee 283, author 283
+  norm <= 40: referee 2256, author 2256
+  norm <= 56: referee 6241, author 6241
+  norm <= 74: referee 14663, author 14663
+norm-five survivors: [(0, 5, 1), (2, 3, 5), (2, 5, 3)]
+removal places (referee pipeline, all primitive profiles of norm 5..74): {'2/3': 145367, '5': 6924, '43': 2960, '67': 2089, '19': 2046, '7': 1264, '13': 211, '149': 207, '163': 142, '11': 76, '139': 75, '109': 39, '283': 32, '211': 29, '103': 14, '101': 6, '151': 5, '307': 4, '331': 4, '269': 2, '317': 1, '277': 1}

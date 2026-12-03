@@ -1,0 +1,24 @@
+OK   p(z) = z^-2 + z^2/5 + O(z^6)
+OK   p'^2 = 4p^3 - 4p
+OK   l = u^(1/2) (1 + u^2/10 + O(u^4)), u = 1/x
+OK   det = -d1 (d0^2/5 + 3 d1^2/4) (author's displayed value)
+OK   jets of phi_j agree with the displayed rows (20 random rational points)
+OK   Pell pair (k,n)=(7,5): k^2 - 2n^2 = -1
+OK   n=5: S(0) = n^-2 - 1
+OK   n=5: S even in D to order 7
+OK   n=5: D^2 coefficient (n^2 - n^-2)/5
+OK   n=5: boundary rows k^2, n^2, 1 after scaling by n^2
+OK   n=5: ratio constant n/k = l^-1/2
+OK   n=5: D^2 coefficient of the ratio l^-5/2 (n^2+n^-2-2)/5 != 0
+OK   n=5: 3 - S0^2 != 0 (opposite second derivative)
+OK   Pell pair (k,n)=(41,29): k^2 - 2n^2 = -1
+OK   n=29: S(0) = n^-2 - 1
+OK   n=29: S even in D to order 7
+OK   n=29: D^2 coefficient (n^2 - n^-2)/5
+OK   n=29: boundary rows k^2, n^2, 1 after scaling by n^2
+OK   n=29: ratio constant n/k = l^-1/2
+OK   n=29: D^2 coefficient of the ratio l^-5/2 (n^2+n^-2-2)/5 != 0
+OK   n=29: 3 - S0^2 != 0 (opposite second derivative)
+OK   n=5, D=1/1000: nine cells positive and distinct
+OK   REPORT §6 abscissa relation on 560 point triples over F_p, 1009 <= p <= 1200
+jets.gp: all checks passed

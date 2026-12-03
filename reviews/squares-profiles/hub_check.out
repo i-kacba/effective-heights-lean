@@ -1,0 +1,5 @@
+all 14663 residual certificates verified; 31 distinct hubs; primes from 11 to 3067
+orientation rule (all positive unless equal endpoints, then third negated): verified
+wrote 74 sample families to sample.gp
+family.gp: 74 of 74 sampled certificates give exact p-adic families (S = p^2, p^3);
+           relation parameter valuation at least 32 (precision 100)
