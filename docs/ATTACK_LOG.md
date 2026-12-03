@@ -180,6 +180,18 @@ Dead ends get one sentence and stay in the log.
   (an index slip that makes the printed lattice cut out points, not surfaces; repairable) and a latent bug
   in the planned decomposition script. The README's shorthand "finiteness for fixed R by Faltings" claimed
   more than the report and has been corrected.
+- Referee reports on effective rank two: both parts correct; the cutoff `log Z < 10^95` for the large-class
+  sector stands, conditional on one prior theorem (free scalar action).
+- Explicit sections (`classical/explicit-habegger/PART2.md`): where a section can be written down, the
+  constant drops from `10^9` to about 20, below the search range, but so far only for coordinate orbits.
+  Next: mixed matrices.
+- Dead end (`exotic/parity/`): root numbers and the parity theorem exclude nothing; all local sign
+  patterns occur for cubes and for squares. By-product: a pair of step classes with all four curves of
+  rank exactly two and no local obstruction. Next attempt: Selmer structure (Monsky matrices, Cassels
+  pairing) and a targeted search in Mordell–Weil coordinates on such class pairs.
+- Dead end as a practical bound (`squares/exceptional/PART2.md`): the uniform height bound for two rank-two
+  axes obtained from general effective elimination is of tower type. Next: run the finite enumeration
+  of anomalous curves; explicit sections orbit by orbit.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

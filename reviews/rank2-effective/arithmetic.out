@@ -1,0 +1,23 @@
+log 2 < 0.6931472805599452
+M = 19682  D0 = 3^9 9! = 7142567040
+C0 on the five cuts  < {5: 6846.9, 6: 6850.6, 7: 6854.2, 8: 6857.7, 9: 6861.2}
+C0 final (r=2,3)     < {2: 13642.9, 3: 13643.0}
+h2(packet hyperplane) <= 5M = 98410
+h2(V) <= (270 + 5(5M+20000)) D0 = 592320 D0  (< 600000 D0)
+rank 2: A_r = 1.434986e+18,  L < A_r (432/eps)^r = 2.678029e+25  (stated 2.679e+25)
+rank 3: A_r = 3.013602e+19,  L < A_r (432/eps)^r = 2.429614e+30  (stated 2.430e+30)
+rank 2: published-only inputs, exact C0:  A_r = 1.2525e+18  (report 1.4350e+18)
+rank 3: published-only inputs, exact C0:  A_r = 2.6307e+19  (report 3.0136e+19)
+rank 2 with gamma_2 = 2/sqrt3, h <= 2.0014 L, mu > L/360 - 0.27: L < 1.142e+24
+Pluecker box: 8641^36 * 6^14 = 10^152.6
+D_C = D0 * 648 * 4320^2 = 8.6377e+19 < 1e20
+60 W_C <= 4.320e+65 * max(H,Ht) + 3.456e+86   vs report 6e65*(max(H,Ht) + 8e20 + 1) = 6.0e+65*max + 4.80e+86
+Viada exponent 1 - N/(ms), N=9, m=2, s=4: -1/8
+Viada exponent 1 - N/(ms), N=9, m=2, s=5: 1/10
+Viada exponent 1 - N/(ms), N=9, m=2, s=6: 1/4
+Viada exponent 1 - N/(ms), N=9, m=2, s=7: 5/14
+rank-floor test q <= 2*floor(q) holds for q = 2..8
+A_b at b=3: 4.790e+73 (report 4.8e73);  C_E = 8.2897
+five-cell monomial inverse: g_ij^2 proportional to prod_{S_ij} R_rc (20 random grids)
+sup Phi sampled 128.91 <= 129;  h <= 2L + 1.503
+all checks passed

@@ -1,0 +1,25 @@
+--- PART2 constants: curve degree bound D = 10^11.000
+  h2(C) [H_*]                  < 10^15.16
+  sample point h2 [S_*]        < 10^17.23
+  log rd(F_C)                  < 10^70.74
+  h_p(f) plane model           < 10^51.96
+  exceptional point h2         < 10^78.55
+  W (BSS)                      < 10^88.82
+  log|d|                       < 10^89.60
+  log Z (<= 10 log|d|)         < 10^90.60
+  log Z at exceptions          < 10^78.25
+  share of 400(Omega+Omega~) in W: 1.000000;  log rd(F_C)/W = 8.4e-19
+--- actual surface-degree bound 648*4320^2: curve degree bound D = 10^10.083
+  h2(C) [H_*]                  < 10^15.16
+  sample point h2 [S_*]        < 10^16.34
+  log rd(F_C)                  < 10^66.18
+  h_p(f) plane model           < 10^48.32
+  exceptional point h2         < 10^73.08
+  W (BSS)                      < 10^82.42
+  log|d|                       < 10^83.20
+  log Z (<= 10 log|d|)         < 10^84.20
+  log Z at exceptions          < 10^72.78
+  share of 400(Omega+Omega~) in W: 1.000000;  log rd(F_C)/W = 5.8e-17
+directions supported on <= 3 positions: 22541291853564
+indexed curve entries < 10^76.31
+all checks passed

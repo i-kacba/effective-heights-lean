@@ -1,0 +1,4 @@
+(P,2P)          U=(1,2)^T          counted 15   formula 1!*3*(1+4)     = 15
+(P,2P,3P)       U=(1,2,3)^T        counted 42   formula 1!*3*(1+4+9)   = 42
+(P,Q,P+Q)       minors 1,1,-1      counted 54   formula 2!*9*3         = 54
+(P,Q,P+Q,P-Q)   minors 1,1,-1,-1,-1,-2  counted 162   formula 2!*9*9    = 162
