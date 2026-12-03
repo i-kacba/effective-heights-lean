@@ -1,0 +1,12 @@
+max distinct levels 4 (so at most 3 gaps); max spread/largest gap 3.0
+distinct nontrivial cuts 48 ; min crossing transversals per cut 2
+unordered pairs of low edges on a common cut 99
+F*(40000) = 39727.600113296074
+fixed point of F* (B = 0): 39707.89104370318
+log H_T < 39727.49712714221 ; 2 log Z < 317821.6336215709
+F*(9776779) = 54514.10325582886 ; (big - F*(big))/2 = 4861132.448372086
+k = 1 root u = 5.910567420102742 -> 8u + (2/3)log 12 = 48.94114379401394
+k = 2 root u = 13.468333726694903 -> 8u + (2/3)log 12 = 109.40327424675122
+elementary point h=2S=logH=4: 54.598150033144236 < 16/A0 = 249.66498127118956 ; 2 log Z bound 33.656604433192
+S = 0 estimate: 44.63399315543178 ; with the 2*delta term: 48.83271520231042
+equal-budget cutoff for 27.6: 3.242924445851 ; for 2 log(10^6) = 27.631021115928547 : 3.2468020853420683

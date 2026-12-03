@@ -289,6 +289,9 @@ Dead ends get one sentence and stay in the log.
   the wrong layout (statement true, proof repaired by the referee).
 - Special loci, second report, referee's verdict (`reviews/fibrations/REVIEW-PART2.md`): no significant
   issue; the Ramanujan-line sieve re-implemented independently and extended to largest root `3.6·10^10`.
+- Gram route, parts 2 and 3, referee's verdict (`reviews/gram-cone/REVIEW-PARTS-2-3.md`): no clear defect;
+  all 227 certificates replayed with independent code. Two sentences of the README summary were wrong as
+  written (a self-contradictory quantifier and "one plane per marking") and are replaced.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

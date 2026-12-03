@@ -1,0 +1,8 @@
+PART3 s5: nine-row matrix invertible mod ELL on 227 of 227 controls; largest torsion prime used: 23
+repeated grid: D = -100353655808, packet D(3,6,7) = -13328, D/pk = 7529536 (sixth power: 1)
+  distinct marks: 3; torsion: 1
+  rows: [1, 1, 1, 76316, 76316, 76316, 76317, 76317, 76317]  [1, 1, 1, 256868, 256868, 256868, 256869, 256869, 256869]
+  rank of 9x9 height Gram (numerical): 2; max height h = 1.3327041793266566879580915869853746364
+auxiliary: on curve [1, 1, 1, 1, 1, 1, 1, 1, 1]; distinct positive abscissae: 1
+  t-height bits: [9, 8, 11, 25, 31, 35, 32, 37, 46]
+  det Gram(A,B) = 0.92534045776669694118279639269724457731; h = 5.3308167173066267518323663479414985457; mu = 0.98064941209744468581919796310277600079; h/mu = 5.4360066416650406277144058698487271028
