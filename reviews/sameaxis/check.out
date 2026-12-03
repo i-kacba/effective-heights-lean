@@ -1,0 +1,8 @@
+  ***   Warning: new maximum stack size = 256000000 (244.141 Mbytes).
+fresh cubic grid radicand=1217, D=264136942144
+counts: ["1; bad=0; h>0=0; X small=0", 516; "1; bad=0; h>0=0; X small=1", 36; "1; bad=1; h>0=0; X small=0", 1; "1; bad=1; h>0=0; X small=1", 42; "1; bad=1; h>0=1; X small=0", 14; "2: depths [0, 0]; xi differs=0", 270; "2: depths [1, 0]; xi differs=0", 3; "2: depths [1, 0]; xi differs=1", 2; "2: depths [1, 1]; xi differs=0", 70; "3: depths [0, 0]; xi differs=0", 241; "3: depths [1, 0]; xi differs=1", 4; "3: depths [1, 1]; xi differs=0", 100; "cubic axis", 18; "cubic transversal", 18; "grid cross pair", 254; "grid cross with negative entry", 156; "intrinsic pair", 91; "near D=0 sign -1", 4; "near D=0 sign 1", 4; "omega; bad=0; h>0=0; X small=0", 664; "omega; bad=0; h>0=0; X small=1", 58; "omega; bad=1; h>0=0; X small=1", 36; "omega; bad=1; h>0=1; X small=0", 58; "positive grid cross", 106; "real both deep, opposite sign", 5; "real both deep, same sign", 4; "real central", 251; "real mixed", 1; "transposed cross", 14]
+unequal-depth place incidences: 102 (both poles: 5); first [356004, 431520, 632949659, -735907355, 220147123431864025, 5, 1/3, 0, [0, 0, 0]]
+nearest |D|/H^4: 3.5732799208146659795567469708423896934012253064774820448528136529 E-18
+largest rational / cubic discrepancy: [9.655559486403076794 E-64, 6.627154457603653024 E-64]
+sample R interval: [-0.26573637853555795071698001628175931026075819349461163351600754297, 0.16722453165850277600303444057953900864233119330046164756624492477]; largest real approximation error: 0.80575357939044740876799724421338614367354791236509927274370756828
+PASS

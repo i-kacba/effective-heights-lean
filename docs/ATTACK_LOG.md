@@ -38,6 +38,22 @@ Dead ends get one sentence and stay in the log.
   rank-two (and rank-three) solutions of the model exist; no infeasibility certificate can exist. Next
   attempt: constraints the model omits (compatibility of exact relations across blocks, torsion bounds
   on Mordell curves, phase-sensitive floors), `classical/gram-cone/`.
+- Lean: Lake project with pinned Mathlib and CI; 16 kernel-checked results (packet identities, repeated
+  minimal depth at every valuation, the 512-subset classification of nine-cell patterns and its link to
+  the additive cube grid).
+- Stage 0, gap side (`stage0/gap-index/`, referee assigned): index 10 for 18 gap marks and for 27 marks
+  with the cells; six further mixed marks on `y² = x³ + 16DG²`; Albanese of the joint Kummer cover
+  isogenous to `E^50`; index 16 for the full system, so bounded height in the classical sense reaches
+  joint rank 34 there.
+- Referee report on the same-axis pairings: correct; the 9×9 Gram formula is now refereed here.
+- Dead end (`exotic/tropical/`): cubic and Hilbert symbols with rational arguments give no global
+  constraint on the local types (they cancel prime by prime; at `p ≡ 1 mod 9` the cubic symbol does not
+  see the type; any admissible type distribution on a finite support is realised by a single packet), and
+  the local Gram matrix is not a graph Laplacian or its Green operator (a negative principal minor at
+  `p = 19`). Next attempt: symbols over the Eisenstein integers for whole squares (`exotic/reciprocity/`).
+- The rank-two witness of the leading-order model was confirmed in exact arithmetic by the referee of the
+  prior report, who also identified the missing constraint: a floor for a combination with non-unit
+  Eisenstein coefficients, which forces equal marks and contradicts distinct ordinates in a row.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
