@@ -1,0 +1,10 @@
+  ***   Warning: new maximum stack size = 2000003072 (1907.352 Mbytes).
+N. boards: 126; vectors c in the box at the high formal level: 2241
+   p = 3: C = 0: 108 (v_3(Delta) = s + 1 + v_3(c_0));  C != 0: 1644 (v_3(C) = s + v_3(Delta))
+   p = 2: C = 0: 60 (v_2(Delta) = s - 2 + v_2(c_0));  C != 0: 429 (v_2(C) = s - 1 + v_2(Delta))
+X. exact local boards with a prescribed word (relation holds to the working precision):
+   good primes: C = 0: 3327 boards;  C != 0: 9668 boards   (congruences mod p^3s)
+   p = 3: C = 0: 96;  C != 0: 5076
+   p = 2: C = 0: 136;  C != 0: 5616
+   starts that did not converge (no statement): good C=0 1, good C!=0 0, p=3 0, p=2 104
+failures: 0

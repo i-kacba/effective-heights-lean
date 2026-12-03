@@ -1,0 +1,4 @@
+profiles tested: 2035
+exact leading-order model with all lattice vectors: {'feasible': 2035, 'infeasible': 0, 'undecided': 0}
+infeasible (0): []
+undecided (0): []

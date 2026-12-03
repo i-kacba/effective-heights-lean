@@ -1,0 +1,9 @@
+profiles in the table: 176213; single-axis survivors: 20349
+second list residual-74.csv.gz: 14663 profiles (columns ['left', 'middle', 'right'])
+survivors with a zero signed sum: 1689;  with a signed sum +-2: 1207;  either: 2770
+LP-feasible at leading order, old constraints only: 20349 of 20349
+LP-feasible at leading order, + empty phases C in {0, +-2}: 20349 of 20349
+LP-feasible at leading order, + 2k + K_D <= C^2 h_i: 20349 of 20349
+LP-feasible at leading order, + Hermite on index |C|: 20349 of 20349
+restricted to the second list: 14663 profiles; feasible at the four levels: 14663, 14663, 14663, 14663
+first profiles excluded at leading order (profile, sorted |C|, feasibility by level):
