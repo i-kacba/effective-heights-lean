@@ -79,6 +79,10 @@ Dead ends get one sentence and stay in the log.
   are out of its range); replaced by effective Chevalley–Weil via the free scalar action. Dead end:
   Viada's translates at index 7 or on rank-preserving quotients (the absorption condition `N > ms` fails
   on every proper quotient). Open: small classes relative to the height.
+- Rarity (`exotic/rarity/`, referee assigned): squares of marked rank ≤ 4 are `O(Z (log 2Z)^94)` among the
+  `O(Z^{4/3+ε})` grids, by short Cramer relations and a uniform bound for rational points on curves; the
+  small-class sector is thin at every rank. Next: ranks 5–8, where the relation loci are surfaces and
+  threefolds.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
