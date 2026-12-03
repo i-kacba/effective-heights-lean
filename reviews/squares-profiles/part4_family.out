@@ -1,0 +1,25 @@
+endpoint pairs of norm <= 500 with a square boundary: 62
+with 5 | c: 21
+author's excluded rows equal the 5 | c rows: True
+(1,0,7) c=5 = 5: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: []; author's pi_discs: []
+(17,0,31) c=25 = 5: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: []; author's pi_discs: []
+(47,0,79) c=65 = 5*13: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(13, 2, [])]; author's pi_discs: [(13, [], [])]
+(23,0,89) c=65 = 5*13: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(13, 2, [])]; author's pi_discs: [(13, [], [])]
+(71,0,97) c=85 = 5*17: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(17, 4, [])]; author's pi_discs: [(17, [], [])]
+(41,0,113) c=85 = 5*17: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(17, 4, [])]; author's pi_discs: [(17, [], [])]
+(73,0,161) c=125 = 5: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: []; author's pi_discs: []
+(127,0,161) c=145 = 5*29: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(29, 2, [])]; author's pi_discs: [(29, [5, 24], [])]
+(119,0,167) c=145 = 5*29: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(29, 2, [])]; author's pi_discs: [(29, [5, 24], [])]
+(119,0,233) c=185 = 5*37: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(37, 2, [])]; author's pi_discs: [(37, [10, 27], [])]
+(49,0,257) c=185 = 5*37: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(37, 2, [])]; author's pi_discs: [(37, [10, 27], [])]
+(103,0,271) c=205 = 5*41: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(41, 6, [])]; author's pi_discs: [(41, [], [])]
+(241,0,287) c=265 = 5*53: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(53, 2, [])]; author's pi_discs: [(53, [10, 43], [])]
+(23,0,289) c=205 = 5*41: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(41, 6, [])]; author's pi_discs: [(41, [], [])]
+(151,0,343) c=265 = 5*53: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(53, 2, [])]; author's pi_discs: [(53, [10, 43], [])]
+(287,0,359) c=325 = 5*13: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(13, 2, [])]; author's pi_discs: [(13, [], [])]
+(337,0,391) c=365 = 5*73: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(73, 6, [])]; author's pi_discs: [(73, [36, 37], [])]
+(137,0,409) c=305 = 5*61: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(61, 2, [])]; author's pi_discs: [(61, [], [])]
+(17,0,431) c=305 = 5*61: dyadic unit eps=1; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(61, 2, [])]; author's pi_discs: [(61, [], [])]
+(281,0,433) c=365 = 5*73: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(73, 4, [])]; author's pi_discs: [(73, [36, 37], [])]
+(49,0,457) c=325 = 5*13: dyadic unit eps=0; extra primes [p, admissible discs, discs with d^2 = 1+-2i]: [(13, 2, [])]; author's pi_discs: [(13, [], [])]
+all 21: no admissible disc meets d^2 = 1 +- 2i at an extra prime

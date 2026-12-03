@@ -1,0 +1,11 @@
+OK   reversed psi_5 in T = 1/x^2: factor degrees over Q(i) [1, 1, 4]
+OK   the two linear factors are T - (1 +- 2i): roots [2*w + 1, -2*w + 1]
+OK   psi_5 vanishes at x^2 = 1/(1+2i) and at x^2 = 1/(1-2i)
+OK   (17,0,31): factor degrees of U +- iV over Q(i) [1, 1, 5, 5, 25, 25, 125, 125] (CM prediction [1, 1, 5, 5, 25, 25, 125, 125])
+OK   (17,0,31): T - pi divides the chosen conjugate; degree 312; norm of F'(pi) has prime support [2, 5]
+     (778 ms)
+OK   (7,0,17): factor degrees of U +- iV over Q(i) [3, 3, 39, 39] (CM prediction [3, 3, 39, 39])
+     (55 ms)
+OK   (7,0,23): factor degrees of U +- iV over Q(i) [4, 4, 68, 68] (CM prediction [4, 4, 68, 68])
+     (169 ms)
+part4_family.gp: all checks passed

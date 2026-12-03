@@ -1,0 +1,5 @@
+OK   adjacent (0,5,1): U + sqrt2 V has degree 6 and 1 irreducible factor(s) over Q(sqrt2)
+OK   adjacent (0,5,7): U + sqrt2 V has degree 18 and 1 irreducible factor(s) over Q(sqrt2)
+OK   adjacent (0,13,7): U + sqrt2 V has degree 54 and 1 irreducible factor(s) over Q(sqrt2)
+OK   adjacent (0,29,1): U + sqrt2 V has degree 210 and 1 irreducible factor(s) over Q(sqrt2)
+part4_adjacent.gp: all checks passed

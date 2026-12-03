@@ -1,0 +1,37 @@
+OK   f13 divides the reversed psi_13 (in T = 1/x^2) over Q(i)
+OK   f17 divides the reversed psi_17 (in T = 1/x^2) over Q(i)
+OK   norm 13 direct: elltors order 1; gcd of #E(F_v) at good split primes v | p <= 100: 1
+OK   norm 13 reciprocal: elltors order 1; gcd of #E(F_v) at good split primes v | p <= 100: 1
+OK   norm 17 direct: elltors order 2; gcd of #E(F_v) at good split primes v | p <= 100: 2
+OK   norm 17 reciprocal: elltors order 2; gcd of #E(F_v) at good split primes v | p <= 100: 2
+     norm 13 direct: conductor norm 21632, root number -1
+     norm 13 reciprocal: conductor norm 21632, root number 1
+     norm 17 direct: conductor norm 36992, root number -1
+     norm 17 reciprocal: conductor norm 36992, root number 1
+OK   norm 13 direct: g(0) = 1, (0, c3) lies on the cubic model, same j as the invariant Jacobian, torsion 1, so (0, c3) has infinite order
+OK   norm 13 reciprocal: g(0) = 1, (0, c3) lies on the cubic model, same j as the invariant Jacobian, torsion 1, so (0, c3) has infinite order
+OK   norm 17 direct: the report's model y^2 = x(x^2 + A x + B) is isomorphic over Q(i) to the invariant Jacobian (equal j, untwisted)
+     norm 17 direct, isogeny with (A,B) = [-15*w - 8, 47*w - 52]:
+        class 1: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(0, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class w - 4: global witness [M,e] = [Mod(0, w^2 + 1), Mod(-5, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class w: global witness [M,e] = [Mod(-4*w - 4, w^2 + 1), Mod(2*w + 2, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class -4*w - 1: global witness [M,e] = [Mod(-3*w - 5, w^2 + 1), Mod(2*w - 2, w^2 + 1)], locally soluble at 2 and above 17: 1
+     norm 17 direct, isogeny with (A,B) = [30*w + 16, 52*w + 47]:
+        class 1: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(0, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class w - 4: global witness [M,e] = -, locally soluble at 2 and above 17: 0
+        class w: global witness [M,e] = -, locally soluble at 2 and above 17: 0
+        class -4*w - 1: global witness [M,e] = [Mod(0, w^2 + 1), Mod(-5, w^2 + 1)], locally soluble at 2 and above 17: 1
+OK   norm 17 direct: 2-isogeny descent over Q(i): rank between 1 and 1
+OK   norm 17 reciprocal: the report's model y^2 = x(x^2 + A x + B) is isomorphic over Q(i) to the invariant Jacobian (equal j, untwisted)
+     norm 17 reciprocal, isogeny with (A,B) = [w - 4, -w + 4]:
+        class 1: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(0, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class w - 4: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(5*w - 5, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class w: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(5*w - 5, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class -4*w - 1: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(5*w - 5, w^2 + 1)], locally soluble at 2 and above 17: 1
+     norm 17 reciprocal, isogeny with (A,B) = [-2*w + 8, -4*w - 1]:
+        class 1: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(w - 3, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class w - 4: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(5*w + 5, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class w: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(3*w - 1, w^2 + 1)], locally soluble at 2 and above 17: 1
+        class -4*w - 1: global witness [M,e] = [Mod(-5*w - 5, w^2 + 1), Mod(4*w - 3, w^2 + 1)], locally soluble at 2 and above 17: 1
+OK   norm 17 reciprocal: 2-isogeny descent over Q(i): rank between 2 and 2
+part4_elliptic.gp: all checks passed

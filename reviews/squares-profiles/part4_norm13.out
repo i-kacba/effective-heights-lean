@@ -1,0 +1,13 @@
+OK   f13 is irreducible over Q(i) (no root in K)
+     L: degree 6, signature [0, 3], |disc| support [2, 13]
+OK   class number of L is 1
+OK   bnfcertify(L) = 1 (class group and units unconditional)
+     prime of K over 2 (f = 1): primes of L above it with [e, f_rel] = [[1, 3]]
+OK     exactly one prime of L above it, with odd relative residue degree
+     prime of K over 13 (f = 1): primes of L above it with [e, f_rel] = [[1, 3]]
+OK     exactly one prime of L above it, with odd relative residue degree
+     prime of K over 13 (f = 1): primes of L above it with [e, f_rel] = [[3, 1]]
+OK     exactly one prime of L above it, with odd relative residue degree
+     unit rank 2, torsion of order 4
+OK   units of L modulo squares: dimension 3; the subspace with square norm in K has dimension 2 (hence 2-Selmer dimension, and the rank of each norm-13 curve, at most 2)
+part4_norm13.gp: all checks passed
