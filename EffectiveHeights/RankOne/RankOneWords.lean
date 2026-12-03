@@ -98,7 +98,7 @@ theorem mixed_mem_wordTable {a b c : ℤ} (ha : 1 ≤ a) (hab : a ≤ b) (hc : c
   apply List.mem_flatMap.mpr
   use a, mem_ints_iff.mpr ⟨ha, by omega⟩
   unfold row
-  rw [if_pos ha9]
+  rw [ite_eq_left ha9]
   apply List.mem_append_right
   apply List.mem_flatMap.mpr
   use b, mem_ints_iff.mpr ⟨by omega, by omega⟩

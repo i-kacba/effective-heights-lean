@@ -14,7 +14,7 @@ theorem rationalHeight_div_int (a b : ℤ) (hb : b ≠ 0) :
   have hg : b.gcd a ∣ a.natAbs := Nat.gcd_dvd_right _ _
   have hd : b.gcd a ∣ b.natAbs := Nat.gcd_dvd_left _ _
   have hgs : ((b.gcd a : ℕ) : ℤ) ∣ b.sign*a := dvd_mul_of_dvd_right (Int.gcd_dvd_right b a) _
-  rw [← Rat.divInt_eq_div,rationalHeight, Rat.num_divInt,Rat.den_divInt,if_neg hb,
+  rw [← Rat.divInt_eq_div,rationalHeight, Rat.num_divInt,Rat.den_divInt,ite_eq_right hb,
     Int.natAbs_ediv_of_dvd hgs, Int.natAbs_mul,Int.natAbs_sign_of_ne_zero hb,one_mul,
     Int.natAbs_natCast, Int.gcd_comm a b]
   rcases le_total a.natAbs b.natAbs with ha | hb

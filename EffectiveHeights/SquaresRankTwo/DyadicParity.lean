@@ -16,7 +16,7 @@ open WeierstrassCurve.Affine
 local instance factPrimeTwo : Fact (Nat.Prime 2) := ⟨by decide⟩
 
 /-- The subring of rationals integral at two. -/
-abbrev DyadicIntegers := (Rat.padicValuation 2).valuationSubring
+noncomputable abbrev DyadicIntegers := (Rat.padicValuation 2).valuationSubring
 
 local notation "R₂" => DyadicIntegers
 local notation "red" => IsLocalRing.residue R₂

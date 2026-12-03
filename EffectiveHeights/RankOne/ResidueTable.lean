@@ -178,7 +178,7 @@ theorem shiftedY_ordinate {p order : ℕ} [Fact p.Prime] {r kmod : ℤ} {ys : Ar
     have he : shiftedY order p ys (n,j) = if v = -1 then -1 else (-v) % (p : ℤ) := by
       simp [shiftedY,hn',d,hv]
     have hvn : v ≠ -1 := fun hz => hY (by simp [he,hz])
-    rw [he,if_neg hvn,ZMod.intCast_mod,Int.cast_neg]
+    rw [he,ite_eq_right hvn,ZMod.intCast_mod,Int.cast_neg]
     have hv'' := (hv'.resolve_left (fun h => hvn h.1)).2
     rw [hna] at hv''
     have ht := torsion_seed_order ho g h₂ hk

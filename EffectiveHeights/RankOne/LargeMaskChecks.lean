@@ -64,13 +64,13 @@ private theorem three_stages : ∀ i : Fin 13, StageMaskChecked 3 (sieveStage 3 
 theorem order_two_masks_proved : MaskChecks 2 packedTwo := by
   apply covers_stages
   intro i
-  simpa only [sieveStage,if_true,if_pos (show (2 : ℕ) = 2 from rfl),Array.getElem?_eq_getElem i.isLt,Option.getD_some] using
+  simpa only [sieveStage,ite_true,ite_eq_left (show (2 : ℕ) = 2 from rfl),Array.getElem?_eq_getElem i.isLt,Option.getD_some] using
     two_stages ⟨i.val,i.isLt⟩
 
 theorem order_three_masks_proved : MaskChecks 3 packedThree := by
   apply covers_stages
   intro i
-  simpa only [sieveStage,if_neg (by decide : (3 : ℕ) ≠ 2),
+  simpa only [sieveStage,ite_eq_right (by decide : (3 : ℕ) ≠ 2),
     Array.getElem?_eq_getElem i.isLt,Option.getD_some] using
     three_stages ⟨i.val,i.isLt⟩
 

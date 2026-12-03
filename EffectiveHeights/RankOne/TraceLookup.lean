@@ -50,7 +50,7 @@ theorem traceLookup_eq {p : ℕ} (hp : 0 < p) (hinv : inverseCheck p = true)
     ring
   apply Bool.eq_iff_iff.mpr
   by_cases hs : s = 0
-  · rw [if_pos hs]
+  · rw [ite_eq_left hs]
     simp only [beq_iff_eq,int_emod_zero,htrace,hs,Int.cast_zero,zero_mul,zero_add]
   · have hs₀ : 0 ≤ s := Int.emod_nonneg _ (by omega)
     have hsp : s < (p : ℤ) := Int.emod_lt_of_pos _ (by omega)
@@ -63,7 +63,7 @@ theorem traceLookup_eq {p : ℕ} (hp : 0 < p) (hinv : inverseCheck p = true)
       exact_mod_cast hstep'
     have hunit : (s : ZMod p) * (s : ZMod p)^(p-2) = 1 := by
       simpa [ZMod.intCast_mod] using congrArg (fun z : ℤ => (z : ZMod p)) hint
-    rw [if_neg hs]
+    rw [ite_eq_right hs]
     simp only [beq_iff_eq,← ZMod.intCast_eq_intCast_iff',int_emod_zero,htrace,
       Int.cast_mul,Int.cast_neg,Int.cast_pow]
     constructor

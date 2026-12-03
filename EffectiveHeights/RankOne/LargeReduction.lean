@@ -35,13 +35,13 @@ private theorem coefficient_residue {p order : ℕ} [Fact p.Prime]
   have hu := ht.plus h₁
   have hc : kmod = (t*t*(t+1)^3) % (p : ℤ) := by
     by_cases ho : order = 2
-    · simp only [ordinateTable,if_pos ho] at htable
-      simp only [t,if_pos ho]
+    · simp only [ordinateTable,ite_eq_left ho] at htable
+      simp only [t,ite_eq_left ho]
       split at htable
       · cases htable
       · exact (Prod.mk.inj (Option.some.inj htable)).1.symm
-    · simp only [ordinateTable,if_neg ho] at htable
-      simp only [t,if_neg ho]
+    · simp only [ordinateTable,ite_eq_right ho] at htable
+      simp only [t,ite_eq_right ho]
       split at htable
       · cases htable
       · exact (Prod.mk.inj (Option.some.inj htable)).1.symm
@@ -152,7 +152,7 @@ theorem normalized_key_mem {order : ℕ} {L : Line} {P : CyclicPresentation L}
   apply List.mem_flatMap.mpr
   refine ⟨N.offsetIndex 1,List.mem_range.mpr (N.offsetIndex_lt 1),?_⟩
   apply List.mem_filterMap.mpr
-  exact ⟨N.offsetIndex 2,List.mem_range.mpr (N.offsetIndex_lt 2),if_neg hn⟩
+  exact ⟨N.offsetIndex 2,List.mem_range.mpr (N.offsetIndex_lt 2),ite_eq_right hn⟩
 
 /-- The box bound on the rational torsion parameter gives membership in the
 enumerated parameter list. Regularity removes all the omitted parameters. -/

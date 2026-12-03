@@ -1,5 +1,7 @@
 # Formal results
 
+The library pins Lean, Mathlib and Tau Ceti at `v4.36.0`.
+
 Run `lake exe cache get` to fetch the pinned Mathlib cache, then run `scripts/check.sh`.
 Run `scripts/check.sh --update` after changing the list or its axiom dependencies.
 
@@ -230,6 +232,7 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.Squares22.Board.relation_even` | Every exact relation among the three marks of a primitive oriented square board has even coefficient sum. | Lean-verified | — |
 | `EffectiveHeights.Squares22.no_board_22_short_kernel` | The centre floor through 64 and norm-two obstruction exclude primitive boards with both marked ranks equal to two. | Lean-verified modulo named hypotheses | `ShortRowHeightInput Board.Rank22`, an exact primitive row of norm at most two on the first axis for each such board with central root at least 24. |
 | `EffectiveHeights.Squares22.no_board_rank_at_most_two_short_kernel` | The same obstruction excludes primitive boards with both marked ranks at most two given the short-row input on that sector. | Lean-verified modulo named hypotheses | `ShortRowHeightInput (fun B => B.axisRank ≤ 2 ∧ B.transpose.axisRank ≤ 2)`. |
+| `EffectiveHeights.Squares22.congruent_canonical_height` | On `y² = x³ − d²x` over ℚ with `d ≠ 0`, half of Tau Ceti's canonical height is the limit of `h(x(2ⁿP))/(2·4ⁿ)` with `h(x) = log max(\|num x\|, den x)`, is a `ℤ`-quadratic form, and vanishes exactly on torsion points. | Lean-verified | — |
 | `EffectiveHeights.Squares22.normalizedAbscissa_double_cross` | Homogeneous duplication calculates the normalized abscissa on the congruent-number curve, including infinity. | Lean-verified | — |
 | `EffectiveHeights.Squares22.normalizedAbscissa_double_factor` | The homogeneous doubling forms reduce by the exact gcd, with the denominator sign adjustment. | Lean-verified | — |
 | `EffectiveHeights.Squares22.normalizedAbscissa_double_parity` | A doubled point has odd normalized numerator and even denominator. | Lean-verified | — |

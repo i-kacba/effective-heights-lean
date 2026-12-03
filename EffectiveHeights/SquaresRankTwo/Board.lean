@@ -1,7 +1,7 @@
 module
 
 public import Mathlib.Data.Int.GCD
-public import Mathlib.Data.Real.Basic
+public import Mathlib.Basic.Real.Basic
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.RingTheory.Coprime.Lemmas
 import Mathlib.Tactic.FinCases
@@ -83,7 +83,7 @@ theorem crossing_product {m D S : ℤ} (hD : 0 < D) (hS : 0 < S) (hm : D + S < m
     simp only [cell, middle] at hmc ⊢
     nlinarith only [hprod, hmc]
   fin_cases i <;> fin_cases j
-  all_goals first | exact hpositive (by decide) | skip
+  all_goals try exact hpositive (by decide)
   all_goals norm_num [cell, middle, offset]
   all_goals nlinarith only [mul_pos (show 0 < m by omega) (show 0 < m - D - S by omega),
       mul_pos hD (show 0 < m - S by omega), mul_pos hS (show 0 < m - D by omega)]

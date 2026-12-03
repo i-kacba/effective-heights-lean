@@ -2,7 +2,7 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 import Mathlib.Algebra.Field.ZMod
-public import Mathlib.Data.Real.Basic
+public import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith

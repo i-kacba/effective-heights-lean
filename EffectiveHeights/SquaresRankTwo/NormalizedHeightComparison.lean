@@ -9,7 +9,7 @@ open scoped Topology
 
 private theorem log_abscissaSize_some {d x y : ℚ} (h : (congruentCurve d).Nonsingular x y) :
     Real.log (abscissaSize (.some x y h)) = rationalLogHeight (x/d) := by
-  simp only [abscissaSize, normalizedAbscissa, if_neg (some_ne_zero h), xRep_some,
+  simp only [abscissaSize, normalizedAbscissa, ite_eq_right (some_ne_zero h), xRep_some,
     Matrix.cons_val_zero, rationalLogHeight]
 
 /-- Normalizing the abscissa changes the logarithmic height by a bounded amount

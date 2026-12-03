@@ -231,7 +231,7 @@ theorem pointOrdinate_add_flex {k x y m : ℚ} (hk : k ≠ 0) (hm : m^2 = k)
   rw [WeierstrassCurve.Affine.Point.add_of_X_ne hx]
   simp only [pointOrdinate, WeierstrassCurve.Affine.addY, WeierstrassCurve.Affine.negAddY,
     WeierstrassCurve.Affine.negY, WeierstrassCurve.Affine.addX, WeierstrassCurve.Affine.slope,
-    if_neg hx, mordell, mul_zero, zero_mul, add_zero, sub_zero, Option.some.injEq]
+    ite_eq_right hx, mordell, mul_zero, zero_mul, add_zero, sub_zero, Option.some.injEq]
   convert flex_secant_ordinate hx hp hc using 1; ring
 
 

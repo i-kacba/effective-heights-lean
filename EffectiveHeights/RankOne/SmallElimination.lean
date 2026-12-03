@@ -76,7 +76,7 @@ private theorem offsets_in_choices {order : ℕ} (J : Fin 3 → ℕ)
   apply List.mem_flatMap.mpr
   refine ⟨J 1,List.mem_range.mpr (hJ 1),?_⟩
   apply List.mem_filterMap.mpr
-  exact ⟨J 2,List.mem_range.mpr (hJ 2),if_neg hne'⟩
+  exact ⟨J 2,List.mem_range.mpr (hJ 2),ite_eq_right hne'⟩
 
 theorem avoid_roots {order : ℕ} (hm : order=2 ∨ order=3) {q : ℚ}
     (ht : parameterValue order q ≠ 0) (h1 : parameterValue order q+1 ≠ 0)
@@ -85,12 +85,12 @@ theorem avoid_roots {order : ℕ} (hm : order=2 ∨ order=3) {q : ℚ}
   intro r hr hq
   subst q
   rcases hm with rfl | rfl
-  · simp only [allowed,if_true,Bool.or_eq_true,beq_iff_eq] at hr
+  · simp only [allowed,ite_true,Bool.or_eq_true,beq_iff_eq] at hr
     rcases hr with (hr|hr)|hr
     · exact h1 (by norm_num [parameterValue,hr])
     · exact ht (by norm_num [parameterValue,hr])
     · exact h8 (by norm_num [parameterValue,hr])
-  · simp only [allowed,if_neg (by decide : (3:ℕ)≠2),Bool.or_eq_true,beq_iff_eq] at hr
+  · simp only [allowed,ite_eq_right (by decide : (3:ℕ)≠2),Bool.or_eq_true,beq_iff_eq] at hr
     rcases hr with (((hr|hr)|hr)|hr)|hr
     · exact h8 (by norm_num [parameterValue,hr])
     · exact ht (by norm_num [parameterValue,hr])
@@ -265,15 +265,15 @@ theorem normalize_three {L : Line} (P : CyclicPresentation L)
     by_cases h : P.offset i=0
     · simp [threeOffset,J,h]
     · by_cases h' : P.offset i=shortPoint L.k hk 0 m (by simpa using hm)
-      · rw [show J i = 1 by simp only [J,if_neg h,if_pos h']]
+      · rw [show J i = 1 by simp only [J,ite_eq_right h,ite_eq_left h']]
         exact h'
-      · rw [show J i = 2 by simp only [J,if_neg h,if_neg h']]
+      · rw [show J i = 2 by simp only [J,ite_eq_right h,ite_eq_right h']]
         exact ((hT i).resolve_left h).resolve_left h'
   have hne : ∃ i, J i ≠ 0 := by
     obtain ⟨i,hi⟩ := hshift
     refine ⟨i,?_⟩
     unfold J
-    rw [if_neg hi]
+    rw [ite_eq_right hi]
     split <;> decide
   cases hG : P.generator with
   | zero => exact (P.generator_nontorsion ⟨1,by decide,by rw [one_nsmul,hG];rfl⟩).elim

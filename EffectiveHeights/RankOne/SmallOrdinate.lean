@@ -89,12 +89,12 @@ private theorem indexWord_complete {n : ℤ} (h0 : n ≠ 0) (hn : n.natAbs ≤ 6
   · have hi : (n+6).toNat < 12 := by omega
     refine ⟨⟨(n+6).toNat,hi⟩,?_⟩
     change (if (n+6).toNat < 6 then ((n+6).toNat : ℤ)-6 else ((n+6).toNat : ℤ)-5) = n
-    rw [if_pos (by omega)]
+    rw [ite_eq_left (by omega)]
     omega
   · have hi : (n+5).toNat < 12 := by omega
     refine ⟨⟨(n+5).toNat,hi⟩,?_⟩
     change (if (n+5).toNat < 6 then ((n+5).toNat : ℤ)-6 else ((n+5).toNat : ℤ)-5) = n
-    rw [if_neg (by omega)]
+    rw [ite_eq_right (by omega)]
     omega
 
 theorem ordinateChecked {order : ℕ} (hm : order = 2 ∨ order = 3)
@@ -172,12 +172,12 @@ theorem ordinate_specializes {order : ℕ} (hm : order=2 ∨ order=3) {n : ℤ} 
     · have hreg' := hreg hj0
       rw [hx,hy] at hreg'
       by_cases h2 : order=2
-      · rw [if_pos h2] at hreg'
+      · rw [ite_eq_left h2] at hreg'
         subst order
         have hcase := raw_order_two X DX Y DY (twoAbscissa q) hB hD hreg'
         simpa [rawOrdinate,he,hj0,translate,normalizedAbscissa,normalizedOrdinate,
           twoAbscissa,t,X,DX,Y,DY,PureFactors.evalRat] using hcase
-      · rw [if_neg h2] at hreg'
+      · rw [ite_eq_right h2] at hreg'
         have h3 := hm.resolve_left h2
         subst order
         have hcase := raw_order_three Y DY (flexOrdinate q j) hD hreg'

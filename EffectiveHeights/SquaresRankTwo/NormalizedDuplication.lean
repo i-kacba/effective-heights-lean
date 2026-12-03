@@ -24,7 +24,7 @@ theorem normalizedAbscissa_coprime {d : ℚ} (P : (congruentCurve d).Point) :
     Int.gcd (normalizedAbscissa P).1 (normalizedAbscissa P).2 = 1 := by
   by_cases h : P = 0
   · simp [h]
-  · simp only [normalizedAbscissa, if_neg h]
+  · simp only [normalizedAbscissa, ite_eq_right h]
     exact (P.xRep 0 / d).reduced.gcd_eq_one
 
 /-- The sum and difference of the two duplication forms are squares. -/
@@ -93,7 +93,7 @@ theorem normalizedAbscissa_double_cross {d : ℚ} (hd : d ≠ 0)
     let q := x/d
     have hp : normalizedAbscissa P = (q.num, (q.den : ℤ)) := by
       change (if P = 0 then (1,0) else ((P.xRep 0/d).num, ((P.xRep 0/d).den : ℤ))) = _
-      rw [if_neg (some_ne_zero h)]
+      rw [ite_eq_right (some_ne_zero h)]
       rfl
     have hx : (q.num : ℚ) * d = (q.den : ℚ) * x := by
       have hden : (q.den : ℚ) ≠ 0 := by exact_mod_cast q.den_ne_zero
@@ -285,10 +285,10 @@ theorem normalizedDoublingOrbit_uncancelled {d : ℚ} (hd : d ≠ 0)
   cases i with
   | zero =>
     rw [pow_zero, one_nsmul, duplicationCancellation_eq,
-      if_neg (fun h => (Int.not_even_iff_odd.mpr h.2) hP)]
+      ite_eq_right (fun h => (Int.not_even_iff_odd.mpr h.2) hP)]
   | succ i =>
     rw [doubleIter_succ]
     have he := (normalizedAbscissa_double_parity hd ((2^i : ℕ) • P)).2
-    rw [duplicationCancellation_eq, if_neg (fun h => (Int.not_even_iff_odd.mpr h.2) he)]
+    rw [duplicationCancellation_eq, ite_eq_right (fun h => (Int.not_even_iff_odd.mpr h.2) he)]
 
 end EffectiveHeights.Squares22

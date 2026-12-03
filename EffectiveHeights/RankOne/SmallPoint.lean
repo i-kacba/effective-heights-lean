@@ -122,7 +122,7 @@ theorem scale_two_point {q e X Y k : ℚ} {x y : ℚ} (S : Scaling 2 q x y k)
     have hor : ordinate (shortPoint k hk X Y hXY + twoOffset hk e he j) =
         -3*e^2*Y/(X-e)^2 := by
       unfold twoOffset
-      rw [if_neg hj]
+      rw [ite_eq_right hj]
       unfold ordinate
       change ((coordinates (shortPoint k hk X Y hXY + shortPoint k hk e 0 hEq)).map Prod.snd).getD 0 = _
       rw [show coordinates (shortPoint k hk X Y hXY + shortPoint k hk e 0 hEq) = _ from hON]

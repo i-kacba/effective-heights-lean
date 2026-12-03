@@ -1,6 +1,6 @@
 import EffectiveHeights.SemiMagic
 import Mathlib.Algebra.Polynomial.SpecificDegree
-import Mathlib.Data.Complex.Basic
+import Mathlib.Basic.Complex.Basic
 import Mathlib.FieldTheory.Minpoly.Field
 import Mathlib.NumberTheory.FLT.Three
 import Mathlib.Tactic.ComputeDegree
@@ -35,7 +35,7 @@ private theorem cubic_has_rational_root (U V : ℚ) (s : ℂ)
   let f : ℚ[X] := X ^ 3 - C V
   let g : ℚ[X] := C (rulingQuadratic V) * X ^ 2 + C (rulingLinear V) * X + C (rulingConstant U V)
   have fmonic : f.Monic := monic_X_pow_sub_C _ (by decide)
-  have fdegree : f.natDegree = 3 := natDegree_X_pow_sub_C
+  have fdegree : f.natDegree = 3 := natDegree_X_pow_sub_C _
   have gne : g ≠ 0 := by
     intro h
     have h₁ := congrArg (fun p : ℚ[X] => p.coeff 1) h
