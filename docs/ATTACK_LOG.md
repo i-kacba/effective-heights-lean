@@ -394,6 +394,7 @@ Dead ends get one sentence and stay in the log.
 - Cubes, rank two, uniform model (unrefereed). Dead end: the leading Gram and metric constraints alone are feasible at rank two with unbounded q/mu (exact rational family), so no certificate on that system can prove the theorem; arithmetic word constraints are needed. New: an exact depth identity through the 1 - omega isogeny.
 - Special set addendum (eight-line degree test) refereed: no significant issues. The special-set track is closed here.
 - Squares, sector (2,3), part 2 (unrefereed): rank one excluded on either axis from the Gram inequalities alone; relation bound 0.652 log e + 0.226. Dead end: local tests at any fixed finite set of primes cannot exclude the two-support profiles (0,q,1) (explicit family on E_4896); what remains is one explicit curve per two-support profile and arguments coupling all places.
+- Squares, profile family (unrefereed): strengthened sieve leaves 14,663 profiles of norm at most 74 (three at norm five). Dead end: single-prime local tests of any depth cannot exclude any residual profile (certified good-prime families); a Pell subfamily has local mixed-rank points at every completion.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
