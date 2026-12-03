@@ -1,0 +1,99 @@
+LIB "normal.lib";
+
+// Set genusLevel to 2 or 3 before loading this file to run that genus only.
+if (!defined(genusLevel)) { int genusLevel=1; }
+
+ring P=(0,w),(a,b,c),dp;
+minpoly=w^2+w+1;
+
+proc frac(poly n,poly d)
+{
+    poly common=gcd(n,d);
+    return(list(n/common,d/common));
+}
+proc plus(list a1,list a2)
+{
+    return(frac(a1[1]*a2[2]+a2[1]*a1[2],a1[2]*a2[2]));
+}
+proc times(list a1,list a2)
+{
+    return(frac(a1[1]*a2[1],a1[2]*a2[2]));
+}
+proc minus(list a1,list a2)
+{
+    return(plus(a1,list(-a2[1],a2[2])));
+}
+proc ratio(list a1,list a2)
+{
+    return(times(a1,list(a2[2],a2[1])));
+}
+proc addPoints(list P1,list P2)
+{
+    list slope=ratio(minus(P2[2],P1[2]),minus(P2[1],P1[1]));
+    list abscissa=minus(minus(times(slope,slope),P1[1]),P2[1]);
+    return(list(abscissa,minus(times(slope,minus(P1[1],abscissa)),P1[2])));
+}
+proc packetMark(poly u,poly v,poly z)
+{
+    return(list(list(4*v*z,1),list(4*(u^3-v^3-z^3),1)));
+}
+proc nonboundary(poly f)
+{
+    list factors=factorize(f);
+    ideal parts=factors[1];
+    poly D=(a^3-b^3-c^3)^2-4*b^3*c^3;
+    int total=0;
+    poly result;
+    for (int i=1;i<=size(parts);i++)
+    {
+        if (deg(parts[i])>0 && deg(gcd(parts[i],a*b*c*D))==0)
+        {
+            total++;
+            result=parts[i];
+        }
+    }
+    if (total!=1) { ERROR("expected one nonboundary factor"); }
+    return(result/leadcoef(result));
+}
+
+list Pa=packetMark(a,b,c);
+list Pb=packetMark(b,a,c);
+list Pc=packetMark(c,a,b);
+list part=addPoints(Pa,Pb);
+list piPc=addPoints(Pc,list(list(w*Pc[1][1],1),list(-Pc[2][1],1)));
+list piBarPc=addPoints(Pc,list(list(w^2*Pc[1][1],1),list(-Pc[2][1],1)));
+list word=addPoints(part,list(piPc[1],list(-piPc[2][1],piPc[2][2])));
+list conjugate=addPoints(part,list(piBarPc[1],list(-piBarPc[2][1],piBarPc[2][2])));
+list inputs=word[1][2],word[2][1],word[1][1];
+list conjugates=conjugate[1][2],conjugate[2][1],conjugate[1][1];
+
+ring Q=0,(a,b,c),dp;
+poly rationalCurve;
+int numberOfComponents,gUnion;
+intvec expectedDegree=4,15,10;
+string definition;
+setring P;
+poly f,g;
+for (int i=1;i<=3;i++)
+{
+    setring P;
+    f=nonboundary(inputs[i]);
+    print("case "+string(i)+", degree "+string(deg(f)));
+    if (deg(f)!=expectedDegree[i]) { ERROR("unexpected nonboundary degree"); }
+    if (genusLevel==i)
+    {
+        g=nonboundary(conjugates[i]);
+        numberOfComponents=1;
+        definition="rationalCurve="+string(f)+";";
+        if (f!=g)
+        {
+            numberOfComponents=2;
+            definition="rationalCurve="+string(f*g)+";";
+        }
+        setring Q;
+        execute(definition);
+        gUnion=genus(ideal(rationalCurve));
+        print("geometric genus: "+string((gUnion+numberOfComponents-1) div numberOfComponents));
+    }
+}
+quit;
