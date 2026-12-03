@@ -1,0 +1,348 @@
+rank counts {0: 247, 1: 308, 2: 53}; maximum index squared bounds {1: Fraction(217987, 1840), 2: Fraction(4016221, 43200)}
+OEIS A006991: 361 positive-rank classes agree
+Cremona allcurves: 19 classes agree, rank-two [34]
+
+radius 3 primes 1009 classes 53
+class 34 labels 24 poles 0 stages 7 exact 0
+class 41 labels 24 poles 0 stages 8 exact 0
+class 65 labels 24 poles 0 stages 7 exact 0
+class 137 labels 24 poles 1 stages 33 exact 0
+class 138 labels 24 poles 0 stages 4 exact 0
+class 145 labels 24 poles 0 stages 5 exact 0
+class 154 labels 24 poles 0 stages 7 exact 0
+class 161 labels 24 poles 0 stages 6 exact 0
+class 194 labels 24 poles 0 stages 7 exact 0
+class 210 labels 24 poles 0 stages 4 exact 0
+class 219 labels 24 poles 0 stages 7 exact 0
+class 226 labels 24 poles 0 stages 8 exact 0
+class 257 labels 24 poles 0 stages 5 exact 0
+class 265 labels 24 poles 0 stages 6 exact 0
+class 291 labels 24 poles 0 stages 6 exact 0
+class 299 labels 24 poles 0 stages 3 exact 0
+class 313 labels 24 poles 2 stages 120 exact 0
+class 323 labels 24 poles 0 stages 4 exact 0
+class 330 labels 24 poles 0 stages 4 exact 0
+class 353 labels 24 poles 0 stages 2 exact 0
+class 371 labels 24 poles 0 stages 7 exact 0
+class 386 labels 24 poles 0 stages 7 exact 0
+class 395 labels 24 poles 0 stages 8 exact 0
+class 410 labels 24 poles 1 stages 41 exact 0
+class 426 labels 24 poles 0 stages 9 exact 0
+class 434 labels 24 poles 1 stages 7 exact 0
+class 442 labels 24 poles 0 stages 8 exact 0
+class 457 labels 24 poles 0 stages 6 exact 0
+class 465 labels 24 poles 0 stages 6 exact 0
+class 505 labels 24 poles 1 stages 45 exact 0
+class 514 labels 24 poles 0 stages 8 exact 0
+class 546 labels 24 poles 0 stages 12 exact 0
+class 561 labels 24 poles 0 stages 10 exact 0
+class 602 labels 24 poles 0 stages 2 exact 0
+class 609 labels 24 poles 0 stages 8 exact 0
+class 651 labels 24 poles 0 stages 8 exact 0
+class 658 labels 24 poles 0 stages 9 exact 0
+class 674 labels 24 poles 0 stages 4 exact 0
+class 689 labels 24 poles 0 stages 27 exact 0
+class 721 labels 24 poles 0 stages 6 exact 0
+class 723 labels 24 poles 0 stages 9 exact 0
+class 731 labels 24 poles 1 stages 75 exact 0
+class 761 labels 24 poles 0 stages 2 exact 0
+class 777 labels 24 poles 0 stages 8 exact 0
+class 793 labels 24 poles 0 stages 11 exact 0
+class 866 labels 24 poles 0 stages 8 exact 0
+class 889 labels 24 poles 1 stages 22 exact 0
+class 890 labels 24 poles 0 stages 10 exact 0
+class 905 labels 24 poles 0 stages 4 exact 0
+class 915 labels 24 poles 0 stages 6 exact 0
+class 985 labels 24 poles 0 stages 8 exact 0
+class 987 labels 24 poles 0 stages 9 exact 0
+class 995 labels 24 poles 0 stages 10 exact 0
+total 673 exact 0 direct 1
+
+radius 3 primes 7 classes 3
+class 34 labels 24 poles 12 stages 3696 exact 0
+class 41 labels 24 poles 10 stages 3342 exact 0
+class 65 labels 24 poles 10 stages 3342 exact 0
+total 10380 exact 0 direct 1
+
+radius 4 primes 59 67 classes 53
+class 34 labels 40 poles 1 stages 136 15 exact 0
+class 41 labels 40 poles 3 stages 108 12 exact 0
+class 65 labels 40 poles 13 stages 1346 110 exact 0
+class 137 labels 40 poles 2 stages 106 15 exact 0
+class 138 labels 40 poles 1 stages 134 12 exact 0
+class 145 labels 40 poles 2 stages 128 16 exact 0
+class 154 labels 40 poles 2 stages 110 8 exact 0
+class 161 labels 40 poles 1 stages 144 9 exact 0
+class 194 labels 40 poles 2 stages 109 7 exact 0
+class 210 labels 40 poles 3 stages 124 7 exact 0
+class 219 labels 40 poles 2 stages 104 8 exact 0
+class 226 labels 40 poles 3 stages 153 27 exact 0
+class 257 labels 40 poles 1 stages 78 6 exact 0
+class 265 labels 40 poles 3 stages 105 14 exact 0
+class 291 labels 40 poles 1 stages 130 6 exact 0
+class 299 labels 40 poles 1 stages 145 8 exact 0
+class 313 labels 40 poles 2 stages 161 47 exact 0
+class 323 labels 40 poles 1 stages 127 14 exact 0
+class 330 labels 40 poles 1 stages 108 7 exact 0
+class 353 labels 40 poles 2 stages 257 61 exact 0
+class 371 labels 40 poles 2 stages 123 11 exact 0
+class 386 labels 40 poles 2 stages 136 23 exact 0
+class 395 labels 40 poles 1 stages 131 6 exact 0
+class 410 labels 40 poles 3 stages 165 21 exact 0
+class 426 labels 40 poles 8 stages 604 41 exact 0
+class 434 labels 40 poles 8 stages 944 147 exact 0
+class 442 labels 40 poles 8 stages 620 67 exact 0
+class 457 labels 40 poles 1 stages 133 9 exact 0
+class 465 labels 40 poles 2 stages 105 8 exact 0
+class 505 labels 40 poles 2 stages 127 16 exact 0
+class 514 labels 40 poles 3 stages 114 15 exact 0
+class 546 labels 40 poles 2 stages 133 9 exact 0
+class 561 labels 40 poles 2 stages 126 19 exact 0
+class 602 labels 40 poles 2 stages 114 11 exact 0
+class 609 labels 40 poles 1 stages 160 9 exact 0
+class 651 labels 40 poles 2 stages 135 21 exact 0
+class 658 labels 40 poles 2 stages 121 12 exact 0
+class 674 labels 40 poles 4 stages 174 33 exact 0
+class 689 labels 40 poles 3 stages 121 15 exact 0
+class 721 labels 40 poles 2 stages 100 14 exact 0
+class 723 labels 40 poles 4 stages 107 9 exact 0
+class 731 labels 40 poles 3 stages 125 21 exact 0
+class 761 labels 40 poles 8 stages 354 25 exact 0
+class 777 labels 40 poles 2 stages 131 16 exact 0
+class 793 labels 40 poles 8 stages 466 35 exact 0
+class 866 labels 40 poles 2 stages 120 18 exact 0
+class 889 labels 40 poles 2 stages 112 12 exact 0
+class 890 labels 40 poles 2 stages 147 22 exact 0
+class 905 labels 40 poles 1 stages 121 5 exact 0
+class 915 labels 40 poles 2 stages 84 4 exact 0
+class 985 labels 40 poles 2 stages 143 18 exact 0
+class 987 labels 40 poles 4 stages 134 13 exact 0
+class 995 labels 40 poles 2 stages 120 18 exact 0
+total 10363 1132 exact 0 direct 1
+
+radius 4 primes 1009 59 67 83 107 classes 53
+class 34 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 41 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 65 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 137 labels 40 poles 2 stages 0 0 0 0 0 exact 0
+class 138 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 145 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 154 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 161 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 194 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 210 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 219 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 226 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 257 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 265 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 291 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 299 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 313 labels 40 poles 2 stages 0 0 0 0 0 exact 0
+class 323 labels 40 poles 1 stages 0 0 0 0 0 exact 0
+class 330 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 353 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 371 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 386 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 395 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 410 labels 40 poles 2 stages 0 0 0 0 0 exact 0
+class 426 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 434 labels 40 poles 1 stages 0 0 0 0 0 exact 0
+class 442 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 457 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 465 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 505 labels 40 poles 2 stages 0 0 0 0 0 exact 0
+class 514 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 546 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 561 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 602 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 609 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 651 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 658 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 674 labels 40 poles 1 stages 0 0 0 0 0 exact 0
+class 689 labels 40 poles 1 stages 0 0 0 0 0 exact 0
+class 721 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 723 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 731 labels 40 poles 2 stages 0 0 0 0 0 exact 0
+class 761 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 777 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 793 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 866 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 889 labels 40 poles 1 stages 0 0 0 0 0 exact 0
+class 890 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 905 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 915 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 985 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 987 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+class 995 labels 40 poles 0 stages 0 0 0 0 0 exact 0
+total 0 0 0 0 0 exact 0 direct 1
+
+class 34 trials 198 modular 0 eight 0 nine 0
+class 41 trials 198 modular 0 eight 0 nine 0
+class 65 trials 198 modular 0 eight 0 nine 0
+class 137 trials 198 modular 0 eight 0 nine 0
+class 138 trials 198 modular 0 eight 0 nine 0
+class 145 trials 198 modular 0 eight 0 nine 0
+seven-square control 154 (0, 1) (1, 0) scaled entries 529 139129 277729 42025 180625 319225 83521 222121 360721
+class 154 trials 198 modular 0 eight 0 nine 0
+class 161 trials 198 modular 0 eight 0 nine 0
+class 194 trials 198 modular 0 eight 0 nine 0
+class 210 trials 198 modular 0 eight 0 nine 0
+class 219 trials 198 modular 0 eight 0 nine 0
+class 226 trials 198 modular 0 eight 0 nine 0
+class 257 trials 198 modular 0 eight 0 nine 0
+class 265 trials 198 modular 0 eight 0 nine 0
+class 291 trials 198 modular 0 eight 0 nine 0
+class 299 trials 198 modular 0 eight 0 nine 0
+class 313 trials 198 modular 0 eight 0 nine 0
+class 323 trials 198 modular 0 eight 0 nine 0
+class 330 trials 198 modular 0 eight 0 nine 0
+class 353 trials 198 modular 0 eight 0 nine 0
+class 371 trials 198 modular 0 eight 0 nine 0
+class 386 trials 198 modular 0 eight 0 nine 0
+class 395 trials 198 modular 0 eight 0 nine 0
+class 410 trials 198 modular 0 eight 0 nine 0
+class 426 trials 198 modular 0 eight 0 nine 0
+class 434 trials 198 modular 0 eight 0 nine 0
+class 442 trials 198 modular 0 eight 0 nine 0
+class 457 trials 198 modular 0 eight 0 nine 0
+class 465 trials 198 modular 0 eight 0 nine 0
+class 505 trials 198 modular 0 eight 0 nine 0
+class 514 trials 198 modular 0 eight 0 nine 0
+class 546 trials 198 modular 0 eight 0 nine 0
+class 561 trials 198 modular 0 eight 0 nine 0
+class 602 trials 198 modular 0 eight 0 nine 0
+class 609 trials 198 modular 0 eight 0 nine 0
+class 651 trials 198 modular 0 eight 0 nine 0
+class 658 trials 198 modular 0 eight 0 nine 0
+class 674 trials 198 modular 0 eight 0 nine 0
+class 689 trials 198 modular 0 eight 0 nine 0
+class 721 trials 198 modular 0 eight 0 nine 0
+class 723 trials 198 modular 0 eight 0 nine 0
+class 731 trials 198 modular 0 eight 0 nine 0
+class 761 trials 198 modular 0 eight 0 nine 0
+class 777 trials 198 modular 0 eight 0 nine 0
+class 793 trials 198 modular 0 eight 0 nine 0
+class 866 trials 198 modular 0 eight 0 nine 0
+class 889 trials 198 modular 0 eight 0 nine 0
+class 890 trials 198 modular 0 eight 0 nine 0
+class 905 trials 198 modular 0 eight 0 nine 0
+class 915 trials 198 modular 0 eight 0 nine 0
+class 985 trials 198 modular 0 eight 0 nine 0
+class 987 trials 198 modular 0 eight 0 nine 0
+class 995 trials 198 modular 0 eight 0 nine 0
+radius 2 totals 10494 0 0 0 direct 1
+
+class 34 trials 443088 modular 1 eight 0 nine 0
+class 41 trials 443088 modular 2 eight 0 nine 0
+class 65 trials 443088 modular 0 eight 0 nine 0
+class 137 trials 443088 modular 0 eight 0 nine 0
+class 138 trials 443088 modular 0 eight 0 nine 0
+class 145 trials 443088 modular 0 eight 0 nine 0
+class 154 trials 443088 modular 0 eight 0 nine 0
+class 161 trials 443088 modular 4 eight 0 nine 0
+class 194 trials 443088 modular 4 eight 0 nine 0
+class 210 trials 443088 modular 1 eight 0 nine 0
+class 219 trials 443088 modular 0 eight 0 nine 0
+class 226 trials 443088 modular 1 eight 0 nine 0
+class 257 trials 443088 modular 4 eight 0 nine 0
+class 265 trials 443088 modular 0 eight 0 nine 0
+class 291 trials 443088 modular 1 eight 0 nine 0
+class 299 trials 443088 modular 1 eight 0 nine 0
+class 313 trials 443088 modular 0 eight 0 nine 0
+class 323 trials 443088 modular 3 eight 0 nine 0
+class 330 trials 443088 modular 0 eight 0 nine 0
+class 353 trials 443088 modular 10 eight 0 nine 0
+class 371 trials 443088 modular 2 eight 0 nine 0
+class 386 trials 443088 modular 0 eight 0 nine 0
+class 395 trials 443088 modular 1 eight 0 nine 0
+class 410 trials 443088 modular 0 eight 0 nine 0
+class 426 trials 443088 modular 1 eight 0 nine 0
+class 434 trials 443088 modular 1 eight 0 nine 0
+class 442 trials 443088 modular 0 eight 0 nine 0
+class 457 trials 443088 modular 0 eight 0 nine 0
+class 465 trials 443088 modular 2 eight 0 nine 0
+class 505 trials 443088 modular 0 eight 0 nine 0
+class 514 trials 443088 modular 1 eight 0 nine 0
+class 546 trials 443088 modular 0 eight 0 nine 0
+class 561 trials 443088 modular 1 eight 0 nine 0
+class 602 trials 443088 modular 0 eight 0 nine 0
+class 609 trials 443088 modular 0 eight 0 nine 0
+class 651 trials 443088 modular 1 eight 0 nine 0
+class 658 trials 443088 modular 1 eight 0 nine 0
+class 674 trials 443088 modular 2 eight 0 nine 0
+class 689 trials 443088 modular 3 eight 0 nine 0
+class 721 trials 443088 modular 1 eight 0 nine 0
+class 723 trials 443088 modular 0 eight 0 nine 0
+class 731 trials 443088 modular 0 eight 0 nine 0
+class 761 trials 443088 modular 3 eight 0 nine 0
+class 777 trials 443088 modular 0 eight 0 nine 0
+class 793 trials 443088 modular 0 eight 0 nine 0
+class 866 trials 443088 modular 1 eight 0 nine 0
+class 889 trials 443088 modular 0 eight 0 nine 0
+class 890 trials 443088 modular 0 eight 0 nine 0
+class 905 trials 443088 modular 0 eight 0 nine 0
+class 915 trials 443088 modular 0 eight 0 nine 0
+class 985 trials 443088 modular 0 eight 0 nine 0
+class 987 trials 443088 modular 2 eight 0 nine 0
+class 995 trials 443088 modular 2 eight 0 nine 0
+radius 16 totals 23483664 57 0 0 direct 0
+
+radius 128 primes 1048573 1000000007 1000000009 classes 53
+class 34 labels 33024 poles 0 stages 17163797 0 0 exact 0
+class 41 labels 33024 poles 0 stages 17166479 0 0 exact 0
+class 65 labels 33024 poles 0 stages 17169452 0 0 exact 0
+class 137 labels 33024 poles 0 stages 17166984 0 0 exact 0
+class 138 labels 33024 poles 0 stages 17176092 0 0 exact 0
+class 145 labels 33024 poles 0 stages 17176510 0 0 exact 0
+class 154 labels 33024 poles 0 stages 17172920 0 0 exact 0
+class 161 labels 33024 poles 0 stages 17172608 0 0 exact 0
+class 194 labels 33024 poles 0 stages 17172766 0 0 exact 0
+class 210 labels 33024 poles 0 stages 17168590 0 0 exact 0
+class 219 labels 33024 poles 0 stages 17175280 0 0 exact 0
+class 226 labels 33024 poles 1 stages 17187615 0 0 exact 0
+class 257 labels 33024 poles 1 stages 17160223 0 0 exact 0
+class 265 labels 33024 poles 0 stages 17158925 0 0 exact 0
+class 291 labels 33024 poles 0 stages 17166211 0 0 exact 0
+class 299 labels 33024 poles 0 stages 17172392 0 0 exact 0
+class 313 labels 33024 poles 0 stages 17171368 0 0 exact 0
+class 323 labels 33024 poles 0 stages 17163039 0 0 exact 0
+class 330 labels 33024 poles 0 stages 17169002 0 0 exact 0
+class 353 labels 33024 poles 0 stages 17173754 0 0 exact 0
+class 371 labels 33024 poles 0 stages 17167180 0 0 exact 0
+class 386 labels 33024 poles 1 stages 17183931 0 0 exact 0
+class 395 labels 33024 poles 0 stages 17170495 0 0 exact 0
+class 410 labels 33024 poles 0 stages 17168793 1 0 exact 0
+class 426 labels 33024 poles 0 stages 17167619 0 0 exact 0
+class 434 labels 33024 poles 0 stages 17176523 0 0 exact 0
+class 442 labels 33024 poles 1 stages 17200124 0 0 exact 0
+class 457 labels 33024 poles 0 stages 17166845 0 0 exact 0
+class 465 labels 33024 poles 0 stages 17172903 0 0 exact 0
+class 505 labels 33024 poles 1 stages 17228690 0 0 exact 0
+class 514 labels 33024 poles 0 stages 17164154 0 0 exact 0
+class 546 labels 33024 poles 0 stages 17180026 1 0 exact 0
+class 561 labels 33024 poles 0 stages 17165577 0 0 exact 0
+class 602 labels 33024 poles 0 stages 17162286 0 0 exact 0
+class 609 labels 33024 poles 0 stages 17167159 0 0 exact 0
+class 651 labels 33024 poles 0 stages 17169805 0 0 exact 0
+class 658 labels 33024 poles 0 stages 17172915 0 0 exact 0
+class 674 labels 33024 poles 0 stages 17179353 0 0 exact 0
+class 689 labels 33024 poles 0 stages 17162075 0 0 exact 0
+class 721 labels 33024 poles 0 stages 17170002 0 0 exact 0
+class 723 labels 33024 poles 1 stages 17153610 0 0 exact 0
+class 731 labels 33024 poles 0 stages 17173801 0 0 exact 0
+class 761 labels 33024 poles 0 stages 17169054 0 0 exact 0
+class 777 labels 33024 poles 1 stages 17252747 0 0 exact 0
+class 793 labels 33024 poles 0 stages 17167765 0 0 exact 0
+class 866 labels 33024 poles 0 stages 17170652 0 0 exact 0
+class 889 labels 33024 poles 1 stages 17173280 0 0 exact 0
+class 890 labels 33024 poles 0 stages 17172083 0 0 exact 0
+class 905 labels 33024 poles 0 stages 17158454 0 0 exact 0
+class 915 labels 33024 poles 0 stages 17176258 0 0 exact 0
+class 985 labels 33024 poles 1 stages 17174130 0 0 exact 0
+class 987 labels 33024 poles 0 stages 17167284 0 0 exact 0
+class 995 labels 33024 poles 0 stages 17174580 0 0 exact 0
+total 910184160 2 0 exact 0 direct 0
+
+Radius-128 two-prime survivors
+hit 410 57 45 70 20 107 104
+hit 546 58 56 24 -109 75 -54
