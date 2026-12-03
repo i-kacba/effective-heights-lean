@@ -1,0 +1,19 @@
+row 2: 2-saturation replacements 1
+row 2: valuations of (a,b,c) at K1 [1, 2, 1], at K3 [1, 0, 0]
+row 2: minors divided by 2^1; lambda mod 4096 [322, 963, 2224, 1932]
+row 2: min over n of (valuation - bound) = 2; valuations at degrees 100..110: [32, 1000000, 35, 34, 1000000, 36, 37, 1000000, 37, 37, 1000000]
+row 2: A(v) mod 2 = x^4 + x; coefficient valuations of degrees 0..8: [2, 0, 1000000, 2, 0, 1000000, 3, 2, 1000000]
+row 2: zeros of A on Z_2: v_* = 1 and v_x = 130644 mod 2^18
+row 2: group-law log minus series, minimum valuation over 14 sample parameters: 34
+row 2: coefficients mod 4 of the extra zero [2, 3, 0] (precision 57), of the known point [0, 3, 0]
+sieve at 11 (place g = r: [z allowed for the extra zero, z allowed for the known point], 11 = oo): [[3, [[1, 8, 10], [1, 8, 10]]], [5, [[5, 6, 9], [1, 4, 7]]]]
+row 3: 2-saturation replacements 0
+row 3: valuations of (a,b,c) at K1 [1, 8, 1], at K3 [1, 0, 0]
+row 3: minors divided by 2^0; lambda mod 4096 [2554, 1542, 2861, 833]
+row 3: min over n of (valuation - bound) = 2; valuations at degrees 100..110: [32, 1000000, 35, 34, 1000000, 36, 37, 1000000, 37, 37, 1000000]
+row 3: A(v) mod 2 = x^4 + x; coefficient valuations of degrees 0..8: [2, 0, 1000000, 2, 0, 1000000, 3, 2, 1000000]
+row 3: zeros of A on Z_2: v_* = 4 and v_x = 170869 mod 2^18
+row 3: group-law log minus series, minimum valuation over 14 sample parameters: 34
+row 3: coefficients mod 4 of the extra zero [0, 1, 2] (precision 58), of the known point [0, 3, 0]
+sieve at 11 (place g = r: [z allowed for the extra zero, z allowed for the known point], 11 = oo): [[3, [[4, 6, 7], [1, 8, 10]]], [5, [[0, 3, 11], [2, 8, 10]]]]
+rows 2 and 3: the extra 2-adic zero is excluded by the sieve at 11; the known points survive

@@ -1,0 +1,9 @@
+row 1: rank lower bound at 61 = 2 (2 witnesses), #E(F_61^4) = 13847808
+row 2: rank lower bound at 61 = 3 (3 witnesses), #E(F_61^4) = 13847808
+row 3: rank lower bound at 61 = 3 (3 witnesses), #E(F_61^4) = 13847808
+row 5: rank lower bound at 61 = 2 (2 witnesses), #E(F_61^4) = 13847808
+row 6: rank lower bound at 61 = 2 (2 witnesses), #E(F_61^4) = 13847808
+row 1: surviving 43-adic disks [residue, admissible next digits] = [[1, [0]], [6, [33]], [36, [9]]]
+row 5: surviving 43-adic disks [residue, admissible next digits] = [[0, [0]]]
+row 6: surviving 43-adic disks [residue, admissible next digits] = [["oo", [0]]]
+43-adic cube roots of 1: [1, 1425, 423]~ (first two digits)
