@@ -209,6 +209,14 @@ Dead ends get one sentence and stay in the log.
   rests on earlier lemmas that were never reviewed.
 - Rarity is refereed (both parts): rank ≤ 4 and rank ≤ 5 counts and the small-class sector stand, with
   their dependence on prior geometric exclusions spelled out; the statements are purely asymptotic.
+- External review input: thinness of the dependency locus is classical (Néron–Serre), so the general theorem
+  must not present it as new; the README's sentence on Programme B's exceptional sectors described the known
+  examples, not a theorem, and has been reworded. Authors and referees notified.
+- CLAIM UNDER AUDIT, not a result: the author of the squares track claims an unconditional exclusion of
+  magic squares of nine distinct squares with both axes of rank two (a Gram-matrix argument forcing both
+  axes into the regime covered by the exact sieve). An adversarial audit by another model family has been
+  started (`reviews/squares-22/`); the inputs it rests on (the squares Gram formula, the sieve) are
+  themselves still under review. Nothing is claimed in the status table until the audits are back.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
