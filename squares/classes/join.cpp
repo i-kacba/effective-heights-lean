@@ -1,5 +1,6 @@
-// Read n followed by the two affine basis points, one class per line.
-// Usage: join R p [q ...]. The caller checks primality and good reduction.
+// Read n followed by the affine basis points, one class per line.
+// Usage: join R p [q ...] [--rank=3]. The caller checks the primes.
+#include <array>
 #include <cstdint>
 #include <cstdlib>
 #include <iostream>
@@ -76,7 +77,7 @@ struct Curve {
     }
 };
 
-struct Label { int a, b; };
+using Label = std::array<int, 3>;
 
 I midpoint(I x, I z, I p) {
     I sum = x + z;
@@ -94,31 +95,54 @@ bool passes(I x, I y, I z, I p) {
 int main(int argc, char** argv) {
     if (argc < 3) return 2;
     const int radius = std::stoi(argv[1]);
+    const int rank = std::string(argv[argc-1]) == "--rank=3" ? 3 : 2;
+    const int end = argc - (rank == 3);
     std::vector<I> primes;
-    for (int i = 2; i < argc; ++i) primes.push_back(std::stoll(argv[i]));
-    if (radius < 1 || primes.front() > (1 << 23)) return 2;
+    for (int i = 2; i < end; ++i) primes.push_back(std::stoll(argv[i]));
+    if (radius < 1 || primes.empty() || primes.front() > (1 << 23)) return 2;
     for (I p : primes) {
         if (p < 3 || p >= (1LL << 31) || p % 2 == 0) return 2;
     }
 
     std::vector<Label> labels;
     for (int a = 0; a <= radius; ++a) {
-        for (int b = a == 0 ? 1 : -radius; b <= radius; ++b) labels.push_back({a, b});
+        for (int b = a == 0 ? 0 : -radius; b <= radius; ++b) {
+            if (rank == 2) {
+                if (a || b) labels.push_back({a, b, 0});
+            } else {
+                for (int c = a == 0 && b == 0 ? 1 : -radius; c <= radius; ++c) {
+                    labels.push_back({a, b, c});
+                }
+            }
+        }
     }
     const int size = static_cast<int>(labels.size());
     const I p = primes.front();
     I n;
-    std::string ax, ay, bx, by;
-    while (std::cin >> n >> ax >> ay >> bx >> by) {
+    while (std::cin >> n) {
+        std::array<std::string, 3> xs, ys;
+        for (int i = 0; i < rank; ++i) {
+            if (!(std::cin >> xs[i] >> ys[i])) return 2;
+        }
         std::vector<std::vector<I>> residues;
         for (I prime : primes) {
             if (n % prime == 0) throw std::runtime_error("bad reduction");
             Curve curve{n, prime};
-            auto a = curve.multiples(curve.read(ax, ay), radius);
-            auto b = curve.multiples(curve.read(bx, by), radius);
+            std::array<std::vector<Point>, 3> axes;
+            for (int i = 0; i < rank; ++i) {
+                axes[i] = curve.multiples(curve.read(xs[i], ys[i]), radius);
+            }
             residues.emplace_back();
-            for (auto k : labels) {
-                residues.back().push_back(curve.add(a[radius+k.a], b[radius+k.b]).x);
+            auto& reduced = residues.back();
+            reduced.reserve(size);
+            for (int i = 0; i < size;) {
+                int a = labels[i][0], b = labels[i][1];
+                Point base = curve.add(axes[0][radius+a], axes[1][radius+b]);
+                do {
+                    Point point = rank == 2 ? base : curve.add(base, axes[2][radius+labels[i][2]]);
+                    reduced.push_back(point.x);
+                    ++i;
+                } while (i < size && labels[i][0] == a && labels[i][1] == b);
             }
         }
 
@@ -143,7 +167,9 @@ int main(int argc, char** argv) {
             }
             if (i > k) std::swap(i, k);
             std::cout << "hit " << n;
-            for (auto a : {i, j, k}) std::cout << ' ' << labels[a].a << ' ' << labels[a].b;
+            for (int a : {i, j, k}) {
+                for (int c = 0; c < rank; ++c) std::cout << ' ' << labels[a][c];
+            }
             std::cout << '\n';
         };
 

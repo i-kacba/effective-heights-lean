@@ -2,16 +2,20 @@
 
 import argparse
 from fractions import Fraction
-from itertools import combinations
+from itertools import combinations, product
 import json
 from math import isqrt
 from pathlib import Path
 import subprocess
 
 
-def rank_two(path):
+def rank_rows(path, rank):
     with open(path) as stream:
-        return [r for line in stream if (r := json.loads(line))["rank"] == 2]
+        return [r for line in stream if (r := json.loads(line))["rank"] == rank]
+
+
+def rank_two(path):
+    return rank_rows(path, 2)
 
 
 def add(n, p, q):
@@ -41,16 +45,19 @@ def multiply(n, k, p):
     return q
 
 
-def exact_x(row, a, b):
-    p, q = (tuple(map(Fraction, g)) for g in row["basis"])
-    return add(row["n"], multiply(row["n"], 2*a, p), multiply(row["n"], 2*b, q))[0]
+def exact_x(row, *label):
+    n = row["n"]
+    point = None
+    for coefficient, gen in zip(label, row["basis"], strict=True):
+        point = add(n, point, multiply(n, 2*coefficient, tuple(map(Fraction, gen))))
+    return point[0]
 
 
 def direct(row, radius, primes):
     # Independent from the C++ reduction and join. Compute the rational group
     # law first, then test all three choices of midpoint by cross multiplication.
-    labels = [(a, b) for a in range(-radius, radius+1) for b in range(-radius, radius+1)
-              if (a, b) > (0, 0)]
+    rank = row["rank"]
+    labels = [v for v in product(range(-radius, radius+1), repeat=rank) if v > (0,)*rank]
     exact = [exact_x(row, *label) for label in labels]
     assert len(set(exact)) == len(labels)
     result = set()
@@ -88,20 +95,23 @@ def main():
     parser.add_argument("radius", type=int)
     parser.add_argument("primes", type=int, nargs="+")
     parser.add_argument("--table", type=Path, default="squares/classes/table.jsonl")
+    parser.add_argument("--rank", type=int, choices=(2, 3), default=2)
     parser.add_argument("--direct", action="store_true")
     parser.add_argument("--only", type=int, nargs="+")
     args = parser.parse_args()
     assert all(p > 2 and is_prime(p) for p in args.primes)
-    rows = {r["n"]: r for r in rank_two(args.table)
+    rows = {r["n"]: r for r in rank_rows(args.table, args.rank)
             if not args.only or r["n"] in args.only}
     assert rows and (not args.only or set(rows) == set(args.only))
     if args.direct:
-        assert args.radius <= 6
+        assert args.radius <= (6 if args.rank == 2 else 2)
 
     inp = "\n".join(f"{n} " + " ".join(v for g in r["basis"] for v in g) for n, r in rows.items())
     print("radius", args.radius, "primes", *args.primes, "classes", len(rows), flush=True)
     by_class = {n: set() for n in rows}
     cmd = [str(args.join.resolve()), str(args.radius), *map(str, args.primes)]
+    if args.rank == 3:
+        cmd.append("--rank=3")
     completed = set()
     total = [0] * len(args.primes)
     total_exact = 0
@@ -119,14 +129,17 @@ def main():
                 continue
             assert tag == "case" and n not in completed
             size, poles, *counts = data
-            expected_size = 2*args.radius*(args.radius+1)
+            expected_size = ((2*args.radius+1)**args.rank-1)//2
             assert size == expected_size and counts[-1] == len(by_class[n])
             candidates = by_class[n]
             cache = {}
             hits = set()
-            for a, b, c, d, e, f in sorted(candidates):
+            rank = args.rank
+            for hit in sorted(candidates):
+                assert len(hit) == 3*rank
                 abscissae = []
-                for key in ((a, b), (c, d), (e, f)):
+                for i in range(0, 3*rank, rank):
+                    key = hit[i:i+rank]
                     if key not in cache:
                         cache[key] = exact_x(rows[n], *key)
                     abscissae.append(cache[key])
@@ -134,8 +147,8 @@ def main():
                 if x + z == 2*y:
                     assert len(set(abscissae)) == 3
                     assert all(square(w+t*n) for w in abscissae for t in (-1, 0, 1))
-                    hits.add((a, b, c, d, e, f))
-                    print("exact AP", n, a, b, c, d, e, f, flush=True)
+                    hits.add(hit)
+                    print("exact AP", n, *hit, flush=True)
             if args.direct:
                 other, exact = direct(rows[n], args.radius, args.primes)
                 assert other == candidates and exact == hits, n

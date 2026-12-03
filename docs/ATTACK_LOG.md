@@ -408,6 +408,7 @@ Dead ends get one sentence and stay in the log.
 - Squares, sector (2,3), part 2 refereed (adversarial; could not be broken): each axis has rank at least two with no outside input; the only rank patterns left are (2,3), (3,2), (3,3); a rank-two axis needs e >= 1525.
 - Squares, depth identity beyond the first digit (unrefereed). Dead end: the global depth inequality it gives is vacuous on relation profiles (slack factor C^2 >= 16; none of the 14,663 residual profiles excluded). The missing input is an elliptic greatest-common-divisor bound for two independent points, known only conditionally on Vojta's conjecture.
 - Cubes, rank two, second uniform report (unrefereed): exact rectangle depth identity (depth of the alternating rectangle word = sum of the two incident axial depths). Dead end: the squares coupling does not transfer through the 1 - omega isogeny (explicit local family with all individual depths zero and unbounded pairing contrast).
+- Squares, step classes (unrefereed report; deductions from refereed theorems): both steps are congruent numbers of Mordell-Weil rank at least two, one of rank at least three; squarefree parts at least 1254 and 34; primitive centre root at least 85.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
