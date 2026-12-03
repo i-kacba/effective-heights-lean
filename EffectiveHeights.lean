@@ -26,3 +26,7 @@ import EffectiveHeights.TwistPacking
 import EffectiveHeights.CrossingFermat
 import EffectiveHeights.GramTwoPlace
 import EffectiveHeights.ProgrammeASecond
+import EffectiveHeights.SquaresRankTwo.Assembly
+import EffectiveHeights.SquaresRankTwo.Schur
+import EffectiveHeights.SquaresRankTwo.SmallCover
+import EffectiveHeights.SquaresRankTwo.SmallCenterFloor

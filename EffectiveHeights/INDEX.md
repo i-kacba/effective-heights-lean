@@ -121,3 +121,38 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.ProgrammeA.crossing_rational_factor` | Factorization of the residual polynomial of the crossing shape equation. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.crossing_quartic_square` | Square identity for the quartic arising from the other shared slots. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.crossing_scaled_packets_excluded` | The mixed conic at slot `c` and identity cubic at slot `a` cannot share an abscissa and discriminant after rescaling, with the stated nondegeneracy and positivity. | Lean-verified | — |
+| `EffectiveHeights.Squares22.crossing_content` | The crossing contents on the two axes are coprime and their product divides the crossing cell. | Lean-verified | — |
+| `EffectiveHeights.Squares22.crossing_product` | The product of two crossing middles is greater than half the centre times the crossing cell. | Lean-verified | — |
+| `EffectiveHeights.Squares22.two_small_contents` | At least two of the three squared contents are at most the step under the stated primitive odd-centre hypotheses. | Lean-verified | — |
+| `EffectiveHeights.Squares22.Board.modThree` | The primitive square board has centre prime to three and both steps divisible by three. | Lean-verified | — |
+| `EffectiveHeights.Squares22.Board.modTwo` | The primitive square board has odd centre and both steps divisible by eight. | Lean-verified | — |
+| `EffectiveHeights.Squares22.Board.two_small_on_D` | At least two squared contents are at most the horizontal step. | Lean-verified | — |
+| `EffectiveHeights.Squares22.singularIndex_data` | A singular index identifies a vanishing step and middle in the local chart. | Lean-verified | — |
+| `EffectiveHeights.Squares22.prime_stages_prime` | Every stage in the sieve list is prime. | Lean-verified | — |
+| `EffectiveHeights.Squares22.allowed_of_singularTest` | A successful singular order test implies local allowance. | Lean-verified | — |
+| `EffectiveHeights.Squares22.first_obstruction_exists` | An empty cover provides a first place rejecting a pair of profiles. | Lean-verified | — |
+| `EffectiveHeights.Squares22.first_obstruction_unique` | The first rejecting place is unique. | Lean-verified | — |
+| `EffectiveHeights.Squares22.rectangle_incompatible` | A covered rectangle consists of pairs incompatible at its assigned place. | Lean-verified | — |
+| `EffectiveHeights.Squares22.cover_of_run_empty` | An empty sieve run implies the pair cover. | Lean-verified | — |
+| `EffectiveHeights.Squares22.congruent_smooth` | A congruent-number model is smooth at the specified good characteristics when the parameter is nonzero. | Lean-verified | — |
+| `EffectiveHeights.Squares22.singular_unique` | A primitive board with a vanishing step has at most one vanishing middle at the given prime. | Lean-verified | — |
+| `EffectiveHeights.Squares22.content_is_square` | The content of a square progression is a square. | Lean-verified | — |
+| `EffectiveHeights.Squares22.singular_scale` | Constructs the integral scaling data at a singular mark. | Lean-verified | — |
+| `EffectiveHeights.Squares22.SingularScale.smooth_image` | The scaled image is smooth under the stated local hypotheses. | Lean-verified | — |
+| `EffectiveHeights.Squares22.singular_order_dvd` | The order at a singular mark divides the corresponding relation coefficient. | Lean-verified | — |
+| `EffectiveHeights.Squares22.Board.two_small_on_S` | At least two squared contents are at most the vertical step. | Lean-verified | — |
+| `EffectiveHeights.Squares22.ChartLift.singular_scale` | A singular chart lift gives the scaling data at the reflected index. | Lean-verified | — |
+| `EffectiveHeights.Squares22.axis_allowed` | A bounded primitive relation on one axis passes the local test. | Lean-verified modulo named hypotheses | `ReductionInputs22.nonsingular` and `ReductionInputs22.singular`. |
+| `EffectiveHeights.Squares22.board_relations_allowed` | A bounded pair of exact axis relations passes the simultaneous local test at every sieve prime. | Lean-verified modulo named hypotheses | `ReductionInputs22.normalization`, `ReductionInputs22.nonsingular`, and `ReductionInputs22.singular`. |
+| `EffectiveHeights.Squares22.no_board_22` | There is no primitive square board with both marked ranks equal to two, given a profile cover at a bound of at least 23 and the height and reduction inputs. | Lean-verified modulo named hypotheses | `HeightInputs22` and `Cover bound`. |
+| `EffectiveHeights.Squares22.rank_two_schur` | The rank-two determinant identity yields the stated scalar Schur bound. | Lean-verified | — |
+| `EffectiveHeights.Squares22.matrix_rank_two_schur` | The Schur bound in symmetric matrix form. | Lean-verified | — |
+| `EffectiveHeights.Squares22.schur_constant` | The rational numerical bound used for the Schur estimate. | Lean-verified | — |
+| `EffectiveHeights.Squares22.coefficient_constant` | The rational numerical inequality giving the coefficient cutoff below 24. | Lean-verified | — |
+| `EffectiveHeights.Squares22.offset_parameters` | Opposite square offsets arise from the integral Pythagorean parametrization. | Lean-verified | — |
+| `EffectiveHeights.Squares22.catalogue_mem` | The finite catalogue includes each positive opposite-square offset within its centre bound. | Lean-verified | — |
+| `EffectiveHeights.Squares22.center_floor_of_check` | A successful finite offset check excludes every square board up to its centre bound. | Lean-verified | — |
+| `EffectiveHeights.Squares22.run4_empty` | The kernel checked norm-four sieve run is empty. | Lean-verified | — |
+| `EffectiveHeights.Squares22.cover4` | The norm-four run yields the finite profile-pair cover at its checked stages. | Lean-verified | — |
+| `EffectiveHeights.Squares22.center_check_64` | The kernel verifies the finite centre check through 64. | Lean-verified | — |
+| `EffectiveHeights.Squares22.center_floor_64` | Every square board in the stated normalized form has central root greater than 64. | Lean-verified | — |
