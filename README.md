@@ -292,6 +292,16 @@ verdict per claim. In short:
   the other; the simultaneous exclusion of both axes of rank two and its bounds 23, 40, 74; the
   classification of anomalous curves up to degree 3 and the rounding-orbit bounds; counts over varying
   classes. Not accessed: Robertson's paper, LaBar's original problem, Guy's entry D15.
+- **Squares of squares, the theorem in final form, audited again**
+  ([`literature/novelty-squares/ADDENDUM.md`](literature/novelty-squares/ADDENDUM.md)). No source was found that
+  states that the two axial triples cannot both have rank at most two, or any joint rank floor for the two
+  axes; "not found" means absent from the sources and search terms listed there, and several papers could
+  not be read in full. The closest result is R. Heard's working paper (each triple has rank at least two,
+  the triples treated separately; rank two stated as open). Already public: the exclusion of the shape
+  `(1,1,2)` and of collinear triples. No precedent was found for the coupling of the two axes through
+  heights. The centre floor `e ≥ 65` is an elementary input of the proof and not a result: published and
+  unpublished exhaustive searches exclude central roots far beyond it (up to `10^15` in an unrefereed
+  project, `5·10^12` in Buell's search).
 - **Stage III, audited** ([`literature/novelty-general/REPORT.md`](literature/novelty-general/REPORT.md)).
   Known: the local height comparison and the slopes 1/36, 1/16, 1/8 (Rubin–Silverberg, Voutier–Yabuta,
   Le Boudec); short relations, the finite list and degree bounds (Masser's method, as applied by
