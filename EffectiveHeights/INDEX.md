@@ -112,3 +112,12 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.GramTwoPlace.dimensionOfWordImages` | The images of `d` independent words under evaluation of rank `r` have dimension at least `d + r - 9`. | Lean-verified | — |
 | `EffectiveHeights.GramTwoPlace.eightWordsRankThree` | The squared rank-three bound from the area inequality for eight words. | Lean-verified modulo named hypotheses | `hermite` and `area`. |
 | `EffectiveHeights.GramTwoPlace.nineWordsRankThree` | The cubed rank-three bound from the volume inequality for nine words. | Lean-verified modulo named hypotheses | `hermite` and `volume`. |
+| `EffectiveHeights.ProgrammeA.mixed_discriminant` | Factored discriminant of the mixed-conic parametrization. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.mixed_first_ordinate` | Factored first ordinate in the mixed-conic parametrization. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.mixed_monotonicity_numerator` | Factored numerator for the mixed-conic monotonicity calculation. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.difference_of_cubes_elimination` | Value identity obtained by cubing the difference-of-cubes factorization. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.mixed_value_elimination` | Cleared elimination identity for the mixed-conic cube values. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.identity_cubic_discriminant` | Factored discriminant of the identity cubic parametrization. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.crossing_rational_factor` | Factorization of the residual polynomial of the crossing shape equation. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.crossing_quartic_square` | Square identity for the quartic arising from the other shared slots. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.crossing_scaled_packets_excluded` | The mixed conic at slot `c` and identity cubic at slot `a` cannot share an abscissa and discriminant after rescaling, with the stated nondegeneracy and positivity. | Lean-verified | — |
