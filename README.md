@@ -219,6 +219,12 @@ verdict per claim. In short:
   rational curves of dependent points (graphs of multiplication maps) exist, so the family must depend
   on `η`.
 - **Unverified at the source:** Masser's 1989 paper could not be consulted by any agent.
+- **Not yet audited:** the general theorem of Stage III and its instances against the classical work on
+  ranks of twists obtained from marked sections (Gouvêa–Mazur, Stewart–Top, Rubin–Silverberg, Silverman's
+  specialisation theorem and his lower bounds for heights on twists), and the squares-of-squares results
+  against the literature on that problem. Two audits are in progress
+  (`literature/novelty-general/`, `literature/novelty-squares/`); until they report, no novelty is claimed
+  for those statements, including where a referee writes that no statement of the same form was found.
 
 "Apparently new" records a described search, never certainty.
 
