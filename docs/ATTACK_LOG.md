@@ -65,6 +65,8 @@ Dead ends get one sentence and stay in the log.
   separability alone (over `F_25(T)` separable polynomial grids of unbounded degree exist and their
   union is Zariski dense). Next attempt: families of such planes and maps to fixed curves of genus ≥ 2
   on subvarieties (`exotic/fibrations/`).
+- First result of this attack to pass an independent referee from another model family: the six-mark
+  surface of magic squares of squares has anomalous index 2 (`reviews/squares-index/`).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

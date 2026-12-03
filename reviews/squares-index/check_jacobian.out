@@ -1,0 +1,15 @@
+phi | rank over Q(i) | |det| finite-difference | rel. diff. to wedge formula | min |det| over 64 lifts (wedge)
+e1, e2 (two rows) | 2 | 2.246 e-1 | 3.37 e-91 | 2.246 e-1
+row with i-twist of itself plus row | 2 | 4.493 e-1 | 3.37 e-91 | 4.493 e-1
+row/column mix | 2 | 4.881 e-1 | 4.75 e-91 | 2.135 e-1
+dense | 2 | 8.917 e-1 | 3.65 e-91 | 1.162 e-1
+rows only vs columns only | 2 | 9.153 e-1 | 4.67 e-92 | 6.045 e-3
+CONTROL rank 1: beta = i*alpha | 1 | 0.e-116 | 0.e-116 | 0.e-19
+CONTROL rank 1: beta = (1+i)*alpha | 1 | 6.519 e-107 | 6.52 e-107 | 0.e-19
+random Gaussian #1 | 2 | 5.745 e0 | 4.05 e-91 | 5.861 e-1
+random Gaussian #2 | 2 | 6.524 e0 | 5.77 e-91 | 1.726 e0
+random Gaussian #3 | 2 | 4.393 e0 | 6.66 e-91 | 3.416 e-1
+random Gaussian #4 | 2 | 6.304 e0 | 3.91 e-91 | 1.335 e0
+random Gaussian #5 | 2 | 1.541 e1 | 3.53 e-91 | 1.770 e0
+random Gaussian #6 | 2 | 8.137 e-1 | 2.25 e-90 | 8.137 e-1
+OK: every rank-2 phi has a non-degenerate differential on T at this point (all 64 lifts); rank-1 controls vanish.

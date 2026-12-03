@@ -1,0 +1,19 @@
+A. board: 8 magic sums, entries m+ia+jb, axis radicands = products of cells: OK
+A. normalized abscissae r+it, (r+j)/t; radicands prod_j L_ij and t^-3 prod_i L_ij: OK
+B. six-mark radicands: 10 distinct linear prime factors, rank mod 2 of exponent matrix = 6 (need 6)
+B. eight-mark radicands: 12 distinct linear prime factors, rank mod 2 of exponent matrix = 8 (need 8)
+   J(R-1,R0) = 1 / 1
+   J(R-1,C-1) = -r + t + 1 / t^2
+   J(R0,C+1) = (-1) * (r + 1) / t^2
+   J(C-1,C0) = -1 / t^3
+C. six-mark: all 15 pair Jacobians non-zero
+C. eight-mark: all 28 pair Jacobians non-zero
+D. the 15 pair characters eps_k*eps_l are non-trivial and pairwise distinct
+E. exact certificate: 5 rational points (of 5 tried) where the six radicand values are
+   independent in Q(i)^*/Q(i)^*2, e.g. (r,t)=(52/9,-55/12), (r,t)=(-7/6,-7/2), (r,t)=(3/8,-22/3)
+   => at each of the 64 points above them, det d(phi o marks)/d(r,t) =
+      sum_{k<l} minor_kl(phi) J_kl/(4 R_k R_l) sqrt(R_k R_l) != 0 for every rank-2 phi in M_2x6(Z[i]).
+   (r,t)=(5,3) [cells 1..9]: radicands [6, 120, 504, 28/27, 80/27, 6], independent mod Q(i)-squares: False (fails: R-1 = C+1 = 6, so this special point is not a certificate; irrelevant for genericity)
+F. on each of the 9 lines L_ij = 0 (a zero cell) row i and column j are constant 2-torsion:
+   these curves lie in cosets of codimension 2, so they are anomalous at index 2 (non-physical).
+ALL CHECKS PASSED
