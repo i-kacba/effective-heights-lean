@@ -84,8 +84,13 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.RankOne.mordell_nonflex_three_forces_torsion` | A nonflex rational point of order three forces every rational point of the same Mordell curve to be torsion. | Lean-verified | — |
 | `EffectiveHeights.RankOne.offsetFamily_of_six` | A cyclic presentation whose offsets are killed by six obeys one of the three torsion alternatives. | Lean-verified modulo named hypotheses | `hone : MordellOneAbscissa`. |
 | `EffectiveHeights.RankOne.mordellTorsionFamily_of_one` | The offsets of every cyclic presentation obey one of the three torsion alternatives. | Lean-verified modulo named hypotheses | `hone : MordellOneAbscissa`. |
-| `EffectiveHeights.RankOne.rankOne_scalene` | A cyclic presentation of a primitive, nonzero, scalene smooth packet forces the signed exceptional triple. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `MordellOneAbscissa`. |
-| `EffectiveHeights.RankOne.rankOne_scalene_line` | A primitive, nonzero, scalene smooth packet with nontorsion marks in a cyclic span modulo torsion is a permutation of `(1, −2, −3)` up to common sign. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `MordellOneAbscissa`. |
+| `EffectiveHeights.RankOne.eisenstein_cube_norm` | A primitive integer cube norm in the descent has the Eisenstein cube parametrization. | Lean-verified | — |
+| `EffectiveHeights.RankOne.cube_arithmetic_progression` | Three integer cubes in arithmetic progression with nonzero middle term coincide. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordell_one_abscissa_of_cube_arithmetic_progression` | The cube progression theorem implies the abscissa classification on the coefficient-one Mordell curve. | Lean-verified modulo named hypotheses | `euler : CubeArithmeticProgression`, discharged by `cube_arithmetic_progression`. |
+| `EffectiveHeights.RankOne.mordell_one_abscissa` | Every rational point on `y² = x³ + 1` with both coordinates nonzero has `x = 2`. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordellTorsionFamily_proved` | The offsets of every cyclic presentation obey one of the three torsion alternatives. | Lean-verified | — |
+| `EffectiveHeights.RankOne.rankOne_scalene` | A cyclic presentation of a primitive, nonzero, scalene smooth packet forces the signed exceptional triple. | Lean-verified modulo named hypotheses | `RankOneDeepInputs`. |
+| `EffectiveHeights.RankOne.rankOne_scalene_line` | A primitive, nonzero, scalene smooth packet with nontorsion marks in a cyclic span modulo torsion is a permutation of `(1, −2, −3)` up to common sign. | Lean-verified modulo named hypotheses | `RankOneDeepInputs`. |
 | `EffectiveHeights.ProgrammeA.cross_products` | Frozen-cross product identity. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.cross_parameter` | Frozen-cross parameter identity. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.cross_centre` | Frozen-cross centre identity. | Lean-verified | — |
@@ -267,14 +272,12 @@ and small-range cross-check remain in the [standalone replay](../classical/rank-
   `H(x(G)^3 / k) ≤ 72 * exp (6 * height k G)`. It needs the quantitative
   Mordell comparison of naive and canonical height for that parameter.
 
-The torsion argument from revision `4fd53a2` proves that every rational
-torsion point on a smooth Mordell curve has order dividing six. The
-offset-family theorem assumes only `MordellOneAbscissa`. This says every
-rational affine point with both coordinates nonzero on `y² = x³ + 1`
-has `x = 2`. The point count at sufficiently large primes and the
-nonflex three-torsion exclusion via Fermat's theorem at exponent three
-are kernel-checked.
-[Proof and exact dependencies at 4fd53a2](https://github.com/i-kacba/effective-heights-lean/blob/4fd53a2/classical/rank-one/PROOF.md#classification-dependencies)
+The torsion argument proves that every rational torsion point on a smooth
+Mordell curve has order dividing six. An Eisenstein cube descent proves that
+every rational affine point with both coordinates nonzero on `y² = x³ + 1`
+has `x = 2`. Together with the nonflex three-torsion exclusion via Fermat's
+theorem at exponent three, these results discharge the torsion offset family.
+[Torsion proof](../classical/rank-one/TORSION.md)
 
 ## Scope of the squares exclusion
 
