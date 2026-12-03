@@ -1,0 +1,8 @@
+distinct primitive line pairs: 74; distinct ratios (30 digits): 72
+records: 399
+min lambda_min/trace = 0.07311361370795370678 (record 386)
+max lambda_min/trace = 0.16618372391516461587 (record 91)
+inside [0.07311, 0.16619]: 1
+record 1: 0.07311361370795370678
+record 2: 0.08074092392469622737
+record 3: 0.10388742011895962844

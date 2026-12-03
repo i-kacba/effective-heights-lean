@@ -1,0 +1,11 @@
+case                                               Viada C2  report C2
+packet surface, N=3, m=1, s=2, deg 162                64.43      63.82
+W, N=9, m=1, s=6, deg 1e4                            330.24     329.64
+W, N=9, m=1, s=6, deg 1e6                            336.24     335.64
+W, N=9, m=1, s=6, deg 1e9                            345.24     344.64
+W, N=9, m=1, s=6, Segre degree 3^4*472392            340.99     340.39
+W, N=9, m=1, s=6, ceiling 3^9*9!                     347.80     347.20
+W, N=9, m=1, s=8, deg 1e6                           1290.43    1288.02
+W, N=9, m=2, s=4, deg 1e6                            792.81     792.81
+packet surface with the Chow-height bound h2(S) < 30456 of classical/geometry: log10 = 65.08 (that report prints < 2e56)
+slope check, W m=1 s=6: d -> 100 d multiplies the bound by 10^6.00 (expected 10^6)

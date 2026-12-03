@@ -1,0 +1,5 @@
+rank-two witness (e,e,e+f): Gram equations exact; box |coeff| <= 3: {'words': 2440368, 'positive demand': 2440368, 'identity escapes': 528, 'min slack': Fraction(0, 1)}; escape supports {'4 cells in rows [1, 2]': 144, '4 cells in rows [0, 2]': 144, '4 cells in rows [0, 1]': 240}
+  mixed word W = (1+w)(A+B) - 2(C + w D): model height 0, depth 3 at (0,1), escapes individually
+rank-two witness (0,e,f): Gram equations exact; box |coeff| <= 3: {'words': 2115072, 'positive demand': 2115072, 'identity escapes': 720, 'min slack': Fraction(0, 1)}; escape supports {'4 cells in rows [0, 2]': 360, '4 cells in rows [0, 1]': 360}
+rank-three witness (e1,e2,e3): Gram equations exact; box |coeff| <= 2: {'words': 808128, 'positive demand': 808128, 'identity escapes': 0, 'min slack': Fraction(0, 1)}; escape supports {}
+rank-three open family at a sample B: Gram equations exact; box |coeff| <= 2: {'words': 808128, 'positive demand': 808128, 'identity escapes': 0, 'min slack': Fraction(0, 1)}; escape supports {}

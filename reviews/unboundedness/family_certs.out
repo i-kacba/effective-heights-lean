@@ -1,0 +1,14 @@
+conic c(a+b)=T: example [3, 6, 7] rows [1, 2, 3; 1, 1, 2] at [29, 59]
+   40 random positive scalene members of the class: certificate and relation persist
+conic T=c^2: example [3, 5, 7] rows [1, 2, 1; 0, 1, 2] at [29, 59]
+   40 random positive scalene members of the class: certificate and relation persist
+cubic P_c=2P_a: example [10, 6, 7] rows [1, 1, 2; 1, 4, 2] at [29, 59]
+   40 random positive scalene members of the class: certificate and relation persist
+line a=b+c: example [3, 1, 2] rows [1, 2, 0; 1, 4, 3] at [29, 59]
+   40 random positive scalene members of the class: certificate and relation persist
+cubic x(P_c-P_a)=0: example [9, 4, 7] rows [1, 4, 1; 1, 0, 1] at [29, 179]
+   40 random positive scalene members of the class: certificate and relation persist
+quartic T^2=(a+b)c^3: n=6 line rows [1, 4, 2; 1, 4, 4]  relation order 3
+   n=96: line has 4054 digits; mod 29 and 89 equal to n=6 line projectively: 1; F_5-rank 2; relation order 3; |Y|<4: 0
+   n=186: line has 15217 digits; mod 29 and 89 equal to n=6 line projectively: 1; F_5-rank 2; relation order 3; |Y|<4: 0
+n = 6 mod 90, n < 18000, with |Y(nG)| < 4 (numerical): 30 values, first [6, 276, 546, 816, 1086]

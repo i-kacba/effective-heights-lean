@@ -192,6 +192,16 @@ Dead ends get one sentence and stay in the log.
 - Dead end as a practical bound (`squares/exceptional/PART2.md`): the uniform height bound for two rank-two
   axes obtained from general effective elimination is of tower type. Next: run the finite enumeration
   of anomalous curves; explicit sections orbit by orbit.
+- Referee reports: packet rank two and the unboundedness at ranks 4–6 are correct, the latter sharpened
+  (exact rank 6 on a dense open set is not shown); the Gram-cone report has no defect (its 600,000 cap is
+  a conditional theorem whose sector may be empty). The referee found a wrong constant in a neighbouring
+  report: the rank-one packet bound is about `1.2·10^65`, not `2·10^56` (a squared factor of Viada's
+  constant was dropped in a script); README corrected, author notified.
+- Squares of squares (`squares/effective/`, referee queued): no magic square of nine distinct squares with
+  both axes of rank two and axis relations of coefficient size ≤ 40, by an exact local sieve; this is the
+  attack's strongest statement about one of the two motivating problems so far.
+- Exceptional curves for cubes (`classical/exceptional/PART2.md`): the Latin direction is settled (six
+  curves over 2,568 torsion offsets, none physical); any physical span-two curve has degree ≥ 24.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

@@ -1,0 +1,14 @@
+id [-1, -1, 1] mult 2  degree 2  absolute components 1  geometric genus 0
+id [-2, 0, 1] mult 2  degree 3  absolute components 1  geometric genus 0
+id [-2, -1, 0] mult 2  degree 4  absolute components 1  geometric genus 1
+id [-2, -1, -1] mult 2  degree 5  absolute components 1  geometric genus 2
+id [-2, -1, 1] mult 2  degree 5  absolute components 1  geometric genus 1
+id [-2, 1, 1] mult 2  degree 1  absolute components 1  geometric genus 0
+id [-2, 1, 1] mult 2  degree 4  absolute components 1  geometric genus 1
+id [-2, -2, -1] mult 2  degree 8  absolute components 1  geometric genus 3
+id [-2, -2, 1] mult 2  degree 2  absolute components 1  geometric genus 0
+id [-2, -2, 1] mult 2  degree 6  absolute components 1  geometric genus 2
+id [-2, -1, 2] mult 2  degree 8  absolute components 1  geometric genus 2
+ord2 [-1, -1, 0] mult 1  degree 6  absolute components 1  geometric genus 2
+ord2 [-1, -1, 1] mult 1  degree 9  absolute components 1  geometric genus 4
+ord3x0 [-1, -1, 0] mult 1  degree 4  absolute components 1  geometric genus 1
