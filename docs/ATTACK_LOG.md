@@ -159,6 +159,9 @@ Dead ends get one sentence and stay in the log.
   where Chevalley–Weil is not available and a uniform bound may not exist; the missing lemma is an
   effective height bound for their rational points in the positive chamber, or `log|d| ≤ α log Z + C`
   with `α < 1/10` on them.
+- Referee report on the gap indices: correct (10 and 16, Albanese `E^50` proved in both directions). The
+  referee stresses the standing limitation of all Stage 0 statements: they concern a generic point; at the
+  sharp index nothing is known about physical squares, and the excluded set is not empty.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

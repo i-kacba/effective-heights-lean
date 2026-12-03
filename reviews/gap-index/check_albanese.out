@@ -1,0 +1,9 @@
+plane quartic smooth: True
+arrangement checks: 20 triple points, double points elsewhere, 9 cell lines bitangent, gaps transverse
+(m, n2, n1, |Z|, k, defect) = (0, 3, 0, 1, -1, 1)  characters: 20
+(m, n2, n1, |Z|, k, defect) = (0, 6, 0, 4, 1, 1)  characters: 15
+(m, n2, n1, |Z|, k, defect) = (5, 4, 0, 8, 3, 1)  characters: 9
+(m, n2, n1, |Z|, k, defect) = (5, 7, 0, 15, 5, 1)  characters: 6
+per cover (m = 0): {'one axis': 13, 'six gaps': 35, 'one gap': 3, 'two gaps': 6}
+m = 5 supports: the 9 cell-arm tetrads and the 6 sets (gap + its six incident cells)
+joint total: 50
