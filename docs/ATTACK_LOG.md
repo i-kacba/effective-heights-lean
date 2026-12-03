@@ -154,6 +154,11 @@ Dead ends get one sentence and stay in the log.
   terms of the entries of the square.
 - Novelty audit finished (`literature/novelty-audit/`): methods are known; what is apparently new are the
   concrete indices, constants, sectors and witnesses. Recorded in the README.
+- Rank three, large class (`classical/rank3-effective/`): explicit bounds on the isolated locus and on
+  curves with free scalar action. Dead end for now: ramified curves of span three with small root degree,
+  where Chevalley–Weil is not available and a uniform bound may not exist; the missing lemma is an
+  effective height bound for their rational points in the positive chamber, or `log|d| ≤ α log Z + C`
+  with `α < 1/10` on them.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
