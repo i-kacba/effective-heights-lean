@@ -44,3 +44,12 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.ProgrammeB.smallRelations` | Independent bounded Cramer words in the relation lattice. | Lean-verified modulo named hypotheses | `hermite`, the stated covolume bound in terms of shortest length and Hermite constant. |
 | `EffectiveHeights.ProgrammeB.recombineLang` | The four local alternatives imply the uniform rounded Lang bound. | Lean-verified modulo named hypotheses | `vy`, the four Voutier–Yabuta inequalities. |
 | `EffectiveHeights.ProgrammeB.favourableRatio` | In the stated height sector the height ratio is less than 97. | Lean-verified modulo named hypotheses | `floor`, `lang`, `pole`, `height`, `finitePart`, `realPart`. |
+| `EffectiveHeights.RankOne.Floor.finite_height_floor` | The fifth-iterate height certificate for the bounded fraction range and stated exceptions. | Lean-verified | — |
+| `EffectiveHeights.RankOne.Floor.height_from_fifth` | Transfers the fifth-iterate bound using the canonical/naive height comparison. | Lean-verified modulo named hypotheses | `hcomp`, the comparison for the fifth iterate. |
+| `EffectiveHeights.RankOne.Sieve.audit_schedule` | Checks the sample schedule of shifted-sieve certificate rows. | Lean-verified | — |
+| `EffectiveHeights.RankOne.Sieve.audited_table_chunks` | Checks the sampled ordinate and mask rows for the first 64 shifted cases. | Lean-verified | — |
+| `EffectiveHeights.RankOne.wordTable_eq_certifiedWords` | The generated word table equals the checked list. | Lean-verified | — |
+| `EffectiveHeights.RankOne.word_certificate_size` | The checked list contains 457 words. | Lean-verified | — |
+| `EffectiveHeights.RankOne.word_certificate_stats` | Checks the class counts and coefficient cutoffs for the 457 words. | Lean-verified | — |
+| `EffectiveHeights.RankOne.cyclicSpan_presentation` | Constructs an ordered integral word and torsion offsets from a cyclic span. | Lean-verified | — |
+| `EffectiveHeights.RankOne.rankOne_scalene_line` | The scalene cyclic-packet classification on the stated smooth locus. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` (height inputs) and `RankOneEliminationInputs` (the remaining unproved elementary eliminations `equalOrbit`, `pureWords`, `smallShifted`, `largeShifted`). |
