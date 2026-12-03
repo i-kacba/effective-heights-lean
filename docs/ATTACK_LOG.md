@@ -133,6 +133,11 @@ Dead ends get one sentence and stay in the log.
   is correct as stated (no twists arise: the auxiliary genus-ten curve is defined over `Q` from the actual
   cell forms). Limits made explicit: finiteness plane by plane, no uniformity; for squares of squares the
   analogue would need five concurrent lines and at most three occur.
+- Explicit Habegger for the cube fourfold (`classical/explicit-habegger/`, referee queued): the classical
+  route now gives numbers independent of the twist class, `log Z < 3.86·10^9` (rank ≤ 3) and
+  `3.32·10^9` (rank ≤ 2), on a dense open set whose complement is not yet explicit. Sixteen orders of
+  magnitude below the large-class route, eight above the search range. Next: explicit sections in place
+  of existence statements, the descent on their supports, and the decomposition of the constant.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
