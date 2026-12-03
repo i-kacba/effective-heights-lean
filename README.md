@@ -170,23 +170,29 @@ Target: in any such square both axial triples of marks are independent (marked r
 
 **What remains open for squares of squares.**
 
-The state of the open sector on one page (what is proved there, the explicit residual family of relation
-profiles, and for each known mechanism what it achieves and exactly why it does not close the sector):
-[`squares/OBSTRUCTION.md`](squares/OBSTRUCTION.md). It is a synthesis of the reports listed above and carries
-their evidence labels; several of those reports are not yet refereed.
-
 - Whether a 3×3 magic square of nine distinct squares exists. Nothing here decides it.
-- The sector with one axis of rank at most two and the other of rank three. Known there: the opposite
-  common pole depth exceeds `0.23·log e` (refereed); the boards number `O_η(H^η)` for every `η > 0` (refereed);
-  rank one on an axis is excluded directly from the Gram inequalities (refereed; the third-party working
-  paper is no longer needed); a relation on a rank-two axis has sup-norm between 5 and
-  `0.652·log e + 0.226`, so such an axis needs `e ≥ 1525` (refereed); no fixed finite set of primes can
-  exclude all relations `(0,q,−1)` (refereed).
-  Relation profiles excluded at every height, each refereed in a first pass (a second, slower pass is in
-  progress): an end mark equal to ±5 times the middle mark, `(0,5,1)`; one end mark equal to ±7 times the
-  other, `(1,0,7)`; an outer mark equal to `±[q]` times the central mark for `q ≡ 3, 7, 9, 11, 17, 19, 21, 25
-  (mod 28)`; and 70 of the 103 two-support profiles of norm at most 74. Still open there: the full-support
-  relations (first `(2,3,5)` and `(2,5,3)`), the Pell indices `q = 29, 169, …` and the unbounded tail.
+- **Open sector for squares of squares: one axis of rank two, the other of rank three.** Refereed: every axis
+  has rank at least two and one has rank three; on a rank-two axis the primitive relation `c` satisfies
+  `5 ≤ ‖c‖∞ < 0.652·log e + 0.226` (`e` the primitive central root), and `‖c‖∞ < 2·sqrt((log e + ½ log 2)/log 1201)`
+  if `c` has a zero entry; the opposite common depth exceeds `0.23·log e`; primitive boards in the sector with
+  `e ≤ H` number `O_η(H^η)`, ineffectively. There is no cap on `‖c‖∞`, so the sector is not reduced to a finite
+  list. Explicit, through norm 74: the single-axis local sieve at precision `2^11, 3^6` leaves 14,634
+  profiles, 14,531 with three non-zero coefficients and 103 with a zero coefficient; these are survivors of
+  finite tests, not a list of everywhere locally soluble profiles. Of the 103, 70 are excluded at every
+  height by a quadratic-unit descent, and `(0,5,1)` and `(1,0,7)` by Chabauty and by a second descent
+  (refereed, first pass); three more exclusions are unrefereed, which would leave 28. The first open profiles
+  are `(2,3,5)` and `(2,5,3)`. [`squares/OBSTRUCTION.md`](squares/OBSTRUCTION.md) records this state and what
+  each method achieves. It is a status page, not a classification of the obstruction: its lists are bounded
+  and at finite precision, the tail above them is uncontrolled, and the failure of a method is a theorem
+  only for local tests on two-support profiles with a rational square boundary (the Pell profiles `(0,n,1)`
+  among them), for classical fibrations and étale covers of the division covers, and for bounded-genus
+  automorphism quotients of the `(0,q,1)` curves.
+  This paragraph is the wording of an independent audit of that page
+  ([`reviews/squares-obstruction/REVIEW.md`](reviews/squares-obstruction/REVIEW.md)). Also refereed in this
+  sector: rank one on an axis is excluded directly from the Gram inequalities; an outer mark is not `±[q]`
+  times the central mark for `q ≡ 3, 7, 9, 11, 17, 19, 21, 25 (mod 28)` (first pass); no fixed finite set of
+  primes can exclude all relations `(0,q,−1)`. A second, slower referee pass on the all-height exclusions is
+  in progress.
 - The sector with both axes of rank three (the generic one): only the general counting statements.
 - The list of curves of genus at most one on the nine-root surface beyond plane degree two (refereed up to
   degree two; a census through degree five is not yet refereed), hence the explicit exceptional union of
