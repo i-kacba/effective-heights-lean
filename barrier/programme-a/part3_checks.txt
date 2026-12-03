@@ -1,0 +1,5 @@
+remaining role orbits by sign: negative 5, positive 26
+AAB=1, ABB=3, BBB=1
+CCD=1, CCE=1, CCF=1, CDD=1, CDE=2, CDF=1, CEE=3, CEF=2, CFF=1, DDE=1, DDF=1, DEE=3, DEF=2, DFF=1, EEE=1, EEF=3, EFF=1
+contact, determinant and covolume bounds verified
+elliptic product compactification: arithmetic genus 1251

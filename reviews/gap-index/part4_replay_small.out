@@ -1,0 +1,15 @@
+== self-test
+independent Weierstrass addition and exact relation controls passed
+== strip_height_bounds.gp
+[1, 2, 3] degree 12 Bezout denominators 81 81 height loss 522
+[1, 2, 4] degree 16 Bezout denominators 2187 2187 height loss 96843
+[1, 3, 4] degree 24 Bezout denominators 177147 177147 height loss 75059638
+[2, 3, 4] degree 24 Bezout denominators 177147 177147 height loss 115456965
+
+real	0m0.029s
+user	0m0.020s
+sys	0m0.006s
+== fixed_word_candidates.gp
+[]
+[]
+[[84, 756]]

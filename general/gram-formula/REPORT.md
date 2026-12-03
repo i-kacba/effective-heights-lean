@@ -131,7 +131,7 @@ m& \text{lower bound on }\widehat h(P)\\\hline
 \end{array}
 \tag{10}
 \]
-**Standard slopes.** The sextic slope \(1/36\) is the worst case of Voutier–Yabuta, Theorem 1.2(d). Their quartic Theorem 1.2 gives \(1/16\). Le Boudec, §2.2, Lemma 3, gives the quadratic slope \(1/8\) in the normalization \(\widehat h\sim h(x)/2\). Equations (8)–(10) give a common elementary proof with sufficient additive constants. The published CM estimates can be sharper according to sign, residue or Tamagawa type. [Sextic](https://arxiv.org/abs/1305.6560v4) · [Quartic](https://arxiv.org/abs/1104.4645) · [Quadratic](https://arxiv.org/abs/1404.7738)
+**Standard slopes.** The sextic slope \(1/36\) is the worst case of Voutier–Yabuta, Theorem 1.2(d). Their quartic Theorem 1.2 gives \(1/16\). Le Boudec, §2.2, deduces the quadratic slope \(1/8\) from his Lemma 3 (positive squarefree \(d\)) in the normalization \(\widehat h\sim h(x)/2\). Compare Silverman (1984), Theorem 6, for twists in general. Equations (8)–(10) give a common elementary proof with sufficient additive constants. The published CM estimates can be sharper according to sign, residue or Tamagawa type. [Sextic](https://arxiv.org/abs/1305.6560v4) · [Quartic](https://arxiv.org/abs/1104.4645) · [Quadratic](https://arxiv.org/abs/1404.7738) · [Silverman (1984), Theorem 6](https://doi.org/10.1215/S0012-7094-84-05118-4)
 
 For completeness there is an explicit, usually very small, positive floor \(\delta\) covering all classes. Set \(d_{\rm abs}=m[k:\mathbf Q]\), \(h_0=2(1+L_E)\), \(C=\lceil 2^{d_{\rm abs}}\exp(d_{\rm abs}h_0)\rceil\), and
 \[

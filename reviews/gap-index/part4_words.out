@@ -1,0 +1,7 @@
+  ***   Warning: new maximum stack size = 1073741824 (1024.000 Mbytes).
+control: relative Gram determinant of (P,-3P) on class 7 = -2.205 e-38
+Z = 1000000000000000000000000000, min index 3: N_Z = 25, ratio bound 1892, ratios 2177302, primitive rank-one strips 672 (54717 ms)
+
+real	0m57.037s
+user	0m54.751s
+sys	0m0.127s

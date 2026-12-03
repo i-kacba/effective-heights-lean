@@ -1,0 +1,7 @@
+height 1000000000000000000000000000000000000000000000000 shard 0 / 1 indices 4 to 34 ratio bound 1859 degree sieve False
+{'generator ratios': 2102322, 'generator ratios passing height': 733201, 'cyclic triples': 321854, 'two-row candidates': 11915, 'perpendicular pair tests': 35745} boards: 0
+ordered candidate sha256 eeac1306748e01a8e4c2ca27885a6f9f6d7732ccb35e3a8fc779f4a632ec8c49
+
+real	0m19.327s
+user	0m18.750s
+sys	0m0.030s

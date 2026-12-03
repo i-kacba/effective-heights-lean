@@ -52,7 +52,7 @@ Thus every nontorsion rational point has \(\widehat h\ge c_1 x_b-c_2\), with the
 | 4 | \(1/16\) | \(L+\log(2)/8\) |
 | 2 | \(1/8\) | \(L+\log(1+|A|+|B_0|)/8\) |
 
-**Standard rational slopes.** The first two slopes are Voutier–Yabuta’s sextic Theorem 1.2(d) and quartic Theorem 1.2. The quadratic slope is Le Boudec’s Lemma 3 (§2.2), with \(\widehat h\sim h(x)/2\). The binary forms in (3) give a common elementary proof and specify sufficient additive constants. [Sextic](https://arxiv.org/abs/1305.6560v4) · [Quartic](https://arxiv.org/abs/1104.4645) · [Quadratic](https://arxiv.org/abs/1404.7738)
+**Standard rational slopes.** The first two slopes are Voutier–Yabuta’s sextic Theorem 1.2(d) and quartic Theorem 1.2. Le Boudec, §2.2, deduces the quadratic slope \(1/8\) from his Lemma 3 (positive squarefree \(d\)), with \(\widehat h\sim h(x)/2\). Compare Silverman (1984), Theorem 6, for twists in general. The binary forms in (3) give a common elementary proof and specify sufficient additive constants. [Sextic](https://arxiv.org/abs/1305.6560v4) · [Quartic](https://arxiv.org/abs/1104.4645) · [Quadratic](https://arxiv.org/abs/1404.7738) · [Silverman (1984), Theorem 6](https://doi.org/10.1215/S0012-7094-84-05118-4)
 
 **Number fields (proved here).** Use \(x_b=\tau_m([F(b)])=\min_{z\in k^\times}h(F(b)z^m)\). The minimum is computable by Northcott enumeration up to \(h(F(b))\) and a power test. The class representatives in the variable \(t\) are \(t^2/(t+1)^3,\ t/(t+1)^2,\ t^3+At+B_0\). Homogenize their numerators and denominators to common degree \(e=3,2,3\) and compute the joint coefficient upper constant \(c\) as in (2). The bound \(x_b\le e h(t)+c\) gives \(c_1=1/(2qe),\ c_2=L+c/(2qe)\). No choice of a principal generator of a power-free ideal is required.
 

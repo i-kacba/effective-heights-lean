@@ -1,0 +1,12 @@
+  ***   Warning: new maximum stack size = 1073741824 (1024.000 Mbytes).
+control: relative Gram determinant of (P,-3P) on class 7 = -2.205 e-38
+Z = 10000000, min index 3: N_Z = 13, ratio bound 11, ratios 82, primitive rank-one strips 2 (3 ms)
+   perpendicular pairs tested 6, smallest relative Gram determinant 0.9817
+   strip [3111, 6954, 47728, 13359, 13908, 48070]: indices [1, 3, 4] from ratio 1/2
+   strip [680833, 1521862, 2503516, 2923577, 3043724, 3430298]: indices [1, 3, 5] from ratio 1/2
+Z = 1000000000000000000000000000, min index 3: N_Z = 25, ratio bound 1892, ratios 2177302, primitive rank-one strips 672 (55007 ms)
+   perpendicular pairs tested 2016, smallest relative Gram determinant 0.9378
+
+real	1m29.633s
+user	1m26.619s
+sys	0m0.122s

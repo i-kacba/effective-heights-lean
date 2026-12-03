@@ -1,0 +1,4 @@
+boundary witness at (x,y,z)=(1,3,2) modulo 7
+reduced branch Jacobian determinant 2; off-axis cubes 1, 1, 6
+boundary witness at the transposition modulo 7
+reduced branch Jacobian determinant 4; off-cell orders 1, 1, 4, 4, 5, 5

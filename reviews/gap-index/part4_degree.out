@@ -1,0 +1,11 @@
+  ***   Warning: new maximum stack size = 1073741824 (1024.000 Mbytes).
+1. degree formula (2) against symbolic strip degree: 19 primitive triples with max <= 6, mismatches 0
+   low words: [[[1, 2, 3], 12], [[1, 2, 4], 16], [[1, 3, 4], 24], [[2, 3, 4], 24]]
+2. word [1, 2, 3]: H*C >= B^12 on all 24462 ratios with B <= 200; tightest at 1/200 with log(H*C/B^D) = 2.962
+2. word [1, 2, 4]: H*C >= B^16 on all 24462 ratios with B <= 200; tightest at 1/200 with log(H*C/B^D) = 7.086
+2. word [1, 3, 4]: H*C >= B^24 on all 24462 ratios with B <= 200; tightest at 38/151 with log(H*C/B^D) = 11.358
+2. word [2, 3, 4]: H*C >= B^24 on all 24462 ratios with B <= 200; tightest at 38/151 with log(H*C/B^D) = 11.789
+
+real	0m6.618s
+user	0m5.908s
+sys	0m0.037s

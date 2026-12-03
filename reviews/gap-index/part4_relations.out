@@ -1,0 +1,8 @@
+  ***   Warning: new maximum stack size = 1073741824 (1024.000 Mbytes).
+control (P, -3P) on class 7: [1, [[3, -1]]]
+control (2P, -5P) on class 7: [1, [[5, -2]]]
+relation test at 10^27: 672 strips, 2016 perpendicular pairs, 0 modular survivors, 0 exact relations (3696 ms)
+
+real	0m4.180s
+user	0m3.737s
+sys	0m0.016s
