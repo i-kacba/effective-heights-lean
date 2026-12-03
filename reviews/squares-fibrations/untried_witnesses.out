@@ -1,0 +1,5 @@
+(2,3,5) chart at 7321 (scale 1): passes the diagonal unit tests: True; 32 of 32 local sign choices pass; zero cells: [(-1, 1)]
+(2,5,3) chart at 521041 (scale 49): passes the diagonal unit tests: True; 32 of 32 local sign choices pass; zero cells: [(-1, -1)]
+ALL PASS
+size model: h(G) = 61/172  h(G-3H) = 17/20  h(G+2H) = 17/20  h(H) = 71/860
+identity at leading order: (2h_- + 3h_3 - 5h_5)/30 = 71/860 ; K_D + (1/2)logS - K_S + (1/2)log(m/D) = 71/860 ; equal: True

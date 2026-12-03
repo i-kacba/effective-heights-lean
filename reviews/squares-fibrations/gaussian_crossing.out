@@ -1,0 +1,3 @@
+(2,3,5): crossing charts compatible with the reduced relation for p <= 200000: [(97, 1, 1), (97, -1, 1)]; Gaussian torus test passed by: []
+(2,5,3): crossing charts compatible with the reduced relation for p <= 200000: []; Gaussian torus test passed by: []
+ALL PASS: no crossing prime survives

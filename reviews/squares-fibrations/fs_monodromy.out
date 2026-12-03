@@ -1,0 +1,7 @@
+# fs_monodromy.py, completed runs (FS_PREC=38 and 60 agree for (1,1,2))
+(1, 1, 2): n = 9, discriminant degree 34, distinct roots 11
+  g(U) = 1, g(B) = 4, g(C) = 13, branch places of C -> B: 12; cycle types at T=0 [2, 2, 1, 1, 1, 1]..., T=1 [2, 2, 2, 2, 1]..., oo [4, 4, 1]...
+(1, 5, 2): n = 10, discriminant degree 498, distinct roots 146
+  g(U) = 18, g(B) = 39, g(C) = 85, branch places of C -> B: 16; cycle types at T=0 [2, 2, 1, 1, 1, 1]..., T=1 [2, 2, 2, 2, 1, 1]..., oo [4, 4, 1, 1]...  (372s)
+# not completed (stopped at the owner's wind-down): (2,5,3) n = 25, 401 discriminant roots, 8 done;
+# (1,9,2) n = 10, 454 discriminant roots, 8 done; about 2 min per branch point at precision 38.
