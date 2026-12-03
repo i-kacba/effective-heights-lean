@@ -1,6 +1,6 @@
 # Can modularity give the missing ranks?
 
-**Written proof with exact computational checks, awaiting independent referee.** Each of the four Jacobians below is simple over \(\mathbf Q\) and has \(\operatorname{End}^0_{\mathbf Q}=\mathbf Q\). None has a simple factor of \(\mathrm{GL}_2\)-type over \(\mathbf Q\), and none is of CM type. For the larger curves, a fibre with a single ordinary node determines the rational endomorphism algebra without computing a full Weil polynomial or a Selmer group.
+**Independently refereed, with all finite inputs reproduced.** Each of the four Jacobians below is simple over \(\mathbf Q\) and has \(\operatorname{End}^0_{\mathbf Q}=\mathbf Q\). None has a simple factor of \(\mathrm{GL}_2\)-type over \(\mathbf Q\), and none is of CM type. For the larger curves, a fibre with a single ordinary node determines the rational endomorphism algebra without computing a full Weil polynomial or a Selmer group. [Referee’s verdict and scope](../../reviews/squares-profile-curves/REVIEW-PART5.md)
 
 | Curve | Dimension | Simplicity certificate over \(\mathbf Q\) | Endomorphism certificate | Rational rank |
 |---|---:|---|---|---|
@@ -83,4 +83,14 @@ nice -n 19 python -B part5_five.py
 nice -n 19 python -B part5_pell.py
 nice -n 19 python -B part5_triangles.py
 ~~~
+
+## State at the pause
+
+**End-to-middle multiples of five are excluded at every height.** Two independent referee passes signed the exclusion of \((0,5,1)\) and its reflection \((1,5,0)\). The genus-five Jacobian has rational rank four. The only rational points in the two 3-adic discs where a board could land are \((0,\pm7)\), both with zero step. [First pass](../../reviews/squares-profile-curves/REVIEW-PART2.md) · [Second pass](../../reviews/squares-profiles-second/REVIEW.md#9-the-sentences-i-would-sign)
+
+**The Pell index 29 remains open.** The rational quotient has genus 209 and its 2-descent uses a degree-420 field. Good reduction at 3, the two residue discs and the Strassmann argument given a suitable differential are refereed throughout the Pell family. At 29 the missing inputs are a rational rank bound of at most 208, the 3-adic logarithms of classes spanning the rational Mordell–Weil space, and an integral annihilating differential with unit constant coefficient. [Pell feasibility note and referee](../../reviews/squares-profile-curves/REVIEW-PART4.md)
+
+**Both norm-five triangles remain open.** For \((2,3,5)\) and \((2,5,3)\), the genus-25 quotients attain the minimum factor dimension of their root Jacobians over each of \(\mathbf Q,\mathbf Q(i),\mathbf Q(\sqrt2)\). The root components’ geometric automorphism groups have order 32. On the quotient sextics the only possible reductions of a board at 43 are respectively \((t,u)=(0,13)\) and \((21,9)\), both smooth. The four Jacobians studied in Part 5 are simple over \(\mathbf Q\) with \(\operatorname{End}^0_{\mathbf Q}=\mathbf Q\), closing the weight-two \(\mathrm{GL}_2\)-modularity route over \(\mathbf Q\) to the three unknown ranks. [Triangle factors and residue discs](../../reviews/squares-profile-curves/REVIEW-PART3.md) · [Automorphism proof](../../reviews/squares-profile-curves/REVIEW-PART4.md) · [Endomorphism referee](../../reviews/squares-profile-curves/REVIEW-PART5.md)
+
+**First step on resumption.** On the normalized sextic for \((2,3,5)\), take the rational base point \(P_*\) above \(Q=O,\ R=T_0\). Decompose the fibre \(t=0\) over \(\mathbf Q\) into closed points \(D\) and reduce the classes \([D-\deg(D)P_*]\) at 43. Compare the subgroup they generate in the finite Jacobian with the class of \((0,13)-\bar P_*\). A sieve exclusion would still require control of the full Mordell–Weil image at the primes of the sieve modulus. [Sextic, base point and sieve requirements](PART3.md#5-the-remaining-global-computation)
 
