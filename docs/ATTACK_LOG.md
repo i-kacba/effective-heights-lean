@@ -295,6 +295,11 @@ Dead ends get one sentence and stay in the log.
 - Programme B, third report (`barrier/programme-b/PART3.md`): the six gap twists. Off a set of
   `O(Z^{δ+ε})` boards the relation lattice of the eighteen gap marks has a bounded basis at every rank;
   the gap curves have rank bounded by the number of prime factors of the class. Unrefereed.
+- Dead end: a finite classification of rank-one gap packets (the gap analogue of the scalene rank-one
+  theorem). Every primitive triple of distinct indices occurs, already on one twist
+  (`stage0/gap-index/PART3.md`). What survives is a count: `O(Z^{1/8}√log Z)` grids with joint gap rank ≤ 8.
+- Rank two in the favourable sector (`classical/explicit-habegger/PART4.md`): isolated points have
+  `log Z < 8.24·10^17`; the open part is the span-two curves at index 7. Unrefereed.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
