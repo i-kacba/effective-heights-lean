@@ -129,7 +129,10 @@ def main():
     parser = ArgumentParser()
     parser.add_argument("bound",type=int)
     parser.add_argument("--prime-max",type=int,default=587)
-    parser.add_argument("--output")
+    output = parser.add_mutually_exclusive_group()
+    output.add_argument("--output")
+    output.add_argument("--compact-output",
+                        help="write a first-place certificate with implicit rectangles")
     parser.add_argument("--summary",action="store_true",
                         help="print exact stage counts without retaining the certificate rectangles")
     args = parser.parse_args()
@@ -140,7 +143,8 @@ def main():
     chosen += tuple(p for p in sorted(enough) if p>CERTIFICATE_PRIMES[-1])
     print("   p families visited ordered-live",flush=True)
     t0 = perf_counter()
-    cert, rows = first_place_certificate(args.bound,chosen,summary=args.summary)
+    cert, rows = first_place_certificate(args.bound,chosen,
+                                         summary=args.summary or bool(args.compact_output))
     count = sum(x.bit_count() for x in rows)
     print(f"bound {args.bound}, profiles {len(rows)}, live {count}, {perf_counter()-t0:.3f}s",flush=True)
     if count <= 30:
@@ -152,6 +156,13 @@ def main():
             out.write((dumps(cert,separators=(",",":"))+"\n").encode())
     if count:
         raise SystemExit(2)
+    if args.compact_output:
+        compact = {"format":"first-place-compact-1", "bound":args.bound,
+                   "profiles":len(rows),
+                   "stages":[{k:v for k,v in stage.items() if k != "rectangles"}
+                             for stage in cert["stages"]]}
+        with open(args.compact_output,"w") as target:
+            target.write(dumps(compact,indent=2)+"\n")
 
 
 if __name__ == "__main__":

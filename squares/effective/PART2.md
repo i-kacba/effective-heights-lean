@@ -155,6 +155,8 @@ nice -n 19 python3 -B squares/effective/center_floor.py
 
 ## 3. First-place sieve certificate and independent replay
 
+The bound-40 gzip schema and the definition of `Allowed` are unchanged. The compact bound-74 artifact in §4 represents the same first-place partition by its defining predicates. It uses a separate reader and requires no change to the bound-40 Lean replay.
+
 **Exact computation.** The compressed certificate gives an obstruction for every ordered pair of primitive signed integer relations with sup-norm at most \(40\), up to explicitly justified profile normalization. The files are [generator](make_certificate.py), [independent checker](check_certificate.py), and [certificate](certificate-40.json.gz). The generator uses the existing finite-group evaluator. The checker uses only the Python standard library and does not import it. In particular it obtains the cusp weights from \(\tau^2=x/(x^2-d^2)\), not from the generator's ordinate routine. It rebuilds the admissible residue arrays by testing all nine entries, and computes finite-group multiples by a separate left-to-right binary walk.
 
 ### Scope and file format
@@ -202,14 +204,15 @@ For odd \(p\mid D\) without a singular mark, the smooth cusp reduction is additi
 
 ## 4. Larger finite bounds and the density question
 
-**Exact computation.** The table counts ordered pairs after the one-profile obstructions of §3. The last prime is the last in the chosen run. Timings are local elapsed times for generating the stages, not proofs of optimality.
+**Exact computation.** There is no magic square of nine distinct squares with both marked axes of rank two and both primitive relation rows of sup-norm at most **74**. The table counts ordered pairs after the one-profile obstructions of §3. The last prime is the last in the listed prime schedule. Timings measure elapsed stage generation with one niced process. The bound-74 run was on a second machine.
 
-| Norm bound \(B\) | Ordered pairs | Last prime | Local seconds | Sufficient \(\delta\), elementary \(e\ge19\) | Sufficient \(\delta\), §2 floor |
+| Norm bound \(B\) | Ordered pairs | Last prime | Seconds | Sufficient \(\delta\), elementary \(e\ge19\) | Sufficient \(\delta\), §2 floor |
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 23 | 3,736,489 | 523 | 5.436 | 0.05380 | 0.04945 |
 | 40 | 83,083,225 | 587 | 65.253 | 0.03149 | 0.02895 |
 | 50 | 329,168,449 | 683 | 147.382 | 0.02532 | 0.02328 |
 | 56 | 639,988,804 | 691 | 236.498 | 0.02265 | 0.02083 |
+| 74 | 3,345,812,649 | 947 | 357.663 | 0.01722 | 0.01583 |
 
 Both columns in the table are rounded upward. With the elementary floor use \(1.291/(B+1)\), as in the previous report. With the exact floor \(L>18\log2\), the bound \(\gamma_2(L+\frac12\log2)/(\delta L)\) is strictly below \(37/(18\sqrt3\,\delta)\). Thus \(\delta\ge37/(18\sqrt3(B+1))\) suffices when \(\max\{\tfrac12\log n,K\}\ge\delta L\) holds on each axis. These are comparison thresholds for the favourable sieve, not assumptions of the claim of §1.
 
@@ -217,11 +220,35 @@ Both columns in the table are rounded upward. With the elementary floor use \(1.
 nice -n 19 python3 -B squares/effective/make_certificate.py 23
 nice -n 19 timeout -k 5s 185s python3 -B squares/effective/make_certificate.py 50 --prime-max 1009
 nice -n 19 timeout -k 5s 240s python3 -B squares/effective/make_certificate.py 56 --prime-max 1103
+nice -n 19 python3 -B -u squares/effective/make_certificate.py 74 --prime-max 947 --compact-output squares/effective/certificate-74.json
 ~~~
 
-The extended generator stops the family scan early only after it has found a compatibility witness for every still-live pair. Its optional period reduction in the smooth reduction branch preserves the predicate. Each reduced mark is a double by the square-root criterion on the good model, so its order divides \(\#2E_d(\mathbf F_p)\) and coefficients can be reduced modulo that integer up to sign. It does not apply the period reduction to the predicate involving the exact integer test \(C=0\) on the first-digit branch. One niced local process with a 2.75 GB address-space cap was used. The larger exploratory runs store no additional large certificate in the repository. Passing an output path to the generator allows the same independent verification as for norm 40.
+The generator stops the family scan early only after it has found a compatibility witness for every still-live pair. Its period reduction is confined to the plain good-reduction group test. Each reduced mark is a double by the square-root criterion, so its order divides \(\#2E_d(\mathbf F_p)\) and coefficients can be reduced modulo that integer up to sign. The first-digit branch uses the exact integer test \(C=0\) and retains the original coefficients. One dense matrix of 57,843 bitset rows contains about 399 MiB of bits. The norm-74 run retained the current matrix and stage counts, discarding the historical rectangles.
+
+**Compact certificate and replay.** For the profile set \(F\), each prime \(p\) defines the compatibility set
+\[
+U_p=\bigcup_{(m,d,s)\text{ a family at }p}
+\{a\in F:\operatorname{Allowed}_p(m,d,s,a)\}\times
+\{b\in F:\operatorname{Allowed}_p(m,s,d,b)\}.
+\]
+The artifact gives the prime sequence \(p_1,\ldots,p_k\), the family and visit counts, and the sizes of \(L_j=L_{j-1}\cap U_{p_j}\) from \(L_0=F^2\). For a pair passing the preliminary tests, its witness is the first \(p_j\) with the pair in \(L_{j-1}\setminus L_j\), together with the complete family count for that prime. At \(p=947\), all 3,849 families were checked and both remaining pairs were removed. The replay computes the intersections with the independent finite predicates of §3 and checks that no pair survives. A single-pair lookup evaluates each place until it finds the first absent compatibility, then reports its prime and family count. The artifact has 118 stages and is 12,529 bytes. [Compact certificate](certificate-74.json) · [Independent replay and lookup](replay_compact.py)
+
+~~~sh
+nice -n 19 python3 -B squares/effective/replay_compact.py squares/effective/certificate-74.json
+nice -n 19 python3 -B squares/effective/replay_compact.py squares/effective/certificate-74.json --pair 3,16,13 4,19,5
+~~~
+
+The independent replay used `--rows 0:20000`, `--rows 20000:40000`, and `--rows 40000:57843`. These are half-open ranges in the lexicographic profile list of §3, always tested against every column. All three shards finished with zero survivors in 121.108, 402.567, and 395.191 seconds respectively. The last two ran in parallel. The sum of the three survivor counts agreed with the generator at all 118 primes.
+
+**Conditional boundary-orbit consequence.** The boundary-section calculation reports \(\log e\le(913/3)\log 2\) on 393 of the 465 rounding orbits. With the coefficient menu of §5, on each such orbit every primitive row on a rank-two axis satisfies
+\[
+\|\lambda\|_\infty < .347\big((913/3)\log2+.347\big) < 73.410 < 74 .
+\]
+The exponential Taylor sum through degree four at \(.694\) exceeds two. Substituting \(\log2<.694\) gives the rational upper bound \(220228061/3000000<73.410\). The integer norm is at most 73. Consequently the norm-74 sieve excludes two rank-two axes on all 393 orbits, conditional on the boundary-section bound and the small-class rank computation used for the coefficient menu. This argument uses no opposite-axis Gram coupling. [Boundary sections and their evidence status](../exceptional/PART3.md#4-explicit-boundary-sections-in-the-split-menu) · [Coefficient menu](#5-residual-scales-and-the-eight-mark-problem)
 
 **Structural criterion, no general density conclusion.** For a fixed pair of primitive rows consider the actual relation locus together with the square-root cover, after removing the degenerate arrays. If it is finite and reduced over \(\mathbf Q\), then at sufficiently good primes the existence of a residue configuration on that locus is the existence of a fixed point of Frobenius on the finite set of geometric points. By Chebotarev, if the Galois action has an element with no fixed point, primes excluding those good configurations have positive density. The hypotheses do real work. A finite permutation action with no rational point can have a fixed point for every group element, as for the union of the three quadratic orbits of a biquadratic extension. A geometrically integral common curve over \(\mathbf Q\) instead has points modulo all sufficiently large good primes by the Weil bound, even after deleting finitely many points. The sieve's residue tests may also retain families whose lifts live only on special fibres. These phenomena prevent deducing an all-bounds sieve theorem from the observed last-prime counts. The coupled Gram argument is a global height restriction on actual boards and does not imply a single-prime obstruction for each larger coefficient pair.
+
+**Written finite-prime limitation.** For any finite set \(T\) of sieve primes, take \(A=576\prod_{p\in T,\,p\ge5}p\) and the primitive profile \(q=(1,A,1)\). The signed row \((-1,A,1)\) has sum \(A\) and passes the preliminary tests. On the family \((1,0,0)\) the three additive weights agree. This row meets the total divisibility rule at both \(2\) and \(3\), since \(64\cdot9\mid A\), and at each \(p\ge5\) in \(T\), since \(p\mid A\). Thus \((q,q)\) survives every place in \(T\). A prime schedule that covers all coefficient bounds by `Allowed` must use unbounded primes.
 
 ## 5. Residual scales and the eight-mark problem
 
@@ -263,7 +290,7 @@ As a consequence, there is **no unit-coefficient relation supported on both diag
 1. **Crossing content.** For primitive positive square data \(C_{ij}=m+iS+jD\) with \(m>D+S\), show \(\gcd(g_i,g'_j)=1\), \(g_i g'_j\mid C_{ij}\), and \(2 M_i N_j>m C_{ij}\). For each axis show that at least two of the three \(g_i\) satisfy \(g_i^2\le D\).
 2. **Rank-two Schur certificate.** For a real positive semidefinite \(3\times3\) symmetric matrix of rank two with \(G_{11},G_{22}\ge a>b\ge0\) and \(|G_{ij}|\le b\) off the diagonal, prove \(G_{33}\le 2b^2/(a-b)\). Prove the rational inequalities \(2(179/1000)^2/(3/8-179/1000)<327/1000\) and \((29/25)\cdot20(1+7/240)<24\).
 3. **Singular mark.** For \(p\ge5\), with primitive board data and \(p\mid\gcd(D,M_i)\), prove exactly one \(M_i\) vanishes modulo \(p\). After scaling by \(p^{2u},p^{3u}\) with \(2u=\min(v_p(D),v_p(M_i))\), give the hypotheses that the other two marks are formal, and the remaining mark is finite smooth. In a reduction homomorphism, prove that the order of its image divides its coefficient when the exact three-term relation is zero. Keep the standard reduction theorem as a named input.
-4. **Finite certificate.** Define the finite normalized configurations directly by the nine square residue predicates, and \(\mathrm{Allowed}(p,m,d,s,q)\) by the displayed cusp, finite group, or order-divisibility test. Verify disjoint rectangle cover with the theorem \((q,q')\in R_p\Longrightarrow\forall(m,d,s),\ \neg(\mathrm{Allowed}(p,m,d,s,q)\land\mathrm{Allowed}(p,m,s,d,q'))\). The row cover is a finite decision proof; the assertion that a genuine square implies \(\mathrm{Allowed}\) uses the arithmetic lemmas separately.
+4. **Finite certificate.** Define the finite normalized configurations directly by the nine square residue predicates, and \(\mathrm{Allowed}(p,m,d,s,q)\) by the displayed cusp, finite group, or order-divisibility test. For a disjoint rectangle cover prove \((q,q')\in R_p\Longrightarrow\forall(m,d,s),\ \neg(\mathrm{Allowed}(p,m,d,s,q)\land\mathrm{Allowed}(p,m,s,d,q'))\) over the normalized configurations. For the compact certificate of §4, with \(F=\bigsqcup_i F_i\), prove that iterating intersection with \(U_p\) from each \(F_i\times F\) gives final sets whose union equals the final set obtained from \(F\times F\). All row sets being empty then implies the same finite cover. These finite decisions use the separate arithmetic statement that an actual board satisfies \(\mathrm{Allowed}\).
 5. **Eight-mark parity.** If \(\tau_i/\sqrt n\in\mathbf Q_2\) and each \(v_2(\tau_i)\ge3/2\), a nonzero exact formal relation requires even multiplicity of the minimum \(v_2(c_i)+v_2(\tau_i)\). State the doubling leading-term identity and the formal addition estimate as separate hypotheses, then discharge them from the integral \(j=1728\) formal group.
 
 [Existing tangent, secant and odd-depth algebra](../../EffectiveHeights/Squares.lean) · [Existing dyadic duplication gcd and parity](../../EffectiveHeights/SquaresDuplication.lean)

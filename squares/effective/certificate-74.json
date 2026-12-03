@@ -1,0 +1,715 @@
+{
+  "format": "first-place-compact-1",
+  "bound": 74,
+  "profiles": 57843,
+  "stages": [
+    {
+      "p": 2,
+      "configurations": 256,
+      "examined": 256,
+      "survivors": 2075440249
+    },
+    {
+      "p": 3,
+      "configurations": 9,
+      "examined": 9,
+      "survivors": 1109955856
+    },
+    {
+      "p": 5,
+      "configurations": 3,
+      "examined": 3,
+      "survivors": 786101476
+    },
+    {
+      "p": 7,
+      "configurations": 5,
+      "examined": 5,
+      "survivors": 772832899
+    },
+    {
+      "p": 11,
+      "configurations": 5,
+      "examined": 5,
+      "survivors": 594840304
+    },
+    {
+      "p": 13,
+      "configurations": 7,
+      "examined": 7,
+      "survivors": 557536000
+    },
+    {
+      "p": 19,
+      "configurations": 9,
+      "examined": 9,
+      "survivors": 319809359
+    },
+    {
+      "p": 23,
+      "configurations": 17,
+      "examined": 17,
+      "survivors": 319587124
+    },
+    {
+      "p": 29,
+      "configurations": 19,
+      "examined": 19,
+      "survivors": 302680761
+    },
+    {
+      "p": 31,
+      "configurations": 17,
+      "examined": 17,
+      "survivors": 301552554
+    },
+    {
+      "p": 37,
+      "configurations": 23,
+      "examined": 23,
+      "survivors": 294502465
+    },
+    {
+      "p": 43,
+      "configurations": 25,
+      "examined": 25,
+      "survivors": 134962749
+    },
+    {
+      "p": 47,
+      "configurations": 29,
+      "examined": 29,
+      "survivors": 134877582
+    },
+    {
+      "p": 53,
+      "configurations": 39,
+      "examined": 39,
+      "survivors": 125493705
+    },
+    {
+      "p": 59,
+      "configurations": 41,
+      "examined": 41,
+      "survivors": 91551427
+    },
+    {
+      "p": 61,
+      "configurations": 47,
+      "examined": 47,
+      "survivors": 87848224
+    },
+    {
+      "p": 67,
+      "configurations": 41,
+      "examined": 41,
+      "survivors": 34418579
+    },
+    {
+      "p": 71,
+      "configurations": 65,
+      "examined": 65,
+      "survivors": 34416763
+    },
+    {
+      "p": 79,
+      "configurations": 65,
+      "examined": 65,
+      "survivors": 34321810
+    },
+    {
+      "p": 83,
+      "configurations": 69,
+      "examined": 69,
+      "survivors": 20787283
+    },
+    {
+      "p": 101,
+      "configurations": 87,
+      "examined": 87,
+      "survivors": 20347640
+    },
+    {
+      "p": 103,
+      "configurations": 97,
+      "examined": 97,
+      "survivors": 20239301
+    },
+    {
+      "p": 107,
+      "configurations": 81,
+      "examined": 81,
+      "survivors": 9765246
+    },
+    {
+      "p": 109,
+      "configurations": 123,
+      "examined": 123,
+      "survivors": 8243565
+    },
+    {
+      "p": 127,
+      "configurations": 141,
+      "examined": 141,
+      "survivors": 8217846
+    },
+    {
+      "p": 131,
+      "configurations": 121,
+      "examined": 121,
+      "survivors": 4760355
+    },
+    {
+      "p": 139,
+      "configurations": 129,
+      "examined": 129,
+      "survivors": 2823948
+    },
+    {
+      "p": 149,
+      "configurations": 131,
+      "examined": 131,
+      "survivors": 2161034
+    },
+    {
+      "p": 151,
+      "configurations": 149,
+      "examined": 149,
+      "survivors": 2154526
+    },
+    {
+      "p": 157,
+      "configurations": 167,
+      "examined": 167,
+      "survivors": 2125763
+    },
+    {
+      "p": 163,
+      "configurations": 153,
+      "examined": 153,
+      "survivors": 1027586
+    },
+    {
+      "p": 173,
+      "configurations": 175,
+      "examined": 175,
+      "survivors": 989693
+    },
+    {
+      "p": 179,
+      "configurations": 201,
+      "examined": 201,
+      "survivors": 702252
+    },
+    {
+      "p": 181,
+      "configurations": 227,
+      "examined": 227,
+      "survivors": 694432
+    },
+    {
+      "p": 191,
+      "configurations": 241,
+      "examined": 241,
+      "survivors": 694204
+    },
+    {
+      "p": 197,
+      "configurations": 219,
+      "examined": 219,
+      "survivors": 685564
+    },
+    {
+      "p": 199,
+      "configurations": 249,
+      "examined": 249,
+      "survivors": 685006
+    },
+    {
+      "p": 211,
+      "configurations": 257,
+      "examined": 257,
+      "survivors": 359738
+    },
+    {
+      "p": 227,
+      "configurations": 325,
+      "examined": 325,
+      "survivors": 206508
+    },
+    {
+      "p": 229,
+      "configurations": 323,
+      "examined": 323,
+      "survivors": 203977
+    },
+    {
+      "p": 251,
+      "configurations": 333,
+      "examined": 333,
+      "survivors": 136311
+    },
+    {
+      "p": 269,
+      "configurations": 419,
+      "examined": 419,
+      "survivors": 121194
+    },
+    {
+      "p": 277,
+      "configurations": 479,
+      "examined": 479,
+      "survivors": 120847
+    },
+    {
+      "p": 283,
+      "configurations": 401,
+      "examined": 401,
+      "survivors": 62363
+    },
+    {
+      "p": 293,
+      "configurations": 419,
+      "examined": 419,
+      "survivors": 62167
+    },
+    {
+      "p": 307,
+      "configurations": 545,
+      "examined": 545,
+      "survivors": 40858
+    },
+    {
+      "p": 317,
+      "configurations": 507,
+      "examined": 507,
+      "survivors": 40658
+    },
+    {
+      "p": 331,
+      "configurations": 593,
+      "examined": 593,
+      "survivors": 24485
+    },
+    {
+      "p": 347,
+      "configurations": 597,
+      "examined": 597,
+      "survivors": 14607
+    },
+    {
+      "p": 367,
+      "configurations": 681,
+      "examined": 681,
+      "survivors": 14573
+    },
+    {
+      "p": 373,
+      "configurations": 727,
+      "examined": 727,
+      "survivors": 14543
+    },
+    {
+      "p": 379,
+      "configurations": 665,
+      "examined": 665,
+      "survivors": 8391
+    },
+    {
+      "p": 389,
+      "configurations": 799,
+      "examined": 799,
+      "survivors": 7977
+    },
+    {
+      "p": 397,
+      "configurations": 899,
+      "examined": 899,
+      "survivors": 7971
+    },
+    {
+      "p": 419,
+      "configurations": 821,
+      "examined": 821,
+      "survivors": 5019
+    },
+    {
+      "p": 443,
+      "configurations": 989,
+      "examined": 989,
+      "survivors": 3075
+    },
+    {
+      "p": 467,
+      "configurations": 1141,
+      "examined": 1141,
+      "survivors": 1950
+    },
+    {
+      "p": 491,
+      "configurations": 1169,
+      "examined": 1169,
+      "survivors": 1250
+    },
+    {
+      "p": 499,
+      "configurations": 1201,
+      "examined": 1201,
+      "survivors": 744
+    },
+    {
+      "p": 523,
+      "configurations": 1345,
+      "examined": 1345,
+      "survivors": 478
+    },
+    {
+      "p": 547,
+      "configurations": 1457,
+      "examined": 1457,
+      "survivors": 282
+    },
+    {
+      "p": 563,
+      "configurations": 1597,
+      "examined": 1597,
+      "survivors": 190
+    },
+    {
+      "p": 571,
+      "configurations": 1401,
+      "examined": 1401,
+      "survivors": 106
+    },
+    {
+      "p": 587,
+      "configurations": 1641,
+      "examined": 1641,
+      "survivors": 68
+    },
+    {
+      "p": 593,
+      "configurations": 1759,
+      "examined": 1647,
+      "survivors": 68
+    },
+    {
+      "p": 599,
+      "configurations": 1697,
+      "examined": 1492,
+      "survivors": 68
+    },
+    {
+      "p": 601,
+      "configurations": 1985,
+      "examined": 1885,
+      "survivors": 68
+    },
+    {
+      "p": 607,
+      "configurations": 1653,
+      "examined": 1653,
+      "survivors": 68
+    },
+    {
+      "p": 613,
+      "configurations": 1779,
+      "examined": 1699,
+      "survivors": 68
+    },
+    {
+      "p": 617,
+      "configurations": 1817,
+      "examined": 1725,
+      "survivors": 68
+    },
+    {
+      "p": 619,
+      "configurations": 1761,
+      "examined": 1761,
+      "survivors": 42
+    },
+    {
+      "p": 631,
+      "configurations": 1821,
+      "examined": 1821,
+      "survivors": 42
+    },
+    {
+      "p": 641,
+      "configurations": 2053,
+      "examined": 1965,
+      "survivors": 42
+    },
+    {
+      "p": 643,
+      "configurations": 1929,
+      "examined": 1929,
+      "survivors": 26
+    },
+    {
+      "p": 647,
+      "configurations": 1985,
+      "examined": 164,
+      "survivors": 26
+    },
+    {
+      "p": 653,
+      "configurations": 1939,
+      "examined": 1855,
+      "survivors": 26
+    },
+    {
+      "p": 659,
+      "configurations": 1897,
+      "examined": 1897,
+      "survivors": 20
+    },
+    {
+      "p": 661,
+      "configurations": 2083,
+      "examined": 1995,
+      "survivors": 20
+    },
+    {
+      "p": 673,
+      "configurations": 2373,
+      "examined": 170,
+      "survivors": 20
+    },
+    {
+      "p": 677,
+      "configurations": 2023,
+      "examined": 1939,
+      "survivors": 20
+    },
+    {
+      "p": 683,
+      "configurations": 2029,
+      "examined": 2029,
+      "survivors": 12
+    },
+    {
+      "p": 691,
+      "configurations": 2153,
+      "examined": 2153,
+      "survivors": 4
+    },
+    {
+      "p": 701,
+      "configurations": 2215,
+      "examined": 2127,
+      "survivors": 4
+    },
+    {
+      "p": 709,
+      "configurations": 2319,
+      "examined": 2235,
+      "survivors": 4
+    },
+    {
+      "p": 719,
+      "configurations": 2413,
+      "examined": 654,
+      "survivors": 4
+    },
+    {
+      "p": 727,
+      "configurations": 2437,
+      "examined": 781,
+      "survivors": 4
+    },
+    {
+      "p": 733,
+      "configurations": 2635,
+      "examined": 2551,
+      "survivors": 4
+    },
+    {
+      "p": 739,
+      "configurations": 2353,
+      "examined": 2353,
+      "survivors": 2
+    },
+    {
+      "p": 743,
+      "configurations": 2637,
+      "examined": 2637,
+      "survivors": 2
+    },
+    {
+      "p": 751,
+      "configurations": 2569,
+      "examined": 189,
+      "survivors": 2
+    },
+    {
+      "p": 757,
+      "configurations": 2667,
+      "examined": 1908,
+      "survivors": 2
+    },
+    {
+      "p": 761,
+      "configurations": 2759,
+      "examined": 2621,
+      "survivors": 2
+    },
+    {
+      "p": 769,
+      "configurations": 3049,
+      "examined": 2516,
+      "survivors": 2
+    },
+    {
+      "p": 773,
+      "configurations": 2487,
+      "examined": 2387,
+      "survivors": 2
+    },
+    {
+      "p": 787,
+      "configurations": 2769,
+      "examined": 1842,
+      "survivors": 2
+    },
+    {
+      "p": 797,
+      "configurations": 2911,
+      "examined": 2515,
+      "survivors": 2
+    },
+    {
+      "p": 809,
+      "configurations": 2999,
+      "examined": 1697,
+      "survivors": 2
+    },
+    {
+      "p": 811,
+      "configurations": 2937,
+      "examined": 2259,
+      "survivors": 2
+    },
+    {
+      "p": 821,
+      "configurations": 3047,
+      "examined": 318,
+      "survivors": 2
+    },
+    {
+      "p": 823,
+      "configurations": 2973,
+      "examined": 2973,
+      "survivors": 2
+    },
+    {
+      "p": 827,
+      "configurations": 3065,
+      "examined": 3030,
+      "survivors": 2
+    },
+    {
+      "p": 829,
+      "configurations": 3175,
+      "examined": 3079,
+      "survivors": 2
+    },
+    {
+      "p": 839,
+      "configurations": 3105,
+      "examined": 1124,
+      "survivors": 2
+    },
+    {
+      "p": 853,
+      "configurations": 3255,
+      "examined": 3154,
+      "survivors": 2
+    },
+    {
+      "p": 857,
+      "configurations": 3439,
+      "examined": 3321,
+      "survivors": 2
+    },
+    {
+      "p": 859,
+      "configurations": 3361,
+      "examined": 1593,
+      "survivors": 2
+    },
+    {
+      "p": 863,
+      "configurations": 3449,
+      "examined": 217,
+      "survivors": 2
+    },
+    {
+      "p": 877,
+      "configurations": 3539,
+      "examined": 2749,
+      "survivors": 2
+    },
+    {
+      "p": 881,
+      "configurations": 3439,
+      "examined": 295,
+      "survivors": 2
+    },
+    {
+      "p": 883,
+      "configurations": 3329,
+      "examined": 2577,
+      "survivors": 2
+    },
+    {
+      "p": 887,
+      "configurations": 3637,
+      "examined": 3209,
+      "survivors": 2
+    },
+    {
+      "p": 907,
+      "configurations": 3505,
+      "examined": 1727,
+      "survivors": 2
+    },
+    {
+      "p": 911,
+      "configurations": 3841,
+      "examined": 230,
+      "survivors": 2
+    },
+    {
+      "p": 919,
+      "configurations": 3685,
+      "examined": 3685,
+      "survivors": 2
+    },
+    {
+      "p": 929,
+      "configurations": 3965,
+      "examined": 899,
+      "survivors": 2
+    },
+    {
+      "p": 937,
+      "configurations": 4253,
+      "examined": 2004,
+      "survivors": 2
+    },
+    {
+      "p": 941,
+      "configurations": 3691,
+      "examined": 1812,
+      "survivors": 2
+    },
+    {
+      "p": 947,
+      "configurations": 3849,
+      "examined": 3849,
+      "survivors": 0
+    }
+  ]
+}
