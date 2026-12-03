@@ -1,0 +1,16 @@
+$ nice -n 19 python3 -B classical/exceptional/pivot_certificate.py --group six --kind ramified+ --tau 0
+ramified+ six 0 133 boxes; 387648 labels; 2 surviving triples
+$ nice -n 19 python3 -B classical/exceptional/pivot_certificate.py --group six --kind ramified+ --tau 1 --tau 4 --tau 5
+ramified+ six 1 133 boxes; 387648 labels; 2 surviving triples
+ramified+ six 4 133 boxes; 387648 labels; 2 surviving triples
+ramified+ six 5 133 boxes; 387648 labels; 2 surviving triples
+$ nice -n 19 python3 -B classical/exceptional/pivot_certificate.py --group six --kind ramified- --tau 0 --tau 1 --tau 4 --tau 5
+ramified- six 0 133 boxes; 387648 labels; 2 surviving triples
+ramified- six 1 133 boxes; 387648 labels; 2 surviving triples
+ramified- six 4 133 boxes; 387648 labels; 2 surviving triples
+ramified- six 5 133 boxes; 387648 labels; 2 surviving triples
+$ nice -n 19 python3 -B classical/exceptional/pivot_certificate.py --group six --kind double- --tau 0 --tau 1 --tau 4 --tau 5
+double- six 0 101 boxes; 295488 labels; 2 surviving triples
+double- six 1 101 boxes; 295488 labels; 2 surviving triples
+double- six 4 101 boxes; 295488 labels; 2 surviving triples
+double- six 5 101 boxes; 295488 labels; 2 surviving triples
