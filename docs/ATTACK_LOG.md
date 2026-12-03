@@ -83,6 +83,11 @@ Dead ends get one sentence and stay in the log.
   `O(Z^{4/3+ε})` grids, by short Cramer relations and a uniform bound for rational points on curves; the
   small-class sector is thin at every rank. Next: ranks 5–8, where the relation loci are surfaces and
   threefolds.
+- Stage III, first form (`general/gram-formula/`, referee assigned): a general local Gram identity on the
+  cyclic cover, unconditional Lang-type lower bounds with slopes 1/36, 1/16, 1/8 for the three twist
+  families, and a pointwise specialisation theorem bounding relation coefficients by `(γ_r H/M)^{r/2}`;
+  one family solved completely as a test. On a one-dimensional base this sits next to Silverman's
+  specialisation theorem; the new content is expected for bases of dimension ≥ 2 (`general/theorem/`).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
