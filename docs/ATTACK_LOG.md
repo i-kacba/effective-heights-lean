@@ -292,6 +292,9 @@ Dead ends get one sentence and stay in the log.
 - Gram route, parts 2 and 3, referee's verdict (`reviews/gram-cone/REVIEW-PARTS-2-3.md`): no clear defect;
   all 227 certificates replayed with independent code. Two sentences of the README summary were wrong as
   written (a self-contradictory quantifier and "one plane per marking") and are replaced.
+- Programme B, third report (`barrier/programme-b/PART3.md`): the six gap twists. Off a set of
+  `O(Z^{δ+ε})` boards the relation lattice of the eighteen gap marks has a bounded basis at every rank;
+  the gap curves have rank bounded by the number of prime factors of the class. Unrefereed.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
