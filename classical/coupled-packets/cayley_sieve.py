@@ -5,7 +5,7 @@ The prime-field check is enough to exclude any quadratic Cayley parameter.
 """
 from ast import literal_eval
 import sys
-from sympy import Matrix, Poly, ZZ, ilcm, symbols
+from sympy import Matrix, Poly, ZZ, cancel, ilcm, symbols
 from sympy.matrices.normalforms import smith_normal_form
 from short_boards import opposite
 
@@ -38,9 +38,20 @@ def check_polynomial():
             return
     raise AssertionError("no finite-field certificate")
 
+def check_doubling():
+    y,w=symbols('y w')
+    # y(2P) = -y + (3x²/(2y))(3x - 9x⁴/(4y²)).
+    # Eliminate x³ via y²=x³+16.
+    x3=y*y-16
+    y2=-y+9*x3/(2*y)-27*x3*x3/(8*y**3)
+    map_w=((y2+4)/(y2-4)).subs(y,4*(w+1)/(w-1))
+    assert cancel(map_w-(2*w-1)**3/(w*(2-w)**3)) == 0
+    print("Cayley doubling map verified by the chord–tangent law")
+
 if __name__=="__main__":
     boards=[literal_eval(line) for line in sys.stdin if line.startswith("(")]
     assert len(boards)==6
     for board in boards:
         print(check(board))
+    check_doubling()
     check_polynomial()
