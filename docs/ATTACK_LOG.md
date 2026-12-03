@@ -426,7 +426,7 @@ Dead ends get one sentence and stay in the log.
 - Cubes, rank two, second and third uniform reports refereed (no defect): the rectangle depth identity and its global charge stand; the comparison with Programme B's residual is conditional on the unrefereed part 7.
 - Squares, per-class lattice search refereed (adversarial; no significant issue): rank table for n <= 1000 re-certified unconditionally (rank-two list = OEIS A062695); no board in the 53 rank-two classes to marked radius 1024, hence centre e > 10^272,898 there; 'each axis has rank at least two' confirmed by a second referee through a second proof.
 - Squares, full-support relations (unrefereed). Dead end: the quadratic-unit descent that removes most two-support profiles excludes no full-support profile through the prime 251 (the two odd division denominators can share a prime).
-- Squares, conditional Theorem C (unrefereed): a uniform common-divisor inequality G(kappa) with kappa < 0.9959 would give both axes of rank three for large centres; no unconditional result of that kind exists; an attempt through complex multiplication stops.
+- Squares, conditional Theorem C (unrefereed; under correction): the hypothesis G(kappa) in its unrestricted form is reported FALSE by the referee (an explicit family on twists of y^2 = x^3 - 36x violates it for every kappa < 1); the implication must be restated for board pairs or with an exceptional set.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
