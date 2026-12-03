@@ -167,6 +167,10 @@ Dead ends get one sentence and stay in the log.
   narrower scope than "direction closed" (laws for rational grids and parity laws over `Q` are not
   excluded). Audit of the false exact identity: no report of this attack uses it in a derivation; the
   published digest still printed it as exact and has been corrected.
+- Coupled packets (`classical/coupled-packets/`, referee assigned): first exact exclusion of rank-two squares
+  in a bounded range of relations, by enumerating integer configurations and solving one polynomial
+  equation. With Programme B this is the shape of an effective theorem for the favourable sector: what
+  is missing is the range (coefficients up to 112 instead of 2), the torsion case, or a uniform lemma.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
