@@ -1,0 +1,7 @@
+1. chord ordinate symmetric functions and the eliminant verified
+2. repeated-packet trace, abscissa relation and normalisation verified
+3. translation by the two-torsion point verified on 14 rational points
+4. #E(F_7), #E(F_13) for y^2 = x^3 - 432: 9 9
+   ellrank bounds y^2 = x^3 + -432 : [0, 0]
+   ellrank bounds y^2 = x^3 + 16 : [0, 0]
+5. nine-distinct record: numerator degree 264 factors (degree, multiplicity, small factor): [(78, 1, ''), (186, 1, '')]

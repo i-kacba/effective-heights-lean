@@ -1,0 +1,6 @@
+board [(1, 0), (-598951, 399300), (853050, -762300), (-326701, -635250), (235951, 853050), (127050, 181500), (598950, -36300), (907500, -435600), (0, 1)]
+generates Z^2, no zero minor, no rectangle equality, no transverse packet; Delta = 907559749800 ; largest packet word sup-norm = 21616652
+p = 5: referee Part II screen passes; Part IV engine survivors {'formal': 1, 'small-2': 1, 'small-3': 2, 'good-1': 2, 'good-2': 4}
+p = 11: referee Part II screen passes; Part IV engine survivors {'formal': 1, 'small-2': 1, 'small-3': 2, 'good-1': 2, 'good-2': 4}
+p = 17: referee Part II screen passes; Part IV engine survivors {'good-3': 2}
+p = 23: referee Part II screen passes; Part IV engine survivors {'good-5': 2}

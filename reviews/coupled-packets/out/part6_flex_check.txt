@@ -1,0 +1,2 @@
+record 1: degrees 285, 266; gcd degree 0
+record 2: degrees 261, 219; gcd degree 0

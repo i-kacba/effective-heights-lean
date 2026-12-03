@@ -1,0 +1,14 @@
+# part4_enum.cpp vs bounded.cpp (-DCUBEGRID_NO_OPPOSITES) at word bound two
+delta 4 boards 909439 orbits_before_sign 41527 orbits_after_sign 11938
+delta 4 key sets identical (11938 orbits); rectangle failures 2304
+delta 5 boards 167765 orbits_before_sign 28452 orbits_after_sign 1134
+delta 5 key sets identical (1134 orbits); rectangle failures 170
+delta 6 boards 5575842 orbits_before_sign 492194 orbits_after_sign 120817
+delta 6 key sets identical (120817 orbits); rectangle failures 19282
+delta 7 boards 1120109 orbits_before_sign 198578 orbits_after_sign 27274
+delta 7 key sets identical (27274 orbits); rectangle failures 3377
+delta 8 boards 55500589 orbits_before_sign 4408911 orbits_after_sign 1874172
+delta 8 key sets identical (1874172 orbits); rectangle failures 229681
+delta 9 boards 3526568 orbits_before_sign 591746 orbits_after_sign 89116
+delta 9 key sets identical (89116 orbits); rectangle failures 12134
+delta 10, 11: not completed (stopped at wind-down)

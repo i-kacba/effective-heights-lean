@@ -1,0 +1,6 @@
+both arrays contain the packets (R,R,-5V) and (R,4V,2V)
+F_2 closed form and F_4 = F_2 o F_2 confirmed by PARI group law
+F_5 interpolated: degrees 24 / 25
+numerator in w: degree 49 factors: [(1, 1), (48, 1)]
+numerator in Y: degree 48 leading coefficient 269 factors (degree, multiplicity): [(48, 1)]
+factors of degree <= 2 in Y: []

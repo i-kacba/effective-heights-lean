@@ -1,0 +1,6 @@
+# Free marks, Delta = 4, every packet word admitted (part4_enum.cpp -DFULLWORD)
+delta 4 boards 47625214 orbits_before_sign 2189466 orbits_after_sign 1641132
+after rectangle and referee Part II screen at 5 and 11: 497 of 1641132 orbits
+part5_search.cpp (bfaf5a7) 4 1 --no-lift: 284 orbits
+common 284; only in search 0; only in referee set 213
+the 213 referee-only orbits under part4_lifts_check.py at (5, 11): 211 fail both, 1 survives only at 5, 1 survives only at 11 -> all excluded at 5 or 11

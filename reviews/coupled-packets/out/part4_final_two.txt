@@ -1,0 +1,10 @@
+array 1: generates Z^2, Delta = 10, no opposites, no rectangle equality
+  p = 5 original inert test: formal False | good model False
+  order-two modes passing: 0
+  flex maps passing (projective): [(2, 1)] with 1 (map, slope) pairs
+  map (2, 1): packet (6, 7, 8), readings [1, 2, 2], minority cell 6 = [1](0, 1), majority cell 7 = [2](0, 1), v5 equal -> equal depth, contradiction
+array 2: generates Z^2, Delta = 10, no opposites, no rectangle equality
+  p = 5 original inert test: formal False | good model False
+  order-two modes passing: 0
+  flex maps passing (projective): [(1, 1)] with 1 (map, slope) pairs
+  map (1, 1): packet (6, 7, 8), readings [1, 2, 1], minority cell 7 = [2](-1, -1), majority cell 6 = [4](-1, -1), v5 equal -> equal depth, contradiction

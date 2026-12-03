@@ -1,0 +1,16 @@
+delta 8 lift stage, p = 5: 831 boards with identical footprint counters, 0 differing
+delta 8 cubic stage, p = 5: 313 boards with identical footprint counters, 0 differing
+delta 8 lift stage, p = 11: 313 boards with identical footprint counters, 0 differing
+delta 8 cubic stage, p = 11: 6 boards with identical footprint counters, 0 differing
+delta 9 lift stage, p = 5: 58 boards with identical footprint counters, 0 differing
+delta 9 cubic stage, p = 5: 17 boards with identical footprint counters, 0 differing
+delta 9 lift stage, p = 11: 17 boards with identical footprint counters, 0 differing
+delta 9 cubic stage, p = 11: 1 boards with identical footprint counters, 0 differing
+delta 10 lift stage, p = 5: 863 boards with identical footprint counters, 0 differing
+delta 10 cubic stage, p = 5: 369 boards with identical footprint counters, 0 differing
+delta 10 lift stage, p = 11: 373 boards with identical footprint counters, 0 differing
+delta 10 cubic stage, p = 11: 7 boards with identical footprint counters, 0 differing
+delta 11 lift stage, p = 5: 64 boards with identical footprint counters, 0 differing
+delta 11 cubic stage, p = 5: 24 boards with identical footprint counters, 0 differing
+delta 11 lift stage, p = 11: 25 boards with identical footprint counters, 0 differing
+delta 11 cubic stage, p = 11: 3 boards with identical footprint counters, 0 differing
