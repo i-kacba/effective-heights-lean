@@ -83,3 +83,7 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.additive_cube_grid_fermat_exclusion` | The specified nonlinear threefold contains no positive rational additive cube grid. | Lean-verified | — |
 | `EffectiveHeights.additive_integer_cube_fermat_exclusion` | In particular the threefold contains no additive grid of positive integer cubes. | Lean-verified | — |
 | `EffectiveHeights.semi_magic_cube_fermat_exclusion` | The same exclusion in ordinary semi-magic order, using cells 00, 21, 22 and 20. | Lean-verified | — |
+| `EffectiveHeights.nonzero_cube_gap_not_cube` | The nonzero difference of two nonzero rational cubes is never a rational cube. | Lean-verified | — |
+| `EffectiveHeights.additive_cube_column_gap_not_cube` | In a nonzero rational additive cube grid every nonzero column spacing is a noncube. | Lean-verified | — |
+| `EffectiveHeights.rational_packet_discriminant_ne_zero` | A packet with nonzero rational coefficients has nonzero discriminant by exponent-three Fermat. | Lean-verified | — |
+| `EffectiveHeights.rational_cube_grid_discriminant_ne_zero` | The common discriminant of a nonzero rational additive cube grid is nonzero. | Lean-verified | — |
