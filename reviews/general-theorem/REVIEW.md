@@ -17,7 +17,31 @@
 
 I checked the earlier revision too: everything below holds for it as well. The one exception is the quantifier remark in point 4 of the verdict, which the revision fixed.
 
-A later revision (md5 `551b8705d47a3e2f3753afa25e0eae5a`, 317 lines) appeared just as this report was finished. I spot-checked it: it has the same section structure and the same displayed statements of Theorems 1–5a, Propositions 3–4, Corollaries 6–7 and §5.1. The visible change is a paragraph split in §7. The verdict applies to it unless it is edited further.
+**Status at commit `5dd7c13`.** That commit is the current text (md5 `551b8705d47a3e2f3753afa25e0eae5a`, 317 lines). An earlier note here called it a paragraph split only; that understated the change. Compared with the revision reviewed above, it also:
+- rewords the abstract, which now says "equality or doubling up to the stated symmetries describes dependence in the indicated large-class sectors". The new wording is accurate.
+- proves in §5.1 that \(D_m\le1+m^2\) for the taxicab graph curves, so that \(c_Z=2/(1+m^2)\) on both surfaces. I checked the argument:
+  - \(s,t,s',t'\) lie in \(L(I+[m]^*I)\), which has degree \(3(1+m^2)\);
+  - the map factors through \(u=s/t\), which has degree 3;
+  - hence \(3D_m\le3(1+m^2)\).
+- splits a paragraph in §7.
+
+The verdict applies to `5dd7c13` unchanged. The table below compares the first committed version (`8406e49`) with `5dd7c13`, against the findings of this report.
+
+| Finding | Status at `5dd7c13` |
+|---|---|
+| Thinness attributed to the classical theorem; thinness of \(V\) by containment, not by the count | **Resolved** (Proposition 3 cites Colliot-Thélène 2.4; §3.1 explains containment) |
+| Quantifier order \(\forall\eta\,\exists Z_\eta\) explicit, and its necessity | **Resolved** (statement of Theorem 5a; §5.1 proves necessity) |
+| Class-group step, packing exponent, fibre count, generic independence | **Resolved** (exact sequence, explicit packing, `Packing.lean`, §1 definition) |
+| (b1) "generically finite … suffices … treating it separately" (§3.1, also §1) | **Remains**: line 150 and line 11 unchanged |
+| (c1) constants effective but astronomical, not stated in the text | **Remains** |
+| (c2) fibre-size Bézout bound only sketched | **Remains** |
+| (c3) the count does not use dependence (framing) | **Remains** (stated in the proof, not in the abstract) |
+| (d1) \(\mu_0\) can be removed from \(C\) | **Remains** |
+| (d2) smaller torsion exponents than 2520 | **Remains** |
+| (d3) notation overloads | **Remains** |
+| (d4) Wong does not say "logarithmic" | **Remains** (§7) |
+| (d5) Corollary 7 rank bound \(2\omega(2|d|)\) | **Remains** |
+| (d6) README row outdated | **Resolved** (README updated by the orchestrator) |
 
 **Not reviewed:** `INSTANCES.md` and `instances.py`. They appeared during the review and are outside this task.
 

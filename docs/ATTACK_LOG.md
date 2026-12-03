@@ -271,6 +271,8 @@ Dead ends get one sentence and stay in the log.
 - Barrier, exact rank six (`reviews/unboundedness/REVIEW-RANK6.md`): the proof that points of exact rank 6
   have unbounded height on every non-empty open subset of the fourfold is refereed and correct. Mixed
   sections (`reviews/explicit-habegger/REVIEW-PART3.md`): correct, one unevaluated prescription repaired.
+- Instances of the general theorem, referee's verdict (`reviews/general-theorem/REVIEW-INSTANCES.md`): no
+  clear defect for cubes or for squares of squares; one sentence of wording (positive boards).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

@@ -1,0 +1,36 @@
+  ***   Warning: new stack size = 128000000 (122.070 Mbytes).
+   realprecision = 57 significant digits (50 digits displayed)
+== 1. Cube model: common D, marks on y^2 = x^3 + 16D, fibre identity (C1), four-point completion ==
+200 real grids: common D and (C1) hold to relative error 3.2233581202173826416 E-55
+(C1) exact on 50 random rational arrays
+200 lines: packet completion formula and y_a + y_b = -8c^3 hold exactly
+
+== 2. Height floor M(x) and the ratio 339 ==
+x_* = 12.204000000000000000000000000000000000000000000000;  min_x [M(x) - (1+x)/200] = 0.0079843750000000000000000000000000000000000000000000 (>= 0 required)
+max_x (2x + 0.635)/M(x) = 338.39527027027027027027027027027027027027027027027 (attained at x_*, < 339 required)
+
+== 3. Rank bound R_d <= 16 + 8x: arithmetic and the descent inequality on small d ==
+12 + log_3 48 = 15.523719014285829748398108457371043417198342560528;  4/log 2 + 2/log 3 = 7.5912586168095284166681790554797825509318559311224
+238 sixth-power-free d in [-120,120]: ellrank upper bound exceeds dim K1(S,3)+dim K2(S,3) in 0 cases (equality in 0)
+
+== 4. Packing constants, (C2) exponent, choice of delta, boxes ==
+2*sqrt(600) = 48.989794855663561963945681494117827839318949613133 < 49
+f' > 0 on a geometric grid of y in [1e-3, 1e6]: yes
+delta[1+32 log(1+49/sqrt(delta))] <= 2^-j (129+12j) for j = 0..60
+eta = 1/10 -> j = 12, delta = 1/4096
+B_4(1/10) = floor((gamma_4 * 339 * 4096)^2) = 3856108879872
+degree constant 81*6^2*12/(2*3) = 5832
+
+== 5. Squares: recovery (S1) as rational-function identities; geometric integrality of W ==
+28 pair formulas recover t as exact rational functions (r follows linearly)
+F_2-rank of the radicand exponent vectors: six marks 6/6, eight marks 8/8
+
+== 6. Squares: height inputs on actual square progressions ==
+489 square progressions: max [hhat - log(A+B)/2] = -0.013329790255514697321457154506101834501363194627425 (< 0 required)
+                       min [hhat - (log n /2 + 5/4 log 2)] = 0.00016576248852407143715434405167737397177842562183840 (>= 0 required for doubles)
+(X^2+1)^2 - 4X(X^2-1) = (X^2-2X-1)^2 identically, so doubles of X > 1 stay > 1
+
+delta_* = 4/(41 sqrt 3) = 0.056326855530695196537477929805069020063180658660500;  2*gamma_2/delta_* = 41.000000000000000000000000000000000000000000000000 -> strict box 40
+eta = 1/10 square box: ceil(4/(sqrt 3 * (1/20))) - 1 = 46
+
+PASS
