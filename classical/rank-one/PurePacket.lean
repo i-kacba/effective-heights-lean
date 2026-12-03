@@ -1,4 +1,4 @@
-import EffectiveHeights.RankOne.Classification
+import RankOneCore
 import PureMultiples
 import PureFactors
 
@@ -56,10 +56,10 @@ private theorem Line.abscissae_distinct (L : Line) : Function.Injective L.abscis
   · rfl
 
 set_option maxRecDepth 8192 in
-private theorem lists_agree : certifiedWords = PureFactors.certifiedRows.flatten := by
+theorem certifiedWords_agree : certifiedWords = PureFactors.certifiedRows.flatten := by
   decide +kernel
 
-private theorem ratios_agree (t : ℚ) (n : ℕ) :
+theorem ratios_agree (t : ℚ) (n : ℕ) :
     PureFactors.Trace.ratios t n = PureMultiples.ratios t n := by
   induction n with
   | zero => rfl
@@ -117,7 +117,7 @@ theorem pureWords_proved (L : Line) (P : CyclicPresentation L)
     have hmember : (a,b,c) ∈ PureFactors.pureWords := by
       apply List.mem_filter.mpr
       refine ⟨?_, by simp [habs01,habs02,habs12]⟩
-      simpa [lists_agree,hword] using hw
+      simpa [certifiedWords_agree,hword] using hw
     have hY (i : Fin 3) : ordinate (P.word.entry i • G) = L.ordinate (P.order i) := by
       change ((coordinates (P.word.entry i • G)).map Prod.snd).getD 0 = L.ordinate (P.order i)
       rw [← hm i, L.coordinates_packet]
