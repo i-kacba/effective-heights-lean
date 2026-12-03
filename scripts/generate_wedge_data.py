@@ -43,6 +43,17 @@ def lean_list(items, width, opening='['):
     return opening + '\n' + ',\n'.join('  ' + ', '.join(row) for row in batched(items, width)) + '\n]'
 
 
+def emit_witnesses(name, witnesses):
+    value_type = 'List (List Nat)'
+    parts = []
+    for index, chunk in enumerate(batched(witnesses, 150)):
+        part = f'{name}Part{index}'
+        parts.append(part)
+        body = lean_list(map(str, map(list, chunk)), 6)
+        print(f'private def {part} : {value_type} := {body}\n')
+    print(f'def {name} : {value_type} := ' + (' ++\n  '.join(parts) or '[]') + '\n')
+
+
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('system', choices=('joint27', 'pencils35', 'joint44', 'joint50'))
@@ -68,8 +79,7 @@ def main():
     for number, (mask, target) in enumerate(groups):
         indices = [i for i in range(len(coords)) if mask >> i & 1]
         witnesses = covering_witnesses(indices, target, good)
-        words = lean_list(map(str, map(list, witnesses)), 6)
-        print(f'def {system}w{number} : List (List Nat) := {words}\n')
+        emit_witnesses(f'{system}w{number}', witnesses)
         print(f'def {system}g{number} : List Nat := {indices}\n')
 
     def edge_mask(mask):
