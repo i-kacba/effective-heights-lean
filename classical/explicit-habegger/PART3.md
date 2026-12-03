@@ -60,7 +60,7 @@ and divide its entries by their common integer divisor. This is a linear combina
 
 ## 3. Complete calculation on the selected exact fibre
 
-**Computed sieve input.** The exhaustive earlier torsion-free result leaves no candidate at \(\Delta\le3\) and local coefficient bound two. At \(\Delta=4\) and the same local bound, the pivot-conditioned sieve has 48,245 candidate orbits before Cayley tests. Select one with six unoriented readings and three doubled pairs, in the \((U,V)\) basis
+**Computed sieve input.** The exhaustive earlier torsion-free result leaves no candidate at \(\Delta\le3\) and local coefficient bound two. At \(\Delta=4\) and the same local bound, the pivot-conditioned sieve has 48,247 candidate orbits before Cayley tests (48,245 before the repair of the companion enumerator; the orbit selected below is unaffected). Select one with six unoriented readings and three doubled pairs, in the \((U,V)\) basis
 \[
  (m_i)_{i=0}^8 =
  \begin{pmatrix}
