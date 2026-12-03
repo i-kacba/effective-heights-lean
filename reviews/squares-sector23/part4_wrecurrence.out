@@ -1,0 +1,3 @@
+   three pairs of real points with irrational coordinates, arbitrary h_P, h_Q, F:
+   W_1 and 42 recurrence steps agree with exp(l(S_n) - Q(n e_P + e_Q)); largest relative error 8.886282264422583321 E-66
+ALL PASS

@@ -1,0 +1,9 @@
+   q = 3449, 2q^2 - 1 = [7, 223, 15241; 1, 1, 1]: no obstruction at the odd primes up to 200000
+   q = 6161, 2q^2 - 1 = [103, 737047; 1, 1]: no obstruction at the odd primes up to 200000
+   q = 6799, 2q^2 - 1 = [7, 23, 24967; 1, 2, 1]: no obstruction at the odd primes up to 200000
+   q = 8399, 2q^2 - 1 = [141086401; 1]: no obstruction at the odd primes up to 200000
+   q = 9281, 2q^2 - 1 = [172273921; 1]: first obstructing prime 37123
+   q = 9889, 2q^2 - 1 = [7, 27940663; 1, 1]: no obstruction at the odd primes up to 200000
+   q = 5741 (Pell), 2q^2 - 1 = [23, 353; 2, 2]: no obstruction at the odd primes up to 200000
+   q = 3401, 2q^2 - 1 = [359, 64439; 1, 1]: no obstruction at the odd primes up to 200000
+DONE

@@ -1,0 +1,6 @@
+   2 q^2 - 1 = 23133601 = [359, 64439; 1, 1], square: 0
+   p = 359 divides 2q^2 - 1: witness d = 8
+   p = 64439 divides 2q^2 - 1: witness d = 120
+   p = 64439 (the other prime factor): witness d = 120
+   odd primes up to 1000000: 78497; witness at d = 0: 29396, at d = 1: 7366, at infinity: 4834, generic: 36901; no strict witness: []
+ALL PASS

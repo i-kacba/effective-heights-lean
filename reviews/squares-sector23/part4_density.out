@@ -1,0 +1,14 @@
+menu: 33 odd primes up to 151 without 109 and 149; base 302400 | satellites and attached tests: {11: [43, 131], 13: [41, 61, 101, 103], 17: [53, 67, 73], 19: [151], 29: [97, 137]}
+  dropped 109 : period 1508 = (4, 377)
+  dropped 149 : period 2788 = (4, 697)
+  rules that every q passes (all generic classes pass): [37, 41, 61, 71, 113, 137]
+small menu 3..17: whole period 1021020 enumerated, density 82/595 = formula
+small menu with two attached tests (41 on 13, 43 on 11): whole period 211771560 enumerated, density 2208/16555 = formula
+density of survivors among odd q, residue rules: 79404845200765574803072/5640482801091953277107645 = 0.0140776681714894
+density of survivors with the full 7-adic rule:   4962802825047848425192/512771163735632116100695 = 0.009678396867898963
+equal to the two fractions of PART4: True True
+excluded proportion: 1 - 0.009678396867898963 = 0.990321603132101
+Monte Carlo, 400000 random odd q below 2*10^17: 0.0139025 (exact 0.014078 , standard error 0.000186 )
+rules against the direct test, odd q from 3 to 3401 at the 35 primes up to 151: differences 0
+odd q up to 3401 passing the 33 rules: 22 of 1700 (density predicts 23.9 )
+ALL PASS

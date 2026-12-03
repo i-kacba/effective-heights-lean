@@ -1,0 +1,5 @@
+   modulo 7^4: for the 686 indices q = 5, 23 mod 28 below 4*7^4, some d in 7Z/7^4 makes Z, Z - d, Z + d squares
+   exactly when 2q^2 - 1 is a square modulo 7^4 (44 indices)
+   q = 5, 23 mod 28 below 4000000: 285714 indices, 2q^2 - 1 a square in Q_7 for 17857: proportion 0.06249956249956249956 (1/16 = 0.0625)
+   7-adic survival among odd q: 4/14 + (2/14)/16 = 33/112
+ALL PASS

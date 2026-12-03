@@ -1,0 +1,6 @@
+odd q from 3 to 3401: 1700 | differences in the first obstructing prime: []
+authors' survivors: [5, 29, 169, 985, 3401] | referee's survivors: [5, 29, 169, 985, 3401]
+first obstructing prime: number of q: [(0, 5), (3, 567), (5, 453), (7, 389), (17, 57), (19, 20), (31, 61), (43, 32), (67, 35), (79, 1), (89, 2), (97, 2), (103, 32), (109, 1), (127, 8), (149, 1), (151, 19), (163, 3), (241, 6), (281, 3), (449, 2), (487, 1)]
+Pell indices: [5, 29, 169, 985] | non-Pell indices with no obstruction below 5000: [3401]
+largest first obstructing prime: 487 at q = [1441]
+ALL PASS

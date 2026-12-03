@@ -1,0 +1,16 @@
+== 1. Exact forms and the boundary ==
+   A(T), B(T) of degree 210, A(0) = 1, B(0) = 29, 2 B(0)^2 - A(0)^2 = 41^2, (1+29 pi)/(1+pi) = (7-2 pi)^2
+   leading coefficients of A, B in T: 29, 1; norm of lead(A) + pi lead(B): 839; of lead(A_1) + pi lead(B): -1
+   2B^2 - A^2 modulo 3: degree 420, squarefree: genus 209 with good reduction at 3
+== 2. Factor degrees: irreducibility over Q(sqrt 2) and over Q(zeta_8) ==
+   A(T) + pi B(T): factor degrees as printed in PART4; common subset sums [0, 210]
+   A_1(d) + pi B(d): factor degrees as printed in PART4; common subset sums [0, 420]
+   at (17, -6): T = 3 is a simple root of the middle polynomial and a nonsquare, so A(d^2) + pi B(d^2) is irreducible of degree 420
+== 3. The eight radicands at (17, 6): full degree, squarefree, pairwise coprime ==
+   degrees [1, 1, 420, 420, 420, 420, 420, 420], all squarefree and pairwise coprime
+== 4. Characters at simple roots: masks and kernels ==
+   middle branch: masks [81, 26, 66, 91, 87, 59, 37]; kernel of the six rows at primes 1 mod 8: [0, 111]; with the row at 31: [0]
+   shifted branch: masks [125, 61, 84, 24, 77]; kernel: [0, 2, 60, 62]
+   ranks: middle 7 over Q(sqrt 2), 6 over Q(zeta_8) (mask 111 = -1 times a square); shifted 5 over both
+   base conic: at (41,-17), d = 4: (1-d, 1+d) = (nonsquare, square); at (41,17), d = 8 and 33: characters [1, 2] (bits: 1-d, 1+d), independent
+ALL PASS

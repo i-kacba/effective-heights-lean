@@ -1,0 +1,12 @@
+   after the primes up to 7: 855 indices left
+   after the primes up to 31: 460 indices left
+   after the primes up to 151: 69 indices left
+   after the primes up to 499: 24 indices left
+   after the primes up to 997: 15 indices left
+   after the primes up to 1999: 14 indices left
+   after the primes up to 4999: 12 indices left
+   odd q from 3 to 9999, odd primes below 5000: no obstruction for [5, 29, 169, 985, 3401, 3449, 5741, 6161, 6799, 8399, 9281, 9889]
+   Pell indices in the range: [1, 5, 29, 169, 985, 5741]
+   non-Pell indices without obstruction: [3401, 3449, 6161, 6799, 8399, 9281, 9889]
+   largest first obstruction: 2551
+DONE
