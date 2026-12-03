@@ -1,0 +1,5 @@
+78 generators: min h0 132725 at d = -1497 ; max initial index bound 28 ; all h0 = ceil(75^2 g-)-1: True ; positive scalene packets: 0
+cover models used: ['isogenous', 'original'] 27 via the 3-isogenous model
+table: minimum finite h0 64 ; rank-one index74 minimum h0 396
+Z bound: exp((64 - log(36)/6)/2) = 5.8578e+13
+79 flagged classes == PART5 lists: True

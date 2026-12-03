@@ -1,0 +1,13 @@
+d = 3: descent fields certified 1, one 2-cover, trivial torsion; R = x^4 + 2*x^3 + 6*x + 3; leading coefficient square? 1; cover map residual 5.642372883946980038 E-37
+   H(x) bound 22706867, common C = 648, Bezout B = 2700, cap = 497, searched up to 498: 2 points
+   control: hhat(G) = 0.88290166788012919802006442334797614331 <= 64/9; finite cover points over +-G found: 0; image abscissa of the points at infinity (leading coefficient ratio) = 1 vs x(G) = 1
+d = -3: descent fields certified 1, one 2-cover, trivial torsion; R = x^4 - 6*x^2 + 4*x - 3; leading coefficient square? 1; cover map residual 4.681614486103857418 E-38
+   H(x) bound 22706867, common C = 324, Bezout B = 821, cap = 369, searched up to 370: 4 points
+   control: hhat(G) = 0.25318367769004947985982506012153873391 <= 64/9; finite cover points over +-G found: 0; image abscissa of the points at infinity (leading coefficient ratio) = 4 vs x(G) = 4
+d = 5: descent fields certified 1, one 2-cover, trivial torsion; R = x^4 + 4*x^3 + 4*x + 4; leading coefficient square? 1; cover map residual 7.523163845262640051 E-37
+   H(x) bound 26921968, common C = 900, Bezout B = 2576, cap = 513, searched up to 514: 10 points
+   control: hhat(G) = 0.69138015755982515144584645798337765250 <= 64/9; finite cover points over +-G found: 2; image abscissa of the points at infinity (leading coefficient ratio) = 4 vs x(G) = 1
+d = 2739: descent fields certified 1, one 2-cover, trivial torsion; R = 3*x^4 + 36*x^2 + 100*x - 36; leading coefficient square? 0; cover map residual 2.2469842561455233232 E-38
+   H(x) bound 220282909, common C = 270076356, Bezout B = 543683648, cap = 18602, searched up to 37206: 0 points
+d = 2887: descent fields certified 1, one 2-cover, trivial torsion; R = 3*x^4 + 6*x^2 + 124*x - 1; leading coefficient square? 0; cover map residual 2.788927888108132987 E-38
+   H(x) bound 224181130, common C = 300051684, Bezout B = 598960687, cap = 19142, searched up to 38286: 0 points

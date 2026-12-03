@@ -353,6 +353,7 @@ Dead ends get one sentence and stay in the log.
 - Infrastructure note: several referees were stopped by an API rate limit at about 14:25 and resumed after the reset; no result was lost.
 - Coupled packets, part 2, repaired by the author after the review: both screens replaced, every range rerun, exhaustive comparison of the screen with the direct condition (70,300 patterns, no mismatch) added to the replay; corrected counts, same undecided orbits, same three headline exclusions. Awaiting the referee's confirmation.
 - CONFIRMED: the repair of the coupled-packets enumerators (`reviews/coupled-packets/REVIEW-PART2-REPAIR.md`): the new screens are the direct condition; counts through `Δ = 5` re-derived from the committed code and byte-identical to the referee's corrected copy; the first report and the packet searches never used the defective screen.
+- REFEREED: class table, part 5 (`reviews/parity/REVIEW-PART5.md`): no significant issue; rank exactly one on all 79 curves; `Z > 5·10^13` for every class with `|d| ≤ 3000` without the earlier attack's packet classification or Gram intervals (one Prior input left: the height floor 37/500).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
