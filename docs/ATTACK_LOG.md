@@ -315,6 +315,7 @@ Dead ends get one sentence and stay in the log.
 - Class table for squares of cubes with `|d| ≤ 1000` (`exotic/parity/PART3.md`), referee's verdict
   (`reviews/parity/REVIEW-PART3.md`): correct; ranks recomputed in all 1,968 classes; the 733 classes of rank
   0 need no input from the earlier attack, only the 963 classes of rank one do.
+- General theorem, Theorem 5c, referee's verdict (`reviews/general-theorem/REVIEW-5C.md`): no clear defect.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

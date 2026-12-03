@@ -1,0 +1,37 @@
+== 1. (S2a) constants ==
+eta=1/10: delta=3/40, a=13, prefactor exponent 7160
+eta=1/100: delta=3/400, a=38, prefactor exponent 178361
+2(1+w) <= (4/3)(log n + 2) holds at the smallest n with w odd prime factors, w = 0..14
+
+== 2. Pointwise inequality E^-eta P_n(L) <= n^-s a^(4(1+w)) on a grid ==
+eta=1/10: max over grid of log[E^-eta P_n] - log[n^-s a^(4(1+w))] = -2.0075 (<= 0 required)
+eta=1/100: max over grid of log[E^-eta P_n] - log[n^-s a^(4(1+w))] = -1.9533 (<= 0 required)
+
+== 3. Actual size of the Euler product versus the stated bound ==
+a=13: actual log2 prefactor ~ 1,766  (stated 7,160)
+a=38: actual log2 prefactor ~ 31,552  (stated 178,361)
+
+== 4. Strict coefficient boxes (S3) ==
+delta=3/40: [5, 30, 194, 1422, 10386, 87586]  matches
+delta=1/10: [4, 23, 126, 799, 5059, 36950]  matches
+delta=3/400: [16, 307, 6158, 142222, 3284481, 87586174]  matches
+delta=1/100: [14, 230, 3999, 79999, 1599999, 36950417]  matches
+earlier cutoff eta/2: rank-two boxes 46 461
+
+== 5. Sieve threshold ==
+delta_* = 4/(75 sqrt 3) = 0.0307920
+  delta=0.030792: rank-two strict box 75
+  delta=0.030793: rank-two strict box 74
+  continuous bound at delta_*: 2 gamma_2/delta_* = 75.000000
+
+== 6. Size of the o(1) in the explicit E^(delta+o(1)) form (squares, three pairs) ==
+delta=0.1: logE=1e3: 0.926;  logE=1e6: 0.185;  logE=1e9: 0.102;  logE=1e12: 0.076;  logE=1e20: 0.045;  logE=1e30: 0.030
+delta=0.075: logE=1e3: 0.862;  logE=1e6: 0.153;  logE=1e9: 0.081;  logE=1e12: 0.060;  logE=1e20: 0.036;  logE=1e30: 0.024
+delta=0.01: logE=1e3: 0.665;  logE=1e6: 0.055;  logE=1e9: 0.016;  logE=1e12: 0.011;  logE=1e20: 0.006;  logE=1e30: 0.004
+For comparison the (S2a) form has no o(1): E^eta with a fixed prefactor.
+
+== 7. Theorem 5c constants for the families (k = Q) ==
+y^2=x^3-n^2x: K=Q, ell=2, S_0={2}: A=4, B=2, so R <= 4 + 2 omega(n)  (sharp descent: 2 omega(2n))
+y^2=x^3+16m^2: K=Q(omega), ell=3, S_0={(2),(sqrt-3)}: A=6, B=4, so R <= 6 + 4 omega(m)  (Programme B: 6+4 omega(m))
+
+PASS

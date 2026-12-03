@@ -1,0 +1,11 @@
+eta=1, cube delta=1/256, cube B4=15,062,925,312
+eta=1/10, cube delta=1/4096, cube B4=3,856,108,879,872
+eta=1/100, cube delta=1/65536, cube B4=987,163,873,247,232
+eta=1/10: cube C=2^716, square C=2^7,160, a=13
+square delta=3/40, strict boxes at ranks 1..6: [5, 30, 194, 1422, 10386, 87586]
+square delta=1/10, strict boxes at ranks 1..6: [4, 23, 126, 799, 5059, 36950]
+eta=1/100: cube C=2^780, square C=2^178,361, a=38
+square delta=3/400, strict boxes at ranks 1..6: [16, 307, 6158, 142222, 3284481, 87586174]
+square delta=1/100, strict boxes at ranks 1..6: [14, 230, 3999, 79999, 1599999, 36950417]
+Programme B box [18818, 262104, 4215456]
+Cube inverse and 28 square-coordinate pairs passed.
