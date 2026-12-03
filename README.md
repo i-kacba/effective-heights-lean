@@ -4,8 +4,9 @@
 curves.** Developed with Lean 4 verification from the first day. Test cases: 3×3 semi-magic squares of
 cubes and 3×3 magic squares of squares.
 
-Started 3 Dec 2026. This is a live attack log, not a finished paper: the status table below is the
-authoritative summary and is updated as work lands.
+Started 3 Dec 2026 and wound down the same evening by the owner's decision; it is expected to be resumed.
+This is an attack log, not a finished paper: the status table below is the authoritative summary, and
+[State at the pause](#state-at-the-pause) says where each line stopped and what to do first on resuming.
 
 Credit: [@i-kacba](https://github.com/i-kacba) (owner); work done by AI agents under his direction.
 License: Apache-2.0.
@@ -96,6 +97,59 @@ the exact statements, conditions and files.
 - **Not achieved.** No explicit height bound for all squares of cubes of rank 2 or 3. In ranks 4–6 only
   counting and sector statements. The exceptional sectors of Programme B are open for nine distinct entries.
   For magic squares of squares the sector with exactly one axis of rank two is open.
+
+## State at the pause
+
+Written on 3 Dec 2026. Neither target of the main line was reached. Every statement keeps the label of its
+row in the status table; "refereed" means refereed inside this project (see the note under the table).
+
+**Magic squares of squares. Target: both axes of rank three. Open.**
+
+- Refereed twice: no square has both axes of rank at most two; every axis has rank at least two (not new);
+  five exclusions of relation profiles at every height (an outer mark `±5` times the central one; an outer
+  mark `±7` times the other; an outer mark `±q` times the central one for `q ≡ 3, 7, 9, 11, 17, 19, 21, 25
+  (mod 28)`; the endpoint family `a² + b² = 2·5^(2k)`; 70 of the 103 two-support profiles of norm at most 74).
+- Where the open sector stands: for the two-support profiles with a rational square boundary there is a
+  precise obstruction to local and finite-descent methods ([`squares/profiles/FAMILY.md`](squares/profiles/FAMILY.md),
+  [`squares/OBSTRUCTION.md`](squares/OBSTRUCTION.md); refereed in a first pass). The first full-support
+  profiles `(2,3,5)` and `(2,5,3)` are locally soluble at every place (unrefereed) and the Jacobians of their
+  curves have no factor of dimension below 25 over `Q`, `Q(i)`, `Q(√2)` (refereed). There is no cap on the
+  relation norm. Five mechanisms tried on the two profiles failed, each with a recorded reason.
+- First steps on resuming: (1) referee the reports left unrefereed (list in the table: the local solubility
+  of the triangles, the endpoint theorem for `5 ∣ c`, the last parts on depth, profiles and fibrations);
+  (2) a global argument on one explicit curve: the smallest open members are `(0,5,7)` (a genus-17
+  quotient, or a genus-8 descent over a real quadratic field), `(0,13,7)`, `(1,0,41)`, `(0,29,1)` (genus
+  209), and the two triangles (genus 25); (3) the correct law for `(0,q,1)`: the indices 3401, 6161, 8399
+  are not Pell indices and show no local obstruction; (4) a cap on the relation norm, for which only a
+  conditional statement exists.
+
+**Semi-magic squares of cubes. Target: no marked rank two, uniformly in the class. Open.**
+
+- Refereed: marked rank one is impossible (kernel-checked in the Lean library from a three-field height
+  bundle whose only non-published field is refereed here); bounded exclusions by pair determinant; the
+  exclusions of the late labels over `Q_5` and `Q_11`; two theorems about all labels (no test of fixed
+  finite precision covers every label; no formal branch at a fully finite flex centre).
+- Where it stands: [`barrier/programme-b/OBSTRUCTION.md`](barrier/programme-b/OBSTRUCTION.md) is a status
+  page, not yet a precise obstruction. An attempt at a theorem for a sector (label coordinates at most 11
+  on `S, ρ ≤ T`, at most 32 on `S ≤ T`) is open: small centres are excluded uniformly at large inert
+  primes and the cyclic centres of the box 11 are classified, but 57 heterogeneous factors, the
+  finite-order exceptions, the all-origin disks with a non-rational tangent and the good-reduction
+  footprints outside the small subgroups remain (all of this unrefereed).
+- First steps on resuming: (1) referee the last reports of the three authors (the eighth reports on the
+  uniform model and on the sieve, Programme B X); (2) the remaining centre classes, in the order above;
+  (3) the eight class-68 words, of which `10 : 1` has local models at 2, 3, 401 and the real place;
+  (4) the bounded census, stopped at determinant nine (14 labels left) and with the marked-torsion slices
+  at determinant six unfinished.
+
+**Lean.** The audited library holds the rank-one classification for cubes with the three-field height
+bundle as its only hypothesis. The exclusion of both axes of rank two for squares is kernel-checked in
+standalone files from a canonical-height specification and the subgroup property of the pole filtration.
+First steps on resuming: the migration of the pin to Lean and Mathlib v4.36.0 with the Tau Ceti library
+(branch `lean-v4.36-gate`), then the port of the squares proof into the library and the discharge of the
+height hypotheses of both theorems from that library.
+
+Each line's last report ends with its own section "State at the pause"; dead ends are in
+[`docs/ATTACK_LOG.md`](docs/ATTACK_LOG.md).
 
 ## Status
 
