@@ -1,0 +1,4 @@
+179918 primitive lines; negative gaps: 0
+max gap, D>0: 0.258412 at [-7468, -4454, -4419]   (referee supremum log(2+sqrt8)/6 = 0.262420)
+max gap, D<0: 0.226959 at [47, 47, 74]   (referee supremum log(4)/6 = 0.231049)
+PASS

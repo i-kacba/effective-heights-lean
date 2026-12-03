@@ -1,0 +1,61 @@
+== A. Voutier-Yabuta on whole Mordell-Weil lattices of E_d, 1 <= |d| <= 300 ==
+curves per VY row [339, 4, 13, 0]  (rank or generators not obtained by ellrank: 1)
+min (mu - VY row bound) per row [0.13046283177436627498, 0.18671785254424191485, 0.19171207137414131337, 1000000000.0000000000] at d = [189, 125, -275, 0]
+min (mu - (L/36-0.265)) = 0.2935240340315676702 at d = 189;  min mu = 0.07682001750664723905
+== A2. Targeted classes with bad primes >= 5 of additive type (rows 2-4) ==
+curves per VY row [102, 204, 344, 144]  (skipped: rank certified, no generator found: 120)
+min (mu - VY row bound) per row [0.6452653676336740767, 0.18542671401647397404, 0.4204190526586373218, 0.09517102091972870420] at d = [107653, 128625, 43681, 15125]
+min (mu - (L/36-0.265)) = 0.21098737431527818303
+== B. Random primitive packets: upper bound h <= log H + c and the three floors ==
+600 packets; max(hhat - log H) = 0.3021441605069878104 (c = 0.6344437482950532929) at [-713, 812, -772]
+numerically singular 3-mark Gram (skipped for mu): 119
+min margins mu-0.074, mu-(L/36-0.265), mu-(K*-c): [0.5614332224368609723, 0.7340942159912654287, 0.9894332224368609723]
+== B2. Stress near the extremal discriminant D ~ 5 H^6 and near the sextic ==
+25500 packets; max(hhat - log H) = 0.3507391452960287321 at [400, -400, 399]  (bound c = 0.6344437482950532929)
+== B3. Local constants behind the floors, on marks and on words with coefficients in [-2,2] ==
+18552 points; on marks: min margin of hhat-h(t)/6 over its lower bound (-0.5216 / -0.50571) = 0.10615143586145106308,  max hhat-h(t)/6 = 0.3121447952531701688 [bound 0.36621]
+min(hhat - finite depths): d>0 -0.2746530405248039260 [bound -0.354],  d<0 -0.22198793055167698203 [bound -0.23104906018664843647]
+max(h(W) - 6 hhat) = 1.6479184327138701159  [prior bound log 18 = 2.890371757896164692]
+== C. Common-pole floor with poles at 2, 3 (and 5): exhaustive small packets ==
+packets with common pole at 2,3,5: [0, 12, 6]
+  p=2 min(mu-(K*-c)) = 1000000000.0000000000  witness [line,d,g,mu,K*] 0
+  p=3 min(mu-(K*-c)) = 1.4564203909923710775  witness [line,d,g,mu,K*] [[1, 19, 36], 2980, 3, 2.201032679660480769, 1.0986122886681096914]
+  p=5 min(mu-(K*-c)) = 1.6219985411666040915  witness [line,d,g,mu,K*] [[17, -18, -17], 8356, 5, 2.877436453600704466, 1.6094379124341003746]
+== C2. Deep common poles at 2 and 3 (constructed packets), subgroup check on words ==
+  p=2 v_p(g)=1 v_p(16d)=7 words 342 leaving depth: 0  mu=10.210696478967870640 K*-c=1.1478188912132148371
+  p=2 v_p(g)=1 v_p(16d)=9 words 342 leaving depth: 0  mu=10.726788218907320712 K*-c=1.3788679513998632736
+  p=2 v_p(g)=2 v_p(16d)=6 words 342 leaving depth: 0  mu=11.427790657197584512 K*-c=1.7254415416798359283
+  p=2 v_p(g)=2 v_p(16d)=7 words 342 leaving depth: 0  mu=13.755653089755854840 K*-c=1.8409660717731601465
+  p=2 v_p(g)=2 v_p(16d)=9 words 342 leaving depth: 0  mu=14.288102791660666041 K*-c=2.072015131959808583
+  p=2 v_p(g)=3 v_p(16d)=6 words 342 leaving depth: 0  mu=17.353718513763740172 K*-c=2.418588722239781238
+  p=2 v_p(g)=3 v_p(16d)=8 words 342 leaving depth: 0  mu=17.888836924342298362 K*-c=2.649637782426429674
+  p=2 v_p(g)=3 v_p(16d)=9 words 342 leaving depth: 0  mu=19.025440008079240010 K*-c=2.765162312519753892
+  [910, 1, 9] no common pole at 3
+  p=3 v_p(g)=1 v_p(16d)=1 words 342 leaving depth: 0  mu=6.780679757582625934 K*-c=0.9277143367794613066
+  p=3 v_p(g)=1 v_p(16d)=3 words 342 leaving depth: 0  mu=9.026697943199177192 K*-c=1.2939184330021645371
+  p=3 v_p(g)=2 v_p(16d)=0 words 342 leaving depth: 0  mu=10.771401295065803246 K*-c=1.8432245773362193828
+== D. Section 3 examples ==
+p=5 local example: b^3 congruence 1, v5(D)=12, v5(s)=2, 5-depths [1, 1, 2]
+(1,1,25): [d,s,F,S,rho,T,sector] [15621, 5, 0.E-77, 1.6094379124341003746, 4.267212893224654919 E-5, 1.6093952403051681280, "finite"]
+(10464,10464,1): [-293314247, 5, 1.6094379124341003746, 0.E-76, 4.396798976661877899, 3.249459184601001665, "real"]
+(1,1,q^2), q odd 3..61 all in finite sector: 1
+conic D identity: 1
+(2,3,4): D = -23
+== E. Lattice lemma: integral basis of the saturated kernel with sup-norm <= Delta ==
+400 random tests, failures 0, max sup/Delta = 1
+== F. Hermite constants, coefficient bounds and counts ==
+r=2 B_r=112  pivot-chart digits 37  refined bound digits 28
+r=3 B_r=1351  pivot-chart digits 67  refined bound digits 40
+r=4 B_r=18818  pivot-chart digits 98  refined bound digits 51
+r=5 B_r=262104  pivot-chart digits 122  refined bound digits 62
+r=6 B_r=4215456  pivot-chart digits 134  refined bound digits 71
+r=7 B_r=71910292  pivot-chart digits 124  refined bound digits 80
+r=8 B_r=1416468496  pivot-chart digits 86  refined bound digits 88
+r=4 N_r=45545  N_r^(9-r) ~ 10^23.292203532055629540
+r=5 N_r=482619  N_r^(9-r) ~ 10^22.734417661776583620
+r=6 N_r=4666829  N_r^(9-r) ~ 10^20.007065663818760694
+prod_{j=2}^8 zeta(j) = 2.285728242953879239
+
+real	0m27.758s
+user	0m27.553s
+sys	0m0.012s

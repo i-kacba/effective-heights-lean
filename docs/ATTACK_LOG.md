@@ -162,6 +162,11 @@ Dead ends get one sentence and stay in the log.
 - Referee report on the gap indices: correct (10 and 16, Albanese `E^50` proved in both directions). The
   referee stresses the standing limitation of all Stage 0 statements: they concern a generic point; at the
   sharp index nothing is known about physical squares, and the excluded set is not empty.
+- Referee reports: Programme B is correct line by line (its consequence for rank ≤ 4 remains conditional
+  on a prior result and is not finiteness); the reciprocity no-go statements are correct within a
+  narrower scope than "direction closed" (laws for rational grids and parity laws over `Q` are not
+  excluded). Audit of the false exact identity: no report of this attack uses it in a derivation; the
+  published digest still printed it as exact and has been corrected.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
