@@ -243,39 +243,29 @@ bridge, and the assembly uses the other three fields.
 | --- | --- | --- |
 | `pair`, `symmetric` | E1. The proof uses the polarisation identity in §0.2 and Lemma 4.1. | `CongruentHeightSpec.parallelogram` follows from the quadratic map. `quadratic_height_polarization` identifies the quarter-difference with half that map's `polarBilin`. This is symmetric and has diagonal `h`. |
 | `diagonalLower`, `diagonalUpper` | Lemmas 1.4 and 3.1–3.4, using E1's doubling limit. | `Board.diagonal_height_bounds` identifies the reduced pair `(Mᵢ/gᵢ,D/gᵢ)` and proves both inequalities, including `h(Pᵢ) < log((Mᵢ+D)/gᵢ)/2`. |
-| `lower` | Lemmas 2.1(4), 2.2(1), 3.2(3), and 3.5. E1 supplies the doubling limit. E2 supplies filtration on the integral model. | Remains as `AxisLocalHeightBounds.lower`. The denominator-to-height inequality for nonzero doubles is proved. |
-| `offDiagonal` | Lemma 4.1, Propositions 4.2, 4.3, 4.5 and Corollaries 4.4, 4.6. E1 supplies the quadratic map and doubling limit. E2 supplies local addition. The written proof uses E3 in Lemma 2.2(4). | Remains as `AxisLocalHeightBounds.offDiagonal`. The polarisation, double correction and real numerator estimate are proved. |
+| `lower` | Lemmas 2.1(4), 2.2(1), 3.2(3), and 3.5. E1 supplies the doubling limit and E2 supplies the depth cuts in the written proof. | `AxisDenominators` identifies the common mark denominator by divisibility and proves the height floor once that divisor persists on the marked subgroup. Only its persistence is needed to supply `AxisLocalHeightBounds.lower`. |
+| `offDiagonal` | Lemma 4.1, Propositions 4.2, 4.3, 4.5 and Corollaries 4.4, 4.6. E1 supplies the quadratic map and doubling limit. The written proof uses E2 for local addition and E3 for the mixed pole/integral case. | `BoardChord` gives the exact normalised chord coordinates, their product and difference, and their denominator support. `RationalHeightPlaces` supplies the finite/real naive-height decomposition. The valuation cases and final comparison remain. |
 
-For `lower`, the local interface should put each positive-depth cut
-`{R | δₚ(R) ≥ r}` in an additive subgroup, with depth `∞` at infinity
-and `δₚ(R) = max(0, −vₚ(X(R)))/2` elsewhere. Use the integral curve
-`Y² = X³ − X` over `ℚₚ(√D)`, with valuation extended so `v(p) = 1`, including
-at 2. Identify the cut with the filtration in the parameter `−X/Y`,
-transport it along the curve isomorphism, and sum the common depths to
-`K_D`. The height comparison then gives the floor for nonzero marked
-combinations, since the marks are doubles.
+For `lower`, the positive pole-order cuts give the remaining subgroup
+argument. The Tau Ceti pin provides both the formal filtration of a local
+integral equation and the rational nonsingular-reduction subgroup with its
+pole kernel. A rational rescaling reduces each cut to either that kernel or
+the nonsingular locus of a model reducing to `y² = x³`. Closure under integer
+combinations then propagates the common denominator and
+`Board.height_floor_of_commonDenominator_dvd` supplies the estimate.
 
-For `offDiagonal`, the local interface needs valuations of `τ(P) ± τ(Q)`
-for poles, the chord-slope formula for integral points, and the mixed
-pole/integral case. The odd-prime case split gives `|Aₚ|` equal to the common
-depth of the other axis times `log p`. The prime 2 subtracts
-`(1 − v₂(i−j)/2) log 2`. The global argument decomposes the rational height
-into these finite terms and the real term, applies the real chord bound, and
-uses the correction difference from Lemma 3.2 to recover Corollary 4.6.
-The integral-plus-pole case also follows directly from the pole subgroup in
-E2, since translation by a member preserves the complement.
-
-The external canonical-height bridge reduces the quadraticity and comparison
-inputs to a few lines of adapter code. A scratch check on the old pin verifies
-that the bridge's conjunction builds the spec directly. Proving the same spec
-at the old pin would take roughly 300–450 lines for this curve family, including
-the projective addition/subtraction identity behind the bounded naive-height
-defect, convergence, quadraticity and the torsion criterion. Given E2–E3 in the form above,
-expect a few hundred lines for the filtration, denominator product and floor,
-and several hundred more for the primewise pairing and its real-place assembly.
-Those estimates apply with or without a canonical-height library. Supplying
-E2–E3 requires a separate formal-group/reduction development or direct local
-proofs from the group law. [Lemmas 2.1–3.6 and §4](../../reviews/squares-theorem-second/PROOF-REWRITTEN.md#2-local-facts)
+For `offDiagonal`, the normalised abscissae of `Pᵢ ± Pⱼ` have common cleared
+integer denominator `D (Mᵢ−Mⱼ)²`. Their product and difference determine
+both pole orders at primes dividing both steps, including the dyadic
+correction. The integral chord identity handles the odd primes dividing
+only the opposite step, and the denominator support excludes all other
+primes outside `2DS`. The remaining real step identifies the abscissa
+ratio with the ratio in `real_chord_log_bound`. The finite and real terms
+then combine with the two double corrections in the polar identity.
+The primewise pairing computations can use the current Mathlib, with the
+canonical-height bridge used only for the final instantiation. The pinned
+source signatures, coverage by lemma and line estimates are in the
+[local-height report](REPORT.md). [Rewritten local proof](../../reviews/squares-theorem-second/PROOF-REWRITTEN.md#2-local-facts)
 
 The board interface assumes the positive oriented additive normal form.
 The kernel gives the four positive distinct offsets, their Pythagorean
@@ -426,6 +416,9 @@ the resulting rational isomorphisms.
 | `CongruentHeightSpec`, `CongruentLocalHeightInputs` | The canonical-height bridge and the two local inequalities on each axis. | Hypotheses |
 | `IsDoublingHeight.comparison`, `Board.diagonal_height_bounds` | Explicit naive-height comparison and both mark diagonals from the half-scaled doubling limit. | Kernel-checked |
 | `quadratic_height_polarization`, `axisHeightBounds_of_local`, `no_board_rank_at_most_two_of_local_height` | The polar pairing and the rank-at-most-two exclusion from the bridge and local bounds. | Kernel-checked modulo the stated inputs |
+| `Board.dvd_commonDenominator_iff`, `Board.marked_is_double`, `Board.height_floor_of_commonDenominator_dvd` | Common mark denominator, closure of doubles and the height floor from divisibility. | Kernel-checked |
+| `rationalPoleOrder_eq_den_factorization`, `rationalLogHeight_eq_sum_primeFactors_add_real` | Prime exponent of the rational denominator and exact finite/real naive-height formula. | Kernel-checked |
+| `Board.mark_chord_abscissae`, `Board.mark_chord_product_difference`, `Board.mark_chord_denominators_dvd` | Sum and difference coordinates, their product and difference, and divisibility by the common cleared denominator. | Kernel-checked |
 | `no_board_from_offsets`, `offsetsAt_mem`, `center_chunk_of_check` | A checked interval rules out every board with centre in that interval. | Kernel-checked |
 | `center_checks_1_512` through `center_checks_7681_8192`, `center_floor_kernel_8192` | The contiguous finite search through centre 8192. | Kernel-checked |
 
@@ -532,7 +525,7 @@ cache.
 
 ```bash
 for name in HeightLimits CongruentHeight AbscissaSum QuarticLimit HeightUpper BoardMarkHeight \
-  HeightPolarization AssemblyCanonicalHeight; do
+  HeightPolarization AssemblyCanonicalHeight AxisDenominators BoardChord RationalHeightPlaces; do
   if [ "$(free -g | awk '/^Mem:/ { print $7 }')" -lt 4 ]; then exit 1; fi
   nice -n 19 "$HOME/.elan/bin/lake" env lean -j1 -M 2450 \
     -o "squares/lean/.build/$name.olean" "squares/lean/$name.lean" || exit
@@ -549,6 +542,9 @@ done
 | `BoardMarkHeight` | 3.022 s | 1,559,852 |
 | `HeightPolarization` | 4.351 s | 1,497,244 |
 | `AssemblyCanonicalHeight` | 3.566 s | 1,521,292 |
+| `AxisDenominators` | 14.599 s | 1,354,596 |
+| `BoardChord` | 13.484 s | 1,367,880 |
+| `RationalHeightPlaces` | 4.208 s | 1,381,156 |
 
 Peak RSS was measured per process using `wait4` on Lean 4.33.1 with Mathlib
 v4.33.1. In the first table, `CongruentDuplicationForms` carries the integer
@@ -649,6 +645,11 @@ and `Quot.sound` for `CongruentHeightSpec.isDoublingHeight`,
 `IsDoublingHeight.comparison`, `Board.diagonal_height_bounds`,
 `quadratic_height_polarization`, `CongruentHeightSpec.parallelogram`,
 `axisHeightBounds_of_local` and `no_board_rank_at_most_two_of_local_height`.
+The audits of `Board.dvd_commonDenominator_iff`,
+`Board.height_floor_of_commonDenominator_dvd`, `Board.mark_chord_abscissae`,
+`Board.mark_chord_product_difference`, `Board.mark_chord_denominators_dvd`,
+`rationalPoleOrder_eq_den_factorization` and
+`rationalLogHeight_eq_sum_primeFactors_add_real` use the same axiom set.
 The standard bridge properties and the two local inequalities enter through
 the theorem parameters above.
 
