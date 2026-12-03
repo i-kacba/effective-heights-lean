@@ -1,0 +1,11 @@
+E(F_7^4) has order 2379 = 3*793; Q has order 793; T has order 3
+log(NQ)/7 mod 7 = 6*y^3 + 5*y + 2   (author: 6*b^3 + 5*b + 2)
+disk [i,j] = [1, 0]: residue 1, admissible digits [0], slope in F_7? 0, contains [zeta^k]Q? 0
+disk [i,j] = [230, 0]: residue 1, admissible digits [6], slope in F_7? 0, contains [zeta^k]Q? 2
+disk [i,j] = [426, 0]: residue 6, admissible digits [], slope in F_7? 0, contains [zeta^k]Q? no
+disk [i,j] = [441, 0]: residue 6, admissible digits [], slope in F_7? 0, contains [zeta^k]Q? no
+disk [i,j] = [562, 0]: residue 1, admissible digits [0], slope in F_7? 0, contains [zeta^k]Q? 1
+disk [i,j] = [719, 0]: residue 6, admissible digits [], slope in F_7? 0, contains [zeta^k]Q? no
+residue counts: [O, -T, f in {+1,-1}] = [1, 1, 6]; surviving disks [[1, 0], [230, 0], [562, 0]]
+leading coefficient at O: 4*y^3 + 6*y^2 + 3*y, at -T: y^3 + 2*y^2 + 2*y + 2 (neither in F_7)
+f(Q) = 1 and [zeta^k]Q has the same H, so f = 1 at the three comparison points

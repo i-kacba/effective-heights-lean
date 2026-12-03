@@ -1,0 +1,6 @@
+scaled factor: Y^2 = z^6 + 24010 z^3 + 91^2 (from PART2 with z -> 2z, Y -> 8Y)
+g = z^2 -21 z -14: Y_g = -833 z + -581
+g = z^2 -17 z +28: Y_g = -705 z + 903
+character rows from 56 (prime, root pair) choices; F2-rank 3
+gcd of #J(F_p), good primes 5..59: 9
+rank J(C_S)(Q) >= 1+1+2+2 (elliptic) + 3 + 1 + 1 (genus two) = 11
