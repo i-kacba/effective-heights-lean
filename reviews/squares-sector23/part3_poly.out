@@ -1,0 +1,33 @@
+== 1. Exact polynomials over Q from the group law, odd n <= 27 ==
+   integrality, lead n, psi_n(0) = delta_n, psi_n(+-1) = delta_n 2^r, parity, translation formula,
+   values at x = -1, 0, 1: checked for odd n <= 27
+== 2. Coprimality: resultants are powers of two ==
+   Res(N_n, Z_n) and Res(At_{n,h}, psi_n) are +-2^k for odd n <= 15, h = -1, 0, 1
+   Res_x(At_{b,h} psi_a, At_{a,h} psi_b) = +-2^k and leading coefficients (a, b): 48 cases, 16 pairs
+== 3. The classes modulo 28 for (0,q,1): hand criterion, exact polynomials, arithmetic modulo 7 ==
+   q mod 28 : surviving d mod 7
+   1 : [0, 1, 6]
+   3 : []
+   5 : [0]
+   7 : []
+   9 : []
+   11 : []
+   13 : [1, 6]
+   15 : [1, 6]
+   17 : []
+   19 : []
+   21 : []
+   23 : [0]
+   25 : []
+   27 : [0, 1, 6]
+   excluded classes: [3, 7, 9, 11, 17, 19, 21, 25]
+   three sources agree for q <= 27; hand criterion = modular computation for odd q <= 139; period 28 on 56 further indices
+== 4. The same for (0,1,q) (the central mark is q times the outer one) ==
+   dyadic failures among q < 16: [3, 5, 11, 13] (exactly q = +-3 mod 8)
+   q = +-1 mod 8 excluded at 7, q < 56: [7, 9, 17, 25, 31, 39, 47, 49] (the same eight classes modulo 28)
+== 5. Every adjacent pair at 7: residues found against the criterion B(a,b) or B(b,a) ==
+   159 dyadically admissible coprime pairs (a < 56, b < 28): the residue test at 7 equals the criterion
+== 6. Boundary values: Pell indices and the three reversed-only profiles ==
+   Pell indices below 6000: [1, 5, 29, 169, 985, 5741]: (1 + q sqrt2)/(1 + sqrt2) is a square in Q(sqrt 2), q = 1 mod 4, q = 1 or 5 mod 28
+   reversed-only profiles: d = 1 and d = -1 pass all three columns at every split prime below 100 (33 cases)
+ALL PASS

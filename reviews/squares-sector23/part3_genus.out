@@ -1,0 +1,14 @@
+== 1. Exact over Q ==
+   33 cases (11 pairs, three placements): all zeros simple, none at a pole or at 0, 1, -1
+   genera: [[[1, 3], 185], [[1, 5], 569], [[1, 7], 1145], [[1, 9], 1913], [[3, 5], 761], [[3, 7], 1337], [[5, 7], 1721], [[5, 9], 2489], [[7, 9], 3065], [[1, 11], 2873], [[3, 11], 3065]]
+   agree with the part 2 review for (1,3), (1,5), (1,7), (3,5): 185, 569, 1145, 761
+   even indices are outside the claim: the part 2 review has 89, 377, 857 for (1,2), (1,4), (1,6); the formula would give [65, 353, 833]
+== 2. Every pair of the published menu, modulo a large prime ==
+   85 pairs, 255 cases at p = 1000003 (0 retries at the next primes): all zeros simple
+== 3. The middle-cell curves for (0,q,1) ==
+   q = 3: 2B^2 - A^2 has degree 4 in T = d^2 and is squarefree: genus 1; its factor over Q(sqrt 2) has degree 2: genus 0
+   q = 5: 2B^2 - A^2 has degree 12 in T = d^2 and is squarefree: genus 5; its factor over Q(sqrt 2) has degree 6: genus 2
+   q = 7: 2B^2 - A^2 has degree 24 in T = d^2 and is squarefree: genus 11; its factor over Q(sqrt 2) has degree 12: genus 5
+   q = 9: 2B^2 - A^2 has degree 40 in T = d^2 and is squarefree: genus 19; its factor over Q(sqrt 2) has degree 20: genus 9
+   q = 11: 2B^2 - A^2 has degree 60 in T = d^2 and is squarefree: genus 29; its factor over Q(sqrt 2) has degree 30: genus 14
+ALL PASS

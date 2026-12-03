@@ -1,0 +1,8 @@
+profiles: 103 | certificate rows compared: 206 | differences: []
+three columns, first obstruction: [(0, 33), (2, 30), (5, 3), (7, 20), (17, 6), (23, 1), (31, 5), (73, 2), (103, 1), (127, 1), (151, 1)]
+middle column, first obstruction: [(0, 42), (2, 30), (5, 3), (7, 9), (17, 2), (31, 9), (127, 2), (151, 2), (223, 2), (271, 1), (281, 1)]
+middle-only run: dyadic 30 | rational squares alone 2 | unit test 29 | survive 42
+(0,q,1): (q, first middle, first three): [(5, 0, 0), (29, 0, 0), (31, 0, 7), (35, 31, 7), (59, 31, 7), (61, 127, 127), (71, 281, 151)]
+survivors with the direct boundary square: 30 | reversed only: [(0, 7, 17), (0, 23, 65), (0, 49, 41)]
+square boundary but dyadic failure: [(0, 1, 29), (0, 47, 37)]
+ALL PASS
