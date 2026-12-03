@@ -1,0 +1,67 @@
+first obstructing place (0 means passes) [(0, 260), (2, 44403), (3, 15849), (5, 6363), (7, 4184), (13, 610), (17, 1668), (19, 497), (23, 308), (29, 3), (31, 536), (43, 390), (47, 20), (61, 29), (67, 315), (71, 23), (73, 85), (79, 33), (89, 84), (97, 45), (101, 1), (103, 160), (109, 10), (127, 30), (149, 16), (151, 60), (163, 23), (167, 1), (199, 4), (211, 1), (223, 5), (233, 1), (241, 13), (263, 1), (269, 1), (271, 1), (281, 16), (283, 1)]
+bounded results by placement, direct square, reversed square [(('adjacent', False, False), 31), (('adjacent', False, True), 23), (('adjacent', True, False), 142), (('endpoints', False, False), 2), (('endpoints', True, True), 62)]
+smallest survivors with neither boundary square [('adjacent', 1, 79), ('adjacent', 79, 1), ('adjacent', 169, 79), ('adjacent', 191, 119), ('adjacent', 239, 61), ('adjacent', 89, 239), ('adjacent', 239, 89), ('adjacent', 49, 241), ('adjacent', 241, 119), ('adjacent', 281, 239), ('endpoints', 49, 289), ('adjacent', 289, 319), ('adjacent', 161, 359), ('adjacent', 359, 169), ('adjacent', 271, 359), ('endpoints', 119, 361), ('adjacent', 361, 179), ('adjacent', 361, 241), ('adjacent', 361, 311), ('adjacent', 71, 391)]
+extended adjacent 17 7 0
+extended adjacent 41 49 0
+extended adjacent 65 23 0
+extended adjacent 1 79 449
+extended adjacent 79 1 1303
+extended adjacent 65 79 0
+extended adjacent 89 119 0
+extended adjacent 137 17 547
+extended adjacent 145 127 0
+extended adjacent 169 1 0
+extended adjacent 169 79 727
+extended adjacent 185 119 0
+extended adjacent 191 119 631
+extended adjacent 233 103 0
+extended adjacent 239 61 607
+extended adjacent 89 239 641
+extended adjacent 239 89 641
+extended adjacent 49 241 0
+extended adjacent 241 119 641
+extended adjacent 257 223 0
+extended adjacent 193 263 0
+extended adjacent 265 151 0
+extended adjacent 281 239 487
+extended adjacent 257 287 0
+extended adjacent 265 287 0
+extended endpoints 49 289 421
+extended adjacent 289 319 0
+extended adjacent 313 337 0
+extended adjacent 161 359 449
+extended adjacent 359 169 449
+extended adjacent 271 359 0
+extended endpoints 119 361 421
+extended adjacent 361 179 367
+extended adjacent 361 241 0
+extended adjacent 361 311 0
+extended adjacent 377 193 0
+extended adjacent 377 217 0
+extended adjacent 71 391 439
+extended adjacent 169 391 439
+extended adjacent 281 391 0
+extended adjacent 305 409 0
+extended adjacent 409 311 439
+extended adjacent 391 419 607
+extended adjacent 161 431 449
+extended adjacent 431 161 449
+extended adjacent 361 431 487
+extended adjacent 431 361 487
+extended adjacent 359 439 0
+extended adjacent 439 359 449
+extended adjacent 449 169 967
+extended adjacent 359 449 0
+extended adjacent 457 257 0
+extended adjacent 31 479 0
+extended adjacent 361 479 631
+extended adjacent 377 487 0
+extended adjacent 353 497 1987
+counts 25 204 11 11 9
+counts 50 765 23 23 20
+counts 74 1686 33 33 29
+counts 100 3009 46 44 39
+counts 200 12225 95 90 81
+counts 300 27348 149 138 123
+counts 400 48546 203 186 167
+counts 500 76050 260 233 210

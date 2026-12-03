@@ -1,0 +1,5 @@
+Independent polynomial checker agrees on the first place of all 204 sample rows
+Independent nonconic first-obstruction witness (1, 79) 449
+Independent nonconic first-obstruction witness (79, 1) 1303
+Triangle enumeration reproduces each boundary tag through 500
+Published table has 233 survivors through 5000 and 8 with no square boundary expression: [(49, 241), (289, 319), (271, 359), (361, 241), (361, 311), (359, 439), (359, 449), (31, 479)]
