@@ -1,11 +1,12 @@
 # Lean formalisation of the two rank-two axes
 
-`no_board_rank_at_most_two_of_local_height` excludes a primitive oriented
+`no_board_rank_at_most_two_of_pole_filtration` excludes a primitive oriented
 board whose two marked ranks are at most two. It takes the standard height
-properties in `CongruentHeightSpec` and two local estimates per axis. The
-normalised comparison, polar pairing and both diagonal bounds follow from the
-standard properties on the pinned Mathlib. The downstream Gram and lattice
-proofs use the checked finite centre floor `center_floor_64`.
+properties in `CongruentHeightSpec` and the positive pole-order subgroups in
+`CongruentPoleFiltration`. The latter give the lattice floor, and the full
+pairing estimate follows from the chord identities and the doubling limit.
+The downstream Gram and lattice proofs use the checked finite centre floor
+`center_floor_64`.
 
 `EffectiveHeights.Squares22.no_board_22_of_rankTwo_metric` derives the
 norm-two relation from an explicit marked-lattice metric and a coupled depth
@@ -197,9 +198,10 @@ approximation, and E6 consists of explicit numerical comparisons. The
 end-to-end target is the rank-at-most-two exclusion with inputs in the
 standard forms E1–E3. [Rewritten proof](../../reviews/squares-theorem-second/PROOF-REWRITTEN.md) · [Referee's input list](../../reviews/squares-theorem-second/REVIEW.md#9-what-may-be-said-outside-the-repository)
 
-### Current height inputs
+### Current height and local inputs
 
-The headline and its exact premises are in `AssemblyCanonicalHeight.lean`.
+The headline is in `AssemblyPoleHeight.lean`. Its exact premises are the
+following properties of the height and the normalised abscissa.
 
 ```lean
 structure CongruentHeightSpec {d : ℚ} (naive h : (congruentCurve d).Point → ℝ) : Prop where
@@ -210,62 +212,51 @@ structure CongruentHeightSpec {d : ℚ} (naive h : (congruentCurve d).Point → 
   quadratic : ∃ q : QuadraticMap ℤ (congruentCurve d).Point ℝ, ∀ P, q P = h P
   torsion : ∀ P, h P = 0 ↔ IsOfFinAddOrder P
 
-structure AxisLocalHeightBounds (B : Board)
-    (h : (congruentCurve (B.D : ℚ)).Point → ℝ) : Prop where
-  lower : ∀ P : MarkedLattice B, P ≠ 0 → B.firstAxisDepth ≤ h P.val
-  offDiagonal : ∀ i j, i ≠ j →
-    |heightPolarization h (B.mark i) (B.mark j)| ≤
-      B.transpose.firstAxisDepth/2 + Real.log (6*(B.e:ℝ)^2/B.S)/4 - Real.log 2/6
+def CongruentPoleFiltration : Prop :=
+  ∀ (d : ℚ), d ≠ 0 → ∀ (p k : ℕ), p.Prime → k ≠ 0 →
+    ∃ G : AddSubgroup (congruentCurve d).Point, ∀ P : (congruentCurve d).Point,
+      P ∈ G ↔ P = 0 ∨ (k : ℤ) ≤ poleOrder p (P.xRep 0 / d)
 
-structure CongruentLocalHeightInputs
-    (height : (d : ℚ) → (congruentCurve d).Point → ℝ) : Prop where
-  axis : ∀ B : Board, Primitive B.m B.D B.S → AxisLocalHeightBounds B (height (B.D : ℚ))
-
-theorem no_board_rank_at_most_two_of_local_height
+theorem no_board_rank_at_most_two_of_pole_filtration
     {naive height : (d : ℚ) → (congruentCurve d).Point → ℝ}
     (bridge : ∀ d : ℚ, d ≠ 0 → CongruentHeightSpec (naive d) (height d))
-    (I : CongruentLocalHeightInputs height) :
+    (localDepth : CongruentPoleFiltration) :
     ¬ ∃ B : Board, Primitive B.m B.D B.S ∧ B.axisRank ≤ 2 ∧ B.transpose.axisRank ≤ 2
 ```
 
-The assembly obtains the second axis by transposing the board.
-`heightPolarization h P Q` is `(h (P+Q) − h (P−Q))/4`. The adapter
-`axisHeightBounds_of_local` works for any `h` satisfying the bridge spec.
+Here `poleOrder p x = max 0 (−padicValRat p x)`, twice the depth in §§2–4.
 `scaledDoubling naive P n` is `naive ((2^n : ℕ) • P) / (2 * 4^n)`.
-The experiment's `congruent_canonical_height` on `lean-pin-experiment`
-has exactly the four field types with `naive := fun P => P.naiveHeight`
-and `h := squaresHeight`. Its conjunction can be unpacked to build
-`⟨hnaive, hlim, hquadratic, htorsion⟩`. The torsion field matches that
-bridge, and the assembly uses the other three fields.
-[Experiment bridge](https://github.com/i-kacba/effective-heights-lean/blob/lean-pin-experiment/EffectiveHeights/SquaresRankTwo/TauCetiHeight.lean)
+The second axis is obtained by transposing the board.
 
-| Former `AxisHeightBounds` field | Rewritten proof and external inputs | Lean status |
+| Former `AxisHeightBounds` field | Rewritten proof | Lean derivation |
 | --- | --- | --- |
-| `pair`, `symmetric` | E1. The proof uses the polarisation identity in §0.2 and Lemma 4.1. | `CongruentHeightSpec.parallelogram` follows from the quadratic map. `quadratic_height_polarization` identifies the quarter-difference with half that map's `polarBilin`. This is symmetric and has diagonal `h`. |
-| `diagonalLower`, `diagonalUpper` | Lemmas 1.4 and 3.1–3.4, using E1's doubling limit. | `Board.diagonal_height_bounds` identifies the reduced pair `(Mᵢ/gᵢ,D/gᵢ)` and proves both inequalities, including `h(Pᵢ) < log((Mᵢ+D)/gᵢ)/2`. |
-| `lower` | Lemmas 2.1(4), 2.2(1), 3.2(3), and 3.5. E1 supplies the doubling limit and E2 supplies the depth cuts in the written proof. | `AxisDenominators` identifies the common mark denominator by divisibility and proves the height floor once that divisor persists on the marked subgroup. Only its persistence is needed to supply `AxisLocalHeightBounds.lower`. |
-| `offDiagonal` | Lemma 4.1, Propositions 4.2, 4.3, 4.5 and Corollaries 4.4, 4.6. E1 supplies the quadratic map and doubling limit. The written proof uses E2 for local addition and E3 for the mixed pole/integral case. | `BoardChord` gives the exact normalised chord coordinates, their product and difference, and their denominator support. `RationalHeightPlaces` supplies the finite/real naive-height decomposition. The valuation cases and final comparison remain. |
+| `pair`, `symmetric` | §0.2 and Lemma 4.1 | `quadratic_height_polarization` identifies the quarter-difference with half the quadratic map's `polarBilin`. |
+| `diagonalLower`, `diagonalUpper` | Lemmas 1.4 and 3.1–3.4 | `Board.diagonal_height_bounds` identifies the reduced pair `(Mᵢ/gᵢ,D/gᵢ)` and proves both inequalities. |
+| `lower` | Lemmas 2.2(1), 3.2(3), and 3.5 | `Board.commonDenominator_dvd_marked` puts the generators in each prime-power cut supplied by `CongruentPoleFiltration` and takes the marked closure there. `Board.lower_of_pole_filtration` applies the double-height floor to the recovered divisor. |
+| `offDiagonal` | Lemma 4.1, Propositions 4.2, 4.3, 4.5 and Corollaries 4.4, 4.6 | `Board.chord_poleOrder_difference` proves the exact primewise coupling and the dyadic correction via rational chord products and differences. `Board.finite_chord_height_bound` sums the finite terms. `Board.real_chord_height_bound` proves the real term, and `Board.offDiagonal_of_doublingHeight` combines these with the double correction. This derivation uses the doubling limit. |
 
-For `lower`, the positive pole-order cuts give the remaining subgroup
-argument. The Tau Ceti pin provides both the formal filtration of a local
-integral equation and the rational nonsingular-reduction subgroup with its
-pole kernel. A rational rescaling reduces each cut to either that kernel or
-the nonsingular locus of a model reducing to `y² = x³`. Closure under integer
-combinations then propagates the common denominator and
-`Board.height_floor_of_commonDenominator_dvd` supplies the estimate.
+The experiment's `congruent_canonical_height` supplies the four fields of
+`CongruentHeightSpec`, with `naive := fun P => P.naiveHeight` and
+`h := squaresHeight`. Its constituents are `Point.naiveHeight_zero`,
+`Point.naiveHeight_eq_logHeight₁` with `Rat.logHeight₁_eq_log_max`,
+`Point.tendsto_naiveHeight_two_pow_nsmul_div_four_pow`,
+`canonicalHeightQuadratic_apply` and `Point.canonicalHeight_eq_zero_iff_isOfFinAddOrder`.
+The adapter halves the limit and the quadratic map. [Experiment bridge](https://github.com/i-kacba/effective-heights-lean/blob/lean-pin-experiment/EffectiveHeights/SquaresRankTwo/TauCetiHeight.lean)
 
-For `offDiagonal`, the normalised abscissae of `Pᵢ ± Pⱼ` have common cleared
-integer denominator `D (Mᵢ−Mⱼ)²`. Their product and difference determine
-both pole orders at primes dividing both steps, including the dyadic
-correction. The integral chord identity handles the odd primes dividing
-only the opposite step, and the denominator support excludes all other
-primes outside `2DS`. The remaining real step identifies the abscissa
-ratio with the ratio in `real_chord_log_bound`. The finite and real terms
-then combine with the two double corrections in the polar identity.
-The primewise pairing computations can use the current Mathlib, with the
-canonical-height bridge used only for the final instantiation. The pinned
-source signatures, coverage by lemma and line estimates are in the
-[local-height report](REPORT.md). [Rewritten local proof](../../reviews/squares-theorem-second/PROOF-REWRITTEN.md#2-local-facts)
+For `CongruentPoleFiltration`, the short curve can be rationally rescaled by
+`WeierstrassCurve.Affine.Point.addEquivVariableChange` so the valuation cut
+is at `−1` or `0`. At `−1`, use
+`WeierstrassCurve.Affine.nonsingularReductionHom_eq_zero_iff` on the subgroup
+`nonsingularReduction`, together with `mem_nonsingularReduction_of_one_lt`.
+At good reduction the corresponding theorem is
+`WeierstrassCurve.Affine.Point.reductionHom_eq_zero_iff`. At cutoff `0` the
+rescaled equation reduces to `y² = x³`. Use
+`WeierstrassCurve.Affine.some_mem_nonsingularReduction_iff` and the
+calculation that the only affine singular point is `(0,0)`. Pull back the
+resulting subgroup along the scaling. Over a completion, the corresponding
+depth-cut API is `WeierstrassCurve.formalPointFiltration` and
+`WeierstrassCurve.mem_formalPointFiltration_iff_valuation_xCoord`. The concrete
+Tau Ceti pullback has yet to be formalised. [Pinned signatures and transport plan](REPORT.md#what-the-pin-supplies) · [Rewritten local proof](../../reviews/squares-theorem-second/PROOF-REWRITTEN.md#2-local-facts)
 
 The board interface assumes the positive oriented additive normal form.
 The kernel gives the four positive distinct offsets, their Pythagorean
@@ -360,7 +351,7 @@ homomorphism to a relation gives the coefficient sum in the residue field.
 The group-progression obstruction used by this route is the integrated
 `no_progression_axis`. The legacy standalone norm-four sieve still carries
 its own `progression` premise.
-[Addition formulas](https://eprint.iacr.org/2015/1060) · [Written parity](../THEOREM.md#2-local-arguments-and-short-relations) · [Cleared affine reduction](../../classical/rank-one/ClearedReduction.lean)
+[Addition formulas](https://eprint.iacr.org/2015/1060) · [Written parity](../THEOREM.md#2-local-arguments-and-short-relations) · [Cleared affine reduction](../../EffectiveHeights/RankOne/ClearedReduction.lean)
 
 The eight-mark parity target in PART2 §6 is outside this two-axis assembly.
 Passing from an arbitrary board to this oriented primitive model also uses
@@ -419,6 +410,8 @@ the resulting rational isomorphisms.
 | `Board.dvd_commonDenominator_iff`, `Board.marked_is_double`, `Board.height_floor_of_commonDenominator_dvd` | Common mark denominator, closure of doubles and the height floor from divisibility. | Kernel-checked |
 | `rationalPoleOrder_eq_den_factorization`, `rationalLogHeight_eq_sum_primeFactors_add_real` | Prime exponent of the rational denominator and exact finite/real naive-height formula. | Kernel-checked |
 | `Board.mark_chord_abscissae`, `Board.mark_chord_product_difference`, `Board.mark_chord_denominators_dvd` | Sum and difference coordinates, their product and difference, and divisibility by the common cleared denominator. | Kernel-checked |
+| `Board.chord_poleOrder_difference`, `Board.finite_chord_height_bound`, `Board.real_chord_height_bound` | Exact primewise coupling, finite mass with the dyadic saving, and the real log ratio. | Kernel-checked |
+| `Board.offDiagonal_of_doublingHeight`, `Board.lower_of_pole_filtration`, `no_board_rank_at_most_two_of_pole_filtration` | Both axis estimates and the rank exclusion from the height bridge and standard pole-order cuts. | Kernel-checked modulo the stated inputs |
 | `no_board_from_offsets`, `offsetsAt_mem`, `center_chunk_of_check` | A checked interval rules out every board with centre in that interval. | Kernel-checked |
 | `center_checks_1_512` through `center_checks_7681_8192`, `center_floor_kernel_8192` | The contiguous finite search through centre 8192. | Kernel-checked |
 
@@ -525,7 +518,8 @@ cache.
 
 ```bash
 for name in HeightLimits CongruentHeight AbscissaSum QuarticLimit HeightUpper BoardMarkHeight \
-  HeightPolarization AssemblyCanonicalHeight AxisDenominators BoardChord RationalHeightPlaces; do
+  HeightPolarization AssemblyCanonicalHeight AxisDenominators BoardChord RationalHeightPlaces \
+  ChordPoleOrder FiniteChordHeight RealChordHeight ChordHeight PoleFiltration AssemblyPoleHeight; do
   if [ "$(free -g | awk '/^Mem:/ { print $7 }')" -lt 4 ]; then exit 1; fi
   nice -n 19 "$HOME/.elan/bin/lake" env lean -j1 -M 2450 \
     -o "squares/lean/.build/$name.olean" "squares/lean/$name.lean" || exit
@@ -545,6 +539,12 @@ done
 | `AxisDenominators` | 14.599 s | 1,354,596 |
 | `BoardChord` | 13.484 s | 1,367,880 |
 | `RationalHeightPlaces` | 4.208 s | 1,381,156 |
+| `ChordPoleOrder` | 32.348 s | 1,684,628 |
+| `FiniteChordHeight` | 11.351 s | 1,519,336 |
+| `RealChordHeight` | 31.191 s | 1,554,876 |
+| `ChordHeight` | 7.167 s | 1,523,832 |
+| `PoleFiltration` | 7.200 s | 1,495,740 |
+| `AssemblyPoleHeight` | 6.813 s | 1,491,872 |
 
 Peak RSS was measured per process using `wait4` on Lean 4.33.1 with Mathlib
 v4.33.1. In the first table, `CongruentDuplicationForms` carries the integer
@@ -650,8 +650,10 @@ The audits of `Board.dvd_commonDenominator_iff`,
 `Board.mark_chord_product_difference`, `Board.mark_chord_denominators_dvd`,
 `rationalPoleOrder_eq_den_factorization` and
 `rationalLogHeight_eq_sum_primeFactors_add_real` use the same axiom set.
-The standard bridge properties and the two local inequalities enter through
-the theorem parameters above.
+`Board.chord_poleOrder_difference`, `Board.offDiagonal_of_doublingHeight`,
+`Board.lower_of_pole_filtration` and `no_board_rank_at_most_two_of_pole_filtration`
+have the same audit. The headline takes the standard height bridge and
+positive pole-order subgroup property as parameters.
 
 ```text
 'Squares22.crossing_content' depends on axioms: [propext, Classical.choice, Quot.sound]

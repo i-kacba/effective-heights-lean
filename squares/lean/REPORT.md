@@ -1,10 +1,11 @@
 # Local height feasibility for the two marked axes
 
-The experiment's Tau Ceti pin supplies the pole subgroups and the reduction
-homomorphisms. The floor still needs a transport from the board's normalised
-abscissa to these subgroups. The finite pairing can use rational valuations
-of explicit chords and the real part can use the existing chord inequality.
-The two estimates remain inputs to the headline theorem.
+Lean 4.33.1 checks the rank exclusion from the canonical-height bridge
+and one local pole-filtration premise. The odd-prime and dyadic coupling,
+finite mass, real term, and full `offDiagonal` inequality are proved.
+Propagation through the marked subgroup and the final height floor are also
+proved once the positive pole-order cuts are subgroups. The remaining
+library adapter pulls back those cuts to the normalised abscissa.
 
 This is a source audit of the experiment's Lake manifest entry `v4.36.0` at
 [`d91980bdc255e6e50506be147ad9bcb88eb9fcc0`](https://github.com/TauCetiProject/TauCeti/tree/d91980bdc255e6e50506be147ad9bcb88eb9fcc0).
@@ -202,39 +203,32 @@ theorem neronTatePairing_pointMap (f : Hom W₁ W₂) (P Q : W₁.Point) :
 
 | Rewritten result | Tau Ceti v4.36.0 coverage | Project status |
 | --- | --- | --- |
-| 2.1, parameter law and filtration | Partial. Exact parameter and subgroup, inverse, first-order congruence. A separate unit-factor argument gives the exact valuations of the sum and difference near cancellation. | For the floor, use a reduction cut on a scaled rational model. For the pairing, use the rational chords. |
-| 2.2(1), depth subgroups | Covers the integer filtration on the integral completion model directly. | Identifying the board depth and pulling back the subgroup is pending. |
-| 2.2(2–3), equal poles and integral chords | Partial. Valuation and parameter API for poles, group law for chords. | The exact mark formulas used by the rational proof are in `BoardChord`. |
+| 2.1, parameter law and filtration | Partial. Exact parameter and subgroup, inverse, first-order congruence. A separate unit-factor argument gives the exact valuations of the sum and difference near cancellation. | The floor uses the standard pole-order subgroup premise. The pairing uses the rational chords. |
+| 2.2(1), depth subgroups | Covers the integer filtration on the integral completion model directly. | The Tau Ceti pullback to `CongruentPoleFiltration` is pending. |
+| 2.2(2–3), equal poles and integral chords | Partial. Valuation and parameter API for poles, group law for chords. | The exact mark formulas are in `BoardChord`. Their valuations are proved in `ChordPoleOrder`. |
 | 2.2(4), pole plus integral at odd primes | Covers the good-reduction homomorphism and its kernel after transport. | The difference/product argument for case 4.2(b) also handles this case directly. |
 | 3.1, exact reduced duplication | Partial. Ordinary multiplication and height estimates, without the board's gcd and dyadic orbit. | The existing duplication algebra proves the homogeneous map, cancellation and parity. |
 | 3.2 and Corollary 3.3 | Partial. Doubling limit, comparison with unspecified constant, torsion criterion. Exact correction and floor come from this project's telescoping. | `IsDoublingHeight.double_comparison` and `double_floor`, and the closure of doubles in `AxisDenominators`. |
 | 3.4, both diagonals | No direct library bound with the required constants. | Already derived in `BoardMarkHeight`. |
 | 3.5(1), common depth | No board-specific result. | `dvd_commonDenominator_iff` identifies the denominator of the depth term by divisibility. Log factorisation expresses the corresponding finite mass. |
-| 3.5(2), lattice floor | Partial. Depth cuts and reduction subgroups. Positivity on the torsion quotient gives no estimate in terms of this board's depth. | `height_floor_of_commonDenominator_dvd` reduces `lower` to propagation of the denominator divisor. |
+| 3.5(2), lattice floor | Partial. Depth cuts and reduction subgroups. Positivity on the torsion quotient gives no estimate in terms of this board's depth. | `Board.commonDenominator_dvd_marked` proves divisor propagation from the standard cuts. `Board.lower_of_pole_filtration` supplies the floor. |
 | 3.6, trace and crossing | No board-specific result. | Already derived in `BoardHeightBounds` and the existing step bounds. |
-| 4.1, polar decomposition | Partial. Polarisation directly after scaling. | Use `RationalHeightPlaces` for the naive decomposition and the existing uniform correction. Pairing assembly is pending. |
-| 4.2, odd primes | No primewise identity for these marks. | Chord product, difference and reduced denominator support are proved. The valuation cases are pending. |
-| 4.3, the prime 2 | No mark-specific dyadic correction. | The same chord identities apply at 2. The valuation calculation is pending. |
-| 4.4, finite mass | No board-specific result. | Follows from 3.5(1), 4.2 and 4.3 by summing finite factorizations. |
-| 4.5, real term | No real constant for this board. | `real_chord_log_bound` proves the log ratio bound from the two numerators. The board-specific assembly is pending. |
-| 4.6, pairing bound | No coupled bound. | Sum the finite and real bounds and the telescope error. |
+| 4.1, polar decomposition | Partial. Polarisation directly after scaling. | `RationalHeightPlaces` gives the naive decomposition and `ChordHeight` uses it with the double correction in the polar identity. |
+| 4.2, odd primes | No primewise identity for these marks. | `Board.chord_poleOrder_difference` combines all odd-prime cases. |
+| 4.3, the prime 2 | No mark-specific dyadic correction. | `Board.chord_poleOrder_common_steps` gives the exact dyadic correction. |
+| 4.4, finite mass | No board-specific result. | `Board.finite_chord_height_bound` sums finite factorizations with the dyadic saving. |
+| 4.5, real term | No real constant for this board. | `Board.real_chord_height_bound` obtains the log ratio bound and the board constant from the actual chord coordinates. |
+| 4.6, pairing bound | No coupled bound. | `Board.offDiagonal_of_doublingHeight` combines the checked finite and real bounds with the difference of the two corrections. |
 
-## Implementation order and size
+## Remaining library adapter
 
-Estimates are for additional Lean proof lines. The main cost uncertainty is
-valuation transport and the residue computation, especially the zero branch
-of the valuation and characteristic 2.
+The only substantial remaining implementation estimate is **180–300 Lean
+lines** for the scaled-model transport in `CongruentPoleFiltration`. The
+canonical-height bridge has the four fields of `CongruentHeightSpec`.
+The prime-power propagation, both axis inequalities, and their use in the
+headline assembly are kernel-checked at the old pin.
 
-| Order | Lemmas or adapter | Estimated additional lines | Toolchain |
-| --- | --- | ---: | --- |
-| 1 | Express each mark and each chord over its integer denominator, identify the common mark denominator, and separate finite and real naive heights. | Implemented in this change | 4.33.1 |
-| 2, `lower` | For `p` and positive integer pole order `k`, pick `s` with `t = vₚ(D)−k−2s` in `{-1,0}`. Scale `(x,y)` to `(x/p^(2s),y/p^(3s))`, with integral model parameter `D/p^(2s)`. Match the rational valuation, and pull back the pole subgroup if `t = −1` or the nonsingular-reduction subgroup if `t = 0`. | 180–300 | 4.36.0 and Tau Ceti for subgroup and point-change API. Integer scaling arithmetic can be done at 4.33.1. |
-| 3, `lower` | Refine the cut lemma to denominator prime-power divisibility, use generation by the marks, combine prime powers, and apply `height_floor_of_commonDenominator_dvd`. | 45–85 | 4.33.1 with the abstract cut lemma. Concrete cut adapter uses step 2. |
-| 4, `offDiagonal` | Prove rational valuation lemmas for the product and difference of the two chord abscissae. At unequal valuations, the difference has the smaller valuation. Treat primes dividing both steps, including 2, and primes dividing `D` only. | 170–290 | 4.33.1 |
-| 5, `offDiagonal` | For odd primes dividing only `S`, apply the integral chord formula to `u∓v`, factor their product with `short_ordinate_difference`, and prove the three comparisons of `vₚ(m(m−D)(m+D))` against `vₚ(S)`. Treat zero slope separately. Use denominator support at the other primes. | 170–300 | 4.33.1 |
-| 6, `offDiagonal` | Sum the absolute finite terms using the opposite-axis common denominator. Identify the real term with the chord log ratio, prove `X(P±Q) ≥ 1` from duplication and the real curve equation, and combine the bounds with `double_comparison` in the polar identity. | 130–220 | 4.33.1 with `IsDoublingHeight`; the concrete canonical-height bridge uses 4.36.0. |
-
-For step 2, the positive depth cut is `0` together with finite points with
+The positive depth cut is `0` together with finite points with
 `vₚ(X) ≤ −k`, with `vₚ(0) = ∞`. After rescaling, the cut is exactly a pole
 when the new threshold `t` is `−1`. At `t = 0` the new parameter has valuation
 `k > 0`, so the reduced affine equation is `y² = x³`. Its sole affine
@@ -248,7 +242,7 @@ for `Rat.padicValuation p`, whose value at a nonzero `x` is
 field, place, valuation and point transports are additional work.
 [Mathlib rational p-adic valuation](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/Padics/PadicNumbers.lean#L68-L84)
 
-For step 4, with unscaled mark data `a,b,u,v` and `s' = vₚ(a−b)`, the
+For the checked primewise argument, with unscaled mark data `a,b,u,v` and `s' = vₚ(a−b)`, the
 identities give
 
 ```
@@ -269,11 +263,15 @@ formal-series cancellation lemma is needed by this route.
 
 ## Verification
 
-All three standalone algebra modules passed Lean 4.33.1. The maximum measured
-RSS was 1,381,156 KiB. The new axiom audits use only `propext`,
-`Classical.choice` and `Quot.sound`. The upstream statements were inspected
-in source. The transport in step 2 and the board valuation cases in steps
-4–5 are implementation plans. [Reproduction and axiom audit](README.md#reproduction)
+The six new modules passed Lean 4.33.1 using Mathlib v4.33.1. The peak
+RSS was 1,684,628 KiB. The headline, both axis estimates, and the primewise
+identity audit report only `propext`, `Classical.choice` and `Quot.sound`.
+The Tau Ceti statements were inspected at the experiment pin. The local
+cut pullback is the remaining implementation. [Reproduction and axiom audit](README.md#reproduction)
+
+The README now points to the library copy of `ClearedReduction.lean`.
+The Lean files in this folder have no imports or references to standalone
+files under `classical/rank-one/`.
 
 [depth]: https://github.com/TauCetiProject/TauCeti/blob/d91980bdc255e6e50506be147ad9bcb88eb9fcc0/TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Point/Depth.lean#L64-L199
 [range]: https://github.com/TauCetiProject/TauCeti/blob/d91980bdc255e6e50506be147ad9bcb88eb9fcc0/TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Point/Range.lean#L65-L168
