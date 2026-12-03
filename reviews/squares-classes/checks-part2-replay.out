@@ -1,0 +1,122 @@
+# Replay of the author's PART2 programs (private copy of commit c5cd702). '--' lines give wall time.
+
+## rank pipeline, derivatives, steps, centre bounds
+== $GP -fq -s 64M < higher_ranks.gp > pari.out (17:16:21, load 34.04)
+-- 234s
+== $VPY -B rank_derivatives.py --gp $GP > derivatives.jsonl (17:20:15, load 44.67)
+-- 5s
+== cmp derivatives.jsonl rank-one-derivatives.jsonl && echo derivatives identical (17:20:20, load 44.77)
+derivatives identical
+-- 0s
+== python3 -B higher_ranks.py pari.out --derivative derivatives.jsonl > ranks-replay.jsonl (17:20:20, load 44.77)
+counts {(0, 0): 1275, (1, 1): 1519, (2, 2): 241, (3, 3): 7} rank at least three [1254, 2605, 2774, 3502, 4199, 4669, 4895] unresolved []
+-- 3s
+== cmp ranks-replay.jsonl ranks-5000.jsonl && echo ranks identical (17:20:23, load 44.87)
+ranks identical
+-- 0s
+== python3 -B higher_ranks.py pari.out --steps > steps-replay.csv (17:20:23, load 44.87)
+counts {(0, 0): 1275, (1, 1): 1519, (2, 2): 241, (3, 3): 7} rank at least three [1254, 2605, 2774, 3502, 4199, 4669, 4895] unresolved []
+-- 5s
+== cmp steps-replay.csv step-classes-5000.csv && echo steps identical (17:20:28, load 44.48)
+steps identical
+-- 0s
+== python3 -B centre_bounds.py > centre-replay.csv (17:20:28, load 44.48)
+-- 56s
+== cmp centre-replay.csv centre-bounds.csv && echo centre identical (17:21:24, load 41.62)
+centre identical
+-- 0s
+== lane done 17:21:24
+
+## controls, near-board census, rank-two regression with the new join
+== python -B direct_progressions.py table.jsonl ./join 4 1013 1019,43 7 11,59 (17:25:16, load 29.64)
+class 34: 40 labels, exact progressions 0
+class 41: 40 labels, exact progressions 0
+class 65: 40 labels, exact progressions 0
+class 137: 40 labels, exact progressions 0
+class 138: 40 labels, exact progressions 0
+class 145: 40 labels, exact progressions 0
+class 154: 40 labels, exact progressions 0
+class 161: 40 labels, exact progressions 0
+class 194: 40 labels, exact progressions 0
+class 210: 40 labels, exact progressions 0
+class 219: 40 labels, exact progressions 0
+class 226: 40 labels, exact progressions 0
+class 257: 40 labels, exact progressions 0
+class 265: 40 labels, exact progressions 0
+class 291: 40 labels, exact progressions 0
+class 299: 40 labels, exact progressions 0
+class 313: 40 labels, exact progressions 0
+class 323: 40 labels, exact progressions 0
+class 330: 40 labels, exact progressions 0
+class 353: 40 labels, exact progressions 0
+class 371: 40 labels, exact progressions 0
+class 386: 40 labels, exact progressions 0
+class 395: 40 labels, exact progressions 0
+class 410: 40 labels, exact progressions 0
+class 426: 40 labels, exact progressions 0
+class 434: 40 labels, exact progressions 0
+class 442: 40 labels, exact progressions 0
+class 457: 40 labels, exact progressions 0
+class 465: 40 labels, exact progressions 0
+class 505: 40 labels, exact progressions 0
+class 514: 40 labels, exact progressions 0
+class 546: 40 labels, exact progressions 0
+class 561: 40 labels, exact progressions 0
+class 602: 40 labels, exact progressions 0
+class 609: 40 labels, exact progressions 0
+class 651: 40 labels, exact progressions 0
+class 658: 40 labels, exact progressions 0
+class 674: 40 labels, exact progressions 0
+class 689: 40 labels, exact progressions 0
+class 721: 40 labels, exact progressions 0
+class 723: 40 labels, exact progressions 0
+class 731: 40 labels, exact progressions 0
+class 761: 40 labels, exact progressions 0
+class 777: 40 labels, exact progressions 0
+class 793: 40 labels, exact progressions 0
+class 866: 40 labels, exact progressions 0
+class 889: 40 labels, exact progressions 0
+class 890: 40 labels, exact progressions 0
+class 905: 40 labels, exact progressions 0
+class 915: 40 labels, exact progressions 0
+class 985: 40 labels, exact progressions 0
+class 987: 40 labels, exact progressions 0
+class 995: 40 labels, exact progressions 0
+radius 4: 53 classes, 195 class/prime-set comparisons, all identical; 824561 modular candidates in total; exact progressions 0
+-- 14s
+-- 0s
+== python3 -B search.py ./join 2 31 59 --rank 3 --table ranks-5000.jsonl --direct | tail -1 (17:25:30, load 29.65)
+total 20607 2561 exact 0 direct 1
+-- 5s
+== python3 -B search.py ./join 2 59 67 --rank 3 --table ranks-5000.jsonl --direct | tail -1 (17:25:35, load 29.83)
+total 3253 298 exact 0 direct 1
+-- 5s
+== python3 -B higher_near.py 2 --minimum 6 --direct | grep -v '^class' (17:25:40, load 29.37)
+example 1254 6 (0, 0, 1) (1, 0, 0) 2 scale 12 49 180625 361201 127449 308025 488601 254849 435425 616001
+example 2605 6 (0, 1, 0) (1, 0, 0) 1 scale 62113128 12661993598164596196 22712189543369716516 32762385488574836836 5229642395022817321 15279838340227937641 25330034285433057961 20094344801306375071 30144540746511495391 40194736691716615711
+example 2774 6 (0, 1, 0) (1, 0, 0) 1 scale 2310 8786625169 23588966569 38391307969 12179991769 26982333169 41784674569 5393258569 20195599969 34997941369
+example 3502 6 (0, 1, 0) (1, 0, 0) 1 scale 72240 149935029081616 168210627916816 186486226752016 7935821409481 26211420244681 44487019079881 291934236753751 310209835588951 328485434424151
+example 4199 6 (0, 1, 0) (1, 0, 0) 2 scale 420 783496081 1524199681 2264903281 493062025 1233765625 1974469225 202627969 943331569 1684035169
+example 4669 6 (0, 0, 1) (1, 0, 0) 1 scale 6600 163758618241 367140258241 570521898241 13075922500 216457562500 419839202500 314441313982 517822953982 721204593982
+example 4895 6 (0, 1, 0) (1, 0, 0) 2 scale 2436 96864735361 125912135281 154959535201 617502070969 646549470889 675596870809 1138139406577 1167186806497 1196234206417
+radius 2 minimum 6 total 39711 39711 28191 0 0 0 direct 1
+-- 25s
+== python3 -B higher_near.py 2 --direct | grep -v '^class' (17:26:06, load 28.56)
+radius 2 minimum 8 total 39711 0 0 0 0 0 direct 1
+-- 7s
+== python3 -B higher_near.py 6 | grep -v '^class' (17:26:13, load 27.24)
+radius 6 minimum 8 total 12647313 1 0 0 0 0 direct 0
+-- 19s
+== lane done 17:26:32
+
+## class-34 radius-512 certificate line with the new join (identical to search-512.out)
+class 34 labels 525312 poles 3 stages 136918113 18065081 2105992 198586 46825 0 0 exact 0
+
+## radius 80, rank three, all seven classes (lane 4 stopped after 4199; 4669 and 4895 run separately); 7 of 7 per-class lines identical to search-rank3-80.out
+class 3502 labels 2086640 poles 3 stages 1478632023 195162468 22726404 2149821 164488 0 0 exact 0
+class 4199 labels 2086640 poles 1 stages 1424231582 188104696 21904854 2075533 152974 0 0 exact 0
+class 4895 labels 2086640 poles 2 stages 1966983956 259125780 30168268 2858269 251954 0 0 exact 0
+class 4669 labels 2086640 poles 2 stages 1422270310 187845194 21870908 2071600 152459 0 0 exact 0
+class 1254 labels 2086640 poles 5 stages 1479396244 195251816 22730485 2145037 163397 0 0 exact 0
+class 2605 labels 2086640 poles 2 stages 1413073015 186777969 21754101 2059737 151949 0 0 exact 0
+class 2774 labels 2086640 poles 0 stages 1426185999 188344713 21939758 2092971 153996 0 0 exact 0

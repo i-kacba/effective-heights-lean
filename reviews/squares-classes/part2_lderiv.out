@@ -1,0 +1,16 @@
+CM sign convention fixed (SIGN=1); a_p agrees with direct point counts for all p < 2000 and all 14 n
+n=205 N=1344800 terms=2320: L'(E,1) = 11.2693076906 +- 0.000203 (tail bound); PARI ellL1 = 11.2693077176; author's interval [11.269104278, 11.269511103] contains it: True; positive with margin: True
+n=221 N=1562912 terms=2502: L'(E,1) = 7.59696367883 +- 0.000218 (tail bound); PARI ellL1 = 7.5969636966; author's interval [7.596745440, 7.597181917] contains it: True; positive with margin: True
+n=438 N=3069504 terms=3506: L'(E,1) = 16.3728295405 +- 0.000307 (tail bound); PARI ellL1 = 16.3728295242; author's interval [16.372523038, 16.373136043] contains it: True; positive with margin: True
+n=445 N=6336800 terms=5036: L'(E,1) = 9.56036355916 +- 0.000442 (tail bound); PARI ellL1 = 9.5603635829; author's interval [9.559921140, 9.560805978] contains it: True; positive with margin: True
+n=582 N=5419584 terms=4658: L'(E,1) = 19.4022036953 +- 0.000408 (tail bound); PARI ellL1 = 19.4022036582; author's interval [19.401795434, 19.402611956] contains it: True; positive with margin: True
+n=646 N=6677056 terms=5170: L'(E,1) = 9.62394194634 +- 0.000453 (tail bound); PARI ellL1 = 9.6239419572; author's interval [9.623488459, 9.624395434] contains it: True; positive with margin: True
+n=791 N=20021792 terms=8950: L'(E,1) = 7.5651066089 +- 0.000789 (tail bound); PARI ellL1 = 7.5651065569; author's interval [7.564317750, 7.565895468] contains it: True; positive with margin: True
+n=799 N=20428832 terms=9040: L'(E,1) = 6.33742706441 +- 0.000797 (tail bound); PARI ellL1 = 6.3374270986; author's interval [6.336629601, 6.338224528] contains it: True; positive with margin: True
+n=901 N=25977632 terms=10194: L'(E,1) = 11.300653232 +- 0.000899 (tail bound); PARI ellL1 = 11.3006532701; author's interval [11.299753832, 11.301552632] contains it: True; positive with margin: True
+n=943 N=28455968 terms=10670: L'(E,1) = 14.4263997859 +- 0.00094 (tail bound); PARI ellL1 = 14.4263997004; author's interval [14.425459397, 14.427340175] contains it: True; positive with margin: True
+n=959 N=29429792 terms=10850: L'(E,1) = 11.9863591292 +- 0.000958 (tail bound); PARI ellL1 = 11.9863590927; author's interval [11.985401530, 11.987316728] contains it: True; positive with margin: True
+n=1158 N=21455424 terms=9266: L'(E,1) = 21.5661426946 +- 0.000815 (tail bound); PARI ellL1 = 21.5661426569; author's interval [21.565327389, 21.566958000] contains it: True; positive with margin: True
+n=1205 N=46464800 terms=13634: L'(E,1) = 8.63263533475 +- 0.0012 (tail bound); PARI ellL1 = 8.6326353638; author's interval [8.631432874, 8.633837796] contains it: True; positive with margin: True
+n=3805 N=463296800 terms=43050: L'(E,1) = 17.2936142699 +- 0.0038 (tail bound); PARI ellL1 = 17.2936142710; author's interval [17.289813796, 17.297414744] contains it: True; positive with margin: True
+-- 7s

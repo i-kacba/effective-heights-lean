@@ -433,6 +433,7 @@ Dead ends get one sentence and stay in the log.
 - Coupled packets, part 3 refereed (no significant issue): torsion-free rank two excluded for Delta <= 7 at word bound two and Delta <= 3 with arbitrary words; any marked torsion for Delta <= 2.
 - Squares, the two-support tail refereed (no clear defect): genus, gonality, automorphism group and the absence of quotients of bounded genus stand for every odd q; maps of growing degree, isogeny factors and correspondences are not excluded.
 - Squares, the triangles (2,3,5) and (2,5,3) (unrefereed). Dead end for curve methods as they stand: no curve of positive genus below 25 receives a map from the root components over Q, Q(i) or Q(sqrt 2), and every simple factor of the Jacobian has dimension at least 25; both profiles remain open.
+- Squares, step-class corollary refereed (no mathematical defect). CREDIT CORRECTED: rank at least two for both step classes and the floor 34 are due to Heard's working paper (after Cilleruelo-Granville); the rank-three half and the floor 1254 are new here. 'Exactly seven rank-three classes through 5000' is certified modulo four rows that rest on PARI's Cassels pairing alone; the floors do not depend on them.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

@@ -1,0 +1,7 @@
+least step of a class of rank >= 2: (552, 138) ; of rank >= 3: (5016, 1254)
+D + S >= 5568 so e >= 75
+least admissible centre root: 85 representations [(84, 13), (77, 36), (75, 40), (68, 51)]
+largest entry >= 12793 so largest root >= 114
+offsets at e = 85: [2184, 5544, 6000, 6936] ; a pair summing to a third: False
+six-square example: row step {180576} column step {127400} squares 6 distinct True positive True
+step classes of the example: 1254 26
