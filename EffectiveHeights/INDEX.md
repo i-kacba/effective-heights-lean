@@ -53,3 +53,15 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.RankOne.word_certificate_stats` | Checks the class counts and coefficient cutoffs for the 457 words. | Lean-verified | — |
 | `EffectiveHeights.RankOne.cyclicSpan_presentation` | Constructs an ordered integral word and torsion offsets from a cyclic span. | Lean-verified | — |
 | `EffectiveHeights.RankOne.rankOne_scalene_line` | The scalene cyclic-packet classification on the stated smooth locus. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` (height inputs) and `RankOneEliminationInputs` (the remaining unproved elementary eliminations `equalOrbit`, `pureWords`, `smallShifted`, `largeShifted`). |
+| `EffectiveHeights.ProgrammeA.cross_products` | Frozen-cross product identity. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.cross_parameter` | Frozen-cross parameter identity. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.cross_centre` | Frozen-cross centre identity. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.cross_centre_polynomial` | Frozen-cross centre polynomial. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.sum_secant` | Factorization for the secant sum. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.mixed_secant` | Mixed secant factorization. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.mixed_secant_ordinate` | Mixed secant ordinate factorization. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.torsion_quartic_discriminant` | Factorization for the torsion-quartic discriminant. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.cross_characters` | The four frozen-cross valuation rows force trivial cubic character. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.phase_inverse` | Inverts the three axial complementary sums modulo 3. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.modular_conics` | Checks three conic values modulo 23. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeA.modular_minor` | The specified witness minor equals 16 modulo 23. | Lean-verified | — |
