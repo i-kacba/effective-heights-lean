@@ -1,0 +1,30 @@
+(2, 3, 5) origin F, Fs -840 -34079 slope at (1,0) -840/841
+(2, 5, 3) origin F, Fs 120 769 slope at (1,0) 120/169
+plane witness (2, 3, 5) 11 0 8
+plane witness (2, 5, 3) 11 3 0
+plane witness (2, 3, 5) 13 2 0
+plane witness (2, 5, 3) 13 0 11
+plane witness (2, 3, 5) 19 0 16
+plane witness (2, 5, 3) 19 0 3
+plane witness (2, 3, 5) 29 0 23
+plane witness (2, 5, 3) 29 0 8
+plane witness (2, 3, 5) 37 0 35
+plane witness (2, 5, 3) 37 2 0
+plane witness (2, 3, 5) 43 0 3
+plane witness (2, 5, 3) 43 20 20
+plane witness (2, 3, 5) 53 5 5
+plane witness (2, 5, 3) 53 5 48
+plane witness (2, 5, 3) 59 0 45
+plane witness (2, 3, 5) 61 2 59
+plane witness (2, 5, 3) 61 4 0
+plane witness (2, 3, 5) 67 0 59
+plane witness (2, 5, 3) 67 14 14
+plane witness (2, 3, 5) 83 3 80
+plane witness (2, 3, 5) 101 0 77
+plane witness (2, 5, 3) 101 0 46
+plane witness (2, 3, 5) 109 0 81
+plane witness (2, 5, 3) 109 4 107
+plane witness (2, 5, 3) 139 0 44
+plane witness (2, 5, 3) 149 0 46
+(2, 3, 5) primes 213455 modes {'origin': 3, 'tangent': 106669, 'unit-disc': 14, 'signed': 106769} sha256 23eaaaa7b7750100bfded2fda270c2eb6647c7a4b81a0c04fa6f34b93794bb41
+(2, 5, 3) primes 213455 modes {'origin': 3, 'tangent': 106669, 'unit-disc': 17, 'signed': 106766} sha256 8209e08b8e18db0b6e6400c8de49a7472cab2f315be8cfdb54393f110405dd67

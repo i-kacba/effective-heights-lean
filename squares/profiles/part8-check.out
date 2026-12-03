@@ -1,0 +1,39 @@
+direct residue check (2, 3, 5) 7 1
+direct residue check (2, 3, 5) 11 3
+direct residue check (2, 3, 5) 13 2
+direct residue check (2, 3, 5) 17 2
+direct residue check (2, 3, 5) 19 5
+direct residue check (2, 3, 5) 23 4
+direct residue check (2, 3, 5) 31 5
+direct residue check (2, 3, 5) 43 1
+direct residue check (2, 3, 5) 59 6
+direct residue check (2, 3, 5) 67 5
+direct residue check (2, 3, 5) 101 17
+PARI signed check (2, 3, 5) 59 (16, 3, 28, 25)
+PARI signed check (2, 3, 5) 107 (11, 101, 34, 1)
+PARI signed check (2, 3, 5) 139 (78, 117, 66, 16)
+PARI signed check (2, 3, 5) 211 (54, 209, 52, -36)
+PARI signed check (2, 3, 5) 283 (62, 218, 60, -164)
+direct residue check (2, 5, 3) 7 0
+direct residue check (2, 5, 3) 11 2
+direct residue check (2, 5, 3) 13 3
+direct residue check (2, 5, 3) 17 2
+direct residue check (2, 5, 3) 19 5
+direct residue check (2, 5, 3) 23 4
+direct residue check (2, 5, 3) 31 2
+direct residue check (2, 5, 3) 43 2
+direct residue check (2, 5, 3) 59 11
+direct residue check (2, 5, 3) 67 2
+direct residue check (2, 5, 3) 101 15
+PARI signed check (2, 5, 3) 83 (26, 28, 69, 3)
+PARI signed check (2, 5, 3) 107 (12, 105, 40, -9)
+PARI signed check (2, 5, 3) 211 (46, 21, 55, 120)
+PARI signed check (2, 5, 3) 283 (215, 7, 136, -4)
+PARI signed check (2, 3, 5) 21697573 (40, 21537563, 1375526, -10479326)
+PARI signed check (2, 5, 3) 21697573 (210, 17471274, 21139635, 6481055)
+PARI signed check (2, 3, 5) 42532183118179 (6, 4034110105766, 4612314662522, -35909842812309)
+PARI signed check (2, 5, 3) 42532183118179 (5, 4632650027927, 38315303432983, -31063652718042)
+PARI signed check (2, 3, 5) 31000427584825798760467126387 (55, 8095478416474023752395097562, 18726169842401735688362618413, 6952215448586105133773780653)
+PARI signed check (2, 5, 3) 31000427584825798760467126387 (16, 8142714430256932047026491732, 19521255915857829830664749155, 27140933000389559091378921444)
+independent test on referee's point (2, 3, 5) 122201 (25224, -44044, -44162)
+independent test on referee's point (2, 5, 3) 339841 (15984, 13368, 1447)
