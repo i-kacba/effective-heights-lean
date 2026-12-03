@@ -1,0 +1,6 @@
+Independent nonzero Kummer classes: P, Q, P+Q are nonsquares in the 2-division field.
+Exact halving witnesses on the monic reciprocal model: [Mod(-8*y - 1, y^2 + 1), Mod(24*y + 16, y^2 + 1)] [Mod(4*y + 7, y^2 + 1), Mod(-24*y - 16, y^2 + 1)]
+Independent finite group nondivisibility: P prime 17 i-> 13 group/order of doubles 20 5
+Independent finite group nondivisibility: Q prime 17 i-> 13 group/order of doubles 20 5
+Independent finite group nondivisibility: P+Q prime 17 i-> 13 group/order of doubles 20 5
+Rank 2 exactly by the Part 4 upper bound. The displayed subgroup is 2-saturated.

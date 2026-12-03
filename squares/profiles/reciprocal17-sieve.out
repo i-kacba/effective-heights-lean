@@ -1,0 +1,8 @@
+prime 5 group orders [8, 8] modulus 32 remaining 384 128 128
+prime 13 group orders [12, 16] modulus 32 remaining 96 32 32
+prime 29 group orders [36, 32] modulus 32 remaining 32 16 16
+prime 37 group orders [40, 48] modulus 32 remaining 32 16 16
+prime 41 group orders [52, 38] modulus 32 remaining 32 16 16
+prime 53 group orders [56, 52] modulus 32 remaining 32 16 16
+two-place rational image, base chart, base and direct factor: 32 16 16
+Boundary class persists in the strongest sieve.
