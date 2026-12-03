@@ -175,6 +175,15 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.Squares22.no_board_22_kernel` | The finite norm-four cover at 19 excludes primitive boards with both marked ranks equal to two. | Lean-verified modulo named hypotheses | `HeightInputs22'.shortRows` (an exact primitive row of norm at most four on each axis), `HeightInputs22'.signedSums` (the row profile passes the signed-sum tests modulo 4 and 3), and `HeightInputs22'.reduction19` (the row passes `Allowed 4 19` in its genuine lifted chart). |
 | `EffectiveHeights.Squares22.no_board_22_short_of_floor` | The norm-two argument excludes primitive boards with both marked ranks equal to two given the centre threshold. | Lean-verified modulo named hypotheses | `HeightInputs22Short.shortRow`, `HeightInputs22Short.parity`, and `floor`, discharged by `center_floor_64` in the kernel assembly. |
 | `EffectiveHeights.Squares22.no_board_22_short_kernel` | The centre floor through 64 and the norm-two obstruction exclude primitive boards with both marked ranks equal to two. | Lean-verified modulo named hypotheses | `HeightInputs22Short.shortRow` (one exact primitive row of norm at most two on the first axis when the central root is at least 24) and `HeightInputs22Short.parity` (every exact relation on a primitive board has even coefficient sum). |
+| `EffectiveHeights.line_mark_y` | Either transversal through a cell gives the same raw ordinate. | Lean-verified | — |
+| `EffectiveHeights.cell_on_mordell` | The raw coordinates of every cell satisfy the common Mordell equation over a commutative ring. | Lean-verified | — |
+| `EffectiveHeights.mordell_nonsingular` | Every affine point of a Mordell equation with nonzero constant term is nonsingular over a characteristic-zero field. | Lean-verified | — |
+| `EffectiveHeights.CubeGrid.ordinate_sum_ne_zero` | On a rational additive board of nonzero cubes, the sum of any two raw ordinates is nonzero, including a cell paired with itself. | Lean-verified | — |
+| `EffectiveHeights.CubeGrid.mark_ne_neg` | Two marks, including a mark paired with itself, cannot be exact opposites on any commonly scaled Mordell model of a rational nonzero cube board. | Lean-verified | — |
+| `EffectiveHeights.CubeGrid.mark_eq_iff_cellX_eq` | Marks on a rational nonzero cube board coincide exactly when their abscissae coincide. | Lean-verified | — |
+| `EffectiveHeights.CubeGrid.equal_marks_off_axes` | With injective row and column labels, equal marks at different cells share neither axis. | Lean-verified | — |
+| `EffectiveHeights.CubeGrid.equal_marks_iff_matched_readings` | Equal off-axis marks are equivalent to proportional Fermat readings on the remaining row and column. The gap multiplier is the cube of the reading scale. | Lean-verified | — |
+| `EffectiveHeights.CubeGrid.cellX_injective_of_disjoint_gap_classes` | With injective labels and disjoint row and column gap classes modulo rational cubes, all nine cell abscissae differ. | Lean-verified | — |
 
 ## Scope of the squares exclusion
 

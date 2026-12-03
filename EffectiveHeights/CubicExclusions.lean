@@ -1,4 +1,13 @@
-import EffectiveHeights.FermatThreefold
+module
+
+public import EffectiveHeights.CubeCoordinates
+public import Mathlib.NumberTheory.FLT.Three
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Ring
+
+public section
 
 namespace EffectiveHeights
 
@@ -11,7 +20,7 @@ theorem nonzero_cube_gap_not_cube (a b : ℚ) (ha : a ≠ 0) (hb : b ≠ 0)
 
 /-- A column spacing in a nonzero additive cube grid is either zero or is
 a noncube. The same assertion for row spacings follows by transposition. -/
-theorem additive_cube_column_gap_not_cube (r : Cell → ℚ) (hroot : ∀ p, r p ≠ 0)
+theorem additive_cube_column_gap_not_cube (r : (Fin 3 × Fin 3) → ℚ) (hroot : ∀ p, r p ≠ 0)
     (P Q : Fin 3 → ℚ) (hadd : ∀ i j, r (i, j) ^ 3 = P i - Q j) (j k : Fin 3)
     (hgap : Q j ≠ Q k) : ¬ ∃ d : ℚ, d ^ 3 = Q j - Q k := by
   have heq : r (0, k) ^ 3 - r (0, j) ^ 3 = Q j - Q k := by rw [hadd, hadd]; ring
@@ -51,7 +60,7 @@ theorem rational_packet_discriminant_ne_zero (a b c : ℚ) (ha : a ≠ 0) (hb : 
     (by rw [cube_of_square_cube (div_ne_zero hb hc) hu, cube_of_square_cube (div_ne_zero ha hc) hv, one_pow])
 
 /-- The common discriminant of a nonzero rational additive cube grid is nonzero. -/
-theorem rational_cube_grid_discriminant_ne_zero (r : Cell → ℚ) (hr : ∀ p, r p ≠ 0)
+theorem rational_cube_grid_discriminant_ne_zero (r : (Fin 3 × Fin 3) → ℚ) (hr : ∀ p, r p ≠ 0)
     (P Q : Fin 3 → ℚ) (hadd : ∀ i j, r (i, j) ^ 3 = P i - Q j) : gridDiscriminant P Q ≠ 0 := by
   let σ : Equiv.Perm (Fin 3) := Equiv.refl _
   rw [← line_packet_discriminant P Q r hadd σ]

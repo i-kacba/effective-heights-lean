@@ -1,6 +1,11 @@
+module
+
+public import Mathlib.Algebra.Ring.Defs
 import Mathlib.Tactic.Ring
 
 /-! The packet identities are from the same owner's earlier attack on semi-magic squares of cubes. -/
+
+@[expose] public section
 
 namespace EffectiveHeights
 

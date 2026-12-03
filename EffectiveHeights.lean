@@ -20,6 +20,7 @@ import EffectiveHeights.SquaresDuplication
 import EffectiveHeights.SemiMagic
 import EffectiveHeights.FermatThreefold
 import EffectiveHeights.CubicExclusions
+import EffectiveHeights.CubeCellMarks
 import EffectiveHeights.HermiteBasis
 import EffectiveHeights.TwistClass
 import EffectiveHeights.TwistPacking
