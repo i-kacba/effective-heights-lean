@@ -1,0 +1,63 @@
+a,b,c,factor_degrees,bad_rational_primes,pi_discs,status
+1,7,5,1:2 5:2,2 5,[],excluded by norm-5 factor
+7,17,13,3:2 39:2,2 13,[],unresolved genus-one factors over K
+7,23,17,4:2 68:2,2 17,[],unresolved genus-one factors over K
+17,31,25,1:2 5:2 25:2 125:2,2 5,[],excluded by norm-5 factor
+1,41,29,7:2 203:2,2 29,[],factors of degree at least seven
+23,47,37,9:2 333:2,2 37,[],factors of degree at least seven
+31,49,41,10:2 410:2,2 41,[],factors of degree at least seven
+49,71,61,15:2 915:2,2 61,[],factors of degree at least seven
+17,73,53,13:2 689:2,2 53,[],factors of degree at least seven
+47,79,65,1:2 3:2 5:2 12:2 39:2 60:2 156:2 780:2,2 5 13,"[(13, [], [])]",excluded by norm-5 factor
+23,89,65,1:2 3:2 5:2 12:2 39:2 60:2 156:2 780:2,2 5 13,"[(13, [], [])]",excluded by norm-5 factor
+71,97,85,1:2 4:2 5:2 16:2 68:2 80:2 272:2 1360:2,2 5 17,"[(17, [], [])]",excluded by norm-5 factor
+7,103,73,18:2 1314:2,2 73,[],factors of degree at least seven
+41,113,85,1:2 4:2 5:2 16:2 68:2 80:2 272:2 1360:2,2 5 17,"[(17, [], [])]",excluded by norm-5 factor
+41,119,89,22:2 1958:2,2 89,[],factors of degree at least seven
+79,119,101,25:2 2525:2,2 101,[],factors of degree at least seven
+97,127,113,28:2 3164:2,2 113,[],factors of degree at least seven
+7,137,97,24:2 2328:2,2 97,[],factors of degree at least seven
+31,151,109,27:2 2943:2,2 109,[],factors of degree at least seven
+73,161,125,1:2 5:2 25:2 125:2 625:2 3125:2,2 5,[],excluded by norm-5 factor
+127,161,145,1:2 5:2 7:2 28:2 140:2 203:2 812:2 4060:2,2 5 29,"[(29, [5, 24], [])]",excluded by norm-5 factor
+119,167,145,1:2 5:2 7:2 28:2 140:2 203:2 812:2 4060:2,2 5 29,"[(29, [5, 24], [])]",excluded by norm-5 factor
+89,191,149,37:2 5513:2,2 149,[],factors of degree at least seven
+17,193,137,34:2 4658:2,2 137,[],factors of degree at least seven
+161,199,181,45:2 8145:2,2 181,[],factors of degree at least seven
+47,217,157,39:2 6123:2,2 157,[],factors of degree at least seven
+113,217,173,43:2 7439:2,2 173,[],factors of degree at least seven
+167,223,197,49:2 9653:2,2 197,[],factors of degree at least seven
+119,233,185,1:2 5:2 9:2 36:2 180:2 333:2 1332:2 6660:2,2 5 37,"[(37, [10, 27], [])]",excluded by norm-5 factor
+1,239,169,3:2 39:2 507:2 6591:2,2 13,[],unresolved genus-one factors over K
+199,241,221,3:2 4:2 39:2 48:2 68:2 624:2 816:2 10608:2,2 13 17,[],unresolved genus-one factors over K
+49,257,185,1:2 5:2 9:2 36:2 180:2 333:2 1332:2 6660:2,2 5 37,"[(37, [10, 27], [])]",excluded by norm-5 factor
+73,263,193,48:2 9264:2,2 193,[],factors of degree at least seven
+103,271,205,1:2 5:2 10:2 40:2 200:2 410:2 1640:2 8200:2,2 5 41,"[(41, [], [])]",excluded by norm-5 factor
+161,281,229,57:2 13053:2,2 229,[],factors of degree at least seven
+223,287,257,64:2 16448:2,2 257,[],factors of degree at least seven
+241,287,265,1:2 5:2 13:2 52:2 260:2 689:2 2756:2 13780:2,2 5 53,"[(53, [10, 43], [])]",excluded by norm-5 factor
+23,289,205,1:2 5:2 10:2 40:2 200:2 410:2 1640:2 8200:2,2 5 41,"[(41, [], [])]",excluded by norm-5 factor
+31,311,221,3:2 4:2 39:2 48:2 68:2 624:2 816:2 10608:2,2 13 17,[],unresolved genus-one factors over K
+103,313,233,58:2 13514:2,2 233,[],factors of degree at least seven
+89,329,241,60:2 14460:2,2 241,[],factors of degree at least seven
+191,329,269,67:2 18023:2,2 269,[],factors of degree at least seven
+287,337,313,78:2 24414:2,2 313,[],factors of degree at least seven
+151,343,265,1:2 5:2 13:2 52:2 260:2 689:2 2756:2 13780:2,2 5 53,"[(53, [10, 43], [])]",excluded by norm-5 factor
+217,353,293,73:2 21389:2,2 293,[],factors of degree at least seven
+287,359,325,1:2 3:2 5:2 12:2 25:2 39:2 60:2 125:2 156:2 300:2 780:2 1500:2 3900:2 19500:2,2 5 13,"[(13, [], [])]",excluded by norm-5 factor
+137,367,277,69:2 19113:2,2 277,[],factors of degree at least seven
+233,383,317,79:2 25043:2,2 317,[],factors of degree at least seven
+71,391,281,70:2 19670:2,2 281,[],factors of degree at least seven
+337,391,365,1:2 5:2 18:2 72:2 360:2 1314:2 5256:2 26280:2,2 5 73,"[(73, [36, 37], [])]",excluded by norm-5 factor
+79,401,289,4:2 68:2 1156:2 19652:2,2 17,[],unresolved genus-one factors over K
+137,409,305,1:2 5:2 15:2 60:2 300:2 915:2 3660:2 18300:2,2 5 61,"[(61, [], [])]",excluded by norm-5 factor
+17,431,305,1:2 5:2 15:2 60:2 300:2 915:2 3660:2 18300:2,2 5 61,"[(61, [], [])]",excluded by norm-5 factor
+281,433,365,1:2 5:2 18:2 72:2 360:2 1314:2 5256:2 26280:2,2 5 73,"[(73, [36, 37], [])]",excluded by norm-5 factor
+359,439,401,100:2 40100:2,2 401,[],factors of degree at least seven
+391,449,421,105:2 44205:2,2 421,[],factors of degree at least seven
+49,457,325,1:2 3:2 5:2 12:2 25:2 39:2 60:2 125:2 156:2 300:2 780:2 1500:2 3900:2 19500:2,2 5 13,"[(13, [], [])]",excluded by norm-5 factor
+113,463,337,84:2 28308:2,2 337,[],factors of degree at least seven
+119,479,349,87:2 30363:2,2 349,[],factors of degree at least seven
+217,487,377,3:2 7:2 39:2 84:2 203:2 1092:2 2436:2 31668:2,2 13 29,[],unresolved genus-one factors over K
+47,497,353,88:2 31064:2,2 353,[],factors of degree at least seven
+193,497,377,3:2 7:2 39:2 84:2 203:2 1092:2 2436:2 31668:2,2 13 29,[],unresolved genus-one factors over K

@@ -428,6 +428,8 @@ Dead ends get one sentence and stay in the log.
 - Squares, full-support relations (unrefereed). Dead end: the quadratic-unit descent that removes most two-support profiles excludes no full-support profile through the prime 251 (the two odd division denominators can share a prime).
 - Squares, conditional Theorem C (unrefereed; under correction): the hypothesis G(kappa) in its unrestricted form is reported FALSE by the referee (an explicit family on twists of y^2 = x^3 - 36x violates it for every kappa < 1); the implication must be restated for board pairs or with an exceptional set.
 - MILESTONE: second, slower referee pass on 'each axis of a magic square of nine distinct squares has rank at least two' (complete rewrite, exact tests): complete and correct. Both headline statements about squares now have two referee passes.
+- Squares, second descent (unrefereed): every endpoint profile with a^2 + b^2 = 2*5^(2k) excluded at every height; 31 of 33 two-support profiles to norm 74 and 212 of 233 to norm 500 survive both descents; the next endpoint cases lead to elliptic curves of positive rank.
+- Lean: an isolated branch builds the library on Lean 4.36 with the Tau Ceti library and proves the canonical-height bridge for the congruent-number curves.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

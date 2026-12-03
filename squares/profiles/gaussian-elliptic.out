@@ -1,0 +1,7 @@
+norm 13 direct torsion 1 non-torsion point [0, Mod(2/13*y + 3/13, y^2 + 1)] independent good-reduction orders [(5, 2, 5), (5, 3, 5), (17, 4, 15), (17, 13, 20), (29, 12, 24)]
+norm 13 reciprocal torsion 1 non-torsion point [0, Mod(-2*y + 3, y^2 + 1)] independent good-reduction orders [(5, 2, 9), (5, 3, 9), (13, 5, 17)]
+Norm-13 curves: rank at most two by the norm-square unit bound
+norm 17 direct torsion 2 non-torsion point [Mod(-12*y - 6, y^2 + 1), Mod(-8*y - 32, y^2 + 1)] independent good-reduction orders [(5, 2, 8), (5, 3, 4), (13, 5, 16), (13, 8, 12), (29, 12, 36), (29, 17, 28), (37, 6, 40), (37, 31, 28), (41, 9, 52), (41, 32, 46)]
+norm 17 reciprocal torsion 2 non-torsion point [Mod(-148*y - 54, y^2 + 1), Mod(360*y + 1824, y^2 + 1)] independent good-reduction orders [(5, 2, 8), (5, 3, 8), (13, 5, 12), (13, 8, 16), (17, 13, 24), (29, 12, 36), (29, 17, 32), (37, 6, 40), (37, 31, 48), (41, 9, 52), (41, 32, 38)]
+Both independent dyadic replays reject the dual i-class modulo 32
+Norm-17 direct rank 1 and reciprocal rank 2 by the 2-isogeny formula
