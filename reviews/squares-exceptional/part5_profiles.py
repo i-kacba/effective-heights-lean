@@ -42,6 +42,8 @@ def mult(n, a):
     if n == 3:
         psi3 = 3*a**4 - 6*a**2 - 1
         return a - 8*(a**3 - a)*(a**6 - 5*a**4 - 5*a**2 + 1)/psi3**2
+    if n == 4:
+        return mult(2, mult(2, a))
     raise ValueError(n)
 
 
@@ -63,6 +65,7 @@ def check_formulas():
     P2 = add(P, P)
     P3 = add(P2, P)
     ok &= abs(P2[0] - mult(2, P[0])) < 1e-30 and abs(P3[0] - mult(3, P[0])) < 1e-30
+    ok &= abs(add(P2, P2)[0] - mult(4, P[0])) < 1e-25
     return ok
 
 
@@ -147,8 +150,9 @@ if __name__ == "__main__":
     mode = sys.argv[1]
     if mode == "equations":
         print("group-law formulas agree with the chord-tangent law:", check_formulas())
-        for prof in [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 1, 1), (1, 1, 2), (1, 2, 1), (1, 2, 2),
-                     (2, 1, 2), (1, 2, 3), (1, 3, 2), (2, 1, 3)]:
+        extra = [tuple(int(c) for c in a) for a in sys.argv[2:]]
+        for prof in extra or [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 1, 1), (1, 1, 2), (1, 2, 1), (1, 2, 2),
+                              (2, 1, 2), (1, 2, 3), (1, 3, 2), (2, 1, 3)]:
             facs = relation(prof)
             print(json.dumps({"profile": prof,
                               "factors": [(int(d), int(e), str(F.as_expr()) if d <= 1 else f"degree {d}")

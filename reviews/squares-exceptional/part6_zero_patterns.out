@@ -1,0 +1,3 @@
+{"isolated quartics tested (all images)": 164, "with both step restrictions square": []}
+{"family": "16*(l0**2*r**4 - 2*l0**2*r**2*t**2 - 2*l0**2*r**2*z**2 + l0**2*t**4 + 2*l0**2*t**2*z**2 + l0**2*z**4...", "parameters with both step restrictions square": ["0", "2/5"], "p = oo passes": false}
+{"family": "l0**2*r**4 + 6*l0**2*r**2*t**2 - 2*l0**2*r**2*z**2 + 9*l0**2*t**4 - 6*l0**2*t**2*z**2 + l0**2*z**4 +...", "parameters with both step restrictions square": ["0", "2"], "p = oo passes": false}

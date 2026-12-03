@@ -389,6 +389,7 @@ Dead ends get one sentence and stay in the log.
 - Programme A paused with `barrier/programme-a/PART4.md` (28 of 31 parallel configurations resolved; genus of the residual curve between 298 and 6,733), unrefereed.
 - Lean, rank one for cubes: all 422 remaining mask rows and the shifted-ordinate specialisation are kernel-checked; `rankOne_scalene_line` depends only on the deep height inputs and the torsion of Mordell curves.
 - Programme A, part 3 refereed (no clear defect; statement narrowed to an explicit finite box of directions and to exact marked rank four, per lattice). Programme A is paused.
+- Squares of squares, part 6 (quartic contact calculation, 128 conics, low-genus census through degree five) refereed: no defect; three censuses re-enumerated independently. The low-genus track is handed over to the separate attack and closed here.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

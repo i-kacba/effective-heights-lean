@@ -1,0 +1,8 @@
+{"quartic": "corner omission", "plane_genus": 0, "branch_places_at_crossings": 6, "odd_smooth_noncrossing_places": 4, "singular_noncrossing_points": [], "b_at_least": 10}
+    POINT 1:-1:0 branches 2 | mult 1 contacts 1 1 1 | mult 1 contacts 1 1 1
+    POINT 1:0:1 branches 2 | mult 1 contacts 1 1 1 | mult 1 contacts 1 1 1
+    POINT 1:1:-1 branches 2 | mult 1 contacts 1 1 | mult 1 contacts 1 1
+{"quartic": "centre omission", "plane_genus": 0, "branch_places_at_crossings": 6, "odd_smooth_noncrossing_places": 2, "singular_noncrossing_points": [], "b_at_least": 8}
+    POINT 0:0:1 branches 2 | mult 1 contacts 1 1 1 | mult 1 contacts 1 1 1
+    POINT 1:-1:0 branches 2 | mult 1 contacts 1 1 1 | mult 1 contacts 1 1 1
+    POINT 1:1:0 branches 2 | mult 1 contacts 1 1 1 | mult 1 contacts 1 1 1

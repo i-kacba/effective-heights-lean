@@ -1,0 +1,13 @@
+Branch-support orbit replay in degrees 3, 4 and 5: {3: {3: 1, 4: 26}, 4: {0: 1, 2: 14, 3: 30, 4: 329}, 5: {3: 1, 4: 30}}
+Cubic contact replay: 128 assignments, 27 orbits
+Pure/eight-line replays: four incidence-gauge Burnside counts, four interpolated quartics
+Quartic geometry replay: five all-square restrictions lists and six ordinary arrangement nodes
+Mixed parity replay: all 18 block/degree systems, 130 admissible patterns
+Mixed value and one-dimensional compatibility replay: {'compatibility rejection': 3, 'value rejection': 1, 'compatibility survivor': 2}
+Implicit-fibre ranks and direct specialization products: {'isolated': 2, 'infinity': 1, 'factor products': 14, 'pure rank': 3}
+Cubic system 0 replay: restrictions by interpolation, empty exact ideal
+Quartic three-branch orbit 0 replay: 14,400 direct binary-square assignments over F5
+Zero mixed replay: isolated step restrictions and the two family discriminants
+Profiles replay: three CSV survivors, ten Legendre differences, two direct gradient ideals and two double tangents
+TIME 30.4 s, peak RSS 122652 kB
+EXIT 0

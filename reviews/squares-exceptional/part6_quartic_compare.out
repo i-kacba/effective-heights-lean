@@ -1,0 +1,14 @@
+pure: orbit representatives 131976 of which full value rank 96168 (author: 131976, 96168)
+pure: all classes with full value rank 766732
+pure: distinct irreducible quartics found 11 = images of the author's five: True (images: 11 )
+pure: leaf dimensions {'leaves of dimension 6': 1, 'leaves of dimension 5': 36, 'leaves of dimension 4': 606, 'leaves of dimension 3': 5568, 'leaves of dimension 1': 9358, 'leaves of dimension 2': 1584}
+omit 0: orbit representatives 33024, irreducible quartics 163, author's list up to symmetry 29 (all images 163), equal: True
+   families with irreducible generic member: 0
+omit 1: orbit representatives 16512, irreducible quartics 107, author's list up to symmetry 21 (all images 107), equal: True
+   families with irreducible generic member: 0
+omit 4: orbit representatives 16904, irreducible quartics 102, author's list up to symmetry 26 (all images 102), equal: False
+   only mine: ['r**4 - r**2*t**2 - r**2*z**2 + t**4 - t**2*z**2 + z**4']
+   only author's: ['r**4 - 2*r**2*t**2 - 2*r**2*z**2 + 9*t**4/5 - 2*t**2*z**2/5 + 9*z**4/5']
+   families with irreducible generic member: 2
+      16*(l0**2*r**4 - 2*l0**2*r**2*t**2 - 2*l0**2*r**2*z**2 + l0**2*t**4 + 2*l0**2*t**2*z**2 + l0**2*z**4 - 2*l0*l1*r**4 + 8*l0*l1*r**2*t**2 + 8*l0*l1*r**2*z**2 - 6*l0*l1*t**4 - 4*l0*l1*t**2*z**2 - 6*l0*l1*z**4 + 5*l1**2*r**4 - 10*l1**2*r**2*t**2 - 10*l1**2*r**2*z**2 + 9*l1**2*t**4 - 2*l1**2*t**2*z**2 + 
+      l0**2*r**4 + 6*l0**2*r**2*t**2 - 2*l0**2*r**2*z**2 + 9*l0**2*t**4 - 6*l0**2*t**2*z**2 + l0**2*z**4 + 6*l0*l1*r**4 - 16*l0*l1*r**2*t**2 - 8*l0*l1*r**2*z**2 - 6*l0*l1*t**4 + 4*l0*l1*t**2*z**2 + 2*l0*l1*z**4 - 3*l1**2*r**4 + 6*l1**2*r**2*t**2 + 6*l1**2*r**2*z**2 + l1**2*t**4 - 2*l1**2*t**2*z**2 + l1**2

@@ -44,7 +44,8 @@ def crossings():
 
 
 def load(profile):
-    for line in open("part5_profiles_equations.out"):
+    import itertools
+    for line in itertools.chain(open("part5_profiles_equations.out"), open("part6_profiles_equations.out")):
         if line.startswith("{") and '"F"' in line:
             d = json.loads(line)
             if tuple(d["profile"]) == profile:
