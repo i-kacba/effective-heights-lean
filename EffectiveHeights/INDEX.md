@@ -91,3 +91,12 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.ProgrammeB.ColumnHermiteBasis.column_sum_le_index` | The ℓ¹ norm of each reduced column is at most the lattice index. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeB.saturated_kernel_basis_bound` | A nonsingular pivot block dominating its single-column replacements bounds every entry of an integer kernel basis by the absolute pivot determinant. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeB.pivot_kernel_saturated` | The kernel of the integer relation map is saturated. | Lean-verified | — |
+| `EffectiveHeights.TwistClass.sextic_representative` | Recovers a sextic twist representative from the invariant coordinate on the Mordell model. | Lean-verified | — |
+| `EffectiveHeights.TwistClass.quartic_representative` | Recovers a quartic twist representative from the invariant coordinate on the congruent-number model. | Lean-verified | — |
+| `EffectiveHeights.TwistClass.quadratic_representative` | Recovers a quadratic twist representative from the abscissa on a quadratic twist. | Lean-verified | — |
+| `EffectiveHeights.TwistClass.abs_dvd_of_quotient_power` | A power-free integral twist representative divides any nonzero integral representative of its rational power class in absolute value. | Lean-verified | — |
+| `EffectiveHeights.TwistClass.sextic_dvd` | Divisibility by the reduced sextic twist parameter. | Lean-verified | — |
+| `EffectiveHeights.TwistClass.quartic_dvd` | Divisibility by the reduced quartic twist parameter. | Lean-verified | — |
+| `EffectiveHeights.TwistClass.quadratic_dvd` | Divisibility by the reduced quadratic twist parameter. | Lean-verified | — |
+| `EffectiveHeights.TwistPacking.separatedBall` | The ball-volume bound for a separated finite subset of a real normed vector space. | Lean-verified | — |
+| `EffectiveHeights.TwistPacking.countTuples` | Bounds the number of tuples from a finite alphabet and a uniform fibre bound. | Lean-verified | — |
