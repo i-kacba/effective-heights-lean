@@ -1,0 +1,29 @@
+1. Meridian quotient
+   images of the 8 line meridians: [(1, 0, 0), (0, 1, 0), (0, 0, 1), (2, 2, 0), (1, 0, 1), (0, 1, 1), (1, 0, 2), (1, 2, 1)]
+   total of the 8 line images mod 3: (0, 0, 0) (must be (0,0,0))
+   rank of the 8 images over F_3: 3 -> cover degree 27
+   meridian image of E: (1, 1, 1)
+   all 9 inertia vectors nonzero: True
+   number of distinct projective directions among the 9: 9
+   crossings: 28 (25 line pairs, 3 on E); inertia independent at every crossing: True
+   class of B = 8L -2E ; B.B = 60 ; components: 9
+
+2. Invariants of Y (degree 27)
+   K_Y = p^*(7/3L -1/3E)  K_Y^2 = 144
+   (7L-E)/3 ample (a > b > 0): True
+   e(Bl - B) = 14  e(B - nodes) = -38  nodes = 28
+   e(Y) by stratification = 120 ; note's formula 27(4 - 9*4/3 + 28*4/9) = 120
+   Pardini chi(O_Y) = 22 ; Noether 12 chi - K^2 = 120 (must equal e(Y))
+   3e - K^2 = 216 ; K^2 - e = 24 ; signature (K^2 - 2e)/3 = -32
+
+3. Sabatino Thm 1.1(i) with D = 0, Hodge index C^2 <= k^2/K^2
+   g=1: largest k = K.C with nonnegative minimum: 1296  (value at kmax: 0, at kmax+1: -0.0416)
+   g=0: largest k = K.C with nonnegative minimum: 1274  (value at kmax: 144/543577, at kmax+1: -0.0420)
+   note's alpha = 2k/(k^2/144 + 3k) lies in (0,1] for k = 1..4999: True
+   genus-0 extra term 3e_C(a^2/2 - a) <= 0 on [0,1]: True
+   Sabatino Prop. 5.1 root for gamma = 0: x <= (3s-1)/(1-s) = 9 -> k <= 1296
+
+4. Plane degree
+   3*(7/3, -1/3) = 6*(1,0) + (1,-1): True
+   (L-E)^2 = 0  (L-E).L = 1  (L-E).E = 1
+   plane degree <= p^*L.C <= k/2 <= 1296/2 = 648 (genus 0: <= 637 )

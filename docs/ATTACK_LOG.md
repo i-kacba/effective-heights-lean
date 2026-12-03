@@ -391,6 +391,8 @@ Dead ends get one sentence and stay in the log.
 - Programme A, part 3 refereed (no clear defect; statement narrowed to an explicit finite box of directions and to exact marked rank four, per lattice). Programme A is paused.
 - Squares of squares, part 6 (quartic contact calculation, 128 conics, low-genus census through degree five) refereed: no defect; three censuses re-enumerated independently. The low-genus track is handed over to the separate attack and closed here.
 - Programme B, part 6 (unrefereed): exact cross-axis exclusion for cubes (diagonal sums of a rectangle differ), which excludes the unbounded lattice family on torsion-free twists. Dead end: one exact word plus local data cannot bound the opposite-axis depth (adelic counterexample); the seven simultaneous relations must be used.
+- Cubes, rank two, uniform model (unrefereed). Dead end: the leading Gram and metric constraints alone are feasible at rank two with unbounded q/mu (exact rational family), so no certificate on that system can prove the theorem; arithmetic word constraints are needed. New: an exact depth identity through the 1 - omega isogeny.
+- Special set addendum (eight-line degree test) refereed: no significant issues. The special-set track is closed here.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
