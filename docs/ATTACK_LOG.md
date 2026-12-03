@@ -148,6 +148,12 @@ Dead ends get one sentence and stay in the log.
   are implied by Voutier–Yabuta for two of the three families, and the specialisation bound is the
   classical lattice lemma; what is new, if anything, lies in the uniform statements for bases of
   dimension ≥ 2 (in progress).
+- Fibrations (`exotic/fibrations/`, referee assigned): first locus on which squares are excluded outright at
+  every rank, a non-linear threefold where the grid forces a non-trivial solution of Fermat's equation for
+  exponent three; a second threefold with finitely many grids. Next: all loci of this kind, stated in
+  terms of the entries of the square.
+- Novelty audit finished (`literature/novelty-audit/`): methods are known; what is apparently new are the
+  concrete indices, constants, sectors and witnesses. Recorded in the README.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
