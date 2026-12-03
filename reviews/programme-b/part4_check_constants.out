@@ -1,0 +1,58 @@
+== Section 2: class, mixed and depth constants
+PASS gap class: max_u (u+.136)/max(.4467,(u-log12)/3) < 9  [8.8672]
+PASS mixed, model E+ (d = m^2): max (2u+.635)/max(.2965,u/9-.496) < 51  [50.253]
+PASS mixed, model E- (d = -27m^2): max (2u+.635)/max(.1489,(u-log12)/9) < 56  [55.641]
+PASS mixed depth: 2 + (2*.354+.635)/.1489 < 12  [11.019]
+PASS source floor q >= (1+u)/11 for all u  [min margin 0.00806]
+PASS packing base: 2 sqrt(1.2*11) <= 8 and .136 <= .2 log 2
+PASS cubefree classes collide with a sixth-power class only as d = m^2 or -27 m^2: (-27) = (sqrt(-3))^6
+== Section 1: cell class cutoff rule and exponent of (C2)
+PASS eta=1/10: j = 12, and the (C2) exponent 0.06314 <= (129+12j)/2^j <= 0.9 eta
+PASS eta=1/100: j = 16, and the (C2) exponent 0.00462 <= (129+12j)/2^j <= 0.9 eta
+== Section 3: boxes
+PASS all 12 box rows of part4_constants.out recomputed independently
+   target 1/10: C_c=1,388,544 C_g=180 C_mix=1120  one packet B1,B2 = 13, 207
+   target 1/100: C_c=22,216,704 C_g=1800 C_mix=11200  one packet B1,B2 = 42, 2078
+   common 1/10: C_c=3,390 C_g=90 C_mix=560  one packet B1,B2 = 9, 103
+   common 1/100: C_c=33,900 C_g=900 C_mix=5600  one packet B1,B2 = 30, 1039
+PASS one-packet boxes 13/207, 42/2078, 9/103, 30/1039
+== Section 3: effective summation (5)
+PASS target 1/10: k0, J, h0 = 6, 792, 403
+PASS target 1/100: k0, J, h0 = 7, 7284, 3650
+PASS common 1/10: k0, J, h0 = 5, 420, 216
+PASS common 1/100: k0, J, h0 = 7, 3684, 1850
+== Section 3: cell prefactors 2^716, 2^780 (INSTANCES formula) and literal rows
+PASS eta=1/10: cell prefactor exponent 12+64h = 716
+PASS eta=1/100: cell prefactor exponent 12+64h = 780
+PASS delta=0.1: log(1+18/sqrt a) = 4.8183 < 4.83, residual exponent 0.01312 > 0
+PASS delta=0.01: log(1+18/sqrt a) = 5.9641 < 5.97, residual exponent 0.00151 > 0
+PASS 72/339 + 9.61/4000 <= 43/200
+PASS rank slope 1.01/log3 + 4/(256 log2) < 1  [0.9419]
+PASS x >= 400 gives x/36 - .265 >= x/37
+PASS 2 sqrt(2.001*37) <= 18 and 2 sqrt(2.001*200) <= 49
+   size of the 1/10 prefactor: log2 = 9 + 403*(8 + 2^794) ~ 2^802.7; it beats the trivial Z^9 count only for log Z > ~10^241
+== Section 4: counts
+PASS 82,944 = 9 * 36 * 2^6 * 4
+PASS N_Z of Stage 0 Part III equals the definition in Stage 0 Part IV (Z = 10^1..10^299)
+   Z = 10^10: N_Z = 15, bound (10) = 82,944 N_Z^10 = 4.783e+16
+   Z = 10^30: N_Z = 26, bound (10) = 82,944 N_Z^10 = 1.171e+19
+   Z = 10^80: N_Z = 43, bound (10) = 82,944 N_Z^10 = 1.793e+21
+   Z = 10^100: N_Z = 49, bound (10) = 82,944 N_Z^10 = 6.618e+21
+   Z = 10^1000: N_Z = 154, bound (10) = 82,944 N_Z^10 = 6.223e+26
+PASS degree exponents: 2/12 = 1/6, 2/24 = 1/12 > 2/25, 4/(sqrt3 * 3) < 1
+PASS rank two, N >= 2 gives q(G) <= h/2: 2/(sqrt3*N) <= 1/2 for N >= 3
+PASS H(G) < 2 sqrt Z: exp(.068 + log(6)/3) < 2  [1.9450]
+   exponent of the 'Z^o(1)' factor N_m^3 max N_m' used in section 4(a), via envelope (4):
+     log Z =        10: (max N)^4 = Z^17.862
+     log Z =       100: (max N)^4 = Z^9.245
+     log Z =      1000: (max N)^4 = Z^6.063
+     log Z =     10000: (max N)^4 = Z^4.516
+     log Z =    100000: (max N)^4 = Z^3.600
+     log Z =   1000000: (max N)^4 = Z^2.996
+== Section 5
+   alpha=1/10: C_alpha = 36.777, log power in (13) = ceil(C^8)-1 ~ 3.347e+12
+   alpha=1/100: C_alpha = 114.137, log power in (13) = ceil(C^8)-1 ~ 2.880e+16
+PASS (14): 16^4 * 9 * 6! < 2^29, 6*268 < 2^11, 34+11+29 = 74, 5*(4+1)^2 = 125
+PASS (14): (3M)^2 M^4 on E^6 = 9 * 6! = 6480
+PASS (15): 1+3(2+2w1)+3(2+2w2) = 13 + 6w1 + 6w2
+ALL PASS
