@@ -1,0 +1,15 @@
+A A one component in each of the six alignments
+A B one component in each of the six alignments
+A C one component in each of the six alignments
+A D one component in each of the six alignments
+A E one component in each of the six alignments
+B B one component in each of the six alignments
+B C one component in each of the six alignments
+B D one component in each of the six alignments
+B E one component in each of the six alignments
+C C one component in each of the six alignments
+C D one component in each of the six alignments
+C E one component in each of the six alignments
+D D one component in each of the six alignments
+D E one component in each of the six alignments
+E E component counts per sign branch [[1, 1], [1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]

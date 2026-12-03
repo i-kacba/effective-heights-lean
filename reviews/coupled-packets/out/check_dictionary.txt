@@ -1,0 +1,7 @@
+common Heron D for all six packets: ok
+row/column ordinates agree; arm formula; y^2 = x^3 + 16D: ok
+sign: y = +4*arm ? True
+packet sum of pairwise products = -16D and Cayley product one: ok
+y_a + y_b = -8 c^3 in row packets: ok
+same additive axis: y(A) - y(B) = 8 T (B - A): ok
+pair dichotomy (packet / one additive axis): ok

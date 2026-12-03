@@ -1,0 +1,55 @@
+doubling in Cayley coordinate: w(2P) = -(2*w - 1)**3/(w*(w - 2)**3)
+numerical test on y^2 = x^3 + 16*3 at P = [1, 7] : ok
+ellrank(y^2 = x^3 - 48): [1, 1]  torsion: 1
+
+out/independent_survivors_D3.txt: 6 boards
+ board ((-1, 0), (0, -2), (0, -1), (0, 2), (-1, -2), (1, 3), (-1, -1), (-1, -1), (1, 2))
+   labels [(0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (1, 3)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [7, -3, -4, 1, 2, 5] unit exponent present: True
+   doubled pair (0, 1) -> (0, 2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']
+ board ((-1, -2), (0, -2), (1, 1), (-1, -1), (0, -1), (-1, 0), (-1, -2), (-1, -3), (0, 2))
+   labels [(0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (1, 3)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [-7, 3, 5, 2, -1, 4] unit exponent present: True
+   doubled pair (0, 1) -> (0, 2): exponents (-7,3); factor degrees [1, 1, 24]; degree<=2 factors ['q - 1', 'q']
+ board ((-1, -1), (0, 1), (0, 2), (-1, 0), (-1, -2), (-1, 0), (0, -2), (-1, -3), (1, 2))
+   labels [(0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (1, 3)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [7, -3, -1, 4, 2, 5] unit exponent present: True
+   doubled pair (0, 1) -> (0, 2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']
+ board ((-1, -2), (-1, 0), (-1, 0), (-1, -3), (0, -2), (1, 2), (0, 1), (1, 1), (0, 2))
+   labels [(0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (1, 3)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [7, -3, -1, -4, 2, 5] unit exponent present: True
+   doubled pair (0, 1) -> (0, 2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']
+ board ((-1, -1), (-1, -1), (1, 2), (-1, -2), (0, 2), (1, 3), (0, -2), (1, 0), (0, -1))
+   labels [(0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (1, 3)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [7, -3, 4, 1, 2, 5] unit exponent present: True
+   doubled pair (0, 1) -> (0, 2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']
+ board ((-1, -2), (-1, -1), (-1, -1), (-1, -3), (1, 2), (0, -2), (0, 1), (0, 2), (1, 0))
+   labels [(0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (1, 3)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [7, -3, -4, -1, 2, 5] unit exponent present: True
+   doubled pair (0, 1) -> (0, 2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']
+
+out/short-boards.txt: 6 boards
+ board ((-2, -2), (-2, 1), (-1, 2), (-1, -1), (3, 0), (2, -1), (0, 3), (2, 2), (-1, 2))
+   labels [(0, 3), (1, -2), (1, 1), (2, -1), (2, 2), (3, 0)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [4, 1, 7, 2, -3, 5] unit exponent present: True
+   doubled pair (1, 1) -> (2, 2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']
+ board ((-2, -2), (-2, 1), (1, -2), (-1, -1), (-1, 2), (0, 3), (3, 0), (-2, 1), (2, 2))
+   labels [(0, 3), (1, -2), (1, 1), (2, -1), (2, 2), (3, 0)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [5, -2, 7, 1, -3, 4] unit exponent present: True
+   doubled pair (1, 1) -> (2, 2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']
+ board ((-2, -1), (-2, -1), (1, 2), (-2, 2), (-1, -2), (0, 3), (3, 0), (2, -2), (1, -1))
+   labels [(0, 3), (1, -1), (1, 2), (2, -2), (2, 1), (3, 0)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [5, -7, 2, 3, 1, 4] unit exponent present: True
+   doubled pair (1, -1) -> (2, -2): exponents (-7,3); factor degrees [1, 1, 24]; degree<=2 factors ['q - 1', 'q']
+ board ((-2, -1), (-2, 2), (0, 3), (2, -2), (-1, -2), (0, 3), (3, 0), (-1, 1), (2, 1))
+   labels [(0, 3), (1, -1), (1, 2), (2, -2), (2, 1), (3, 0)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [-1, 7, -4, -3, 2, 5] unit exponent present: True
+   doubled pair (1, -1) -> (2, -2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']
+ board ((-2, -1), (-2, 2), (0, 3), (2, -2), (1, 2), (0, 3), (3, 0), (-1, 1), (2, 1))
+   labels [(0, 3), (1, -1), (1, 2), (2, -2), (2, 1), (3, 0)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [-1, 7, 4, -3, 2, 5] unit exponent present: True
+   doubled pair (1, -1) -> (2, -2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']
+ board ((-2, -1), (-2, 2), (1, 2), (2, -2), (0, 3), (1, 2), (3, 0), (-1, 1), (2, 1))
+   labels [(0, 3), (1, -1), (1, 2), (2, -2), (2, 1), (3, 0)] SNF [0, 1, 1, 1, 1, 1] kernel dim 1
+   primitive kernel [4, 7, -1, -3, 2, 5] unit exponent present: True
+   doubled pair (1, -1) -> (2, -2): exponents (7,-3); factor degrees [1, 24]; degree<=2 factors ['q - 1']

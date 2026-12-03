@@ -1,0 +1,77 @@
+== Section 2: short representative lemma, c_r = (2r+1) gamma_r^(r/2)
+   r=1: c_r=3.000000
+   r=2: c_r=5.773503
+   r=3: c_r=9.899495
+   r=4: c_r=18.000000
+   r=5: c_r=31.112698
+   r=6: c_r=60.044428
+PASS max c_r < 61 for r <= 6  [c_6=60.0444]
+PASS 8*61 = 488
+== Section 2: real circle estimate 1/2 <= delta(P) e^{e_inf(P)} <= 4
+   sigma=+1: half-period=2.103273, ratio range [0.9474, 2.1033]
+PASS circle constants hold on sigma=+1
+PASS half-period <= 5/2 on sigma=+1
+   sigma=-1: half-period=1.214325, ratio range [1.0000, 1.2143]
+PASS circle constants hold on sigma=-1
+PASS half-period <= 5/2 on sigma=-1
+== Section 2: pointwise local corrections (Xi_2 >= 0, Xi_3 >= -log3/4, Xi_inf >= -B/3)
+   sampled min Xi_2/log2 = 0.0000 (truncated series), min Xi_3/log3 = -0.2500
+PASS Xi_2 >= 0 on samples
+PASS Xi_3 >= -1/4 log 3 on samples, up to the truncation tail
+PASS Xi_3 = -1/4 log 3 is attained (t = -1 + 27k)
+   min Psi_inf on t>=-1: -0.74074275 (B_+ = 0.74080227);  on t<=-1: -0.69314718 (-log2 = -0.69314718)
+PASS Psi_inf >= -B_+ on t >= -1
+PASS Psi_inf >= -log 2 on t <= -1
+PASS f2(88) = -B_+ exactly and f1(88) > f2(88)
+   total lower correction: D>0 -0.521587, D<0 -0.505702
+PASS total correction >= -0.522 (both signs)
+== Section 2: tripling formula t(3P) in the scale-free coordinate (exact)
+PASS t(3P) = (t^3-96t^2+48t+64)^3/(729 t^2 (t+4)^6) on 200 random points
+PASS N(-4) = -1728 = -12^3 (unit at p >= 5)
+== Section 2: extreme real sector constants
+PASS (0.9-1/3-1/2)*20 > (log2+log16+log4)/6  [1.3333 vs 0.8087]
+PASS 0.4*20 > log(8)/6 (first application)
+PASS (log2+2log16)/6 <= 1.04  [1.039721]
+PASS 1 - (2/3)(10/9) = 7/27
+PASS RHS(2000) < 1783  [1782.463]
+PASS RHS derivative (30/7)*3/(0.074 q) < 1 for q >= 2000
+PASS log H < 20: (20+0.635)/0.074 < 279  [278.851]
+PASS complementary range: 10*(13 mu + 3.534) and q < 617  [616.149]
+PASS (5) matches the direct derivation at A=0
+PASS (5) matches the direct derivation at A=0.5
+PASS (5) matches the direct derivation at A=1
+PASS (5) matches the direct derivation at A=3
+PASS 5/6 threshold: 1 > (log2+log16+log4)/6
+PASS 5/6 threshold: 1 - 1.5 log 2 >= -0.04  [-0.03972]
+PASS 6*0.04 + 0.635 = 0.875
+PASS 5/6 threshold: RHS(3000) < 3000, slope 243/q < 1  [2509.56]
+PASS shape test: RHS(4000) < 4000, slope < 1  [3432.20]
+== Section 2 / Part I lemma: saturated-basis bounds at q < 2000
+PASS B_4(2000) = 8,000,000  [computed 8,000,000]
+PASS B_5(2000) = 505,964,425  [computed 505,964,425]
+PASS B_6(2000) = 36,950,417,228  [computed 36,950,417,228]
+PASS rank 4 bound is attained only at q = 2000 exactly (strict q < 2000 gives Delta <= 7,999,999)
+== Section 6: necessity and sufficiency constants
+PASS S <= 3h + 2.10  [2.09568]
+PASS sufficiency formula at a=1, b=0
+PASS sufficiency formula at a=5, b=2
+PASS sufficiency formula at a=30, b=10
+== Section 3: (8) assembly, M term
+PASS 18 log(2058 q^3) = 18 log 2058 + 54 log q; 10*18 = 180, 10*54 = 540
+PASS 6 gamma_2 < 7  [6.9282]
+PASS binom(54,r) from 6*3*3 = 54
+== Section 4: rarity exponents
+PASS beta(1/4000) < 0.435  [0.43435]
+PASS beta(1/1650) < 0.996  [0.99504]
+PASS 72*1650 = 118800, 1+12*1650 = 19801
+PASS 72*4000 = 288000, 1+12*4000 = 48001
+PASS 36 h/q + 9.54 with h <= 2 log z + .635 gives L <= (72/q) log z + O(1)
+== Section 1: orthogonal example and elementary bounds
+PASS rows and columns orthogonal of length 63
+PASS nine distinct squared entries, line sums 63^2
+PASS Heron product of the three geometric means vanishes for every row pair
+PASS (15/16)^2 - 1/4 = 161/256 > 1/2
+PASS elementary bounds and G_aG_bG_c | D on all primitive positive triples with H < 120
+== Pasten consequence: rho <= log H - (1/3) log log H + (4/3) log log log H + O(1)
+PASS (1/6)*2 = 1/3 and (1/6)*8 = 4/3
+ALL PASS

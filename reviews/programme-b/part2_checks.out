@@ -1,0 +1,15 @@
+  points tested: 2710; min correction D>0: -0.505220933905610122897949111014201950910978493149230834965417; D<0: -0.504874193275171652947146513875986095313677161349499265607974
+PASS pointwise hhat - h(t)/6 >= -0.5216 for D>0
+PASS pointwise hhat - h(t)/6 >= -0.50571 for D<0
+PASS real family: D = 4 - 27 m^6 and primitive for 2 <= m <= 60
+  real family lies in the disjoint real sector for every m >= 2 up to 60
+PASS real family in the real sector from some m on (checked to 60)
+  finite family: 207 primes p = 1 mod 3, 7 <= p < 3000
+PASS finite family: a^2+ab+b^2 = p^3, p !| ab, p | s < p^2, p !| g, rho < 1, disjoint finite sector
+  (1,1,25) approximants: 284 primes in [1000,200000]; max |a/p^2 - 1/25| * sqrt(p) = 0.760162936767226550482815499947491072864008483588197304290592
+PASS approximants of (1,1,25): p^3 | a^2+ab+b^2 and disjoint finite sector
+  [23, 25, 6] real h=2.906572 mu=1.624701 q=1.788988 S=0.000000 rho=1.976809
+  [3009009002, 3009009004, 3003] real h=21.550224 mu=14.916122 q=1.444760 S=0.000000 rho=14.366816
+  [1, 18, 49] finite h=2.795900 mu=0.869733 q=3.214663 S=1.945910 rho=0.016951
+  [17, 36, 169] finite h=4.433256 mu=1.607574 q=2.757731 S=3.258097 rho=0.003587
+ALL PASS

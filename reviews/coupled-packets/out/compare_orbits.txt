@@ -1,0 +1,8 @@
+report: boards normalised to 452 orbit keys
+referee: orbits 228
+report keys mapped to the referee invariant: 452 ; keys per invariant: {1: 452}
+invariants in report only: 224 ; in referee only: 0
+report-only orbits by reason: {'3 opposite cell pairs': 224}
+report-only orbits removed by the report's own sign/axis screen: 224 of 224
+survivor invariants: report 6 referee 6 equal sets: True
+elapsed 216 s

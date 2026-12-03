@@ -1,0 +1,15 @@
+Delta=  1 frames=  1 candidates/frame<=   4 nine-label sets (frame-counted) = 0
+Delta=  2 frames=  3 candidates/frame<=   7 nine-label sets (frame-counted) = 0
+Delta=  3 frames=  4 candidates/frame<=  10 nine-label sets (frame-counted) = 0
+Delta=  4 frames=  7 candidates/frame<=  13 nine-label sets (frame-counted) = 16
+Delta=  5 frames=  6 candidates/frame<=  16 nine-label sets (frame-counted) = 446
+Delta=  6 frames= 12 candidates/frame<=  19 nine-label sets (frame-counted) = 7194
+Delta=  7 frames=  8 candidates/frame<=  22 nine-label sets (frame-counted) = 22800
+Delta=  8 frames= 15 candidates/frame<=  25 nine-label sets (frame-counted) = 152244
+Delta=  9 frames= 13 candidates/frame<=  28 nine-label sets (frame-counted) = 373604
+Delta= 10 frames= 18 candidates/frame<=  31 nine-label sets (frame-counted) = 1265902
+Delta= 11 frames= 12 candidates/frame<=  34 nine-label sets (frame-counted) = 1808122
+Delta= 12 frames= 28 candidates/frame<=  37 nine-label sets (frame-counted) = 9267662
+Delta= 13 frames= 14 candidates/frame<=  40 nine-label sets (frame-counted) = 8125296
+Delta= 14 frames= 24 candidates/frame<=  43 nine-label sets (frame-counted) = 25329736
+exit 0

@@ -273,6 +273,13 @@ Dead ends get one sentence and stay in the log.
   sections (`reviews/explicit-habegger/REVIEW-PART3.md`): correct, one unevaluated prescription repaired.
 - Instances of the general theorem, referee's verdict (`reviews/general-theorem/REVIEW-INSTANCES.md`): no
   clear defect for cubes or for squares of squares; one sentence of wording (positive boards).
+- Programme B, second report, referee's verdict (`reviews/programme-b/REVIEW-PART2.md`): no clear defect;
+  `S ≤ T` alone gives `h/μ < 2000`. The "missing estimate" is equivalent to the ratio bound itself.
+- Coupled packets, referee's verdict (`reviews/coupled-packets/`): the exclusion for `Δ ≤ 3` is correct.
+- Dead end: settling rank two in the favourable sector by enumerating lattice configurations up to
+  `Δ = 112`. The count grows like `Δ⁸` (about `10^20` boards) and the cut that works for `Δ ≤ 3` fails at
+  `Δ = 4`. Next attempt: exact fibre computations lattice by lattice with structural pruning, and the
+  gap-mark route of Programme B.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
