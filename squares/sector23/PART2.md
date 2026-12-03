@@ -1,6 +1,6 @@
 # Both axes have rank at least two. The remaining height and sign conditions
 
-**Proved here and independently refereed.** On each axis of a primitive magic square of nine distinct integer squares, the two marks of largest canonical height have Gram determinant greater than \(5(\log e)^2/48\), where \(e\) is the central root. In particular **rank one is impossible on either axis**, with no assumption on the other and no primitive-divisor theorem. If an axis has rank two, the opposite Gram has least eigenvalue greater than \((\log e)/200\). The primitive relation on the deficient axis has sup-norm less than \(0.652\log e+0.226\). For a relation supported on two marks the bound improves to \(2\sqrt{(\log e+\tfrac12\log2)/\log1201}\). Rank is invariant under scaling the roots, so the rank conclusions apply before primitivization. [Referee report](../../reviews/squares-sector23/REVIEW-PART2.md)
+**Written proof, independently refereed twice.** Divide the nine roots of a magic square of distinct integer squares by their gcd and let \(e\) be the resulting central root. Normalize \(\widehat h\sim\tfrac12 h(x)\) and \(\langle P,P\rangle=\widehat h(P)\). On each axis the two marks of largest canonical height have Gram determinant greater than \(5(\log e)^2/48\). In particular **rank one is impossible on either axis**, with no assumption on the other and no primitive-divisor theorem. If an axis has rank two, the opposite Gram has least eigenvalue greater than \((\log e)/200\). The primitive relation on the deficient axis has sup-norm less than \(0.652\log e+0.226\). For a relation supported on two marks the bound improves to \(2\sqrt{(\log e+\tfrac12\log2)/\log1201}\). Rank is invariant under scaling the roots, so the rank conclusions apply before primitivization. These bounds use the elementary class floor \(f(n)\) and the common-depth floor; the Voutier–Yabuta estimate mentioned in §2 is optional. [First referee report](../../reviews/squares-sector23/REVIEW-PART2.md) · [Second referee and rewritten proof of §§1–3](../../reviews/squares-rank-floor-second/REVIEW.md)
 
 **Proved here / open.** Section 4 gives a necessary and sufficient prime-factor test for a profile to fit the signed Gram formula at supplied heights, depths and real terms. Section 5 gives an unbounded family of six-square configurations with actual integer contents and depths, an exact relation \((0,q,-1)\), and a positive definite opposite Gram over \(\overline{\mathbf Q}\). It passes any *prescribed finite* set of local square tests along a subsequence. Section 6 shows exactly where this family fails the stronger single-sign-per-prime test. For a genuine rational board the three reflected entries must be rational squares. Section 7 gives their equations on one explicit curve per two-support profile. **Open:** exclusion of \((2,3)\), including on those curves. The three-support profiles remain as well.
 
@@ -17,7 +17,7 @@ Every mark is a rational double, and the lattice of rational doubles is torsion-
  \tfrac12L+\tfrac14\log6-\tfrac16\log2-\tfrac14\log\prod_jg'_j
  <\tfrac7{12}L .
 \]
-Indeed \(6^3<2^8\) and \(6\log2<L\). Order the heights \(A\ge B\ge C\). Then \(A>2L/3,\ A<H<4L/3,\ B>(2L-A)/2\). The concave quadratic \(A(2L-A)/2\) is \(4L^2/9\) at both endpoints \(2L/3,4L/3\). Consequently the largest-height pair has
+Indeed \(\tfrac14\log6-\tfrac16\log2=\tfrac1{12}\log54<L/12\) by the primitive centre floor \(e\ge65\). Order the heights \(A\ge B\ge C\). Then \(A>2L/3,\ A<H<4L/3,\ B>(2L-A)/2\). The concave quadratic \(A(2L-A)/2\) is \(4L^2/9\) at both endpoints \(2L/3,4L/3\). Consequently the largest-height pair has
 \[
  AB-G_{AB}^2>\big(4/9-49/144\big)L^2=5L^2/48 .
 \]
@@ -33,7 +33,7 @@ Here \(G_{AB}\) denotes the pairing of the selected marks. Transposition proves 
 \[
  5\le\|c\|_\infty<\frac{8H}{\sqrt3\log1201}<0.652L+0.226.                 \tag{1}
 \]
-The right endpoint grows with \(e\).
+The rational enclosures give \(8/(\sqrt3\log1201)<0.651370\) and \(4\log2/(\sqrt3\log1201)<0.225748\), certifying both rounded coefficients. [Exact certificate, B3–B4](../../reviews/squares-rank-floor-second/constants_exact.py)
 
 **Proved here, a test depending on the direction of the row.** For any \(z\in\mathbf Z^3\setminus\mathbf Z c\) and real \(t\),
 \[
