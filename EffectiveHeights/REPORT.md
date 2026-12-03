@@ -40,3 +40,12 @@ inequality. [ProgrammeA.lean](ProgrammeA.lean) holds the frozen-cross and modula
 nonzero Jacobian numerators, the distinct-character noncancellation argument and the multiplicative
 odd-place depth identity. [SquaresDuplication.lean](SquaresDuplication.lean) proves the integer gcd
 and the parities after reduction.
+
+[FermatThreefold.lean](FermatThreefold.lean) proves rationality of the ruling parameter
+on the positive chart and excludes the cube grids by exponent-three Fermat. The explicit
+reindexing transfers the result to ordinary semi-magic order.
+
+[HermiteBasis.lean](HermiteBasis.lean) constructs the reduced column basis by induction
+using the principal-ideal description of the first-coordinate image. The quotient-index
+step uses Mathlib's Smith-normal-form determinant formula. Cramer's rule then bounds the
+lifted pivot coordinates by the same maximal minor.

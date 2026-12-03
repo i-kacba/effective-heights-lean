@@ -19,3 +19,4 @@ import EffectiveHeights.SquaresDuplication
 import EffectiveHeights.SemiMagic
 import EffectiveHeights.FermatThreefold
 import EffectiveHeights.CubicExclusions
+import EffectiveHeights.HermiteBasis

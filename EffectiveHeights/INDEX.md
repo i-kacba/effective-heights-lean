@@ -87,3 +87,7 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.additive_cube_column_gap_not_cube` | In a nonzero rational additive cube grid every nonzero column spacing is a noncube. | Lean-verified | — |
 | `EffectiveHeights.rational_packet_discriminant_ne_zero` | A packet with nonzero rational coefficients has nonzero discriminant by exponent-three Fermat. | Lean-verified | — |
 | `EffectiveHeights.rational_cube_grid_discriminant_ne_zero` | The common discriminant of a nonzero rational additive cube grid is nonzero. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeB.exists_column_hermite_basis` | Constructs a reduced triangular integer basis for a sublattice containing a positive multiple of the ambient lattice. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeB.ColumnHermiteBasis.column_sum_le_index` | The ℓ¹ norm of each reduced column is at most the lattice index. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeB.saturated_kernel_basis_bound` | A nonsingular pivot block dominating its single-column replacements bounds every entry of an integer kernel basis by the absolute pivot determinant. | Lean-verified | — |
+| `EffectiveHeights.ProgrammeB.pivot_kernel_saturated` | The kernel of the integer relation map is saturated. | Lean-verified | — |
