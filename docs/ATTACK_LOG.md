@@ -123,6 +123,12 @@ Dead ends get one sentence and stay in the log.
 - Referee report on `exotic/wildcard/`: the counting bound, the fixed-twist search and the rank criteria
   hold (one repair, wording fixes). The referee also reconciles the two rank-two witnesses: the full model
   admits rank two only through exact relations, which is the branch to close.
+- Rank two, large-class sector closed with a number (`classical/rank2-effective/PART2.md`, referee
+  queued): `log Z < 10^95` for every square of marked rank two with `log|d| ≥ (1/10) log Z`, by a
+  quantitative Chevalley–Weil argument on the matching curves; no effective Faltings is needed because a
+  bound for the class bounds the height in this sector. Effective, astronomically far from the search
+  range. Open: small classes (a conjectural uniform lower bound for the third eigenvalue of the Gram
+  matrix), and the same for rank three (`classical/rank3-effective/`).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
