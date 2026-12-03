@@ -1,0 +1,7 @@
+set partitions of the nine cells: 21147
+{'5-6 fixed gaps, no fixed line': 1752, 'rectangle condition alone': 108, 'enough equal arm signatures': 204}
+max fixed slots (gaps + equal-signature Heron) after the rectangle condition: 8
+max fixed Heron slots for dimension 1, 2, 3: {1: 5, 2: 3, 3: 1}
+single-label identities: OK
+flex cosets of F[1-omega]: V=0 is the subgroup, U=0 and W=0 are its cosets: OK
+three-cycle identity: product = -1

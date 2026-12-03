@@ -223,8 +223,10 @@ Dead ends get one sentence and stay in the log.
 - Gram route, verdict on its reach (`classical/gram-cone/PART2.md`): sectoral cap 40,000; exact residue-sector
   exclusions of rank ≤ 3; and a limit: the scalar argument cannot go below about 48.94 on the root scale,
   so it cannot reach the search range 27.6 by itself.
-- Gap marks (`stage0/gap-index/PART2.md`): intersection form and Siu margin 35/531 for the 18-mark system;
-  the first statement that reaches cell ranks 4–6 through the gap curves, without a constant.
+- Gap marks (`stage0/gap-index/PART2.md`): intersection form and Siu margin 35/531 for the 18-mark system.
+  The bounded-height statement at index 10 (joint gap rank ≤ 8, no constant) is the first report's and was
+  already in the earlier attack; it has no hypothesis on the cell rank, which is not the same as reaching
+  cell ranks 4–6 (corrected after the referee's report, `reviews/gap-index/REVIEW-PART2.md`).
 - Explicit Habegger, referee's verdict (`reviews/explicit-habegger/`): both parts are correct, and the root
   transfer `2 log Z ≤ 2ĥ_M + 6 log 3 + 8 log 2` is now proved without prior input. Two limits: the excluded
   closed set is inexplicit (no physical square is known to avoid it), and the coordinate-orbit bounds of the
