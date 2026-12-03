@@ -1,0 +1,12 @@
+1. at O: log r = -8*z**3 - 128*z**9/21 + O(z**10) ; d log r/dz = -24/x  ok
+2. at T2: log(-r) = (-24/x_T) z + 24 z^3 + O(z^5); y odd with linear coefficient 3 x_T^2  ok
+3. at T3: r(T3+z) = (1/8) z^-3 (1 + 4z^3 + O(z^6))  ok
+4. f(u)+f(S-u)-f(v)-f(S-v) = S(u-v)(u+v-S)(3a3 + ...)  ok
+5. pair lemma: real pairs agree (integer search + proof in the report); complex counterexample (1,1) vs (w, w^2)
+6. transversals = additive lines; cross arms share an additive line; colour classes are additive lines  ok
+7. [-1] fixes O and 3 affine points
+7. [w] fixes O and 2 affine points
+7. [-w] fixes O and 0 affine points
+8. (J-I)(x)(J-I) invertible, det = 64 ; C^2 + C = 2I + 2J  ok
+9. E(-log|z_0|) on S^11: Monte Carlo 1.1407 vs H_M/2 = 1.1417
+10. chord ordinates satisfy s2 (s2 + 9)^2 = 27 (s1 + s3)^2 (torus_fibres.py)  ok

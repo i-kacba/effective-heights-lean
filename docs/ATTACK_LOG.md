@@ -399,6 +399,7 @@ Dead ends get one sentence and stay in the log.
 - Coupled packets, part 4 (unrefereed): torsion-free rank two excluded through Delta = 11 at word bound two, using the rectangle exclusion. Dead end: any fixed finite set of the current prime tests, with the lattice and real inequalities, is passed by an unbounded family of integer configurations; only arguments using all places or the actual rational traces can give the uniform theorem.
 - Rank-two classes 68, 181, 199 refereed (no significant issue): excluded in the coordinate box of radius 1728, hence Z > 10^110,200, 10^454,917, 10^1,378,227 (inputs of the earlier attack). No class is decided at every height.
 - Squares, per-class lattice search (unrefereed): rank zero and one excluded at every height from the Gram inequalities (second route); no board in the 53 rank-two classes with squarefree n <= 1000 through marked coordinate radius 1024.
+- Explicit Habegger, part 5 refereed (no significant issues): at marked rank two with log|d| >= (log Z)/10, log Z < 2*10^24 including points on curves, with no input from the earlier attack. The explicit-constants track is paused here.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

@@ -1,0 +1,16 @@
+row 78: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 80: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 81: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 84: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 86: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 88: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 96: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 98: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 112: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 170: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 172: control at 20 random (U, V) mod 1000003: curve and 10 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 229: control at 20 random (U, V) mod 1000003: curve and 12 chord equations fail 0 times (expect 0); all six packets vanish in 0 trials (expect 0)
+row 229 ((-4, -2), (0, -2), (4, 3), (0, 4), (-4, 1), (0, 2), (4, 0), (-4, 1), (0, 1)): 7 classes, 12 chord relations, char 1000003: BEFORE -1 DIM -1 (DIM -1 = empty rank-two chart)
+row 112 ((-4, -2), (-4, 0), (0, 2), (-4, 2), (-2, -3), (0, 4), (2, -3), (-2, -3), (4, 0)): 7 classes, 10 chord relations, char 1000003: BEFORE -1 DIM -1 (DIM -1 = empty rank-two chart)
+  [mod-p runs: 191 s]
+row 229 char 0 (plain std): no result, stopped after 45 min at about 0.25 GB; homogenised modStd variant not run

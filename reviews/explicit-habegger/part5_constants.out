@@ -1,0 +1,23 @@
+M = 19682, fixed tuples N_X = 281826, D_V = 38263752
+C_0(M-1, 2, M) < 6835.361958 (PART5: < 20000);  C_0(4, 2, M) < 13642.85646
+(1/2) log(M + 324) = 4.9518938 (< 5);  H_M = 10.464701 (< 11)
+large class (|p_ij| < 4320): d_A = 12093235200
+   h_2(H) < 97463.173 (< 5M = 98410);  h_2(C) < 1.26425e+15 = 104541.53 d_A
+   separation constant per degree K < 233374.07 (< 1e6);  B_C < 4.08649e+15
+   log|d| < 3.45504e+22;  isolated log Z < 2.17652e+21
+   (a) log Z <= max(10 log|d|, isolated, 1440) < 3.45504e+23  (claim 2e24)
+ratio h/mu < 97: d_A = 4572756
+   h_2(H) < 97463.173 (< 5M = 98410);  h_2(C) < 4.78043e+11 = 104541.53 d_A
+   separation constant per degree K < 233358.31 (< 1e6);  B_C < 1.54513e+12
+   log|d| < 1.30638e+19;  isolated log Z < 8.22996e+17
+   (c) curves: F <= B_C < 6e12, log|d| < 5.1e19; isolated < 8.24e17
+   sector, T >= 100: mu > T/7 and h/mu < 29 checked at T = 100, 1e3, 1e6 (worst case T = 100: 28.0444 )
+sector S, rho <= T, T >= 100 (h/mu < 29): d_A = 408708
+   h_2(H) < 97463.173 (< 5M = 98410);  h_2(C) < 4.2727e+10 = 104541.53 d_A
+   separation constant per degree K < 233353.48 (< 1e6);  B_C < 1.381e+11
+   log|d| < 1.16761e+18;  isolated log Z < 7.35585e+16
+   (b) T <= 1.94601e+17, log Z < 36T + 13 < 7.00565e+18;  T < 100 gives log Z < 3613  (claim 3e19)
+section 1: conjugate-intersection Bezout 2DH + 20000 D^2 = 2.2e+27 (< 1e28)
+   ratio sector: exceptional slice values d_A + d_A^3 = 9.562e+19 (< 1e25); h_2(Q_0) < 6.14e+12 (< 1e13); [F_C:Q] <= 6.022e+15 (< 1e16)
+   h(alpha) < 4.0e+14 (< 1e15), log rd(F_C) < 2.901e+46 (< 1e48); pairs of embeddings m^2/2 = 1.813e+31 (< 1e32 grid side)
+all PART5 constants confirmed
