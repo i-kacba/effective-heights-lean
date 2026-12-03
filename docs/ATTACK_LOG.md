@@ -418,6 +418,7 @@ Dead ends get one sentence and stay in the log.
 - Squares, the profile (0,5,1) excluded at every height (unrefereed): Chabauty at 3 on a genus-five quotient of Jacobian rank four. The first Pell profile is gone; the next one, q = 29, has no quotient of positive genus below 209.
 - Squares, sector (2,3), part 3 (unrefereed): (0,q,1) excluded at every height for eight of the fourteen odd classes of q modulo 28; on exact relation curves the signed Gram equation forces all nine cells to be squares, so the remaining question is one of rational points.
 - Squares, two-support relations to norm 500 (unrefereed): (1,0,7) excluded at every height by a second Gaussian descent onto a rank-zero elliptic curve. Dead end: the finite residue tests do not prove that only square-boundary pairs survive (eight counterexamples to the finite form through the prime 5000).
+- Coupled packets, part 5 (unrefereed): torsion-free marked rank two excluded through Delta = 6 with arbitrary words (41 orbits, all excluded; two authors' certificates agree) and through Delta = 13 at word bound two. Marked torsion of order two or three is not covered.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
