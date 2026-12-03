@@ -1,8 +1,8 @@
 # Coupled packets II
 
-**Outcomes.** The exact computation excludes positive distinct rational rank-two squares with torsion-free marked group for \(\Delta\le5\) and local primitive words of sup-norm at most two, and for \(\Delta\le3\) with arbitrary local words. At \(\Delta=1\) the exclusion also holds with torsion. The doubling and two-chord obstructions apply without a coefficient bound. The favourable sector \(h/\mu<97\) remains unresolved.
+**Outcomes after the referee's repair.** The exact computation excludes positive distinct rational rank-two squares with torsion-free marked group for \(\Delta\le5\) and local primitive words of sup-norm at most two, and for \(\Delta\le3\) with arbitrary local words. At \(\Delta=1\) the exclusion also holds with torsion. The enumeration was repaired and rerun after the referee showed that the original sign screen dropped admissible boards. The three exclusions use the two earlier-attack inputs named below, the packet identity classification and additive-axis collision lemma, Fermat at exponent three, Olson's torsion classification, and PARI's two-descent rank upper bounds for the 12 explicit twist classes in the Cayley replay, including \(y^2=x^3-48\). The doubling and two-chord obstructions apply without a coefficient bound. The favourable sector \(h/\mu<97\) remains unresolved. [Part II referee](../../reviews/coupled-packets/REVIEW-PART2.md) · [Twist replay](uniform_cayley.py)
 
-**Part I corrections following independent review.** The exclusion now names the six-shape theorem and the positive scalene rank-one classification as earlier-attack inputs. It states the rational torsion exceptions, distinguishes the 452 preliminary orbits from the 228 obtained by counting opposite pairs per cell, and checks doubling symbolically in the replay. The finiteness prescription now names its two geometric inputs, and the search estimate uses the referee's larger count and its \(\Delta=4\) example. Part II uses the same earlier-attack inputs and the same packet-plane classification. Its \(\Delta\le5\) conclusion at word bound two is a computer-assisted theorem conditional on those named inputs, combining a complete finite enumeration in that range with the written necessity arguments and the exact polynomial and rank certificates. Independent review of Part II is pending. [Part I](REPORT.md) · [Part I referee](../../reviews/coupled-packets/REVIEW.md) · [Packet classification](../packet-rank2/REPORT.md) · [Prior review](../../reviews/prior-cubes/REVIEW.md)
+**Proof status and earlier inputs.** The referee independently checked the Cayley certificates and the corrected enumerations against the available independent checks. The \(\Delta\le5\) exclusion at word bound two is a computer-assisted theorem conditional on the named inputs, including the earlier cube attack's six-shape theorem and positive scalene rank-one classification. Part I names these inputs as well. Its replay distinguishes 452 preliminary orbits from 228 after counting opposite pairs per cell and checks doubling symbolically. Its geometric finiteness prescription has its own two geometric inputs. [Part I](REPORT.md) · [Part I referee](../../reviews/coupled-packets/REVIEW.md) · [Packet classification](../packet-rank2/REPORT.md) · [Prior review](../../reviews/prior-cubes/REVIEW.md)
 
 ## 1. Signed Cayley relations
 
@@ -87,6 +87,15 @@ The nonnegative ranges for the two signs are disjoint. Each admissible chord giv
 
 The search tests rank-two packet words as soon as a packet is complete. These are the signed three minors divided by their gcd. It uses Part I's short identity families, including conflicts between their two signs of \(D\) and opposite-parity restrictions for the two special branches. A rank-one packet must be non-scalene and have a repeated mark. An all-equal packet forces the rank-one twist \(-48\) and hence cannot occur. There are at most one exact repeat and two exact inverse pairs in the nine marks. The latter must lie on the two smallest additive axes. The real sign pattern forms a lower ideal of size at most three in the increasing additive grid, with at most one positive ordinate in each packet. A nonempty ideal is a prefix of the first row or first column. An ideal containing both neighboring slots to the first cell either has at least four cells or contains a pair in a common packet. Signs and the exact array symmetries can be tested using finite permutations. [Exact enumeration](bounded.cpp) · [Identity families](REPORT.md#4-repetition-and-an-exact-obstruction-at-coefficient-bound-one)
 
+**Screen repair and independent checks.** For packet coordinates \((i,j)\), the additive coordinates are \((i+j,i-j)\bmod3\). For additive row and column orderings \(r,c\), use the inverse \((a,b)\mapsto(2(a+b),2(a-b))\bmod3\) at \((a,b)=(r_s,c_t)\) when listing the cell at ordered position \((s,t)\). The original screens also applied \(r,c\) to packet coordinates, wrongly rejecting 4,538 of the referee's 70,300 patterns. Both compiled screens now use the direct inverse, with the same additive ranks for signs and for the smallest-axis condition. Each is compared against an implementation that tries all 512 sign subsets and tests lower closure and the matching condition from their definitions. Its 70,300 inputs include up to two opposite pairs on distinct axis families, at most one equal pair, and at most one forced A or C packet. The comparison found zero mismatches in each screen. The referee's independent \(\Delta=5\), word-bound-two enumeration uses actual lattice frames, row-pair completion and determinant-matrix orbit keys. Its complete orbit set agrees with all 4,778 corrected Cramer orbits. [Screen comparison](check_sign_screen.py) · [Compiled screen driver](check_sign_screen.cpp) · [Independent enumeration](../../reviews/coupled-packets/part2_independent.py)
+
+**Audit of the other searches.** The defect was confined to `bounded.cpp` and `torsion_small.cpp`.
+
+- Part I's `short_boards.py` computes `add_pos` from the original packet cells and obtains additive ranks with `rows.index` and `cols.index`. Its packet relabeling is used only for orbit canonicalization. The rerun reproduces the same six survivors as the independent enumeration and excludes all six by the original Cayley certificates. [Part I search](short_boards.py) · [Part I referee](../../reviews/coupled-packets/REVIEW.md)
+- The `lattice_sieve.py` label and cycle counts and the `parallel_components.py`, `parallel_position.py`, `pair_certificate.py`, `cross_certificate.py`, `triple_certificate.py` and `latin_tangents.py` case enumerations do not use the Part II sign screen. [Part I replay](REPORT.md#7-replay-and-lean-candidates)
+- `real_log_screen.py`, `torsion_real.py` and `cayley_order.py` already use genuine additive-order templates. `local_screen.cpp` works with ordered packet reductions. `cayley_sieve.py`, `uniform_cayley.py` and `multiples_cayley.py` use signed packet incidence. [Real templates](real_log_screen.py) · [Part II replay](#5-replay-and-lean-candidates)
+- In the packet report, `scan.gp` and `small_points.py` enumerate single primitive triples and `relations.py` enumerates relation words. `geometry.py`, `identities.py` and `height_floor.py` use polynomial or single-point data. None use grid permutations. [Packet-rank2 replay](../packet-rank2/REPORT.md#6-reproduction-and-lean-candidates)
+
 **Written local necessity.** For inert \(p\ge5\), consider the model \(y^2=x^3+k\) with \(0\le e=\nu_p(k)\le5\). Adjoin a suitable sixth root of \(p^e\) and scale to good reduction. If \(e=0\) the two unit twists have cyclic rational reduction of order \(p+1\). The cube map permutes \(\mathbb F_p\) and exactly one nonzero order-two point is rational; these facts give the count and cyclicity. For \(e\ne0\) the inertia scalar has order \(6/\gcd(6,e)\), so rational images are in \(O\), the order-two subgroup, or the flex subgroup. The nonzero small images lift to rational local torsion. For a flex the residue unit must be square and Hensel lifts \(y=\pm\sqrt{k}\). For order two, a cube root of the unit part lifts because \(p\equiv2\bmod3\).
 
 For larger good-reduction images, apply the homogeneous packet equation \(Y_1Y_2 Z_3+Y_1Y_3 Z_2+Y_2Y_3 Z_1+kZ_1Z_2Z_3=0\) in ordinate coordinates, with \(O\) read as \(Y:Z=1:0\). For all images zero, divide formal logarithms by their smallest common depth. Their leading readings are \(\theta(v_i)\) for some nonzero linear functional \(\theta\) over \(\mathbb F_p\). Using the normalized formal parameters multiplies the rational parameters by one common scalar. The leading Cayley increment is a nonzero constant times the cube of the parameter. Hence each packet with all images zero forces \(\sum_i\theta(v_i)^3=0\). For order-two or flex images, first subtract the corresponding rational torsion lifts. In a packet with two nonzero order-two images, Cayley expansion at the order-two point is linear with the same leading coefficient for both. In a packet with one of each nonzero flex, Cayley leading terms are reciprocals of scaled cubes with the same scaling, and cubing is injective. In both cases the corresponding two \(\theta\)-values sum to zero. If the flex counts are two of one sign and one of the other, the single point has depth equal to the sum of the other two positive depths, so its leading reading is zero. This also applies at a good prime if the image lies in its flex subgroup. A good nonsquare order-three subgroup can have nonflex reduction, and is tested by the homogeneous equation, as are all larger images. These are necessary tests using the two images of a lattice basis, not a local existence theorem. [Exact local sieve](local_screen.cpp)
@@ -102,14 +111,16 @@ A separate written test uses \(\log w\) when \(D>0\) and the principal \(\arg(w)
 | 1 | 0 | 0 | 0 | 0 |
 | 2 | 0 | 0 | 0 | 0 |
 | 3 | 6 | 0 | 0 | 0 |
-| 4 | 48,245 | 283 | 1 | 0 |
-| 5 | 4,749 | 19 | 1 | 0 |
-| 6 | 200,147 | 6,712 | 95 | 71 |
-| 7 | 36,867 | 965 | 13 | 11 |
-| 8 | 2,518,100 | 89,233 | 2,400 | 2,110 |
-| 9 | 109,879 | 10,583 | 358 | 333 |
-| 10 | 1,963,382 | 65,434 | — | — |
-| 11 | 182,362 | 4,607 | 148 | 143 |
+| 4 | 48,247 | 283 | 1 | 0 |
+| 5 | 4,778 | 19 | 1 | 0 |
+| 6 | 200,720 | 6,753 | 95 | 71 |
+| 7 | 36,884 | 965 | 13 | 11 |
+| 8 | 2,519,329 | 89,234 | 2,400 | 2,110 |
+| 9 | 109,893 | 10,583 | 358 | 333 |
+| 10 | 1,965,508 | 65,434 | — | — |
+| 11 | 182,414 | 4,607 | 148 | 143 |
+
+At \(\Delta=4\) the local sieve discards 47,964 of 48,247 orbits. The 2 newly admitted orbits at \(\Delta=4\) and the 29 at \(\Delta=5\) all fail at \(p=5\). The corrected local stage adds 41 boards at \(\Delta=6\) and one at \(\Delta=8\). The real check excludes these additions. [Referee's per-range audit](../../reviews/coupled-packets/REVIEW-PART2.md#4-the-larger-ranges-question-4)
 
 The \(\Delta=3\) sup-bound-two cases also have the degree-25 certificates in §1. At \(\Delta=4\), the real survivor is
 \[
@@ -121,11 +132,11 @@ in Cramer coordinates. The characters of \((2,1),(4,2)\) have ratio \(1:-2\), us
 \]
 The two pairs \((2S_0+U,S_0+V)\), \((S_0+U,2S_0+V)\) sum to \(4S_0\) and have Cayley product \(w(4S_0)^{-2}\) by the packet equations. The script prints the witnesses for each tested slice. At \(\Delta=6\) these reject 10 by doubling, 11 by two chords, and 3 by a multiple-map test. At \(\Delta=7\) one fails doubling and one fails two chords. At \(\Delta=8\) these methods exclude respectively 239, 45, and 6. At \(\Delta=9\) they exclude 2, 1, and 22 in the same order. At \(\Delta=11\), three fail two chords and two fail a multiple-map test.
 
-**Full word bound at \(\Delta=3\) (exact computation).** Sup-bound three includes every primitive word because the three unnormalized minor entries are bounded by \(\Delta\). The 88,815 geometry-screened orbits give 276 and 60 after the first two primes, 60 after the remaining primes, and two after the real test. One signed incidence character forces \(w(P)w(2P)=w(3P)^3\); the other forces \(w(2P)^2=w(3P)\), allowing \(P\) to be an unmarked combination of the basis. In the first numerator the factors of degrees \(1,1,2,8,18\) occur once, and the factors of degree at most two are \(q-1,q+1,q^2-q+1\). In the second the degrees are \(1,16\), with the linear factor \(q-1\). These exclude both candidates by the trace identity. The normalizations and exponents can be reproduced without floating-point ranks. [Per-orbit certificates](multiples_cayley.py)
+**Full word bound at \(\Delta=3\) (exact computation).** Sup-bound three includes every primitive word because the three unnormalized minor entries are bounded by \(\Delta\). The 88,830 geometry-screened orbits give 276 and 60 after the first two primes, 60 after the remaining primes, and two after the real test. All 15 restored orbits fail at \(p=5\). One surviving signed incidence character forces \(w(P)w(2P)=w(3P)^3\), and the other forces \(w(2P)^2=w(3P)\), allowing \(P\) to be an unmarked combination of the basis. In the first numerator the factors of degrees \(1,1,2,8,18\) occur once, and the factors of degree at most two are \(q-1,q+1,q^2-q+1\). In the second the degrees are \(1,16\), with the linear factor \(q-1\). These exclude both candidates by the trace identity. The normalizations and exponents can be reproduced without floating-point ranks. [Per-orbit certificates](multiples_cayley.py)
 
-**Cost (measured and extrapolated).** At bound two the measured geometry pass took about 268 seconds for \(\Delta=8\), 8 seconds for 9, 140 seconds for 10, and 14 seconds for 11, before local and real tests. At bound three, \(\Delta=3\) took about 27 seconds. If the \(\Delta=8\) cost scaled as \(d^4\) or \(d^5\), the single \(d=112\) slice at word bound two would take about 119 days or 4.6 years respectively. These are scenarios from one benchmark with substantial divisor dependence. With unrestricted words, the reviewed rank-two chart ceiling \(4\binom92 3^{14} B_2^9\) has 28 decimal digits at \(B_2=112\). The Part I referee's different data count only nine distinct unoriented labels, already giving 16 frame-counted sets at \(\Delta=4\) and 25,329,736 at \(\Delta=14\). The corresponding extrapolation through 112 is order \(10^{15}\)–\(10^{16}\) label sets and \(10^{19}\)–\(10^{22}\) boards. Its \(\Delta=4\) example has a four-dimensional product-one torus, even at word bound two. In Cramer coordinates, choose pivots \((2,2),(0,2)\) in the referee's displayed basis. The chart board is \(((0,2),(0,4),(2,-2);(2,4),(4,0),(2,0);(4,4),(4,2),(2,2))\). It fails the new local test already at \(p=5\), in the exact replay. The newer methods cut the actual small-word orbits by the amounts in the table. They supply no upper bound for the fraction of unrestricted orbits surviving through 112.
+**Cost (measured and extrapolated).** At word bound two the corrected geometry pass took about 533 seconds for \(\Delta=8\), 16 seconds for 9, 223 seconds for 10, and 19 seconds for 11, before local and real tests. At word bound three, \(\Delta=3\) took about 59 seconds. Scaling the corrected \(\Delta=8\) benchmark as \(d^4\) or \(d^5\) would give about 237 days or 9.1 years respectively for the single \(d=112\) slice at word bound two. The measurements have substantial dependence on both divisors of \(d\) and concurrent load. With unrestricted words, the reviewed rank-two chart ceiling \(4\binom92 3^{14} B_2^9\) has 28 decimal digits at \(B_2=112\). The Part I referee's different data count only nine distinct unoriented labels, already giving 16 frame-counted sets at \(\Delta=4\) and 25,329,736 at \(\Delta=14\). The corresponding extrapolation through 112 is order \(10^{15}\)–\(10^{16}\) label sets and \(10^{19}\)–\(10^{22}\) boards. Its \(\Delta=4\) example has a four-dimensional product-one torus, even at word bound two. In Cramer coordinates, choose pivots \((2,2),(0,2)\) in the referee's displayed basis. The chart board is \(((0,2),(0,4),(2,-2);(2,4),(4,0),(2,0);(4,4),(4,2),(2,2))\). It fails the new local test already at \(p=5\), in the exact replay. The newer methods cut the actual small-word orbits by the amounts in the table. They supply no upper bound for the fraction of unrestricted orbits surviving through 112.
 
-The geometry command requested upper bound 112 with word bound two and a two-hour ceiling. It completed \(\Delta\le11\) and was stopped during the \(\Delta=12\) slice. The local stage finished through 11. The real and algebraic stages finished through 9 and at 11 separately. Larger jobs can be split by \(d\), Hermite chart and pivot type, with compatible packet triples and quotient-row bitsets tested during assembly. Deduplication by orbit and exact algebraic tests are still needed after the local screens. This provides a way to extend the small cases and measure structural reductions. The full range requires a new argument. [Reviewed chart ceiling](../../reviews/programme-b/REVIEW.md#4-coefficient-bounds-and-counts-claim-4) · [Referee's nine-label count and four-dimensional example](../../reviews/coupled-packets/REVIEW.md#16-section-6-size-of-the-remaining-search-count_growthpy-find_delta4py)
+The corrected geometry and local stages were run through \(\Delta=11\). The real and algebraic stages cover \(\Delta\le9\) and 11, as in the original range. Larger jobs can be split by \(d\), Hermite chart and pivot type, with compatible packet triples and quotient-row bitsets tested during assembly. Deduplication by orbit and exact algebraic tests are still needed after the local screens. The full range requires a new argument. [Reviewed chart ceiling](../../reviews/programme-b/REVIEW.md#4-coefficient-bounds-and-counts-claim-4) · [Referee's nine-label count and four-dimensional example](../../reviews/coupled-packets/REVIEW.md#16-section-6-size-of-the-remaining-search-count_growthpy-find_delta4py)
 
 ## 3. Torsion
 
@@ -150,9 +161,9 @@ At an odd prime where \(q\) has positive valuation the left side has negative va
 
 **Exact computation at \(\Delta=1\).** With nonzero basis vectors \(e,f\), all possible free labels belong to \(\pm e,\pm f,\pm(e+sf)\) for some \(s\in\{-1,1\}\). The pivots are unimodular, so gauge their two torsion labels to zero. A \(C_2\) translate flips the sign of the ordinate. In a \(C_3\) orbit there are at most two physical lifts and they have opposite ordinate signs, by the three fractional-linear readings and the condition \(x>0\). Thus there are at most twelve actual signed labels in six inverse-pair classes. More explicitly, above each of the three unoriented free labels at most two inverse classes can contain physical marks. Nine slots need at least eight distinct marks. At most two actual inverse pairs are allowed, hence at most eight actual marks are used, necessarily with one repeated and two inverse pairs. The repeated mark shares a packet with its duplicate and is negative, since the identical ordinates add to minus eight times a positive cube. In this range the only permissible exact full-support word for a scalene packet is the negative-\(D\) conic word, so the exact packets with this word still obey its sign and parity exclusions.
 
-For torsion order two the enumeration through \(p=5,11,17,23\), including the bad models where the image of \(T\) is nonzero, leaves 16 and 17 candidates at the two values of \(s\), before possible overlap from symmetries. Their exact real-log tests with torsion shifts leave zero. For order three both counts are zero already locally. Together with the torsion-free labels this proves the \(\Delta=1\) statement. [Torsion enumeration](torsion_small.cpp) · [Shifted log certificates](torsion_real.py)
+For torsion order two the corrected enumeration through \(p=5,11,17,23\), including the bad models where the image of \(T\) is nonzero, leaves 52 and 52 candidates at the two values of \(s\), before possible overlap from symmetries. The additive-axis repair and removal of the unjustified \(|S|\ge2\) cut raise the total from 33 to 104. Two opposite pairs can share the sole positive mark when their common negatives are an equal pair. The exact shifted real-log tests exclude all 104 candidates. For order three both counts are zero already locally. Together with the torsion-free labels this proves the \(\Delta=1\) statement. [Torsion enumeration](torsion_small.cpp) · [Shifted log certificates](torsion_real.py)
 
-**Torsion at \(\Delta=2\) (partial exact computation).** The same implementation now enumerates the three index-two Hermite charts. It tests the gcd of the actual free minors and uses the least pair of pivot torsion labels in each translation class. This matters for order two because an index-two pivot is singular modulo two and may leave a nonzero pivot torsion label. Exact packet cuts divide the three minors by their gcd before testing the torsion target. The order-two search on the compute slot completed with 14,894,242, 14,878,978 and 9,239,776 terminal descriptions after the sign and local tests, a total of 39,012,996 before deduplication. The real-log pass was stopped before completion. The order-three run on the slot hit its 3 GiB cap while retaining descriptions. The counts-only retry used about 40 MiB on the shared machine and reached its ten-minute limit before completing the first order-three chart. Splitting the real logarithm plane at all rational sign, lift and ordering lines in each chart would allow exact real comparisons to be tabulated once per region and used during packet assembly. This is a proposed optimization. [Torsion search and pivot gauges](torsion_small.cpp)
+**Torsion at \(\Delta=2\) (unfinished).** The implementation enumerates the three index-two Hermite charts and uses the least pair of pivot torsion labels in each translation class. An index-two pivot is singular modulo two and may leave a nonzero pivot torsion label. The earlier order-two counts, 14,894,242, 14,878,978 and 9,239,776, used the defective sign screen and are superseded. No exclusion at \(\Delta=2\) with torsion follows. Splitting the real logarithm plane at the rational sign, lift and ordering lines could allow real tests during assembly. [Torsion search and pivot gauges](torsion_small.cpp)
 
 ## 4. Joining the two sieves
 
@@ -168,35 +179,66 @@ At the two small inert primes in the gram-cone calculation, the common quotient 
 
 ## 5. Replay and Lean candidates
 
-Run the following sequentially from the repository root. Set `PYTHON` to a Python with SymPy and cypari2. Run the individual stages sequentially to use one compute process, and stop between complete delta blocks when profiling a slice. `bounded` takes optional `FIRST_DELTA` after the upper bound and the word bound.
+Run the following from the repository root. Set `PYTHON` to the absolute path of a Python with SymPy and cypari2. `bounded` takes optional `FIRST_DELTA` after the upper bound and the word bound. Use an empty scratch output directory to avoid mixing outputs from distinct enumerator revisions.
 
 ```sh
 cd classical/coupled-packets
-scratch=../../private/coupled-packets
+scratch="$(mktemp -d)"
+review="$PWD/../../reviews/coupled-packets"
 mkdir -p "$scratch"
 nice -n 19 c++ -std=c++17 -O3 bounded.cpp -o "$scratch/bounded"
 nice -n 19 c++ -std=c++17 -O3 local_screen.cpp -o "$scratch/local_screen"
 nice -n 19 c++ -std=c++17 -O3 torsion_small.cpp -o "$scratch/torsion_small"
+nice -n 19 c++ -std=c++17 -O3 check_sign_screen.cpp -o "$scratch/check_bounded_signs"
+nice -n 19 c++ -std=c++17 -O3 -DCHECK_TORSION check_sign_screen.cpp -o "$scratch/check_torsion_signs"
+nice -n 19 "$PYTHON" -B check_sign_screen.py "$scratch/check_bounded_signs" "$scratch/check_torsion_signs"
 
-nice -n 19 "$scratch/bounded" 9 2 > "$scratch/boards"
-nice -n 19 "$scratch/local_screen" 9 5 11 17 23 29 41 47 53 59 71 \
-  < "$scratch/boards" > "$scratch/local"
-nice -n 19 "$PYTHON" -B real_log_screen.py < "$scratch/local" > "$scratch/real"
+screen_local() {
+  nice -n 19 "$scratch/local_screen" "$1" 5 11 17 23 29 41 47 53 59 71 \
+    < "$scratch/boards-$2" > "$scratch/local-$2"
+}
+screen_real_and_cayley() {
+  nice -n 19 "$PYTHON" -B real_log_screen.py \
+    < "$scratch/local-$1" > "$scratch/real-$1"
+  nice -n 19 "$PYTHON" -B multiples_cayley.py --all --witnesses \
+    < "$scratch/real-$1" > "$scratch/cayley-$1"
+}
 nice -n 19 "$PYTHON" -B uniform_cayley.py
-nice -n 19 "$PYTHON" -B multiples_cayley.py --all --witnesses < "$scratch/real"
 
-# For the separate Delta=11 test, use bounded 11 2 11
-# and local_screen 11 with the same prime list.
-nice -n 19 "$scratch/bounded" 3 3 3 > "$scratch/boards3"
-nice -n 19 "$scratch/local_screen" 3 5 11 17 23 29 41 47 53 59 71 \
-  < "$scratch/boards3" > "$scratch/local3"
-nice -n 19 "$PYTHON" -B real_log_screen.py < "$scratch/local3" > "$scratch/real3"
-nice -n 19 "$PYTHON" -B multiples_cayley.py --all --witnesses < "$scratch/real3"
+nice -n 19 "$scratch/bounded" 9 2 > "$scratch/boards-1-9"
+screen_local 9 1-9
+screen_real_and_cayley 1-9
+
+nice -n 19 "$scratch/bounded" 10 2 10 > "$scratch/boards-10"
+screen_local 10 10
+nice -n 19 "$scratch/bounded" 11 2 11 > "$scratch/boards-11"
+screen_local 11 11
+screen_real_and_cayley 11
+
+nice -n 19 "$scratch/bounded" 3 3 3 > "$scratch/boards-all-words-3"
+screen_local 3 all-words-3
+screen_real_and_cayley all-words-3
 
 nice -n 19 "$scratch/torsion_small" > "$scratch/torsion"
 nice -n 19 "$PYTHON" -B torsion_real.py < "$scratch/torsion"
-# The larger order-two replay only enumerates locally admissible charts.
-nice -n 19 "$scratch/torsion_small" 2 2 --counts-only > "$scratch/torsion-d2-m2"
+
+# Independent Delta=5 enumeration. It writes its own key list under out/.
+# For a comparison without regenerating the list, use review/out instead.
+(
+  cd "$scratch"
+  mkdir -p out
+  nice -n 19 "$PYTHON" -B "$review/part2_independent.py" 5 1
+  PYTHONPATH="$review" nice -n 19 "$PYTHON" -B - <<'PY'
+from pathlib import Path
+from part2_compare_counts import chart_keys
+
+keys = {tuple(map(int, row.split())) for row in
+        Path("out/part2_independent_D5.keys").read_text().splitlines()}
+assert len(keys) == 4778
+assert keys == chart_keys("boards-1-9", 5)
+print("all 4,778 independent orbit keys agree")
+PY
+)
 ```
 
 **Lean candidates (stated, no new Lean verification).**

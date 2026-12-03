@@ -143,31 +143,32 @@ struct Search{
     return true;
   }
   bool signs_pass(){
-    // Enumerate lower ideals that are partial matchings in packet order.
+    // orderings of the ADDITIVE rows and columns themselves.
+    // Cell (pr,pc) has additive coordinates (pr+pc, pr-pc) mod 3; additive (a,b)
+    // is the packet cell (2(a+b), 2(a-b)) mod 3. For each ordering ro of additive
+    // rows and co of additive columns: opposite pairs on the smallest row/column,
+    // and S a prefix of the first additive row or first additive column (the
+    // only lower ideals of size <= 3 meeting each packet at most once).
     int nA=std::count(kind.begin(),kind.end(),1);
     int nC=std::count(kind.begin(),kind.end(),2);
-    A r={0,1,2};
+    auto cell=[](int a,int b){int pr=(2*(a+b))%3,pc=((2*(a-b))%3+3)%3;return 3*pr+pc;};
+    A ro={0,1,2};
     do{
-      A c={0,1,2};
+      A co={0,1,2};
       do{
         bool ok=true;
         for(auto [i,j]:opp){
           int a=(i/3+i%3)%3,b=(i/3-i%3+3)%3;
-          if(axis(i,j)==0?a!=r[0]:b!=c[0]){ok=false;break;}
+          if(axis(i,j)==0?a!=ro[0]:b!=co[0]){ok=false;break;}
         }
         if(!ok)continue;
-        std::array<int,9> ord;
-        for(int i=0;i<9;i++)ord[3*((r[i/3]+c[i%3])*2%3)+((r[i/3]-c[i%3]+3)*2%3)]=i;
         for(int z=0;z<7;z++){
-          // Lower ideals of size <=3 with no two entries in a packet.
-          // In additive order all nonempty sets are initial segments of
-          // the first row or first column.
           const int sizes[7]={0,1,2,3,1,2,3};
           int n=sizes[z];
           if(nC&&n!=3)continue;
           if(nA&&n==0)continue;
           unsigned mask=0;
-          for(int j=0;j<n;j++)mask|=1u<<ord[z<4?j:3*j];
+          for(int j=0;j<n;j++)mask|=1u<<(z<4?cell(ro[0],co[j]):cell(ro[j],co[0]));
           ok=true;
           for(auto [i,j]:opp)if(((mask>>i)&1)==((mask>>j)&1)){ok=false;break;}
           if(!ok)continue;
@@ -178,8 +179,8 @@ struct Search{
           }
           if(ok)return true;
         }
-      }while(std::next_permutation(c.begin(),c.end()));
-    }while(std::next_permutation(r.begin(),r.end()));
+      }while(std::next_permutation(co.begin(),co.end()));
+    }while(std::next_permutation(ro.begin(),ro.end()));
     return false;
   }
   void run(int depth){
@@ -225,6 +226,7 @@ struct Search{
   }
 };
 
+#ifndef COUPLED_CHECK_SIGN_SCREEN
 int main(int argc,char** argv){
   int hi=argc>1?std::atoi(argv[1]):3,word=argc>2?std::atoi(argv[2]):2,lo=argc>3?std::atoi(argv[3]):1;
   for(int d=lo;d<=hi;d++){
@@ -247,3 +249,4 @@ int main(int argc,char** argv){
     std::cout<<"done "<<d<<std::endl;
   }
 }
+#endif

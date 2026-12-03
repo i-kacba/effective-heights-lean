@@ -351,6 +351,7 @@ Dead ends get one sentence and stay in the log.
 - Stage III, single union (`general/theorem/SINGLE-UNION.md`, unrefereed): conditional on Vojta's conjecture for points of bounded degree, one finite union contains every dependent board of nine distinct positive cubes. Unconditionally one union serves every `η ≥ 1/100`; smaller `η` is open.
 - Lean, fifth round: 170 audited declarations; the two kernel-only versions of the exclusion of both axes of rank two are in the library; the 3-adic obstruction for `(1,1,2)` is proved (`no_progression_axis`).
 - Infrastructure note: several referees were stopped by an API rate limit at about 14:25 and resumed after the reset; no result was lost.
+- Coupled packets, part 2, repaired by the author after the review: both screens replaced, every range rerun, exhaustive comparison of the screen with the direct condition (70,300 patterns, no mismatch) added to the replay; corrected counts, same undecided orbits, same three headline exclusions. Awaiting the referee's confirmation.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

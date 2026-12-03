@@ -79,7 +79,6 @@ struct SearchT {
   bool star(int i,int j)const{return i/3==j/3||i%3==j%3;}
 
   bool sign_pass(){
-    // There are exactly eight distinct actual points and two inverse pairs.
     // Free cosets have at most one physical point of each ordinate sign.
     A rows={0,1,2};
     do{
@@ -91,12 +90,13 @@ struct SearchT {
           if(axistype(i,j)==0?r!=rows[0]:c!=cols[0]){ok=false;break;}
         }
         if(!ok)continue;
+        // rows/cols are orderings of the additive rows/columns.
+        auto cellof=[](int a,int b){int pr=(2*(a+b))%3,pc=((2*(a-b))%3+3)%3;return 3*pr+pc;};
         std::array<int,9> layout;
-        for(int i=0;i<9;i++)
-          layout[3*((rows[i/3]+cols[i%3])*2%3)+((rows[i/3]-cols[i%3]+3)*2%3)]=i;
+        for(int x=0;x<3;x++)for(int y=0;y<3;y++)layout[3*x+y]=cellof(rows[x],cols[y]);
         bool positive_delta=m==3||std::find(branch.begin(),branch.end(),2)!=branch.end();
         for(bool vertical:{false,true})for(int count=0;count<=3;count++){
-          if((positive_delta&&count!=3)||(delta==1&&count<2))continue;
+          if(positive_delta&&count!=3)continue;
           unsigned mask=0;
           for(int i=0;i<count;i++)mask|=1u<<layout[vertical?3*i:i];
           ok=true;
@@ -243,6 +243,7 @@ void chart(int m,int delta,const std::vector<V>& points,V first,V second,bool st
     std::cout<<std::flush;
 }
 
+#ifndef COUPLED_CHECK_SIGN_SCREEN
 int main(int argc,char** argv){
   int delta=argc>1?std::atoi(argv[1]):1;
   bool store=argc<=3||std::string(argv[3])!="--counts-only";
@@ -263,3 +264,4 @@ int main(int argc,char** argv){
     }
   }
 }
+#endif
