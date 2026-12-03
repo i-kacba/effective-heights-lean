@@ -1,0 +1,22 @@
+{"orbit": 1, "case": 0, "stage": "start"}
+{"orbit": 1, "case": 0, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "case": 1, "stage": "start"}
+{"orbit": 1, "case": 1, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "case": 2, "stage": "start"}
+{"orbit": 1, "case": 2, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "case": 3, "stage": "start"}
+{"orbit": 1, "case": 3, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "case": 4, "stage": "start"}
+{"orbit": 1, "case": 4, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "case": 5, "stage": "start"}
+{"orbit": 1, "case": 5, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "case": 6, "stage": "start"}
+{"orbit": 1, "case": 6, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "case": 7, "stage": "start"}
+{"orbit": 1, "case": 7, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "case": 8, "stage": "start"}
+{"orbit": 1, "case": 8, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "case": 9, "stage": "start"}
+{"orbit": 1, "case": 9, "result": [{"status": "no cubic"}]}
+{"orbit": 1, "totals": {"no cubic": 10}}
+EXIT 0

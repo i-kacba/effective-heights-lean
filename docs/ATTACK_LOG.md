@@ -300,6 +300,9 @@ Dead ends get one sentence and stay in the log.
   (`stage0/gap-index/PART3.md`). What survives is a count: `O(Z^{1/8}√log Z)` grids with joint gap rank ≤ 8.
 - Rank two in the favourable sector (`classical/explicit-habegger/PART4.md`): isolated points have
   `log Z < 8.24·10^17`; the open part is the span-two curves at index 7. Unrefereed.
+- Squares of squares, third report on anomalous curves, referee's verdict
+  (`reviews/squares-exceptional/REVIEW-PART3.md`): no clear defect; the boundary-section bounds are
+  informative on 328 of the 393 orbits and superseded by an elementary argument on 65.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

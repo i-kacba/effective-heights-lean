@@ -1,0 +1,7 @@
+A. D^k(N/sqrt g) = N_k/(2^k g^k sqrt g) for k = 0..5 (SymPy): True
+B. J0 : numerical ranks of the Taylor matrix at two points [4, 4]  expected 4
+B. J1 : numerical ranks of the Taylor matrix at two points [4, 4]  expected 4
+B. cubic A : numerical ranks of the Taylor matrix at two points [6, 6]  expected 6
+B. cubic B : numerical ranks of the Taylor matrix at two points [6, 6]  expected 6
+B. random cubic : numerical ranks of the Taylor matrix at two points [6, 6]  expected 6
+all as expected: True
