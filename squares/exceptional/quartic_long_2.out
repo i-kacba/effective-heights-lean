@@ -1,0 +1,8 @@
+SYSTEM degree 4 lead 2, 7200s, 3.5 GiB
+{"stage": "entries", "degree": 4, "lead": 2, "equation": "r^2*t^2 + r*t^3*c0 + t^4*c1 + r^3*c2 + r^2*t*c3 + r*t^2*c4 + t^3*c5 + r^2*c6 + r*t*c7 + t^2*c8 + r*c9 + t*c10 + c11"}
+
+Singular error: no more memory
+System 2165548k:2165548k Appl 1910343k/29828k Malloc 19k/0k Valloc 1940152k/29828k Pages 485038/0 Regions 1121:1121 Internal: 170248
+
+halt 14
+EXIT 14

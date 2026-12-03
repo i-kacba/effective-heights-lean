@@ -1,0 +1,9 @@
+{"swap": false, "signs": [-1, -1], "fixed": 1024}
+{"swap": false, "signs": [-1, 1], "fixed": 1024}
+{"swap": false, "signs": [1, -1], "fixed": 1024}
+{"swap": false, "signs": [1, 1], "fixed": 1048576}
+{"swap": true, "signs": [-1, -1], "fixed": 2048}
+{"swap": true, "signs": [-1, 1], "fixed": 32}
+{"swap": true, "signs": [1, -1], "fixed": 32}
+{"swap": true, "signs": [1, 1], "fixed": 2048}
+{"orbits": 131976}

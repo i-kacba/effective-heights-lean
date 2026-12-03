@@ -1,0 +1,6 @@
+{"profile": [1, 1, 2], "plane_degree": 9}
+{"step_zero_restriction": "-(r + t)**6*(24*r**3 - 33*r**2*t + 6*r*t**2 - t**3)"}
+{"point": [-1, 0, -1], "multiplicity": 1, "tangent_cone": [["25*u - 24*v", 1]], "cells_intersection_tangent_multiplicity": [[0, 1, 0], [3, 1, 0], [6, 1, 0]], "linear_repeated_tangent_blowups": [], "nonlinear_tangent_blowups": [], "axis": 0}
+{"point": [-1, 0, 1], "multiplicity": 1, "tangent_cone": [["25*u + 24*v", 1]], "cells_intersection_tangent_multiplicity": [[2, 1, 0], [5, 1, 0], [8, 1, 0]], "linear_repeated_tangent_blowups": [], "nonlinear_tangent_blowups": [], "axis": 0}
+{"point": [-1, 1, 0], "multiplicity": 6, "tangent_cone": [["u", 2], ["u - v", 2], ["u + v", 2]], "cells_intersection_tangent_multiplicity": [[6, 8, 2], [7, 8, 2], [8, 8, 2]], "linear_repeated_tangent_blowups": [["u", 2, "64*u**2 - 48*u*v + v**2"], ["u - v", 2, "16*u**2 - 384*u*v + 256*v**2"], ["u + v", 2, "16*u**2 + 384*u*v + 256*v**2"]], "nonlinear_tangent_blowups": [], "axis": 0}
+{"point": [0, 0, -1], "multiplicity": 1, "tangent_cone": [["24*u + 25*v", 1]], "cells_intersection_tangent_multiplicity": [[1, 1, 0], [4, 1, 0], [7, 1, 0]], "linear_repeated_tangent_blowups": [], "nonlinear_tangent_blowups": [], "axis": 2}

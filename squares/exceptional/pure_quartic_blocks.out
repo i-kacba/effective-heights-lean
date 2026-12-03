@@ -1,0 +1,30 @@
+{"range": [65536, 131072], "counts": {"needs_quadratic_gluing": 1637, "too_many_singular_points": 16888, "full_modular_rank": 47011}, "dimension": {"5": 2, "4": 45, "3": 441, "1": 301, "2": 848}}
+block 65536 exit 0
+{"range": [131072, 196608], "counts": {"needs_quadratic_gluing": 776, "too_many_singular_points": 16624, "full_modular_rank": 48136}, "dimension": {"5": 2, "4": 44, "3": 421, "1": 236, "2": 73}}
+block 131072 exit 0
+{"range": [196608, 262144], "counts": {"needs_quadratic_gluing": 741, "too_many_singular_points": 15804, "full_modular_rank": 48991}, "dimension": {"5": 1, "4": 28, "3": 310, "2": 157, "1": 245}}
+block 196608 exit 0
+{"range": [262144, 327680], "counts": {"needs_quadratic_gluing": 1634, "too_many_singular_points": 16826, "full_modular_rank": 47076}, "dimension": {"5": 2, "4": 45, "3": 450, "1": 293, "2": 844}}
+block 262144 exit 0
+{"range": [327680, 393216], "counts": {"needs_quadratic_gluing": 1767, "too_many_singular_points": 24023, "full_modular_rank": 39746}, "dimension": {"5": 5, "4": 103, "3": 858, "2": 569, "1": 232}}
+block 327680 exit 0
+{"range": [393216, 458752], "counts": {"needs_quadratic_gluing": 578, "too_many_singular_points": 13907, "full_modular_rank": 51051}, "dimension": {"4": 7, "3": 159, "1": 233, "2": 179}}
+block 393216 exit 0
+{"range": [458752, 524288], "counts": {"needs_quadratic_gluing": 698, "too_many_singular_points": 15678, "full_modular_rank": 49160}, "dimension": {"4": 12, "3": 241, "1": 262, "2": 183}}
+block 458752 exit 0
+{"range": [524288, 589824], "counts": {"needs_quadratic_gluing": 876, "too_many_singular_points": 17552, "full_modular_rank": 47108}, "dimension": {"5": 2, "4": 46, "3": 455, "2": 98, "1": 275}}
+block 524288 exit 0
+{"range": [589824, 655360], "counts": {"needs_quadratic_gluing": 628, "too_many_singular_points": 15075, "full_modular_rank": 49833}, "dimension": {"4": 11, "3": 208, "2": 157, "1": 252}}
+block 589824 exit 0
+{"range": [655360, 720896], "counts": {"needs_quadratic_gluing": 731, "too_many_singular_points": 13215, "full_modular_rank": 51590}, "dimension": {"4": 8, "3": 154, "2": 294, "1": 275}}
+block 655360 exit 0
+{"range": [720896, 786432], "counts": {"needs_quadratic_gluing": 930, "too_many_singular_points": 17477, "full_modular_rank": 47129}, "dimension": {"4": 44, "3": 431, "2": 112, "1": 341, "5": 2}}
+block 720896 exit 0
+{"range": [786432, 851968], "counts": {"needs_quadratic_gluing": 741, "too_many_singular_points": 15031, "full_modular_rank": 49764}, "dimension": {"5": 1, "4": 24, "3": 265, "2": 195, "1": 256}}
+block 786432 exit 0
+{"range": [851968, 917504], "counts": {"needs_quadratic_gluing": 648, "too_many_singular_points": 15145, "full_modular_rank": 49743}, "dimension": {"4": 10, "3": 211, "2": 174, "1": 253}}
+block 851968 exit 0
+{"range": [917504, 983040], "counts": {"needs_quadratic_gluing": 817, "too_many_singular_points": 15829, "full_modular_rank": 48890}, "dimension": {"4": 12, "3": 212, "1": 318, "2": 275}}
+block 917504 exit 0
+{"range": [983040, 1048576], "counts": {"needs_quadratic_gluing": 741, "too_many_singular_points": 11832, "full_modular_rank": 52963}, "dimension": {"4": 5, "3": 116, "2": 323, "1": 297}}
+block 983040 exit 0
