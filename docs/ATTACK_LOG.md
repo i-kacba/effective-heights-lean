@@ -419,6 +419,7 @@ Dead ends get one sentence and stay in the log.
 - Squares, sector (2,3), part 3 (unrefereed): (0,q,1) excluded at every height for eight of the fourteen odd classes of q modulo 28; on exact relation curves the signed Gram equation forces all nine cells to be squares, so the remaining question is one of rational points.
 - Squares, two-support relations to norm 500 (unrefereed): (1,0,7) excluded at every height by a second Gaussian descent onto a rank-zero elliptic curve. Dead end: the finite residue tests do not prove that only square-boundary pairs survive (eight counterexamples to the finite form through the prime 5000).
 - Coupled packets, part 5 (unrefereed): torsion-free marked rank two excluded through Delta = 6 with arbitrary words (41 orbits, all excluded; two authors' certificates agree) and through Delta = 13 at word bound two. Marked torsion of order two or three is not covered.
+- Lean, rank one for cubes: the hypothesis bundle is reduced to the canonical quadratic height, its limit characterisation (both published) and two Gram inequalities of the earlier attack; the height floor 37/500, the cyclic identities and the naive-height comparison are now theorems.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

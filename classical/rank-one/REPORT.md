@@ -1,6 +1,12 @@
 # Rank-one standalone handoff
 
-`rankOne_scalene_line` takes `RankOneDeepInputs` for a primitive scalene line with nontorsion marks and cyclic span modulo torsion. The fixed-curve result and all three torsion offset alternatives are Lean theorems. [Exact dependencies](PROOF.md#classification-dependencies)
+`rankOne_scalene_line` takes a three-field `RankOneDeepInputs` for a primitive scalene line with nontorsion marks and cyclic span modulo torsion. The fields give a real-valued quadratic height, its half-abscissa canonical limit, and the two packet Gram inequalities. [Exact statements and sources](PROOF.md#classification-dependencies)
+
+## Height input verification
+
+- `QuadraticHeight.lean` constructs a quadratic map from the parallelogram law and proves both cyclic identities. `RationalDuplicationHeight.lean` bounds one rational duplication step. `MordellCanonicalHeight.lean` proves the normalized comparison and the uniform floor from the canonical limit and the existing finite certificate.
+- `RankOneHeights.lean` changes the bundle to `height`, `canonicalLimit`, and `gram`. It adds the projection from the prior local Gram estimates and derives `floor`, `height_zero_iff_torsion`, `cyclicHeight`, `cyclicPair`, and `naiveComparison`. The only nonstandard remaining input is the prior packet Gram estimate.
+- The focused replay rebuilt the height modules and both callers against the existing sieve and torsion imports. The new arithmetic theorems and headline audit list `[propext, Classical.choice, Quot.sound]`. The headline peaked at 2.54 GiB RSS and the largest check at 2.78 GiB RSS, in a memory scope limited to 2,450 MiB of charged memory. [Measured costs](PROOF.md#height-inputs-and-headline-replay)
 
 ## Fixed-curve verification
 
@@ -15,12 +21,11 @@ python3 -B classical/rank-one/check_standalone.py --plan RankOne
 python3 -B classical/rank-one/check_standalone.py RankOne
 ```
 
-The new source files are `EisensteinCubeNorm.lean`, `CubeProgressionDescent.lean`, and `MordellOne.lean`. Existing files edited in this round are
+The new source files are `QuadraticHeight.lean`, `RationalDuplicationHeight.lean`, and `MordellCanonicalHeight.lean`. Existing edits in this round are
 
-- `RankOne.lean` adds the `MordellOne` import, defines and audits `mordellTorsionFamily_proved`, and replaces the abscissa premise in both headline declarations with that theorem.
-- `PROOF.md` updates the equal-index explanation, §7, the outstanding statement list, the declaration index, axiom audit, checking costs, replay order, and classification dependencies.
-- `TORSION.md` replaces the fixed-curve premise and proposed two-isogeny route with the coordinate reduction and the completed descent.
-- `REPORT.md` updates the handoff above the earlier sieve verification.
+- `RankOneHeights.lean` now imports `MordellCanonicalHeight`, defines `gram_bounds_of_local`, replaces the fields of `RankOneDeepInputs`, and derives the former inputs as theorems. `presentation_scaled_bounds` consumes the two projected Gram bounds. The module audits the new dependencies.
+- `PROOF.md` updates the height proof, outstanding statements, declaration index, axiom audit, checking costs, import order, and classification dependency table.
+- `REPORT.md` adds the height handoff while retaining the fixed-curve and sieve evidence.
 
 ## Earlier sieve verification
 
