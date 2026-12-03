@@ -213,6 +213,20 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.Squares22.Board.relation_even` | Every exact relation among the three marks of a primitive oriented square board has even coefficient sum. | Lean-verified | — |
 | `EffectiveHeights.Squares22.no_board_22_short_kernel` | The centre floor through 64 and norm-two obstruction exclude primitive boards with both marked ranks equal to two. | Lean-verified modulo named hypotheses | `ShortRowHeightInput Board.Rank22`, an exact primitive row of norm at most two on the first axis for each such board with central root at least 24. |
 | `EffectiveHeights.Squares22.no_board_rank_at_most_two_short_kernel` | The same obstruction excludes primitive boards with both marked ranks at most two given the short-row input on that sector. | Lean-verified modulo named hypotheses | `ShortRowHeightInput (fun B => B.axisRank ≤ 2 ∧ B.transpose.axisRank ≤ 2)`. |
+| `EffectiveHeights.Squares22.normalizedAbscissa_double_cross` | Homogeneous duplication calculates the normalized abscissa on the congruent-number curve, including infinity. | Lean-verified | — |
+| `EffectiveHeights.Squares22.normalizedAbscissa_double_factor` | The homogeneous doubling forms reduce by the exact gcd, with the denominator sign adjustment. | Lean-verified | — |
+| `EffectiveHeights.Squares22.normalizedAbscissa_double_parity` | A doubled point has odd normalized numerator and even denominator. | Lean-verified | — |
+| `EffectiveHeights.Squares22.normalizedDoublingOrbit_uncancelled` | From an even denominator, the normalized doubling orbit has cancellation factor one at every step. | Lean-verified | — |
+| `EffectiveHeights.Squares22.DuplicationOrbit.logHeight_step` | One duplication gives the logarithmic gain with the exact cancellation term. | Lean-verified | — |
+| `EffectiveHeights.Squares22.DuplicationOrbit.logHeight_telescope` | Summing the exact gains telescopes the logarithmic recurrence. | Lean-verified | — |
+| `EffectiveHeights.Squares22.DuplicationOrbit.tendsto_scaledLogHeight` | Along an uncancelled orbit the scaled logarithmic height converges, with a bounded series correction. | Lean-verified | — |
+| `EffectiveHeights.Squares22.DuplicationOrbit.height_comparison_of_limit` | A uniformly comparable naïve height sequence with a supplied scaled limit gives the same height and correction. | Lean-verified modulo named hypotheses | `hlim`, the identification of the supplied height with the scaled naïve-height limit. |
+| `EffectiveHeights.Squares22.rationalLogHeight_rescale` | The rational logarithmic height of a scaling factor bounds the change in naïve height. | Lean-verified | — |
+| `EffectiveHeights.Squares22.double_height_comparison_of_limit` | On a rational double, the supplied doubling limit differs from half the normalized abscissa height by a correction in `[0, log(2)/3]`. | Lean-verified modulo named hypotheses | `hlim`, the ordinary abscissa doubling limit. |
+| `EffectiveHeights.Squares22.BinaryLatticeForm.rankTwo_det_lower` | Positive definiteness and the shortest-vector bound imply the rank-two covolume bound. | Lean-verified | — |
+| `EffectiveHeights.Squares22.BinaryLatticeForm.rankTwo_exists_primitive_relation` | Three bounded vectors with a nonzero minor give a primitive relation with the stated norm bound. | Lean-verified | — |
+| `EffectiveHeights.Squares22.shortRowHeightInput_of_rankTwo_metric` | A marked metric and coupled depth inequality supply the short row for rank (2,2). | Lean-verified modulo named hypotheses | `RankTwoMetricInputs.markedForm` and `.coupledDepth`. |
+| `EffectiveHeights.Squares22.no_board_22_of_rankTwo_metric` | The metric and depth bound exclude primitive boards of marked ranks (2,2). | Lean-verified modulo named hypotheses | `RankTwoMetricInputs.markedForm` and `.coupledDepth`. |
 | `EffectiveHeights.line_mark_y` | Either transversal through a cell gives the same raw ordinate. | Lean-verified | — |
 | `EffectiveHeights.cell_on_mordell` | The raw coordinates of every cell satisfy the common Mordell equation over a commutative ring. | Lean-verified | — |
 | `EffectiveHeights.mordell_nonsingular` | Every affine point of a Mordell equation with nonzero constant term is nonsingular over a characteristic-zero field. | Lean-verified | — |
@@ -273,6 +287,14 @@ the short relation in rank two by height estimates and treats rank one
 separately using the height lower bound for a generator and distinct
 abscissae. The pinned Mathlib lacks the canonical heights and comparisons
 with abscissa heights and common local pole depths used in those arguments.
+
+The rank-two metric assembly supplies the short row for ranks exactly two.
+It assumes a marked integral basis and a positive definite form whose mark
+lengths have the normalized upper cap and whose shortest nonzero vector
+has the common pole-depth lower bound. It also assumes the coupled depth
+inequality. The duplication and telescoping proofs separately give the
+height comparison for a supplied doubling limit.
+[Metric and depth premises](../squares/lean/README.md#metric-and-depth-premises)
 
 The kernel checks dyadic parity via addition in the integral
 `(x/y, 1/y)` chart and checks the 3-adic progression obstruction via
