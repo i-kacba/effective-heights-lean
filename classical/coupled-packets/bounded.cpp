@@ -1,6 +1,7 @@
 // Pivot-conditioned exact enumeration of short torsion-free grids.
 // Compile: g++ -O3 -std=c++17 bounded.cpp -o bounded
 // Run: ./bounded MAX_DELTA WORD_BOUND [FIRST_DELTA]
+// Compile with -DCUBEGRID_NO_OPPOSITES for the Part III rational-grid cut.
 #include <algorithm>
 #include <array>
 #include <cstdlib>
@@ -134,10 +135,14 @@ struct Search{
       if(std::abs(det(v,board[i]))>d*d)return false;
       if(v==board[i]&&(!star(i,s)||++e>1))return false;
       if(v==neg(board[i])){
+#ifdef CUBEGRID_NO_OPPOSITES
+        return false;
+#else
         if(star(i,s))return false;
         int ax=axis(i,s);
         if(ax<0||(axes&(1u<<ax)))return false;
         axes|=1u<<ax;
+#endif
       }
     }
     return true;

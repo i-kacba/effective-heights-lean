@@ -380,6 +380,8 @@ Dead ends get one sentence and stay in the log.
 - Lean, canonical heights: an external Apache-2.0 library (Tau Ceti) formalises Néron–Tate heights but needs a newer Lean and Mathlib than this project's pin; the square-specific estimates would still have to be written (`squares/lean/HEIGHTS-FEASIBILITY.md`).
 - REFEREED (adversarial): the Ramanujan line has no affine rational point (`reviews/ramanujan-line/REVIEW.md`): no defect; with the refereed fourth report, the explicit threefold of the first special-loci report carries no positive grid of nine distinct rational cubes.
 - REFEREED: the exceptional locus of the root varieties (`reviews/fibrations/REVIEW-SPECIAL-SET.md`): no significant issue; the geometric statements stand, the arithmetic ones are conditional on the named conjectures. This track is now paused.
+- Coupled packets, part 3 (`classical/coupled-packets/PART3.md`, unrefereed): with no opposite marks as input the exact sieve decides `Δ = 6, 7` (word bound two) and torsion at `Δ ≤ 2`.
+- Dead end for the exact sieve as a route to the uniform rank-two theorem: without a bound on `q/μ` the pair determinant is unbounded (explicit lattice data with `Δ = 8N − 1` satisfy every scalar constraint known), so no finite run can finish; the missing piece is a ratio bound or a structural obstruction.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
