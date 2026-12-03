@@ -76,3 +76,10 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.Squares.opposite_axis_depth` | The odd-place opposite-axis valuation identity in multiplicative form. | Lean-verified | — |
 | `EffectiveHeights.Squares.secant_product` | The product of the two secant numerators factors as the square of the stated polynomial. | Lean-verified | — |
 | `EffectiveHeights.Squares.secant_positive_bound` | For real abscissae greater than one the strict lower and weak upper bounds on the absolute secant cross term hold. | Lean-verified | — |
+| `EffectiveHeights.grid_reindex_inverses` | The explicit additive and semi-magic reindexings are inverse. | Lean-verified | — |
+| `EffectiveHeights.semi_magic_iff_additive` | A rational semi-magic table is equivalent to an additive table under the reindexing. | Lean-verified | — |
+| `EffectiveHeights.semi_magic_transversals` | The six semi-magic lines are exactly the six additive transversals. | Lean-verified | — |
+| `EffectiveHeights.empty_fermat_parameter_rational` | A positive point of the ruling admits only a rational parameter, even when the defining equations are interpreted over the complex numbers. | Lean-verified | — |
+| `EffectiveHeights.additive_cube_grid_fermat_exclusion` | The specified nonlinear threefold contains no positive rational additive cube grid. | Lean-verified | — |
+| `EffectiveHeights.additive_integer_cube_fermat_exclusion` | In particular the threefold contains no additive grid of positive integer cubes. | Lean-verified | — |
+| `EffectiveHeights.semi_magic_cube_fermat_exclusion` | The same exclusion in ordinary semi-magic order, using cells 00, 21, 22 and 20. | Lean-verified | — |

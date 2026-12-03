@@ -16,3 +16,5 @@ import EffectiveHeights.RankOne.Classification
 import EffectiveHeights.ProgrammeA
 import EffectiveHeights.Squares
 import EffectiveHeights.SquaresDuplication
+import EffectiveHeights.SemiMagic
+import EffectiveHeights.FermatThreefold
