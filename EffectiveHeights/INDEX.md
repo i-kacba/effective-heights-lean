@@ -73,8 +73,19 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.RankOne.Sieve.large_two_by_sieve` | The order-two mask sieve excludes every candidate in its large-word parameter box. | Lean-verified modulo named hypotheses | `maskChecks : MaskChecks 2 packedTwo`, discharged by `order_two_masks_proved`. |
 | `EffectiveHeights.RankOne.Sieve.large_three_by_sieve` | The order-three mask sieve excludes every candidate in its large-word parameter box. | Lean-verified modulo named hypotheses | `maskChecks : MaskChecks 3 packedThree`, discharged by `order_three_masks_proved`. |
 | `EffectiveHeights.RankOne.largeShifted_proved` | Every large certified shifted presentation is excluded. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `hfam : OffsetFamily L P`. |
-| `EffectiveHeights.RankOne.rankOne_scalene` | A cyclic presentation of a primitive, nonzero, scalene smooth packet forces the signed exceptional triple. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `MordellTorsionFamily`. |
-| `EffectiveHeights.RankOne.rankOne_scalene_line` | A primitive, nonzero, scalene smooth packet with nontorsion marks in a cyclic span modulo torsion is a permutation of `(1, −2, −3)` up to common sign. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `MordellTorsionFamily`. |
+| `EffectiveHeights.RankOne.dvd_six_of_dvd_prime_add_one` | Divisibility by `p + 1` for all sufficiently large primes `p ≡ 2 mod 3` bounds the order by six. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordell_order_preserved_large_primes` | The order of a nonzero torsion point is preserved by reduction at sufficiently large primes. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordell_point_count` | A smooth Mordell curve over a prime field with `p > 3` and `p ≡ 2 mod 3` has `p + 1` points. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordell_order_dvd_large_primes` | The order of a nonzero rational torsion point divides `p + 1` for all sufficiently large primes `p ≡ 2 mod 3`. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordell_torsion_order_dvd_six` | The order of every torsion point on a smooth rational Mordell curve divides six. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordell_six_nsmul_torsion` | Multiplication by six kills every rational torsion point on a smooth Mordell curve. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordell_two_nsmul_iff` | The ordinate-zero test characterizes finite points killed by two. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordell_three_nsmul_iff` | The explicit coordinate test characterizes finite points killed by three. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordell_nonflex_three_forces_torsion` | A nonflex rational point of order three forces every rational point of the same Mordell curve to be torsion. | Lean-verified | — |
+| `EffectiveHeights.RankOne.offsetFamily_of_six` | A cyclic presentation whose offsets are killed by six obeys one of the three torsion alternatives. | Lean-verified modulo named hypotheses | `hone : MordellOneAbscissa`. |
+| `EffectiveHeights.RankOne.mordellTorsionFamily_of_one` | The offsets of every cyclic presentation obey one of the three torsion alternatives. | Lean-verified modulo named hypotheses | `hone : MordellOneAbscissa`. |
+| `EffectiveHeights.RankOne.rankOne_scalene` | A cyclic presentation of a primitive, nonzero, scalene smooth packet forces the signed exceptional triple. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `MordellOneAbscissa`. |
+| `EffectiveHeights.RankOne.rankOne_scalene_line` | A primitive, nonzero, scalene smooth packet with nontorsion marks in a cyclic span modulo torsion is a permutation of `(1, −2, −3)` up to common sign. | Lean-verified modulo named hypotheses | `RankOneDeepInputs` and `MordellOneAbscissa`. |
 | `EffectiveHeights.ProgrammeA.cross_products` | Frozen-cross product identity. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.cross_parameter` | Frozen-cross parameter identity. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.cross_centre` | Frozen-cross centre identity. | Lean-verified | — |
@@ -242,14 +253,14 @@ and small-range cross-check remain in the [standalone replay](../classical/rank-
   `H(x(G)^3 / k) ≤ 72 * exp (6 * height k G)`. It needs the quantitative
   Mordell comparison of naive and canonical height for that parameter.
 
-`MordellTorsionFamily` asks that on every such line with a cyclic
-presentation the three offsets are either all zero, all in
-`{O, (e, 0)}` with `e^3 = -k`, or all in
-`{O, (0, m), (0, -m)}` with `m^2 = k`. One route is the
-pointwise order bound from good reduction, followed by the two- and
-three-torsion equations and exclusion of nontorsion generators on
-the rank-zero classes `E_1` and `E_{-432}`.
-[Proof and exact dependencies](../classical/rank-one/PROOF.md#classification-dependencies)
+The torsion argument from revision `4fd53a2` proves that every rational
+torsion point on a smooth Mordell curve has order dividing six. The
+offset-family theorem assumes only `MordellOneAbscissa`. This says every
+rational affine point with both coordinates nonzero on `y² = x³ + 1`
+has `x = 2`. The point count at sufficiently large primes and the
+nonflex three-torsion exclusion via Fermat's theorem at exponent three
+are kernel-checked.
+[Proof and exact dependencies at 4fd53a2](https://github.com/i-kacba/effective-heights-lean/blob/4fd53a2/classical/rank-one/PROOF.md#classification-dependencies)
 
 ## Scope of the squares exclusion
 
