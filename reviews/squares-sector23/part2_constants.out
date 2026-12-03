@@ -1,0 +1,26 @@
+PASS 0 EXACT log intervals are tight (width below 1e-30)  (0.6931471805599453, 1.791759469228055, 7.0909098220799835)
+PASS 1a EXACT 6^3 < 2^8 and 65 > 2^6  (so (1/4)log 6 - (1/6)log 2 < L/12 for e >= 65)
+PASS 1b EXACT the cap L/2 + (1/4)log 6 - (1/6)log 2 is below 7L/12 exactly when e > 54  (6^3/2^2 = 54)
+PASS 1c EXACT H = L + (1/2)log 2 < 4L/3 exactly when e^2 > 8  e >= 3
+PASS 1d EXACT 4/9 - (7/12)^2 = 5/48
+PASS 1e EXACT A(2L-A)/2 equals 4L^2/9 at A = 2L/3 and A = 4L/3
+PASS 1f EXACT the minor is positive (rank at least two) already for e >= 8: 8^2 > 54 > 7^2
+PASS 1g FLOAT random heights and pairings obeying the inputs: min (AB - G^2)/(5L^2/48) > 1  1.1420
+     FLOAT what the inputs give: (4/9) - (1/2 + c0/L)^2 = 0.1085 at e = 65, tending to 7/36 = 0.1944 ; claimed 5/48 = 0.1042
+PASS 2a EXACT b_n = 4n(6/gcd(6,n))^2 >= 24 for squarefree n <= 20000, attained at n = 6  (24, 6)
+PASS 2b EXACT (b+1)^2 + b^2 = 1201 at b = 24
+PASS 2c EXACT 8/(sqrt 3 * log 1201) < 0.652  0.651369
+PASS 2d EXACT 4 log 2/(sqrt 3 * log 1201) < 0.226  0.225747
+PASS 2e EXACT 8/(5 sqrt 3 log 2) < 1.34 and 4/(5 sqrt 3) < 0.5  1.33270, 0.46188
+     FLOAT the window 5 <= ||c|| < 8H/(sqrt3 log 1201) is empty unless log e > 7.3296, i.e. e >= 1525
+     FLOAT two-support bound 2 sqrt(H/log 1201) at e = 65, 10^3, 10^6: 1.597, 2.023, 2.826
+PASS 3a EXACT M_i N_j = m C_ij + ij SD, and 2 M_i N_j > m C_ij when ij < 0 and m > S + D (random integers)
+PASS 3b EXACT 13/(60 sqrt 3) < 63/500  0.9856480315034107
+PASS 3c EXACT H <= (13/12)L exactly when e >= 64
+PASS 3d EXACT off-diagonal cap 19/125 + 63/500 = 139/500
+PASS 3e EXACT u v w - b^2(u + v + w + 2b) = 7039161/10^9 > 0  7039161/1000000000
+PASS 3f EXACT vertex order lo < T - lo - hi < hi, and the vertex is (u,v,w)
+     EXACT the same certificate stays positive up to the shift 109/10000 (claimed 1/200 = 50/10000)
+PASS 3g FLOAT random matrices under the stated bounds: least eigenvalue > 1/200  min 0.01097
+
+ALL PASS

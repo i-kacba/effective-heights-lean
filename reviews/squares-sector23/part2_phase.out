@@ -1,0 +1,5 @@
+PASS P1 forward: (7) returns the phase products on 3000 random sign assignments
+PASS P2 converse: criterion and brute force agree on all 35937 edge triples from 33 values (64 in the image of the 64 sign assignments)
+PASS P3 splitting 3^2 as 3 * 3: the four numbers are integers (3,3,1,1) but not coprime; rejected
+
+ALL PASS

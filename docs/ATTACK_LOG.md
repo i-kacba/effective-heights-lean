@@ -405,6 +405,7 @@ Dead ends get one sentence and stay in the log.
 - Squares, division covers refereed: local points at every completion and irregularity zero (negative results); orbifold fibrations over the line not excluded (open).
 - Squares, sector (2,3): the obstruction page (squares/OBSTRUCTION.md). First layer: three explicit profile curves; 14,663 bounded survivors; an infinite Pell tail (0,n,1) with local boards at every completion. Local sieves, scalar heights, division covers and ordinary Chabauty are shown not to close the sector; the exact sign test of the Gram formula, arguments coupling all places and rational-parameter Chabauty remain live.
 - Lean, rank one for cubes: rational torsion of Mordell curves killed by six is now a theorem (reduction at large primes 2 mod 3 and primes in progressions); the torsion hypothesis is reduced to one classical premise, the rational points of y^2 = x^3 + 1.
+- Squares, sector (2,3), part 2 refereed (adversarial; could not be broken): each axis has rank at least two with no outside input; the only rank patterns left are (2,3), (3,2), (3,3); a rank-two axis needs e >= 1525.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

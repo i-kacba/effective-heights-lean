@@ -1,0 +1,13 @@
+1. x_s and x_s +- d are squares in Q(t) for s = 1..7 ; degrees of x_s in t: [0, 16, 32, 64, 96, 144, 192]
+   x_2 = (t^16 + 40*t^14 + 348*t^12 - 1000*t^10 + 1478*t^8 - 1000*t^6 + 348*t^4 + 40*t^2 + 1)/(4*t^16 - 32*t^14 - 16*t^12 + 288*t^10 + 536*t^8 + 288*t^6 - 16*t^4 - 32*t^2 + 4)
+2. t = 1/17: d = 4896/145^2 and x_q(1/17) = x(qP)/145^2 for q = 2..7
+3. genus of the cover (12), three placements; last column: genus of a root component in the review of part 1
+   (1,2): Z = (1+x_b)/2, 2-x_b, 2x_b-1 : genus [89, 89, 89], branch points [48, 48, 48] | 89
+   (1,3): Z = (1+x_b)/2, 2-x_b, 2x_b-1 : genus [185, 185, 185], branch points [96, 96, 96] | 185
+   (1,4): Z = (1+x_b)/2, 2-x_b, 2x_b-1 : genus [377, 377, 377], branch points [192, 192, 192] | 377
+   (1,5): Z = (1+x_b)/2, 2-x_b, 2x_b-1 : genus [569, 569, 569], branch points [288, 288, 288] | 569
+   (1,6): Z = (1+x_b)/2, 2-x_b, 2x_b-1 : genus [857, 857, 857], branch points [432, 432, 432] | 857
+   (1,7): Z = (1+x_b)/2, 2-x_b, 2x_b-1 : genus [1145, 1145, 1145], branch points [576, 576, 576] | 1145
+   (3,5): Z = (x_3+x_5)/2, 2x_3-x_5, 2x_5-x_3 : genus [761, 761, 761], branch points [384, 384, 384]
+4. residues of Z/x_b at 114 odd primes in the denominator of x_b: 1/2, -1, 2 as stated (so 2, -1, 2 must be squares there)
+ALL PASS

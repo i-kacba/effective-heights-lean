@@ -1,0 +1,10 @@
+Bremner (e = 425): premise A + 2B > 2L met: 1 ; (AB - G^2)/(5L^2/48) = 7.244706309627658420 ; |G|/(7L/12) = 0.15199965692867578711
+  crossing sums / L for (row 0, column -1) and (row -1, column -1): 1.6651133263438711018, 1.9148647615701969136
+valid board frames of two-line boards: 373 (from 174 odd two-line boards) ; with e > 54: 371
+T1 off-diagonal cap holds in all ; max |G|/(7L/12) = 0.8563800724900034839
+T2 frames meeting the premise A + 2B > 2L: 35 ; min (AB - G^2)/(5L^2/48) = 2.756331638890906768
+   dependent pairs in valid frames: 24 ; none meets the premise ; max (A + 2B)/(2L) among them = 0.6199009406552066885
+T4 triples of doubles: 160 ; primes with three nonzero pair terms: 149 odd, 160 dyadic ; product of the three signs negative in all
+T5 nontorsion points on classes n < 700: 1041 ; min hhat/L_VY(n) = 1.0001224343587631620 at n = 210
+T6 support-two relations tested for (3): 11
+ALL PASS
