@@ -54,8 +54,20 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.RankOne.word_certificate_size` | The checked list contains 457 words. | Lean-verified | — |
 | `EffectiveHeights.RankOne.word_certificate_stats` | Checks the class counts and coefficient cutoffs for the 457 words. | Lean-verified | — |
 | `EffectiveHeights.RankOne.cyclicSpan_presentation` | Constructs an ordered integral word and torsion offsets from a cyclic span. | Lean-verified | — |
-| `EffectiveHeights.RankOne.presentation_in_certificate` | A cyclic presentation has three equal indices or belongs to the certified word list. | Lean-verified modulo named hypotheses | `RankOneDeepInputs.height`, `.floor`, `.cyclicHeight`, `.cyclicPair` and `.gram`. |
-| `EffectiveHeights.RankOne.presentation_height_cap` | A certified word of index at least seven gives generator height at most 0.385382. | Lean-verified modulo named hypotheses | `RankOneDeepInputs.height`, `.floor`, `.cyclicHeight`, `.cyclicPair` and `.gram`. |
+| `EffectiveHeights.RankOne.quadraticHeightOfParallelogram` | The parallelogram law gives an integer quadratic map on an abelian group. | Lean-verified | — |
+| `EffectiveHeights.RankOne.quadratic_height_cyclic` | The height of an integer multiple with a torsion offset is its squared-index height. | Lean-verified | — |
+| `EffectiveHeights.RankOne.quadratic_height_cyclic_pair` | The polar form of two multiples with torsion offsets is twice the product of their indices and the generator height. | Lean-verified | — |
+| `EffectiveHeights.RankOne.rationalHeight_mordell_duplication` | One step of normalized rational duplication loses at most `18³` from the fourth power of the input height. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordellW_rescale` | The parameter `W = x³/(4k)` is invariant under sixth-power rescaling. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordellW_duplicate` | The rational duplication formula for `W` agrees with doubling the point. | Lean-verified | — |
+| `EffectiveHeights.RankOne.mordellW_height_comparison` | The naive height of `W` is at most `18 * exp (6 * g)`. | Lean-verified modulo named hypotheses | `hlim : CanonicalHeightLimit P g`. |
+| `EffectiveHeights.RankOne.mordell_height_floor` | The height of every nontorsion rational point on a smooth Mordell curve exceeds `37/500`. | Lean-verified modulo named hypotheses | A quadratic height `q` with limit `hlim` on nontorsion points. |
+| `EffectiveHeights.RankOne.gram_bounds_of_local` | The diagonal and pairing residual bounds imply the two packet Gram inequalities. | Lean-verified | — |
+| `EffectiveHeights.RankOne.RankOneDeepInputs.floor` | The canonical limit supplies the nontorsion height floor. | Lean-verified modulo named hypotheses | `RankOneDeepInputs.height` and `.canonicalLimit`. |
+| `EffectiveHeights.RankOne.RankOneDeepInputs.height_zero_iff_torsion` | On a smooth Mordell curve, the height vanishes exactly on torsion. | Lean-verified modulo named hypotheses | `RankOneDeepInputs.height` and `.canonicalLimit`. |
+| `EffectiveHeights.RankOne.RankOneDeepInputs.naiveComparison` | The height of `x³/k` is at most `72 * exp (6 * g)`. | Lean-verified modulo named hypotheses | `RankOneDeepInputs.height` and `.canonicalLimit`. |
+| `EffectiveHeights.RankOne.presentation_in_certificate` | A cyclic presentation has three equal indices or belongs to the certified word list. | Lean-verified modulo named hypotheses | `RankOneDeepInputs`. |
+| `EffectiveHeights.RankOne.presentation_height_cap` | A certified word of index at least seven gives generator height at most 0.385382. | Lean-verified modulo named hypotheses | `RankOneDeepInputs`. |
 | `EffectiveHeights.RankOne.packet_height_exp_cap` | The rational height comparison factor is below 729 at the certified generator height cap. | Lean-verified | — |
 | `EffectiveHeights.RankOne.PureFactors.Trace.normalizedTrace_complete` | The verified pure-word trace constraints leave only the normalized exceptional cases. | Lean-verified | — |
 | `EffectiveHeights.RankOne.pureWords_proved` | A certified word with vanishing offsets forces the exceptional ordinates. | Lean-verified | — |
@@ -244,33 +256,29 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 
 ## Uniform rank-one theorem for cubes
 
-The Lake library contains the full rank-one proof chain and its certificate
-data, mirrored from the standalone development at revision `a9f9086`.
+The Lake library contains the rank-one proof chain and its certificate
+data. The development is under [RankOne](RankOne).
 The main CI job builds it as part of `EffectiveHeights`. The finite checks
 use `decide +kernel` on the word, factor, identity, coverage and mask
 certificates. Small closed propositions also use `decide`. Arithmetic
 identities and inequalities use checked tactics including `ring`,
 `norm_num`, `linarith`, `nlinarith` and `omega`. The data elaborators
 load certificate values for these proofs. The independent enumeration
-and small-range cross-check remain in the [standalone replay](../classical/rank-one/PROOF.md#replay).
+and small-range cross-check remain in the [certificate replay](../classical/rank-one/PROOF.md#replay).
 
 `RankOneDeepInputs` supplies the following fields.
 
-- `height` gives the real-valued height function on each rational Mordell
-  model. Use the canonical height in half-abscissa normalization.
-- `floor` gives the uniform bound `37/500` for nontorsion points on the
-  smooth rational Mordell models. It needs the quantitative Mordell
-  height lower bound, including the small-range estimates.
-- `cyclicHeight` gives quadraticity under multiplication and invariance
-  under torsion translation. These are canonical-height properties.
-- `cyclicPair` gives the polarized pairing of two multiples with torsion
-  offsets. It follows from bilinearity and the vanishing on torsion.
-- `gram` gives the diagonal and off-diagonal bounds in each packet ordering.
-  It needs the local height decomposition and the packet-specific bounds
-  for the finite places and real place.
-- `naiveComparison` gives the parameter bound
-  `H(x(G)^3 / k) ≤ 72 * exp (6 * height k G)`. It needs the quantitative
-  Mordell comparison of naive and canonical height for that parameter.
+- `height` gives a real-valued quadratic form on the point group of each
+  rational Mordell model.
+- `canonicalLimit` identifies the form with the half-abscissa doubling
+  limit on nontorsion points of smooth models.
+- `gram` gives the two inequalities for each packet ordering. The local
+  estimates used for them are refereed in this repository.
+
+Quadraticity gives the cyclic identities with torsion offsets. The limit,
+rational duplication and the finite floor certificate give the lower bound
+`37/500` and the naive height comparison.
+[Exact hypotheses](../classical/rank-one/PROOF.md#classification-dependencies)
 
 The torsion argument proves that every rational torsion point on a smooth
 Mordell curve has order dividing six. An Eisenstein cube descent proves that

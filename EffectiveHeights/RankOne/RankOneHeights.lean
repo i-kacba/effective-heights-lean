@@ -1,5 +1,4 @@
-import EffectiveHeights.RankOne.RankOneCore
-import EffectiveHeights.RankOne.ParameterHeight
+import EffectiveHeights.RankOne.MordellCanonicalHeight
 
 /-! The packet height hypotheses and their consequences for the index word. -/
 
@@ -45,50 +44,80 @@ theorem gram_coefficients {a b c : ℤ} {g K X ξ : ℝ}
   have H := gram_scaled_bounds hK hξ diag lo hi
   exact ⟨integer_upper hg H.1,integer_lower hg H.2⟩
 
-/-- The height-theoretic inputs for an individual packet, with the half-abscissa
-Néron–Tate convention. The rational Mordell floor is from Packet §3. The lower
-diagonal correction and both bounds for twice the pairing are the outward
-decimal endpoints of the Rank-one referee §1, combining the exact real-place
-endpoints with the finite residual bounds in Gramproof referee §2 and
-its Safe inequalities. The general nine-cell bounds are wider. -/
-structure RankOneDeepInputs where
-  height : (k : ℚ) → MordellPoint k → ℝ
-  floor : ∀ (k : ℚ), k ≠ 0 → ∀ G : MordellPoint k,
-    ¬ IsTorsion G → (37/500 : ℝ) ≤ height k G
-  cyclicHeight : ∀ (k : ℚ) (G T : MordellPoint k) (a : ℤ), IsTorsion T →
-    height k (a • G + T) = (a : ℝ)^2 * height k G
-  cyclicPair : ∀ (k : ℚ) (G T U : MordellPoint k) (a b : ℤ),
-    IsTorsion T → IsTorsion U →
-    let P := a • G + T
-    let Q := b • G + U
-    height k (P + Q) - height k P - height k Q = 2*(a : ℝ)*b*height k G
-  gram : ∀ (L : Line) (i j k : Fin 3), i ≠ j → i ≠ k → j ≠ k →
-    let Q := L.point j
-    let R := L.point k
-    ∃ K X Xω ξ : ℝ, 0 ≤ K ∧ 0 ≤ Xω ∧ Xω ≤ X ∧
-      (-521588/1000000 : ℝ) ≤ ξ ∧ ξ ≤ 366205/1000000 ∧
-      height L.k (L.point i) = K + X + ξ ∧
-      -4488378/1000000 ≤
-        height L.k (Q+R) - height L.k Q - height L.k R - (2*X - 3*Xω) ∧
-      height L.k (Q+R) - height L.k Q - height L.k R - (2*X - 3*Xω) ≤ 2752168/1000000
-  /-- The comparison for (W=x(G)^3/(4k)) gives this bound for (t=4W).
-  See *Primitive denominators of cyclic Heron packets*, §3. -/
-  naiveComparison : ∀ (k : ℚ), k ≠ 0 → ∀ G : MordellPoint k, ¬ IsTorsion G →
-    (rationalHeight ((pointAbscissa G)^3/k) : ℝ) ≤ 72*Real.exp (6*height k G)
+/-- The prior local calculation implies the two inequalities that the packet
+classification uses. The upper endpoint for the diagonal error is unnecessary. -/
+theorem gram_bounds_of_local {d B K X Xω ξ : ℝ}
+    (hK : 0 ≤ K) (hω : 0 ≤ Xω) (hωX : Xω ≤ X)
+    (hξ : -521588/1000000 ≤ ξ) (diag : d = K + X + ξ)
+    (lo : -4488378/1000000 ≤ B - (2*X - 3*Xω))
+    (hi : B - (2*X - 3*Xω) ≤ 2752168/1000000) :
+    B/2-d ≤ 1897672/1000000 ∧ -B-d ≤ 5009966/1000000 := by
+  constructor <;> linarith only [hK,hω,hωX,hξ,diag,lo,hi]
 
+/-- The half-abscissa Néron–Tate height and the two packet Gram bounds. -/
+structure RankOneDeepInputs where
+  height : (k : ℚ) → QuadraticMap ℤ (MordellPoint k) ℝ
+  canonicalLimit : ∀ (k : ℚ), k ≠ 0 → ∀ G : MordellPoint k,
+    ¬ IsTorsion G → CanonicalHeightLimit G (height k G)
+  gram : ∀ (L : Line) (i j k : Fin 3), i ≠ j → i ≠ k → j ≠ k →
+    let d := height L.k (L.point i)
+    let B := QuadraticMap.polar (height L.k) (L.point j) (L.point k)
+    B/2-d ≤ 1897672/1000000 ∧ -B-d ≤ 5009966/1000000
+
+namespace RankOneDeepInputs
+
+variable (deep : RankOneDeepInputs)
+
+theorem floor (k : ℚ) (hk : k ≠ 0) (G : MordellPoint k) (hG : ¬ IsTorsion G) :
+    (37/500 : ℝ) ≤ deep.height k G :=
+  (mordell_height_floor hk (deep.height k) (deep.canonicalLimit k hk) hG).le
+
+theorem height_zero_iff_torsion {k : ℚ} (hk : k ≠ 0) (G : MordellPoint k) :
+    deep.height k G = 0 ↔ IsTorsion G := by
+  constructor
+  · intro H
+    by_contra hn
+    have H' := deep.floor k hk G hn
+    rw [H] at H'
+    norm_num at H'
+  · rintro ⟨n,hn,hG⟩
+    exact quadratic_height_zero_of_nsmul (deep.height k) hn hG
+
+theorem cyclicHeight (k : ℚ) (G T : MordellPoint k) (a : ℤ) (hT : IsTorsion T) :
+    deep.height k (a • G + T) = (a : ℝ)^2*deep.height k G := by
+  obtain ⟨n,hn,h⟩ := hT
+  exact quadratic_height_cyclic (deep.height k) G a hn h
+
+theorem cyclicPair (k : ℚ) (G T U : MordellPoint k) (a b : ℤ)
+    (hT : IsTorsion T) (hU : IsTorsion U) :
+    QuadraticMap.polar (deep.height k) (a • G+T) (b • G+U) = 2*(a : ℝ)*b*deep.height k G := by
+  obtain ⟨m,hm,ht⟩ := hT
+  obtain ⟨n,hn,hu⟩ := hU
+  exact quadratic_height_cyclic_pair (deep.height k) G a b hm ht hn hu
+
+theorem naiveComparison (k : ℚ) (hk : k ≠ 0) (G : MordellPoint k) (hG : ¬ IsTorsion G) :
+    (rationalHeight ((pointAbscissa G)^3/k) : ℝ) ≤ 72*Real.exp (6*deep.height k G) := by
+  have H := mordellW_height_comparison hk hG (deep.canonicalLimit k hk G hG)
+  rw [show (pointAbscissa G)^3/k = 4*mordellW G by unfold mordellW; field_simp [hk]]
+  have hs : (rationalHeight (4*mordellW G) : ℝ) ≤ 4*rationalHeight (mordellW G) := by
+    exact_mod_cast rationalHeight_parameter_scale (mordellW G)
+  linarith only [H,hs]
+
+end RankOneDeepInputs
 
 theorem presentation_scaled_bounds (deep : RankOneDeepInputs) {L : Line}
     (P : CyclicPresentation L) (i j k : Fin 3) (hij : i ≠ j) (hik : i ≠ k) (hjk : j ≠ k) :
     let g := deep.height L.k P.generator
     ((P.word.entry j * P.word.entry k - P.word.entry i ^ 2 : ℤ) : ℝ)*g ≤ 1897672/1000000 ∧
     ((-2 * P.word.entry j * P.word.entry k - P.word.entry i ^ 2 : ℤ) : ℝ)*g ≤ 5009966/1000000 := by
-  obtain ⟨K,X,Xω,ξ,hK,hω,hωX,hξ,_,hdiag,hlo,hhi⟩ :=
-    deep.gram L (P.order i) (P.order j) (P.order k)
+  have H := deep.gram L (P.order i) (P.order j) (P.order k)
     (P.order.injective.ne hij) (P.order.injective.ne hik) (P.order.injective.ne hjk)
-  rw [P.mark_eq i, deep.cyclicHeight _ _ _ _ (P.offset_torsion i)] at hdiag
-  simp only [P.mark_eq j, P.mark_eq k,
-    deep.cyclicPair _ _ _ _ _ _ (P.offset_torsion j) (P.offset_torsion k)] at hlo hhi
-  exact gram_scaled_bounds hK hξ hdiag (by linarith [hlo,hωX]) (by linarith [hhi,hω])
+  dsimp only at H
+  rw [P.mark_eq i, P.mark_eq j, P.mark_eq k,
+    deep.cyclicHeight _ _ _ _ (P.offset_torsion i),
+    deep.cyclicPair _ _ _ _ _ _ (P.offset_torsion j) (P.offset_torsion k)] at H
+  push_cast
+  exact ⟨by linarith only [H.1],by linarith only [H.2]⟩
 
 theorem presentation_coefficients (deep : RankOneDeepInputs) {L : Line}
     (P : CyclicPresentation L) (i j k : Fin 3) (hij : i ≠ j) (hik : i ≠ k) (hjk : j ≠ k) :
@@ -160,6 +189,5 @@ theorem presentation_height_cap (deep : RankOneDeepInputs) {L : Line}
     exact ⟨by simpa [Word.entry,hw',g] using p.2,
       by simpa [Word.entry,hw',g] using q.2,
       by simpa [Word.entry,hw',g] using r.2⟩
-
 
 end EffectiveHeights.RankOne
