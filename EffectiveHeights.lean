@@ -14,3 +14,5 @@ import EffectiveHeights.RankOne.HeightFloor
 import EffectiveHeights.RankOne.SieveCertificates
 import EffectiveHeights.RankOne.Classification
 import EffectiveHeights.ProgrammeA
+import EffectiveHeights.Squares
+import EffectiveHeights.SquaresDuplication

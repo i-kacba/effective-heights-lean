@@ -19,3 +19,24 @@ To reproduce the checks with the pinned toolchain from the repository root, run
 `nice -n 19 lake exe cache get` followed by `nice -n 19 scripts/check.sh`.
 The [index](INDEX.md) lists the verified declarations and the [audit](AXIOMS.md) gives their
 kernel axiom dependencies. The cube-grid result assumes the common curve constant is nonzero.
+
+[PacketRelations.lean](PacketRelations.lean) gives the line, conic and order-three quartic
+relations in the Weierstrass group. [CubeCounting.lean](CubeCounting.lean) injects each
+positive cube pair for a signed gap into the divisors of its absolute value.
+
+[GramRank.lean](GramRank.lean) proves the real symmetric trace inequality.
+[GramRankSpec.lean](GramRankSpec.lean) uses the common numerical hypotheses to get rank
+at least four for the selected seven-cell correlation matrix.
+[GridMatroid.lean](GridMatroid.lean) checks the incidence-rank table for all coordinate masks.
+[GapCertificates.lean](GapCertificates.lean) checks frozen-label counts and the wedge coverage
+for the two-gap and full-axis Fermat systems modulo 1009.
+
+The rank-one library checks the word table, the bounded height-floor data and the sampled
+shifted sieve. The classification still uses both the height and elementary elimination bundles.
+[LatticeLemma.lean](LatticeLemma.lean) proves the bound for independent words given Hermite's
+inequality. [ProgrammeA.lean](ProgrammeA.lean) holds the frozen-cross and modular witness identities.
+
+[Squares.lean](Squares.lean) proves the tangent and secant identities, the sign equations, the
+nonzero Jacobian numerators, the distinct-character noncancellation argument and the multiplicative
+odd-place depth identity. [SquaresDuplication.lean](SquaresDuplication.lean) proves the integer gcd
+and the parities after reduction.

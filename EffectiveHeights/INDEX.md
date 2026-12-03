@@ -65,3 +65,14 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.ProgrammeA.phase_inverse` | Inverts the three axial complementary sums modulo 3. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.modular_conics` | Checks three conic values modulo 23. | Lean-verified | — |
 | `EffectiveHeights.ProgrammeA.modular_minor` | The specified witness minor equals 16 modulo 23. | Lean-verified | — |
+| `EffectiveHeights.Squares.congruent_tangent` | Four tangent identities on the congruent-number twist for three squares in arithmetic progression. | Lean-verified | — |
+| `EffectiveHeights.Squares.doubling_gcd_and_parity` | The duplication gcd is four in the odd–odd case and one otherwise, and the reduced coordinates have the stated parity. | Lean-verified | — |
+| `EffectiveHeights.Squares.doubling_sum` | Factorization of the sum of the homogeneous duplication forms. | Lean-verified | — |
+| `EffectiveHeights.Squares.doubling_sup_norm` | The numerator dominates the denominator in the real sup norm. | Lean-verified | — |
+| `EffectiveHeights.Squares.six_signs_trivial` | The six row and column bits are fixed by the cell-line and column parity equations. | Lean-verified | — |
+| `EffectiveHeights.Squares.eight_signs_trivial` | The same conclusion with the two diagonal valuation equations. | Lean-verified | — |
+| `EffectiveHeights.Squares.axis_jacobian_nonzero` | The cleared two-by-two Jacobians of all pairs of distinct abscissae are nonzero over the rational function field. | Lean-verified | — |
+| `EffectiveHeights.Squares.distinct_sign_sum_ne_zero` | A nonzero summand with a distinct sign character cannot cancel under the sign action. | Lean-verified | — |
+| `EffectiveHeights.Squares.opposite_axis_depth` | The odd-place opposite-axis valuation identity in multiplicative form. | Lean-verified | — |
+| `EffectiveHeights.Squares.secant_product` | The product of the two secant numerators factors as the square of the stated polynomial. | Lean-verified | — |
+| `EffectiveHeights.Squares.secant_positive_bound` | For real abscissae greater than one the strict lower and weak upper bounds on the absolute secant cross term hold. | Lean-verified | — |
