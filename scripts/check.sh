@@ -26,7 +26,17 @@ awk -F'`' '
   /^\| `/ { print "#print axioms " $2; count++ }
   END { if (!count) exit 1 }
 ' EffectiveHeights/INDEX.md > "$tmp/Audit.lean"
-lake env lean "$tmp/Audit.lean" | tee "$tmp/axioms.txt"
+lake env lean "$tmp/Audit.lean" | awk '
+  line != "" {
+    sub(/^[[:space:]]+/, "")
+    line = line " " $0
+    if (/\]$/) { print line; line = "" }
+    next
+  }
+  /depends on axioms: \[[^]]*$/ { line = $0; next }
+  { print }
+  END { if (line != "") print line }
+' | tee "$tmp/axioms.txt"
 
 awk '
   /does not depend on any axioms$/ { next }

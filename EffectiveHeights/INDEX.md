@@ -29,3 +29,10 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.common_cube_rows_card` | Two distinct offsets in an additive integer table with injective row levels share at most that many positive cube rows. | Lean-verified | — |
 | `EffectiveHeights.trace_rank_bound` | Squared trace is bounded by the rank times the trace of the square for real symmetric matrices. | Lean-verified | — |
 | `EffectiveHeights.seven_cell_rank_four` | A seven-cell correlation matrix with ten axial pairs and eleven other pairs has rank at least four under the Gram bounds at common depth at least 14. | Lean-verified modulo named hypotheses | `SevenCellGramBounds` supplies the two normalized correlation bounds. |
+| `EffectiveHeights.incidence_is_complete_bipartite` | Cells give all nine edges between the two triples of transversal labels. | Lean-verified | — |
+| `EffectiveHeights.grid_coordinate_rank_lower` | The table `0,1,2,2,3,3,4,4,4,4` bounds the incidence rank below for all 512 coordinate masks. | Lean-verified | — |
+| `EffectiveHeights.grid_coordinate_rank_attained` | Each entry in the incidence rank table is attained. | Lean-verified | — |
+| `EffectiveHeights.GapCertificates.frozen_label_counts` | The counts of fixed pencils after varying one label are 9, 10 and 15 for the mixed triangles, triangles and full pencils, and 4 and 9 for the two-gap and full-axis systems. | Lean-verified | — |
+| `EffectiveHeights.GapCertificates.two_gap_wedge_certificate` | Selected two-gap quartets have unique total character and nonzero minor modulo 1009, and cover every five-column subset. | Lean-verified | — |
+| `EffectiveHeights.GapCertificates.full_axis_wedge_certificate` | Selected full-axis quartets have unique total character and nonzero minor modulo 1009, and cover every ten-column subset. | Lean-verified | — |
+| `EffectiveHeights.GapCertificates.mixed_heron_discriminant` | The quadratic-pencil mixed Heron identity holds over every commutative ring. | Lean-verified | — |
