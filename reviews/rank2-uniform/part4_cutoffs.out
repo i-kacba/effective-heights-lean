@@ -1,0 +1,11 @@
+K1 (1) additive constant 2*4*0.354 + 3 log 2 + 2 log 3 + log(7)/3 = 7.7573 (< 7.8); with the Prior-free 0.677: 10.3413
+K1 (2) constant 7.8 + 2*0.677 = 9.154 (< 9.16)
+K1 comparison: 10*(602 + 2*6486) + 70 = 135810 (report 135810); 10*(2.832 + 2*9.16) + 20.075 = 231.595 (report 231.595)
+K2 ordinary: rhs(6.6e6) = 6281779, slope 0.0552, fixed point 6262665
+K2 CM:       rhs(1.6e7) = 14629037, slope 0.0495, fixed point 14553974
+K2 small/bad sector: rhs(1.1e6) = 993003, fixed point 986654
+K2 isogenous criterion: 3 + 0.677/0.074 = 12.1486 (< 12.15)
+K3 n = 1: B/r^6 = 23 mod 29; inside reductions [[4, 0], [4, 0], [4, 0], [4, 0]]; pole depth of Z22 = 1; e(A), e(C), e(V) = 1, 1, 5
+     preferred sums through the pole: depths 3, 3; abscissa contact v(X00 - X01) = 2, v(X00 - X10) = 2
+K3 n = 2: B/r^6 = 23 mod 29; inside reductions [[4, 0], [4, 0], [4, 0], [4, 0]]; pole depth of Z22 = 2; e(A), e(C), e(V) = 2, 2, 10
+     preferred sums through the pole: depths 6, 6; abscissa contact v(X00 - X01) = 4, v(X00 - X10) = 4

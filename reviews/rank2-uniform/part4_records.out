@@ -1,0 +1,44 @@
+(7) separated 22, n = 1: scaled coefficient = 15 mod 89; residues [[20, 70], [45, 87], [11, 79], [45, 2], [20, 19], [10, 83], [68, 59], [57, 55], "O"]
+   depths of the nine marks [0, 0, 0, 0, 0, 0, 0, 0, 1]; poles at [9]; s_p through the pole: [-1, 1]
+   preferred sums: depths 3, 3; word 7 S1 = 13 S2 holds at b(0) to valuation 6 of (al l1 - be l2)/l2
+   exact word 7 S1 - 13 S2 after the lift: depth 57 (precision 150)
+   menu: 6 words with positive finite depth, minimum 1; below the pole depth 1: none
+   rectangles with four identical reductions: []; lambda-formal marks: 1 of 9; formal marks: 1
+   marks whose residue is not killed by [12]: [1, 2, 3, 4, 5, 6, 7, 8]; abscissa residues of the pair endpoints: 20 20 / 45 45
+(7) separated 22, n = 2: scaled coefficient = 15 mod 89; residues [[20, 70], [45, 87], [11, 79], [45, 2], [20, 19], [10, 83], [68, 59], [57, 55], "O"]
+   depths of the nine marks [0, 0, 0, 0, 0, 0, 0, 0, 2]; poles at [9]; s_p through the pole: [-1, 2]
+   preferred sums: depths 6, 6; word 7 S1 = 13 S2 holds at b(0) to valuation 12 of (al l1 - be l2)/l2
+   exact word 7 S1 - 13 S2 after the lift: depth +oo (precision 150)
+   menu: 6 words with positive finite depth, minimum 2; below the pole depth 2: none
+   rectangles with four identical reductions: []; lambda-formal marks: 1 of 9; formal marks: 1
+   marks whose residue is not killed by [12]: [1, 2, 3, 4, 5, 6, 7, 8]; abscissa residues of the pair endpoints: 20 20 / 45 45
+(8) equal-flex 22, n = 1: scaled coefficient = 78 mod 89; residues [[0, 73], [0, 73], [84, 65], [0, 16], [0, 16], [0, 16], [0, 73], [0, 73], "O"]
+   depths of the nine marks [0, 0, 0, 0, 0, 0, 0, 0, 1]; poles at [9]; s_p through the pole: [-1, 1]
+   preferred sums: depths 4, 4; word 3 S1 = 2 S2 holds at b(0) to valuation 3 of (al l1 - be l2)/l2
+   exact word 3 S1 - 2 S2 after the lift: depth 31 (precision 150)
+   menu: 34 words with positive finite depth, minimum 1; below the pole depth 1: none
+   rectangles with four identical reductions: [[1, 3, 1, 2]]; lambda-formal marks: 8 of 9; formal marks: 1
+   coherent rectangle rows 0,2 cols 0,1: depths of A, C, V = 1, 1, 1 (tie if all equal)
+   marks whose residue is not killed by [12]: [3]; abscissa residues of the pair endpoints: 0 0 / 0 0
+(8) equal-flex 22, n = 2: scaled coefficient = 78 mod 89; residues [[0, 73], [0, 73], [84, 65], [0, 16], [0, 16], [0, 16], [0, 73], [0, 73], "O"]
+   depths of the nine marks [0, 0, 0, 0, 0, 0, 0, 0, 2]; poles at [9]; s_p through the pole: [-1, 2]
+   preferred sums: depths 8, 8; word 3 S1 = 2 S2 holds at b(0) to valuation 6 of (al l1 - be l2)/l2
+   exact word 3 S1 - 2 S2 after the lift: depth 62 (precision 150)
+   menu: 34 words with positive finite depth, minimum 2; below the pole depth 2: none
+   rectangles with four identical reductions: [[1, 3, 1, 2]]; lambda-formal marks: 8 of 9; formal marks: 1
+   coherent rectangle rows 0,2 cols 0,1: depths of A, C, V = 2, 2, 2 (tie if all equal)
+   marks whose residue is not killed by [12]: [3]; abscissa residues of the pair endpoints: 0 0 / 0 0
+(R23) refined 23, n = 1: scaled coefficient = 16 mod 89; residues [[0, 4], [0, 4], [0, 4], [0, 85], [0, 85], [0, 85], [17, 37], [64, 77], "O"]
+   depths of the nine marks [0, 0, 0, 0, 0, 0, 0, 0, 1]; poles at [9]; s_p through the pole: [-1, 1]
+   preferred sums: depths 4, 4; word 1 S1 = 2 S2 holds at b(0) to valuation 9 of (al l1 - be l2)/l2
+   exact word 1 S1 - 2 S2 after the lift: depth 85 (precision 150)
+   menu: 27 words with positive finite depth, minimum 1; below the pole depth 1: none
+   rectangles with four identical reductions: []; lambda-formal marks: 7 of 9; formal marks: 1
+   marks whose residue is not killed by [12]: [7]; abscissa residues of the pair endpoints: 0 0 / 0 0
+(R23) refined 23, n = 2: scaled coefficient = 16 mod 89; residues [[0, 4], [0, 4], [0, 4], [0, 85], [0, 85], [0, 85], [17, 37], [64, 77], "O"]
+   depths of the nine marks [0, 0, 0, 0, 0, 0, 0, 0, 2]; poles at [9]; s_p through the pole: [-1, 2]
+   preferred sums: depths 8, 8; word 1 S1 = 2 S2 holds at b(0) to valuation 18 of (al l1 - be l2)/l2
+   exact word 1 S1 - 2 S2 after the lift: depth +oo (precision 150)
+   menu: 27 words with positive finite depth, minimum 2; below the pole depth 2: none
+   rectangles with four identical reductions: []; lambda-formal marks: 7 of 9; formal marks: 1
+   marks whose residue is not killed by [12]: [7]; abscissa residues of the pair endpoints: 0 0 / 0 0

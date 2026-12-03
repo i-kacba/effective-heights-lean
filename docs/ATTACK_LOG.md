@@ -437,6 +437,7 @@ Dead ends get one sentence and stay in the log.
 - Squares, first profile-curves report refereed (no defect): no board has a (1,4,5) relation on either axis at any height (3-adic), re-derived independently; the 177 exclusions reproduced; the genus-two descent for (0,5,1) and its rank at least three reproduced.
 - Programme B, part 7 refereed (no defect): the norm bound holds uniformly at marked rank two; the three determinant-six eliminants recomputed independently; the class-68 branch is a local model of the 22 type, not a claimed rational survivor.
 - Squares, the family (0,q,+-1) at all primes (unrefereed): excluded at every height for more than 99% of odd q and for every non-Pell q below 3400; q = 3401 passes every prime to 10^6, so the Pell law is not established. Dead end: the Pell index 29 survives every finite abelian descent and congruence sieve at its rational boundary; only a Chabauty-type argument on a genus-209 quotient is named as sufficient.
+- Cubes, rank two, fourth uniform report refereed (no defect): the multipliers and the small- and bad-prime bound stand; three of the five unpaid local records recomputed independently; the class-68 word exclusions are conditional on Programme B's part 8 (in progress) and exclude words, not shapes.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
