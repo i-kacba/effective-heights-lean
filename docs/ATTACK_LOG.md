@@ -59,6 +59,12 @@ Dead ends get one sentence and stay in the log.
   graph; degrees 18 and 472,392; frozen-cross curve of genus 82. First explicit number from the
   literature route: rank-one packet points have `ĥ < 2·10^56` (Viada's normalisation). Checcoli–Veneziano–
   Viada's torsion-anomalous point theorems do not apply directly to rank-one packet points.
+- Generic sector (`exotic/generic/`, referee assigned): a finiteness statement valid at every rank on
+  planes with four concurrent cell lines; general type of all linear sections through the positive
+  chamber. Dead end: transferring a degree bound for rational curves to characteristic 5 through
+  separability alone (over `F_25(T)` separable polynomial grids of unbounded degree exist and their
+  union is Zariski dense). Next attempt: families of such planes and maps to fixed curves of genus ≥ 2
+  on subvarieties (`exotic/fibrations/`).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
