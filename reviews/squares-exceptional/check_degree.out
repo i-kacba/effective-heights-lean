@@ -1,0 +1,3 @@
+degree-6 roots: 6, spurious (x' = x1): 2, genuine solutions: 4
+deg(Phi o g) = 4 * 8 = 32  (formula: 16 * det = 32)
+L_Phi^2 = 2 * deg = 64  (formula: 32 * det = 64)

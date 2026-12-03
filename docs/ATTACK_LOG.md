@@ -246,6 +246,12 @@ Dead ends get one sentence and stay in the log.
 - Dead end: a uniform version of the two-prime argument of the Gram route. In rank two every independent
   pair of reductions has the same word kernel, so changing the primes cannot produce an eighth short word;
   the 227 congruence-neighbourhood exclusions stand but do not extend to all squares this way.
+- Squares of squares, referee's verdict on the exceptional curves (`reviews/squares-exceptional/`): both
+  reports correct as stated. The tower bound is a proof that an explicit bound exists, with sketched
+  constants; the anomalous locus is finite but not classified (two quartics known).
+- Searches by Mordell–Weil coordinates (`exotic/parity/PART2.md`): no square of cubes in the classes
+  68, 181, 199 below canonical height 4,096 / 16,384 / 32,768, hence largest root above `10^889` there;
+  Selmer filters for squares of squares pass a positive proportion of class pairs and exclude nothing.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

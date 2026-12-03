@@ -1,0 +1,6 @@
+eligible rows: 314 up to sign: 157
+squared norms occurring: [11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22]
+entries within [-4,4]: True
+menu size (pairs up to sign): 24649
+rows with a zero entry: 90
+min D^2 = 832  min D.L = 2112

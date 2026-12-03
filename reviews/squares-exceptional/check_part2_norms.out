@@ -1,0 +1,19 @@
+   [(1, 0), (1, 0), (1, 0)] [(1, 0), (1, 0), (1, 0)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 0), (1, 0), (1, 0)] [(1, 0), (1, 0), (1, 1)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 0), (1, 0), (1, 0)] [(1, 1), (1, 0), (1, 0)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 0), (1, 0), (1, 0)] [(1, 1), (1, 0), (1, 1)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 0), (1, 0), (1, 1)] [(1, 0), (1, 0), (1, 0)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 0), (1, 0), (1, 1)] [(1, 0), (1, 0), (1, 1)]  total degree 240  boundary lines with mult. 202  non-boundary degree with mult. 38
+   [(1, 0), (1, 0), (1, 1)] [(1, 1), (1, 0), (1, 0)]  total degree 240  boundary lines with mult. 202  non-boundary degree with mult. 38
+   [(1, 0), (1, 0), (1, 1)] [(1, 1), (1, 0), (1, 1)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 1), (1, 0), (1, 0)] [(1, 0), (1, 0), (1, 0)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 1), (1, 0), (1, 0)] [(1, 0), (1, 0), (1, 1)]  total degree 240  boundary lines with mult. 202  non-boundary degree with mult. 38
+   [(1, 1), (1, 0), (1, 0)] [(1, 1), (1, 0), (1, 0)]  total degree 240  boundary lines with mult. 202  non-boundary degree with mult. 38
+   [(1, 1), (1, 0), (1, 0)] [(1, 1), (1, 0), (1, 1)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 1), (1, 0), (1, 1)] [(1, 0), (1, 0), (1, 0)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 1), (1, 0), (1, 1)] [(1, 0), (1, 0), (1, 1)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 1), (1, 0), (1, 1)] [(1, 1), (1, 0), (1, 0)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 1), (1, 0), (1, 1)] [(1, 1), (1, 0), (1, 1)]  total degree 240  boundary lines with mult. 200  non-boundary degree with mult. 40
+   [(1, 0), (4, 0), (5, 0)] [(2, 0), (3, 0), (5, 0)]  total degree 236  boundary lines with mult. 204  non-boundary degree with mult. 32
+   [(1, 0), (2, 0), (2, 0)] [(2, 0), (1, 0), (1, 0)]  total degree 236  boundary lines with mult. 200  non-boundary degree with mult. 36
+max non-boundary degree: 40  (bound 40)

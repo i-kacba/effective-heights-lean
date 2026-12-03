@@ -1,0 +1,17 @@
+A. crossings by multiplicity: [(2, 13), (3, 2), (4, 6)]  total 21
+   every exceptional line branched (nonzero inertia sum): True
+   crossings on the blow-up S: 56  crossings with equal inertia (A1): 0
+   e(S) = 24  e(W') = 384  e(Y) = 384  K_Y^2 = 96  chi (Noether) = 40
+   chi (eigensheaf sum) = 40
+   K.M_k = [Fraction(64, 1), Fraction(64, 1), Fraction(64, 1), Fraction(64, 1), Fraction(64, 1), Fraction(64, 1)]  M_k.M_l = [Fraction(0, 1), Fraction(16, 1)]  M^2 = 480
+B. split menu, window [10,23] : min chi(3D) = 856  min (3D-K).L = 3520  max M.3D = 9600
+B. split menu, actual roundings : min chi(3D) = 2248  min (3D-K).L = 4928  max M.3D = 9120
+   general menu (s_i in [169,361]): min chi(3D) = 2486728  min (3D-K).L = 2152384  max M.3D = 163200
+C. rows: window 338  reachable 314
+   matrix orbits (signs, deck signs, reversals, swap): window 561  reachable 465
+D. explicit divisor for 2D, Phi = 4 e_x, 4 e_y (row i, column j)
+   all nine (i,j): exceptional coefficients needed are >= 0: True
+   2D for (x,y) = (R-1, C-1): {'H': Fraction(26, 1), 'p': Fraction(-15, 1), 'E': Fraction(1, 1), 'q': Fraction(-15, 1)}
+   coefficient of log m: 23/32  of log 2: 47/32  => log e <= 47/46 * log 2 = 0.7082155975286397
+E. pivot-type x leading-monomial charts, degrees 3..80: 16575
+   log2 log2 B ~ 8Q + 22.64 + 65536  (< 10Q since Q = 2^65536)

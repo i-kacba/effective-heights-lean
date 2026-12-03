@@ -1,0 +1,76 @@
+A. zero-relation curves for the 16 unit phase pairs (centre phase 1)
+   (0, 0, 0) (0, 0, 0) common factor: (-1) * (-3*r^4 + 6*r^2*t^2 + t^4 + 6*r^2*z^2 - 2*t^2*z^2 + z^4)
+   (0, 0, 0) (0, 0, 1) common factor: 1
+   (0, 0, 0) (1, 0, 0) common factor: 1
+   (0, 0, 0) (1, 0, 1) common factor: 1
+   (0, 0, 1) (0, 0, 0) common factor: 1
+   (0, 0, 1) (0, 0, 1) common factor: 1
+   (0, 0, 1) (1, 0, 0) common factor: 1
+   (0, 0, 1) (1, 0, 1) common factor: 1
+   (1, 0, 0) (0, 0, 0) common factor: 1
+   (1, 0, 0) (0, 0, 1) common factor: 1
+   (1, 0, 0) (1, 0, 0) common factor: 1
+   (1, 0, 0) (1, 0, 1) common factor: 1
+   (1, 0, 1) (0, 0, 0) common factor: 1
+   (1, 0, 1) (0, 0, 1) common factor: 1
+   (1, 0, 1) (1, 0, 0) common factor: 1
+   (1, 0, 1) (1, 0, 1) common factor: 5*r^4 - 2*r^2*t^2 + t^4 - 2*r^2*z^2 - 2*t^2*z^2 + z^4
+  only J0 (phases 1,1,1) and J1 (phases i,1,i) occur; for each, the row
+  condition and the column condition are the same quartic (t <-> z symmetric)
+
+B. singular points and integrality
+   J0 singular locus components: [[t + z, r], [t - z, r]]
+     node at [0:1:1]: linear part 0, quadratic part -12*R^2 - 4*S^2, disc -192
+     node at [0:-1:1]: linear part 0, quadratic part -12*R^2 - 4*S^2, disc -192
+   J1 singular locus components: [[t + z, r], [t - z, r]]
+     node at [0:1:1]: linear part 0, quadratic part -4*R^2 + 4*S^2, disc 64
+     node at [0:-1:1]: linear part 0, quadratic part -4*R^2 + 4*S^2, disc 64
+   J0 factorisation over Q(i,sqrt3): [(4, 1)]
+   J1 factorisation over Q(i,sqrt3): [(4, 1)]
+
+C. identities on the lifts (z = 1)
+   J0 rows, u^2 = 3r: True
+   J1 rows ([i] on endpoints), u^2 = -r: True
+   J0 columns, (tU)^2 = 3 r t: True
+   J1 columns, (tU)^2 = -1 r t: True
+
+D. r, t, rt are not squares on J0 / J1 (local branches)
+    J0 F(r,0) = 3*x^4 - 6*x^2 - 1  squarefree: True  r=0 root: False
+    J1 F(r,0) = 5*x^4 - 2*x^2 + 1  squarefree: True  r=0 root: False
+
+E. real locus
+   J0(4,3,1) = -256  root r > 4: [4.58422742613979]
+   cells: [0.5842, 1.5842, 2.5842, 3.5842, 4.5842, 5.5842, 6.5842, 7.5842, 8.5842]  min > 0: True
+   row slope^2 = 3r = 13.7526822784194  column slope^2 = 3r/t = 4.58422742613979
+   J1 = r^2(5r^2 - 2(t^2+z^2)) + (t^2-z^2)^2  (positive for r > t + z > 0)
+
+F. J0(m,a,b) mod 144 over residue triples with nine square cells
+   admissible residue triples: 216  values of J0 mod 144: [3]
+
+G. critical norms by conjugate products (= iterated resultants)
+   units (0, 0, 0)/(0, 0, 0): deg N = 240, boundary 10 lines, other factor degrees [36], fibre curves [-3*r^4 + 6*r^2*t^2 + t^4 + 6*r^2 - 2*t^2 + 1]
+   units (0, 0, 0)/(0, 0, 1): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (0, 0, 0)/(1, 0, 0): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (0, 0, 0)/(1, 0, 1): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (0, 0, 1)/(0, 0, 0): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (0, 0, 1)/(0, 0, 1): deg N = 240, boundary 10 lines, other factor degrees [38], fibre curves []
+   units (0, 0, 1)/(1, 0, 0): deg N = 240, boundary 10 lines, other factor degrees [38], fibre curves []
+   units (0, 0, 1)/(1, 0, 1): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (1, 0, 0)/(0, 0, 0): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (1, 0, 0)/(0, 0, 1): deg N = 240, boundary 10 lines, other factor degrees [38], fibre curves []
+   units (1, 0, 0)/(1, 0, 0): deg N = 240, boundary 10 lines, other factor degrees [38], fibre curves []
+   units (1, 0, 0)/(1, 0, 1): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (1, 0, 1)/(0, 0, 0): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (1, 0, 1)/(0, 0, 1): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (1, 0, 1)/(1, 0, 0): deg N = 240, boundary 10 lines, other factor degrees [40], fibre curves []
+   units (1, 0, 1)/(1, 0, 1): deg N = 240, boundary 10 lines, other factor degrees [36], fibre curves [5*r^4 - 2*r^2*t^2 + t^4 - 2*r^2 - 2*t^2 + 1]
+   -> only J0 and J1, as reported
+   real (1, 4, 5)/(2, 3, 5): other degrees [4, 28], fibre curves []
+   real (1, 1, 1)/(1, 1, 1): other degrees [36], fibre curves [-3*r^4 + 6*r^2*t^2 + t^4 + 6*r^2 - 2*t^2 + 1]
+
+H. numerical tangent test on J0, J1 and on one rejected factor
+   J0 with phases (0, 0, 0)/(0, 0, 0): [[1.7949920537859304971995089775659238944691644555059603188376e-59, 2.9028882180876542600725715213747565002348246481406497310367e-59], [2.4631823328435765484529798017166336567260540343873085220019e-58, 2.4307706267767215735911114338439294313268207763913075953786e-58], [1.7811309038486086323809053813931801788892505901006875569968e-58, 3.5899841075718609943990179551318477889383289110119206376752e-58]]
+   J1 with phases (1, 0, 1)/(1, 0, 1): [[1.8957228956206039759281335083395527592315351070115060266699e-59, 7.5030572879436646169955604929605756674364780855610034464951e-59], [8.5071145345942098631483095954161401037522836557378600831316e-59, 4.8331640185670388462820038033716951757296065074594410569010e-59], [6.9162312954541058571293849602866559883913513064265595783876e-59, 1.8845772727449004165354265250432583662381668348166586717346e-58]]
+   rejected factor of degree 36, phases 1,1,1: [[194939811430.79742, 270279046081.4298], [4.131324191275364e+44, 5.285213368389548e+44]]
+
+all assertions passed

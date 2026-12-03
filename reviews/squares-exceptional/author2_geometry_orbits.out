@@ -1,0 +1,13 @@
+intersection multiplicities: [(2, 13), (3, 2), (4, 6)]
+character chi values: [(-1, 6), (0, 16), (1, 40), (3, 2)] sum: 40
+flips 169 ordered pairs 28561 unordered pairs 14365
+reversals 92 ordered pairs 8464 unordered pairs 4278
+abs_rows 33 ordered pairs 1089 unordered pairs 561
+geometrically reachable 314 absolute reversal classes 30 matrix orbits 465
+small menu minima (twice RR correction, -Serre intersection): 1632 3520
+small menu support M-degree upper: 9600
+general menu RR lower, anti-effective margin, support M-degree upper: 514504 1482688 163200
+
+real	0m0.015s
+user	0m0.014s
+sys	0m0.000s
