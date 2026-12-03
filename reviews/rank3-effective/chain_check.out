@@ -1,0 +1,31 @@
+C0: hyperplane cuts < 6866.5, V vs translate < 13643.0, curve vs curve < 13643.0
+(a) deg B_P <= 1.0971e+15;  L < 2.429614e+30  (report 2.430e30)
+(a) with published torsion input and exact C0:  L < 2.1210e+30
+(a) optional sharpening (gamma_3^3 = 2, h <= 2.0014L, mu > L/360 - 0.27): L < 2.780e+28
+VY: hhat > log|b|/36 - 0.2262 in all branches (worst constant 1.2921); with |b| >= |d|/4: mu > l/36 - 0.2647
+catalogue entries (direction, offset, component) < 10^131.14
+--- report's degree ceiling D_* = 10^16, generous torsion 11: D = 10^16.000, torsion height per factor 11
+  h2(C)                        < 10^21.38
+  sample point h2              < 10^22.42
+  log rd(F_C)                  < 10^95.94
+  (c) L, trivial stabiliser    < 10^97.72
+  L at C cap eta C             < 10^37.39
+  plane model h_p              < 10^72.15
+  L at branch/singular x       < 10^108.45
+  W (BSS Thm 1.3)              < 10^124.01
+  (b) log|d|                   < 10^124.79
+  (b) L, free action           < 10^125.79
+--- actual degree bound 13608*4320^3, computed torsion height < 4.14: D = 10^15.040, torsion height per factor 5
+  h2(C)                        < 10^20.41
+  sample point h2              < 10^21.46
+  log rd(F_C)                  < 10^91.14
+  (c) L, trivial stabiliser    < 10^92.92
+  L at C cap eta C             < 10^35.47
+  plane model h_p              < 10^68.31
+  L at branch/singular x       < 10^102.69
+  W (BSS Thm 1.3)              < 10^117.29
+  (b) log|d|                   < 10^118.07
+  (b) L, free action           < 10^119.07
+weights: {2: 594, 3: 972, 6: 684}  maximiser (n2, n3, n6) = (65, 121, 1)
+residues k mod 6 compatible with stabiliser order 2, 3, 6: {0,3}, {0,2,4}, all
+all checks passed

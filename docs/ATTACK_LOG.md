@@ -280,6 +280,8 @@ Dead ends get one sentence and stay in the log.
   `Δ = 112`. The count grows like `Δ⁸` (about `10^20` boards) and the cut that works for `Δ ≤ 3` fails at
   `Δ = 4`. Next attempt: exact fibre computations lattice by lattice with structural pruning, and the
   gap-mark route of Programme B.
+- Rank three, large class, referee's verdict (`reviews/rank3-effective/`): no significant issue; the
+  bounds depend on the earlier attack less than the report said (the free-action theorem is not used).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

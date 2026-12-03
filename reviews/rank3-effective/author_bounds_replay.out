@@ -1,0 +1,6 @@
+primitive Pluecker box: 283939
+threefold degree: 1097098297344000
+isolated log Z ceiling: 2429613572156771388138455040000
+free-action log Z ceiling: 10^130
+ramification weights: {2: 594, 3: 972, 6: 684}
+root degree above which all corresponding branched cases are effective: {2: 5940, 3: 9720, 6: 6840}

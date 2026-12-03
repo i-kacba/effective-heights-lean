@@ -1,0 +1,5 @@
+   realprecision = 77 significant digits (60 digits displayed)
+max over E[6]\{O} of log sqrt(1+|x|^2+|y|^2) = 4.13004970053846494760692110211234436168205989177290502476433
+order 2: degree 3, monic after content removal: 1
+order 3: degree 4, monic after content removal: 1
+order 6: degree 12, monic after content removal: 1
