@@ -116,6 +116,10 @@ Dead ends get one sentence and stay in the log.
   Dead end: enumerating the relation lattices allowed by the uniform degree bound. Next attempt: decide
   existence of span-two curves through physical points from the packet classification and small relation
   matrices (`classical/exceptional/PART2.md`).
+- Dead end (`exotic/reciprocity/`, referee assigned): reciprocity over the Eisenstein integers. No parity
+  or mod-3 law for the number of non-trivial phases of a grid, and a no-go statement for every finite
+  family of Hilbert symbols of rational functions. Next attempt on "how rationality enters": root numbers
+  and the parity theorem, which are global signs that are not locally trivial (`exotic/parity/`).
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
