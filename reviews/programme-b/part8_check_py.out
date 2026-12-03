@@ -1,0 +1,5 @@
+PASS 37 distinct labels read from the ledger
+PASS within-axis index pairs (rows, columns): (1,6):5, (6,1):10, (1,4):14, (4,1):5, (1,1):3  [{(1, 6): 5, (6, 1): 10, (4, 1): 5, (1, 4): 14, (1, 1): 3}]
+PASS on both axes Z^2/D has exponent prime to 3 or 3 only, so no class-68 (or 181, 199) row residue of order 9: all 37 fail
+PASS ratio screen (1): 32 of 37 have a proportional rectangle with a != b mod 9; passing 173, 174, 271, 274, 371  [[173, 174, 271, 274, 371]]
+ALL PASS
