@@ -70,7 +70,7 @@ theorem search_sound (ws : Std.TreeSet (List ℕ)) {remaining : List ℕ}
     | zero => simp_all [search]
     | succ k =>
       have hlen := h.length_le
-      rw [search, if_neg (by omega), Bool.and_eq_true] at hc
+      rw [search, ite_eq_right (by omega), Bool.and_eq_true] at hc
       exact ih hl hc.2
   | @cons_cons l₁ l₂ i h ih =>
     cases k with
@@ -78,7 +78,7 @@ theorem search_sound (ws : Std.TreeSet (List ℕ)) {remaining : List ℕ}
     | succ k =>
       have hlen := h.length_le
       simp only [List.length_cons, Nat.succ.injEq] at hl
-      rw [search, if_neg (by omega), Bool.and_eq_true, Bool.or_eq_true] at hc
+      rw [search, ite_eq_right (by omega), Bool.and_eq_true, Bool.or_eq_true] at hc
       rcases hc.1 with hgood | hsearch
       · obtain ⟨w, hw, hmem⟩ := List.any_eq_true.mp hgood
         have hsub : w <+ p ++ (i :: l₁) := (List.mem_sublistsLen.mp hw).1.trans

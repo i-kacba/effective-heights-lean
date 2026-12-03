@@ -1,6 +1,6 @@
 import EffectiveHeights.Depth
 import Mathlib.Algebra.Order.Ring.Abs
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.Data.Fin.VecNotation
@@ -125,13 +125,13 @@ theorem opposite_axis_depth {K Γ₀ : Type*} [Field K] [LinearOrderedCommGroupW
   by_cases hm : v D < v m
   · rw [v.map_sub_eq_of_lt_left hm, v.map_add_eq_of_lt_left hm, min_self, min_self]
     by_cases hsm : v S < v m
-    · rw [if_pos ⟨hm, hsm⟩, max_eq_right (one_le_div₀ hS₀ |>.mpr hsm.le)]
-    · rw [if_neg (fun h => hsm h.2), if_neg (fun h => hm.not_ge h.2),
+    · rw [ite_eq_left ⟨hm, hsm⟩, max_eq_right (one_le_div₀ hS₀ |>.mpr hsm.le)]
+    · rw [ite_eq_right (fun h => hsm h.2), ite_eq_right (fun h => hm.not_ge h.2),
         max_eq_left (div_le_one₀ hS₀ |>.mpr (le_of_not_gt hsm))]
   · have hm' : v m ≤ v D := le_of_not_gt hm
-    rw [if_neg (fun h => hm h.1)]
+    rw [ite_eq_right (fun h => hm h.1)]
     by_cases hs : v S < v D
-    · rw [if_pos ⟨hs, hm'⟩]
+    · rw [ite_eq_left ⟨hs, hm'⟩]
       have hminus := v.map_sub_le hm' (le_refl (v D))
       have hplus := v.map_add_le hm' (le_refl (v D))
       have paired {x y : K} (hx : v x ≤ v D) (hy : v y ≤ v D) (hxy : v (x - y) = v D) :
@@ -155,7 +155,7 @@ theorem opposite_axis_depth {K Γ₀ : Type*} [Field K] [LinearOrderedCommGroupW
         rw [pow_succ (v D) 2]
         ac_rfl
       rw [heq, mul_div_cancel₀ _ hD₀]
-    · rw [if_neg (fun h => hs h.1), max_eq_left]
+    · rw [ite_eq_right (fun h => hs h.1), max_eq_left]
       apply (div_le_one₀ hS₀).mpr
       exact (min_le_right _ _).trans ((min_le_left _ _).trans (hm'.trans (le_of_not_gt hs)))
 
@@ -226,11 +226,11 @@ theorem distinct_sign_sum_ne_zero {F V ι σ : Type*} [Field F] [CharZero F]
       rw [ih]
       simp only [List.forall_mem_cons]
       by_cases hl : ∀ t ∈ l, χ i t = χ j t
-      · rw [if_pos hl, proj_apply]
+      · rw [ite_eq_left hl, proj_apply]
         by_cases hs : χ i s = χ j s
-        · rw [if_pos hs, if_pos ⟨hs, hl⟩]
-        · rw [if_neg hs, if_neg (fun h => hs h.1)]
-      · rw [if_neg hl, map_zero, if_neg (fun h => hl h.2)]
+        · rw [ite_eq_left hs, ite_eq_left ⟨hs, hl⟩]
+        · rw [ite_eq_right hs, ite_eq_right (fun h => hs h.1)]
+      · rw [ite_eq_right hl, map_zero, ite_eq_right (fun h => hl h.2)]
   let P := combined (Finset.univ : Finset σ).toList
   have hP (j : ι) : P (w j) = if i = j then w j else 0 := by
     change combined (Finset.univ : Finset σ).toList (w j) = _
@@ -238,12 +238,12 @@ theorem distinct_sign_sum_ne_zero {F V ι σ : Type*} [Field F] [CharZero F]
     simp only [Finset.mem_toList, Finset.mem_univ, true_implies]
     have heq : (∀ s, χ i s = χ j s) ↔ i = j := ⟨fun h => hχ (funext h), fun h => h ▸ fun _ => rfl⟩
     by_cases hij : i = j
-    · rw [if_pos (heq.mpr hij), if_pos hij]
-    · rw [if_neg (fun h => hij (heq.mp h)), if_neg hij]
+    · rw [ite_eq_left (heq.mpr hij), ite_eq_left hij]
+    · rw [ite_eq_right (fun h => hij (heq.mp h)), ite_eq_right hij]
   intro hz
   have heval := congrArg P hz
   simp only [map_sum, map_smul, hP, smul_ite, smul_zero, Finset.sum_ite_eq,
-    Finset.mem_univ, if_true, map_zero] at heval
+    Finset.mem_univ, ite_true, map_zero] at heval
   exact (smul_ne_zero ha hw) heval
 
 end EffectiveHeights.Squares

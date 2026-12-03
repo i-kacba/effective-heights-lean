@@ -1,6 +1,6 @@
 import Mathlib.Data.Int.GCD
 import Mathlib.Data.Fintype.Fin
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

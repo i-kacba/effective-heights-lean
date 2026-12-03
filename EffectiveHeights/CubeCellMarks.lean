@@ -151,7 +151,7 @@ theorem mark_ne_neg (B : CubeGrid) (hn : ∀ p, B.root p ≠ 0) (s : ℚ) (hs : 
   refine B.ordinate_sum_ne_zero hn a b ?_
   have hy := h.2
   simp only [negY, mordellModel, zero_mul, sub_zero, ← neg_div] at hy
-  rw [(div_left_inj' (pow_ne_zero _ hs)).mp hy, neg_add_cancel]
+  rw [(div_left_inj₀ (pow_ne_zero _ hs)).mp hy, neg_add_cancel]
 
 /-- Two marks coincide precisely when their raw abscissae coincide. -/
 theorem mark_eq_iff_cellX_eq (B : CubeGrid) (hn : ∀ p, B.root p ≠ 0) (s : ℚ) (hs : s ≠ 0)
@@ -160,7 +160,7 @@ theorem mark_eq_iff_cellX_eq (B : CubeGrid) (hn : ∀ p, B.root p ≠ 0) (s : �
   constructor
   · intro h
     rw [mark, mark, Point.some.injEq] at h
-    exact (div_left_inj' (pow_ne_zero _ hs)).mp h.1
+    exact (div_left_inj₀ (pow_ne_zero _ hs)).mp h.1
   · intro hx
     have h : B.mark hn s hs a = B.mark hn s hs b ∨
         B.mark hn s hs a = -B.mark hn s hs b := by
@@ -186,7 +186,7 @@ theorem equal_marks_off_axes (B : CubeGrid) (hn : ∀ p, B.root p ≠ 0) (s : �
   rcases a with ⟨i,j⟩
   rcases b with ⟨k,l⟩
   rw [mark, mark, Point.some.injEq] at h
-  have he := (div_left_inj' (pow_ne_zero _ hs)).mp h.2
+  have he := (div_left_inj₀ (pow_ne_zero _ hs)).mp h.2
   constructor
   · rintro rfl
     exact B.row_ordinates_ne hn i (fun h => hne (Prod.ext rfl (hc h))) he

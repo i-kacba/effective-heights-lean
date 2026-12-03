@@ -56,7 +56,7 @@ theorem val_three_of_square_neighbors {k : ℚ} (hk : k ≠ 0)
     (by simpa using square_mod_three plus) (by simpa using square_mod_three minus)
     (by simpa using square_mod_three prod)
   have hdv : v₃ (k.den : ℚ) = 0 := by
-    rw [padicValRat.of_nat, padicValNat.eq_zero_of_not_dvd
+    rw [padicValRat.of_nat, multiplicity_eq_zero_of_not_dvd
       (fun h => dunit ((ZMod.natCast_eq_zero_iff _ _).mpr h))]
     rfl
   have hdvd : (3 : ℤ)^1 ∣ k.num := by
@@ -79,7 +79,7 @@ private theorem val_factors {k : ℚ} (hk : 0 < v₃ k) :
     (3-k^2 ≠ 0 ∧ v₃ (3-k^2) = 1) ∧ (1+k^2 ≠ 0 ∧ v₃ (1+k^2) = 0) ∧
       (1-k^2 ≠ 0 ∧ v₃ (1-k^2) = 0) := by
   have nk : k ≠ 0 := by rintro rfl; simp at hk
-  have v3 : v₃ 3 = 1 := by decide +kernel
+  have v3 : v₃ 3 = 1 := by simpa using padicValRat.self (p := 3) (by norm_num)
   have vk : v₃ (k^2) = 2*v₃ k := by simp
   have low_three : v₃ 3 < v₃ (k^2) := by omega
   have low_one : v₃ 1 < v₃ (k^2) := by simp; omega
@@ -120,7 +120,10 @@ theorem endpoint_residual_excluded {k z : ℚ} (hk : 0 < v₃ k) (hz : z ≠ 0)
   by_cases right_zero : z^2-k^2 = 0
   · rw [right_zero, mul_zero] at eq
     exact pow_ne_zero 2 left_ne eq
-  have v36 : v₃ 36 = 2 := by decide +kernel
+  have v36 : v₃ 36 = 2 := by
+    rw [show (36 : ℚ) = ((36 : ℕ) : ℚ) by norm_num, padicValRat.of_nat,
+      multiplicity_eq_of_dvd_of_not_dvd (k := 2) (by norm_num) (by norm_num)]
+    rfl
   have H := congrArg (padicValRat 3) eq
   rw [padicValRat.pow, vl, vzA, vc,
     padicValRat.mul (mul_ne_zero (mul_ne_zero (by norm_num) hz) b) right_zero,

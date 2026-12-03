@@ -33,3 +33,4 @@ import EffectiveHeights.SquaresRankTwo.SmallCover
 import EffectiveHeights.SquaresRankTwo.SmallCenterFloor
 import EffectiveHeights.SquaresRankTwo.AssemblyKernel
 import EffectiveHeights.SquaresRankTwo.AssemblyShortKernel
+import EffectiveHeights.SquaresRankTwo.TauCetiHeight
