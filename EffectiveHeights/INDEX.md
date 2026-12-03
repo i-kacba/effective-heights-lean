@@ -21,3 +21,7 @@ Run `scripts/check.sh --update` after changing the list or its axiom dependencie
 | `EffectiveHeights.line_mark_x` | A packet mark's abscissa agrees with the cell abscissa, independent of the transversal. | Lean-verified | — |
 | `EffectiveHeights.cube_grid_repeated_minima` | The common cell depths have a repeated minimum on each transversal. | Lean-verified | — |
 | `EffectiveHeights.cube_grid_depth_support` | At any multiplicative valuation, the additive cube grid's support above the minimum has one of the classified shapes when the common curve constant is nonzero. | Lean-verified | — |
+| `EffectiveHeights.packet_line_relation` | On `c = a + b`, the first two marks sum to twice the third, on the stated smooth chord–tangent locus. | Lean-verified | — |
+| `EffectiveHeights.packet_conic_relation` | On `a² + ab + b² = c(a+b)`, the first two marks sum to the third. | Lean-verified | — |
+| `EffectiveHeights.packet_conic_parametrization` | The conic parametrization and its factored packet discriminant. | Lean-verified | — |
+| `EffectiveHeights.packet_quartic_order_three` | On `(a² + ab + b²)² = (a+b)c³`, the chord sum has exact order three. | Lean-verified | — |
