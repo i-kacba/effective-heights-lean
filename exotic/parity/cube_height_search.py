@@ -31,16 +31,18 @@ def cube_root_floor(n):
     return lo
 
 
-def height_interval(k, x):
+def height_interval(k, x, depth=4):
     t = x**3 / k
     a, b = t.numerator, t.denominator
-    for _ in range(4):
+    for _ in range(depth):
         a, b = a * (a - 8*b)**3, 64*b * (a + b)**3
         divisor = gcd(a, b)
         a, b = a // divisor, b // divisor
     bits = max(abs(a), abs(b)).bit_length()
     # |hhat - h(t)/6| < 1 on every positive sextic twist.
-    return (bits-1)*LOG2_LOW/1536 - Q(1, 256), bits*LOG2_HIGH/1536 + Q(1, 256)
+    dilate = 4**depth
+    return ((bits-1)*LOG2_LOW/(6*dilate) - Q(1, dilate),
+            bits*LOG2_HIGH/(6*dilate) + Q(1, dilate))
 
 
 def height_floor(k, floor):
