@@ -1,0 +1,3 @@
+referee independent orbits after sign screen: 4778
+orig_5_2.txt: 4749 orbits; in referee only 29; in file only 0
+fixed_5_2.txt: 4778 orbits; in referee only 0; in file only 0

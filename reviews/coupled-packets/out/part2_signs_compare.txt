@@ -1,0 +1,7 @@
+data tested 70300
+{'port rejects, direct accepts': 4538, 'port accepts, direct rejects': 0}
+  example (opp, eq, pos, nA, nC): (((0, 4),), ((0, 1),), [-1, -1, 8, -1, -1, -1], 1, 0)
+  example (opp, eq, pos, nA, nC): (((0, 4),), ((0, 1),), [-1, -1, -1, -1, -1, 8], 1, 0)
+  example (opp, eq, pos, nA, nC): (((0, 4),), ((0, 2),), [-1, -1, 8, -1, -1, -1], 1, 0)
+  example (opp, eq, pos, nA, nC): (((0, 4),), ((0, 2),), [-1, -1, -1, -1, -1, 8], 1, 0)
+  example (opp, eq, pos, nA, nC): (((0, 4),), ((0, 3),), [-1, -1, 8, -1, -1, -1], 1, 0)

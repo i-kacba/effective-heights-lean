@@ -1,0 +1,7 @@
+frame (1, 0) (1, 5): boards 294056, orbit keys 5352
+frame (1, 0) (2, 5): boards 443464, orbit keys 7877
+frame (1, 0) (0, 5): boards 18144, orbit keys 72
+frame (1, 0) (3, 5): boards 443464, orbit keys 7877
+frame (1, 0) (4, 5): boards 294056, orbit keys 5352
+frame (5, 0) (0, 1): boards 18144, orbit keys 72
+Delta=5: orbits before sign screen 13193, after 4778

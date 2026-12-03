@@ -1,0 +1,60 @@
+# Replay counts (referee). 'orig' = classical/coupled-packets/bounded.cpp at d6be1b9; 'fixed' = part2_bounded_fixed.cpp.
+## word bound 2, Delta 1-5
+orig:
+delta 1 words 2 nodes 114 terminals 0 orbits 0 seconds 6.5065e-05
+delta 2 words 2 nodes 34551 terminals 0 orbits 0 seconds 0.0197496
+delta 3 words 2 nodes 53038 terminals 18 orbits 6 seconds 0.044911
+delta 4 words 2 nodes 6417548 terminals 1221902 orbits 48245 seconds 17.5259
+delta 5 words 2 nodes 507520 terminals 20983 orbits 4749 seconds 0.86409
+fixed:
+delta 1 words 2 nodes 114 terminals 0 orbits 0 seconds 6.7333e-05
+delta 2 words 2 nodes 34551 terminals 0 orbits 0 seconds 0.0135381
+delta 3 words 2 nodes 53038 terminals 32 orbits 6 seconds 0.0311306
+delta 4 words 2 nodes 6417548 terminals 1387444 orbits 48247 seconds 15.1875
+delta 5 words 2 nodes 507520 terminals 23632 orbits 4778 seconds 0.688678
+local screen (primes 5 11 17 23 29 41 47 53 59 71) on orig:
+delta 1 counts 0 0 0 0 0 0 0 0 0 0 0
+delta 2 counts 0 0 0 0 0 0 0 0 0 0 0
+delta 3 counts 6 0 0 0 0 0 0 0 0 0 0
+delta 4 counts 48245 468 283 283 283 283 283 283 283 283 283
+delta 5 counts 4749 44 19 19 19 19 19 19 19 19 19
+## word bound 3, Delta 3
+orig:
+delta 3 words 3 nodes 10058966 terminals 2501896 orbits 88815 seconds 34.1313
+fixed:
+delta 3 words 3 nodes 10058966 terminals 3279228 orbits 88830 seconds 46.1824
+local on orig:
+delta 3 counts 88815 276 60 60 60 60 60 60 60 60 60
+## fixed, word bound 2, Delta 6-11 (enumeration, then local counts after each prime)
+delta 6 words 2 nodes 14709378 terminals 2311616 orbits 200720 seconds 40.2976
+delta 7 words 2 nodes 1935188 terminals 200260 orbits 36884 seconds 3.76388
+delta 8 words 2 nodes 132835158 terminals 38140336 orbits 2519329 seconds 494.846
+delta 9 words 2 nodes 5933555 terminals 595768 orbits 109893 seconds 12.3952
+delta 10 words 2 nodes 82336186 terminals 14848692 orbits 1965508 seconds 245.609
+delta 11 words 2 nodes 9320258 terminals 949880 orbits 182414 seconds 29.1324
+delta 10 counts 1965508 76959 65474 65438 65434 65434 65434 65434 65434 65434 65434
+delta 11 counts 182414 5994 4615 4607 4607 4607 4607 4607 4607 4607 4607
+delta 6 counts 200720 7853 6756 6753 6753 6753 6753 6753 6753 6753 6753
+delta 7 counts 36884 1234 965 965 965 965 965 965 965 965 965
+delta 8 counts 2519329 102411 89305 89243 89234 89234 89234 89234 89234 89234 89234
+delta 9 counts 109893 11252 10588 10583 10583 10583 10583 10583 10583 10583 10583
+orig Delta 8 local:
+delta 8 counts 2518100 102408 89304 89242 89233 89233 89233 89233 89233 89233 89233
+## real-log and Cayley on fixed Delta 6-7
+delta 6 counts 200720 7853 6756 6753 6753 6753 6753 6753 6753 6753 6753 log-rejected 6658 survive 95 [('monomial-double', 10), ('multiples', 3), ('two-chord', 11), ('undecided', 71)]
+delta 7 counts 36884 1234 965 965 965 965 965 965 965 965 965 log-rejected 952 survive 13 [('monomial-double', 1), ('two-chord', 1), ('undecided', 11)]
+## the extra Delta 8 local survivor
+delta 8 extra log-rejected 0 survive 0
+delta 8 counts end log-rejected 1 survive 0
+## torsion Delta 1: orig then fixed
+torsion 2 delta 1 nodes 42796 survivors 16
+torsion 2 delta 1 nodes 40225 survivors 17
+torsion 3 delta 1 nodes 1712065 survivors 0
+torsion 3 delta 1 nodes 1692347 survivors 0
+torsion 2 delta 1 nodes 42796 survivors 52
+torsion 2 delta 1 nodes 40225 survivors 52
+torsion 3 delta 1 nodes 1712065 survivors 0
+torsion 3 delta 1 nodes 1692347 survivors 0
+real-log on fixed torsion output:
+torsion 2 read 104 real log survivors 0
+torsion 3 read 0 real log survivors 0
