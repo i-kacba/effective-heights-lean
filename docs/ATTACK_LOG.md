@@ -387,6 +387,7 @@ Dead ends get one sentence and stay in the log.
 - Common finding of two independent lines for cubes at rank two (the exact sieve by pair determinant, and the per-class lattice search): every known scalar and residue constraint admits unbounded lattice configurations; the uniform theorem is reduced to an upper bound for one axial diameter `q` in terms of the lattice minimum, or to a structural exclusion that needs no such bound.
 - Dead end for the main line (`squares/covers/REPORT.md`, unrefereed): the division covers of one axis have points everywhere locally above the distinct chart and irregularity zero, so neither a local obstruction on the covers nor a map to a curve of positive genus can exclude the sector with one axis of rank two.
 - Programme A paused with `barrier/programme-a/PART4.md` (28 of 31 parallel configurations resolved; genus of the residual curve between 298 and 6,733), unrefereed.
+- Lean, rank one for cubes: all 422 remaining mask rows and the shifted-ordinate specialisation are kernel-checked; `rankOne_scalene_line` depends only on the deep height inputs and the torsion of Mordell curves.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).

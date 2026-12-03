@@ -116,7 +116,7 @@ theorem three_good_primes :
 
 /-- Mask soundness needed for this proof. A row is checked directly against the
 arithmetic predicate. An absent row makes no claim. -/
-def UnprovedMaskChecks (order : ℕ) (stages : Array PackedStage) : Prop :=
+def MaskChecks (order : ℕ) (stages : Array PackedStage) : Prop :=
   ∀ stage ∈ stages.toList, ∀ r b, stage.2[r]?.join = some b →
     directMaskRowMatches order stage r = true
 

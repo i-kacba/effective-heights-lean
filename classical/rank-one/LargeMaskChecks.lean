@@ -1,48 +1,80 @@
 import LargeMaskTwo19
 import LargeMaskTwo43
 import LargeMaskThree67
+import MaskStage2_0
+import MaskStage2_2
+import MaskStage2_3
+import MaskStage2_4
+import MaskStage2_5
+import MaskStage2_6
+import MaskStage3_0
+import MaskStage3_1
+import MaskStage3_2
+import MaskStage3_3
+import MaskStage3_4
+import MaskStage3_5
+import MaskStage3_6
+import MaskStage3_7
+import MaskStage3_8
+import MaskStage3_9
+import MaskStage3_10
+import MaskStage3_11
+
 namespace EffectiveHeights.RankOne.Sieve
 
+private theorem covers_stages {order : ℕ} {stages : Array PackedStage}
+    (checked : ∀ i : Fin stages.size, StageMaskChecked order stages[i.val]) :
+    MaskChecks order stages := by
+  intro s hs
+  obtain ⟨i,hi,he⟩ := List.mem_iff_getElem.mp hs
+  have hi' : i < stages.size := by simpa using hi
+  have h : stages[i] = s := by simpa using he
+  rw [← h]
+  exact checked ⟨i,hi'⟩
 
-theorem checked_stage_shapes :
-    twoAt19.1 = 19 ∧ twoAt19.2.size = 19 ∧ twoAt43.1 = 43 ∧
-    twoAt43.2.size = 43 ∧ threeAt67.1 = 67 ∧ threeAt67.2.size = 67 := by
-  decide +kernel
+private theorem two_stages : ∀ i : Fin 8, StageMaskChecked 2 (sieveStage 2 i.val) := by
+  intro i
+  fin_cases i
+  · exact maskStage2_0
+  · exact stageMaskChecked_of_rows (p := 19) (by decide +kernel) order_two_masks_at_19
+  · exact maskStage2_2
+  · exact maskStage2_3
+  · exact maskStage2_4
+  · exact maskStage2_5
+  · exact maskStage2_6
+  · exact stageMaskChecked_of_rows (p := 43) (by decide +kernel) order_two_masks_at_43
 
-private theorem covers_rows {order p : ℕ} {s : PackedStage} (hsize : s.2.size = p)
-    (hcheck : ∀ r : Fin p, directMaskRowMatches order s r.val = true)
-    {r b : ℕ} (hrow : s.2[r]?.join = some b) :
-    directMaskRowMatches order s r = true := by
-  apply hcheck ⟨r,?_⟩
-  by_contra! h
-  have hn : s.2[r]? = none := Array.getElem?_eq_none (by omega)
-  simp [hn] at hrow
+private theorem three_stages : ∀ i : Fin 13, StageMaskChecked 3 (sieveStage 3 i.val) := by
+  intro i
+  fin_cases i
+  · exact maskStage3_0
+  · exact maskStage3_1
+  · exact maskStage3_2
+  · exact maskStage3_3
+  · exact maskStage3_4
+  · exact maskStage3_5
+  · exact maskStage3_6
+  · exact maskStage3_7
+  · exact maskStage3_8
+  · exact maskStage3_9
+  · exact maskStage3_10
+  · exact maskStage3_11
+  · exact stageMaskChecked_of_rows (p := 67) (by decide +kernel) order_three_masks_at_67
 
-/-- Only rows at the stages outside the accepted direct-mask certificates
-still need their masks matched to the signed arithmetic test. -/
-def UnprovedRemainingMaskChecks : Prop :=
-  (∀ s ∈ packedTwo.toList, s ≠ twoAt19 → s ≠ twoAt43 →
-    ∀ r b, s.2[r]?.join = some b → directMaskRowMatches 2 s r = true) ∧
-  (∀ s ∈ packedThree.toList, s ≠ threeAt67 →
-    ∀ r b, s.2[r]?.join = some b → directMaskRowMatches 3 s r = true)
+theorem order_two_masks_proved : MaskChecks 2 packedTwo := by
+  apply covers_stages
+  intro i
+  simpa only [sieveStage,if_true,if_pos (show (2 : ℕ) = 2 from rfl),Array.getElem?_eq_getElem i.isLt,Option.getD_some] using
+    two_stages ⟨i.val,i.isLt⟩
 
-theorem mask_checks_of_remaining (rest : UnprovedRemainingMaskChecks) :
-    UnprovedMaskChecks 2 packedTwo ∧ UnprovedMaskChecks 3 packedThree := by
-  constructor
-  · intro s hs r b hr
-    by_cases h₁ : s = twoAt19
-    · subst s
-      exact covers_rows checked_stage_shapes.2.1 order_two_masks_at_19 hr
-    · by_cases h₂ : s = twoAt43
-      · subst s
-        exact covers_rows checked_stage_shapes.2.2.2.1 order_two_masks_at_43 hr
-      · exact rest.1 s hs h₁ h₂ r b hr
-  · intro s hs r b hr
-    by_cases hh : s = threeAt67
-    · subst s
-      exact covers_rows checked_stage_shapes.2.2.2.2.2 order_three_masks_at_67 hr
-    · exact rest.2 s hs hh r b hr
+theorem order_three_masks_proved : MaskChecks 3 packedThree := by
+  apply covers_stages
+  intro i
+  simpa only [sieveStage,if_neg (by decide : (3 : ℕ) ≠ 2),
+    Array.getElem?_eq_getElem i.isLt,Option.getD_some] using
+    three_stages ⟨i.val,i.isLt⟩
 
-#print axioms mask_checks_of_remaining
+#print axioms order_two_masks_proved
+#print axioms order_three_masks_proved
 
 end EffectiveHeights.RankOne.Sieve

@@ -30,7 +30,7 @@ theorem scaling_exists {order : ℕ} {q x y k : ℚ} (h : y^2=x^3+k) (hk : k≠0
   rw [ht] at hx' hy' hk'
   exact ⟨⟨s,hs,hx',hy',by rw [eval_coefficient]; exact hk',ht⟩⟩
 
-private theorem infinite_zsmul {k : ℚ} {P : PureMultiples.Point k} (h : InfiniteOrder P)
+theorem infinite_zsmul {k : ℚ} {P : PureMultiples.Point k} (h : InfiniteOrder P)
     {n : ℤ} (hn : n≠0) : InfiniteOrder (n • P) := by
   intro i hi hz
   cases n with

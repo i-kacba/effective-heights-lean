@@ -1,0 +1,20 @@
+import GroupedMaskData
+
+namespace EffectiveHeights.RankOne.Sieve
+
+set_option maxRecDepth 65536 in
+def buckets3_2 : List Bucket := mask_buckets% 3 2
+
+set_option Elab.async false
+
+set_option maxRecDepth 65536 in
+set_option maxHeartbeats 0 in
+theorem buckets3_2_indices : bucketIndicesBounded buckets3_2 (8*(38*26)) = true := by
+  decide +kernel
+
+set_option maxRecDepth 65536 in
+set_option maxHeartbeats 0 in
+theorem buckets3_2_bits : bucketBitsMatch buckets3_2 = true := by
+  decide +kernel
+
+end EffectiveHeights.RankOne.Sieve

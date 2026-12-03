@@ -1,6 +1,6 @@
 # Uniform exclusion of scalene cyclic packets
 
-The proof follows the repaired argument in *Referee report on cyclic Heron packets* from the same owner's earlier attack on semi-magic squares of cubes. The written result was refereed there. Lean checks the pure branch, the equal-index exclusion given the torsion alternatives, and the small shifted branch given those same alternatives. The classification also uses explicitly named premises for the large shifted sieve.
+The proof follows the repaired argument in *Referee report on cyclic Heron packets* from the same owner's earlier attack on semi-magic squares of cubes. The written result was refereed there. Lean checks the point and polynomial arithmetic for the pure, equal-index and shifted branches. The final section lists the hypotheses of the classification.
 
 ## Statement and arithmetic data
 
@@ -70,15 +70,23 @@ For the 60 normalized fractions in `small-ordinates-2.txt` and `small-ordinates-
 
 Each chunk declares its order and consecutive range in the 164-word sublist of `words.data` selected by index at most six. Equality of the certificate keys to the expected Cartesian list of nonzero offset patterns is checked by the kernel. Each identity and root test is evaluated in batches of at most eight certificates, then `checkChunk_batches` transfers those checks to the entire chunk. `SmallVerifiedRanges.lean` concatenates the ranges, so `smallShifted_proved` excludes every small shifted presentation from `OffsetFamily`.
 
-### 6. Connecting the large shifted sieve to rational points
+### 6. The large shifted sieve
 
-For a certified word of index at least seven, `normalized_key_mem` places the signed word and \(j_i\) in the exact ordered case list. `parameter_mem` places the numerator and denominator of \(q\) in the parameter list once the bound on \(\max(|\operatorname{num}q|,\operatorname{den}q)\) is supplied. The exclusions in that list follow from \(t\notin\{0,-1,8\}\). Lean supplies the parameter bound from the comparison and height cap using the rational height and exponential lemmas in `ParameterHeight.lean`.
+For a certified word of index at least seven, `normalized_key_mem` places the signed word and its offsets in the ordered case list. `parameter_mem` places the numerator and denominator of \(q\) in the parameter list once its height is bounded. The exclusions in that list are precisely the rational roots of \(t=0,-1,8\) in the two families. Lean obtains the box bounds from the height comparison and height cap using `ParameterHeight.lean`.
 
-At a stage prime \(p\) and denominator prime to \(p\), Fermat's theorem proves that the residue index used by the sieve represents \(q\) in \(\mathbb F_p\). Its polynomial coefficient \(\kappa\) specializes by the fraction operations in `ClearedReduction.lean`. Once the three ordinate residues are known on a row with three affine marks, `normalized_trace_allows` specializes the rational trace and proves that the row allows this case. Rows with a parameter pole, a singular model or an ordinate at infinity impose no exclusion. `direct_mask_bit` proves that the bit of a correctly checked saved mask equals the signed retention test. `large_two_by_sieve` and `large_three_by_sieve` show that the retained bit would survive every stage, contradicting the checked empty intersections.
+The normalized coefficient and the coordinates of the generator and torsion seed are polynomials in \(q\). `seed_residues` gives their residues by specializing the fraction operations in `ClearedReduction.lean`. A parameter pole or zero reduced coefficient keeps the entire row. On every other sieve row, \(p>3\) and the nonzero coefficient make the reduced Mordell model smooth. `normalized_rational_ordinate` interprets the rational formulas as point ordinates on the normalized model. It uses the regular multiplication recurrence to show that the normalized generator has infinite order, then applies the rational translations from §5. On the residue side, `reduceAdd_encodes` identifies the integer chord calculation with Mathlib point addition. `table_entry_ordinate` interprets the scans of multiples and torsion offsets, and `shiftedY_ordinate` uses negation and \([o]T=O\) for negative indices.
 
-`UnprovedShiftedOrdinateSpecialization` supplies exactly the residues of the three selected ordinates. It quantifies over each prime \(p>3\), each normalized rational presentation of order 2 or 3, and each row obtained by evaluating `ordinateTable` at a residue of \(q\). If all three selected entries are affine, the rational ordinate of each translated multiple admits an integer fraction whose denominator is prime to \(p\) and whose residue is the selected entry. A singular or pole row needs no point-congruence proof. The pinned Mathlib provides Weierstrass equation reduction and maps of points between fields, while the point-level good-reduction theorem needed for these rows is still an input. An affine chord induction uses `secant_affine_residues` and `tangent_affine_residues` for regular steps. For distinct affine lifts of a common regular residue, `secant_at_coincident_residues` rewrites the secant slope with the ordinate sum as denominator, giving the tangent specialization when that sum is a unit. The sieve can still pass through a vertical branch or an intermediate point at infinity, so this input remains.
+`AffineReduction.lean` handles finite sums of smooth affine residues, including coincident regular residues. When two affine lifts have opposite residues, the reciprocal slope has residue zero. Its value is expressed using the ordinate difference or the secant derivative as a unit denominator. The sum is then the identity or has coordinates \([X/Y:1:1/Y]\) reducing to \([0:1:0]\).
 
-`ClearedReduction.lean` imports only Mathlib. It proves specialization of cleared polynomial equalities of fractions with unit denominators, and preservation of the graph equations and specialization of the output coordinates for a regular secant or tangent, including the coincident regular residue chart. The same statements apply to \(Y^2=X^3-d^2X\) for the squares sieve. That sieve still needs reduction on the smooth subgroup at a singular prime, multiplication compatibility through the exceptional charts and infinity, and the local valuation and subgroup-order inputs in its own reduction interface.
+`InfinityReduction.lean` handles addition with an input reducing to infinity. In the infinity chart \(U=X/Y\), \(V=1/Y\), the short Weierstrass equation gives
+\[
+  V(1-a_4UV-a_6V^2)=U^3.
+\]
+The parenthesized factor has residue one. Substituting for \(V/U^3\) clears the powers of \(U\) in the mixed affine secant formula, so the sum with a smooth affine residue preserves that residue. Two infinity inputs can be regrouped using an affine anchor and reduced to an opposite-residue affine sum. The normalized generator supplies this anchor. These formulas prove specialization of the actual signed point word, including intermediate multiples at infinity. `shifted_ordinates_specialize` uses the result to identify the three selected ordinates, and `normalized_trace_allows` specializes the cleared packet trace. A selected ordinate at infinity keeps the case.
+
+The generic files `ClearedReduction.lean`, `AffineReduction.lean` and `InfinityReduction.lean` import only one another and Mathlib. The squares sieve can instantiate `affine_three_relation_specializes` with \(a_4=-d^2\), \(a_6=0\), and the three short-relation coefficients. For a marked point in the infinity chart, the squares sieve can compose `pointResidue_zsmul` and `pointResidue_add` with `infinityInputAddition_of_anchor`. Its `reduction.nonsingular` input still needs to produce the chart lifts and their smooth residues and check the extra local depth or valuation conditions. The point-law lemmas allow a singular reduced equation wherever the supplied residues are smooth. Using them for the squares singular branch still requires the chart normalization and smooth-subgroup membership conditions at that prime, and the identification and order of the finite subgroup used in that branch.
+
+For the mask checks, the kernel matches each column bucket to its exact signed mark and case indices. The 108 outstanding order-two rows and 314 outstanding order-three rows use the grouped checker. Together with the earlier checks at 19 and 43 for order two and 67 for order three, this covers every stored row. The checker groups the masks by ordinate in each column. The third ordinate satisfies a linear equation for each pair of first and second ordinates, with a separate case for a zero coefficient and unconditional retention for an ordinate at infinity. The indexed lookup is proved equal to the direct signed trace test. `direct_mask_bit` connects this check to the bit read by the sieve. The checked empty intersections then exclude every bounded shifted candidate. The replay compares an independent signed repeated-addition implementation against the direct and grouped tests for all bounded cases through index eight at 17 and 19, covering 770 order-two and 2,860 order-three cases at each residue. Kernel coverage uses the full case list.
 
 ### 7. Rational torsion on the rank-positive Mordell model
 
@@ -96,11 +104,19 @@ Scale the nonzero rational coefficient to an integer. At a good prime \(p>3\) wi
 
 A nonzero point of order two has \(y=0\), and there is at most one, since \(x^3=-k\) has at most one rational root. For a point of order three, \([2]P=-P\) gives \(x([2]P)=x\) with \(y\ne0\). The tangent formula gives \(x([2]P)=x(x^3-8k)/(4(x^3+k))\), whence \(x=0\) or \(x^3=-4k\). If \(x=0\), then \(y^2=k\). If \(x^3=-4k\), then \(y^2=-3k\) and \(s=y/(3x)\) gives \(x=12s^2\), \(k=-432s^6\). The latter curve has rank zero. Indeed it scales to \(E_{-432}\), which is the model \(v^2+v=u^3-7\) under \(x=4u, y=8v+4\). This is Cremona's curve 27a1, whose rank-zero entry is in the original data. If a point of order two and a flex of order three both exist, \(k\) is both a square and a cube, hence scales to \(E_1\), curve 36a1 of rank zero. The assumed nontorsion generator excludes both rank-zero cases. Since the torsion has order dividing six, the only possibilities left are trivial torsion, \(\{O,(e,0)\}\), or \(\{O,(0,m),(0,-m)\}\). This yields the input as stated. [Cremona's original computed tables, entries 27a1 and 36a1](https://github.com/JohnCremona/ecdata/blob/master/allcurves/allcurves.00000-09999)
 
+The pointwise input \(6T=O\) for each rational torsion point is enough for the order bound. It can be proved one cyclic subgroup at a time, using prime-to-\(p\) injectivity and primes \(p\) larger than the order of its generator. Mathlib's `Nat.forall_exists_prime_gt_and_modEq` in `NumberTheory/LSeries/PrimesInAP.lean` supplies the progressions above. The additive order lemmas in `GroupTheory/OrderOfElement.lean` give the conversion between a divisibility of the order and annihilation by scalar multiplication. Counting points at \(p\equiv2\bmod3\) only needs cubing to permute the field. The missing arithmetic-geometric input for this route is injectivity on the prime-to-\(p\) cyclic subgroup under good reduction. The pinned `EllipticCurve/Reduction.lean` supplies integral and minimal equations and the good-reduction criterion for the reduced equation. A proof along these lines needs a local parameter or formal group argument for prime-to-\(p\) injectivity. The point-law argument in §6 provides compatibility for the explicitly charted points and can be used for their group operations.
+
+Once \(6T=O\), the decomposition \(T=3T-2T\) into parts killed by two and by three works directly in the point group. The affine tangent lemma gives the two-torsion equation \(y=0\) and the three-torsion equation \(3x(x^3+4k)=0\). Mathlib defines \(\Psi_2^2,\Psi_3\) and the higher recurrences in `EllipticCurve/DivisionPolynomial/Basic.lean`. The explicit two- and three-torsion tests can instead be derived from its checked affine addition formulas. If both nonzero parts occur anywhere among the offsets, their sum gives an element of order six. Thus the remaining exclusions concern only the simultaneous order-two and order-three cases and the nonflex order-three case.
+
+Those exclusions can use the absence of a nontorsion rational point on \(E_1\) and \(E_{-432}\). On \(E_{-432}\), \(x\ne0\) at any rational affine point and
+\[
+  \left(\frac{36+y}{6x}\right)^3+\left(\frac{36-y}{6x}\right)^3=1.
+\]
+The available `fermatLastTheoremThree` over the integers gives the rational version by clearing denominators. One summand is zero, yielding the two flex points. A separate descent or an independently checked determination of the rational points is still needed for \(E_1\). These targeted results would prove `OffsetFamily` without formalizing the isomorphism class of the full Mordell torsion group. The small division-polynomial tests leave the pointwise order bound and the two rank-zero classes to justify. In particular, excluding selected small orders alone would leave the possibility of torsion of larger prime order.
+
 ## Outstanding statements
 
 - **Heights (D).** `RankOneDeepInputs` takes the ambient floor, cyclic height and polarization properties, and the sharp three-mark Gram inequalities. Its `naiveComparison` field is \(H(t)\le72\exp(6\hat h(G))\) for \(t=x(G)^3/k\) and a nontorsion rational \(G\). This is the \(t=4W\) consequence of \(\log H(W)\le6\hat h(G)+\log18\) from *Primitive denominators of cyclic Heron packets*, §3. Given the comparison, `ParameterHeight.lean` verifies the rational height calculations and the outward bound \(72\exp(6\cdot0.385382)<729\). The latter suffices for both boxes because \(2\cdot729<39^2\).
-- **Mask arithmetic (F).** The empty intersections and every saved packed ordinate table have been checked. The mask proofs at order two and 19 and 43, and at order three and 67, compare the saved masks directly with the signed ordinate test. `UnprovedRemainingMaskChecks` asks for that same equality on the other saved rows. At order two and 17 the existing full packed-evaluator check already gives equality to `recomputeMask`; correspondence of its packing with the direct signed mask would also discharge that stage. The remaining direct checks cover 108 saved rows at primes 17, 23, 29, 31, 37 and 41 in order two, and 314 saved rows at primes 17 through 61 in order three. The two masks at 67 are assembled from four pieces per residue, with each piece evaluating at most 1,905 cases.
-- **Point specialization (F, G).** `unprovedShiftedOrdinateSpecialization` is the single residual point-level input of §6. It is an ordinate congruence at the selected affine rows, with all denominator requirements stated in `SelectedOrdinatesSpecialize`.
 - **Torsion (F, G).** `unprovedMordellTorsionFamily` is precisely the three offset alternatives in §7. Lean uses them for equal-index and shifted presentations.
 
 ## Proposed common packet specification
@@ -155,8 +171,12 @@ The files below are standalone. Their dependencies are compiled to a local impor
 | `SieveCertificates.lean` | `audited_table_chunks`, `packed_two_batches`, `packed_three_batches`, `all_two_ordinate_rows`, `all_three_ordinate_rows`, `order_two_first_stage_masks`, `packedAfter_sound`, `packed_two_empty_at`, `packed_three_empty_at` | Lean-verified for the stored tables and retained-bit implication |
 | `LargeMask.lean` | `direct_mask_bit`, `allows_of_specialization`, finite case counts and prime checks | Lean-verified |
 | `LargeMaskTwo19.lean`, `LargeMaskTwo43.lean`, `LargeMaskThree67.lean` | `order_two_masks_at_19`, `order_two_masks_at_43`, `order_three_masks_at_67` | Lean-verified on three full stages |
-| `LargeMaskChecks.lean` | `mask_checks_of_remaining` | Lean-verified, with the remaining rows needed for full coverage |
-| `LargeReduction.lean` | `normalized_trace_allows`, `normalized_key_mem`, `parameter_mem`, `large_two_by_sieve`, `large_three_by_sieve` | Lean-verified modulo the indicated point specialization, mask correctness and box bound |
+| `AffineReduction.lean`, `InfinityReduction.lean` | `shortSmoothSpecializes`, `affineResidue_add`, `affineResidue_add_vertical`, `affine_add_infinity`, `infinityInputAddition_of_anchor`, `anchored_word_ordinate_specializes`, `affine_three_relation_specializes` | Lean-verified for their stated chart hypotheses |
+| `ShiftedSeeds.lean`, `ResidueAddition.lean`, `ResidueTable.lean`, `RationalWord.lean` | `seed_residues`, `reduceAdd_encodes`, `table_entry_ordinate`, `shiftedY_ordinate`, `normalized_rational_ordinate` | Lean-verified |
+| `GroupedMask.lean`, `GroupedMaskWindows.lean`, `TraceLookup.lean`, `MaskArrayLookup.lean`, `GroupedMaskData.lean` | `groupedMask_eq`, `checkWordWindow_eq`, `traceLookup_eq`, `groupedMaskIndexed_eq`, `checkGroupedRow_sound` | Lean-verified checker soundness |
+| `MaskBuckets*.lean`, `MaskStage*.lean`, `LargeMaskChecks.lean` | Column coverage and full stage checks | Kernel-checked arithmetic |
+| `LargeReduction.lean` | `shifted_ordinates_specialize`, `normalized_trace_allows`, `normalized_key_mem`, `parameter_mem`, `large_two_by_sieve`, `large_three_by_sieve` | Lean-verified, with the finite mask and parameter hypotheses in the sieve lemmas |
+| `LargeShifted.lean` | `largeShifted_proved` | Lean-verified for the stated height and torsion inputs |
 | `RankOne.lean` | `rankOne_scalene`, `rankOne_scalene_line` | Lean-verified modulo the precise inputs listed below |
 
 ## Axiom audit
@@ -166,8 +186,10 @@ The files below are standalone. Their dependencies are compiled to a local impor
 | `rankOne_scalene_line`, `rankOne_scalene`, `pureWords_proved`, `smallShifted_proved`, `covers_two`, `covers_three`, every small chunk's `checked` | `[propext, Classical.choice, Quot.sound]` |
 | `presentation_height_cap`, `rationalHeight_sq_le`, `packet_height_exp_cap`, `order_two_height_box`, `order_three_height_box` | `[propext, Classical.choice, Quot.sound]` |
 | `specialize_eq`, `secant_affine_residues`, `tangent_affine_residues`, `secant_at_coincident_residues`, `retains_of_specialization` | `[propext, Classical.choice, Quot.sound]` |
-| `normalized_trace_allows`, `parameter_mem`, `large_two_by_sieve`, `large_three_by_sieve` | `[propext, Classical.choice, Quot.sound]` |
-| `order_two_masks_at_19`, `order_two_masks_at_43`, `mask_checks_of_remaining`, `direct_mask_bit` | `[propext, Classical.choice, Quot.sound]` |
+| `affineResidue_add`, `affineResidue_add_vertical`, `infinityInputAddition_of_anchor`, `anchored_word_ordinate_specializes`, `affine_three_relation_specializes` | `[propext, Classical.choice, Quot.sound]` |
+| `reduceAdd_encodes`, `table_entry_ordinate`, `shiftedY_ordinate`, `normalized_rational_ordinate` | `[propext, Classical.choice, Quot.sound]` |
+| `shifted_ordinates_specialize`, `normalized_trace_allows`, `parameter_mem`, `large_two_by_sieve`, `large_three_by_sieve`, `largeShifted_proved` | `[propext, Classical.choice, Quot.sound]` |
+| `order_two_masks_at_19`, `order_two_masks_at_43`, `order_two_masks_proved`, `order_three_masks_proved`, `direct_mask_bit` | `[propext, Classical.choice, Quot.sound]` |
 | `order_three_masks_at_67`, `direct_mask_row_from_parts` | `[propext, Quot.sound]` |
 
 ## Certificate checking cost
@@ -216,7 +238,7 @@ The 39 chunk files cover words 0–163 for each torsion order. The indices are z
 | `SmallChunk3_161.lean` | 161–162 | 52 | 16.76 | 2,271,380 |
 | `SmallChunk3_163.lean` | 163–163 | 26 | 9.54 | 2,182,584 |
 
-Selected non-chunk checking costs are below. The largest measured resident size among these final files was 2,846,488 KiB (2.71 GiB) for `RankOneCore.lean`. The order-three mask check at 67 and the final classification were checked with `-j1`.
+These are selected non-chunk costs from the earlier standalone replay. The group-law and remaining mask costs for the current replay are reported separately below.
 
 | File | Seconds | Peak RSS (KiB) |
 |---|---:|---:|
@@ -243,6 +265,29 @@ Selected non-chunk checking costs are below. The largest measured resident size 
 | `LargeReduction.lean` | 17.51 | 2,560,528 |
 | `RankOne.lean` | 9.57 | 2,818,284 |
 
+The grouped replay checked the 108 outstanding order-two rows and 314 outstanding order-three rows. The 21 column files took 117.94 seconds in total and peaked at 2,464,320 KiB. The table gives measured stage costs, with elapsed time summed across each stage's files. The peak over the current mask files was 2,774,576 KiB (2.65 GiB) at order three and 59. Smaller row chunks had little effect on that outlier. The final classification used 2.44 GiB in the successful macOS check. The Linux check used 2.71 GiB. See [per-file measurements](REPORT.md#per-file-checking-costs).
+
+| Order | Prime | Stored rows | Lean files | Total seconds | Peak RSS (KiB) |
+|---:|---:|---:|---:|---:|---:|
+| 2 | 17 | 15 | 1 | 9.69 | 1,993,376 |
+| 2 | 23 | 21 | 1 | 12.77 | 2,043,392 |
+| 2 | 29 | 24 | 1 | 17.43 | 2,110,608 |
+| 2 | 31 | 24 | 1 | 11.69 | 1,980,448 |
+| 2 | 37 | 16 | 1 | 8.93 | 2,040,528 |
+| 2 | 41 | 8 | 13 | 42.50 | 2,452,236 |
+| 3 | 17 | 17 | 1 | 16.45 | 2,260,528 |
+| 3 | 19 | 19 | 1 | 16.32 | 2,261,008 |
+| 3 | 23 | 23 | 8 | 32.66 | 2,262,240 |
+| 3 | 29 | 29 | 10 | 45.77 | 2,345,568 |
+| 3 | 31 | 31 | 10 | 42.01 | 2,233,184 |
+| 3 | 37 | 37 | 12 | 50.93 | 2,231,760 |
+| 3 | 41 | 40 | 13 | 73.33 | 2,502,640 |
+| 3 | 43 | 42 | 13 | 57.55 | 2,273,152 |
+| 3 | 47 | 40 | 14 | 83.60 | 2,589,360 |
+| 3 | 53 | 22 | 16 | 45.43 | 2,671,968 |
+| 3 | 59 | 10 | 17 | 35.41 | 2,774,576 |
+| 3 | 61 | 4 | 18 | 24.60 | 2,187,792 |
+
 ## Replay
 
 From the repository root, regenerate or compare the arithmetic data with PARI/GP on the executable search path.
@@ -253,31 +298,24 @@ nice -n 19 python3 -B classical/rank-one/generate_small_kernel.py --check --lean
 nice -n 19 python3 -B classical/rank-one/generate_shifted.py --check
 ~~~
 
-Compile the standalone modules in dependency order. The following POSIX shell commands use a separate import directory and run one check at a time.
+Replay the grouped case buckets and their independent cross-check, then compile the standalone imports in order on Linux.
 
 ~~~sh
-set -e
-rank_one=classical/rank-one
-lean_cache=$(mktemp -d "$rank_one/.lean-check.XXXXXX")
-export LEAN_PATH="$PWD/$lean_cache${LEAN_PATH:+:$LEAN_PATH}"
-check() {
-  /usr/bin/time -f '%e s %M KiB' nice -n 19 ~/.elan/bin/lake env lean \
-    -o "$lean_cache/$1.olean" "$rank_one/$1.lean"
-}
-for module in RankOneWords RankOneCore RankOneOrbit HeightFloor ParameterHeight \
-  RankOneHeights PureWord123 PureMultiples PureFactors PurePacket \
-  SmallShifted SmallOrdinate SmallPoint SmallElimination; do
-  check "$module"
-done
-for file in "$rank_one"/SmallChunk*.lean; do
-  check "$(basename "$file" .lean)"
-done
-for module in SmallVerifiedRanges ClearedReduction SieveCertificates LargeMask \
-  LargeMaskTwo19 LargeMaskTwo43 LargeMaskThree67 LargeMaskChecks LargeReduction RankOne; do
-  check "$module"
-done
+nice -n 19 python3 -B classical/rank-one/generate_mask_buckets.py --check --lean-files
+python3 -B classical/rank-one/check_standalone.py --plan
+python3 -B classical/rank-one/check_standalone.py
 ~~~
+
+The standalone import order is fixed.
+
+1. `HeightFloor`, `PureWord123`, `RankOneWords`, `RankOneCore`, `ParameterHeight`, `RankOneHeights`, `RankOneOrbit`.
+2. `PureMultiples`, `PureFactors`, `PurePacket`, `SmallShifted`, `SmallOrdinate`, `SmallPoint`, `SmallElimination`. Then the `SmallChunk2_*` and `SmallChunk3_*` modules in numeric start-index order, followed by `SmallVerifiedRanges`.
+3. `SieveCertificates`, `ClearedReduction`, `LargeMask`, `AffineReduction`, `InfinityReduction`, `ShiftedSeeds`, `ResidueAddition`, `ResidueTable`, `RationalWord`, `LargeReduction`.
+4. `LargeMaskTwo19`, `LargeMaskTwo43`, `LargeMaskThree67`, `GroupedMask`, `TraceLookup`, `MaskArrayLookup`, `GroupedMaskData`. The order-two column and stage modules follow. Next come the order-three columns and stages, with `GroupedMaskWindows` before the first column window. Each column's data and windows precede its coverage lemma. Each stage's data and row chunks precede its coverage lemma.
+5. `LargeMaskChecks`, `LargeShifted`, `RankOne`.
+
+The `--plan` command expands this order to individual generated modules. The script keeps the standalone sources in this directory and the compiled imports under `.lean-check`. It runs one niced Lean process at a time and reports elapsed time and peak resident memory through `wait4`.
 
 ## Classification dependencies
 
-`rankOne_scalene_line` takes the sharp height bundle `RankOneDeepInputs` and `RankOneElementaryUnproved`. The height fields are `floor`, `cyclicHeight`, `cyclicPair`, `gram` and `naiveComparison`. The remaining fields are `unprovedMordellTorsionFamily`, `unprovedShiftedOrdinateSpecialization` and `unprovedLargeMaskChecks`. The arithmetic core uses the checked pure and small shifted certificates and the checked large-sieve implications. The classification is an implication for a primitive scalene line with nontorsion marks and cyclic span modulo torsion.
+`rankOne_scalene_line` takes `RankOneDeepInputs` and the named hypothesis `unprovedMordellTorsionFamily : MordellTorsionFamily`. The height fields are `floor`, `cyclicHeight`, `cyclicPair`, `gram` and `naiveComparison`. The torsion hypothesis is exactly \(\forall L\,P,\ \mathrm{OffsetFamily}\ L\ P\), with the three alternatives in §7. The pure and shifted arithmetic, point specialization and all mask checks are theorems. For a primitive scalene line with nontorsion marks and cyclic span modulo torsion, these inputs give `Exceptional L`.

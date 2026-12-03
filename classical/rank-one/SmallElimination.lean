@@ -33,7 +33,7 @@ theorem certified_small_word {w : Word} (h : w ∈ certifiedWords) (hi : wordInd
   rw [certifiedWords_agree] at h
   exact ⟨h,decide_eq_true hi⟩
 
-private theorem index_ne_zero {L : Line} (P : CyclicPresentation L) (i : Fin 3) :
+theorem index_ne_zero {L : Line} (P : CyclicPresentation L) (i : Fin 3) :
     P.word.entry i ≠ 0 := by
   rcases hw : P.word with ⟨a,b,c⟩
   have hn := P.normal

@@ -1,4 +1,5 @@
 import LargeMask
+import RationalWord
 import SmallElimination
 import Mathlib.FieldTheory.Finite.Basic
 
@@ -19,16 +20,6 @@ def normalizedY {order : ℕ} {L : Line} {P : CyclicPresentation L}
     (N : ShiftedNormalization order P) (i : Fin 3) : ℚ :=
   translate order N.q (xMultiple order N.q (P.word.entry i))
     (yMultiple order N.q (P.word.entry i)) (N.offsetIndex i)
-
-/-- The point-level statement left to establish. At a good prime where the
-table selects three affine ordinates, the rational ordinates have precisely
-those residues. Rows with a pole or a singular model are automatically kept. -/
-def UnprovedShiftedOrdinateSpecialization : Prop :=
-  ∀ (p : ℕ) [Fact p.Prime] (_ : 3 < p) (order : ℕ), (order=2 ∨ order=3) →
-    ∀ (L : Line) (P : CyclicPresentation L) (N : ShiftedNormalization order P)
-      (r kmod : ℤ) (ys : Array ℤ), HasResidue N.q (r : ZMod p) →
-      ordinateTable order p r = some (kmod,ys) →
-      SelectedOrdinatesSpecialize p (normalizedY N) (chosenOrdinates order p ys (normalizedKey N))
 
 private theorem coefficient_residue {p order : ℕ} [Fact p.Prime]
     {q : ℚ} {r kmod : ℤ} {ys : Array ℤ} (hq : HasResidue q (r : ZMod p))
@@ -57,16 +48,86 @@ private theorem coefficient_residue {p order : ℕ} [Fact p.Prime]
   rw [SmallShifted.eval_coefficient, hc]
   simpa [ZMod.intCast_mod,pow_succ] using (ht.times ht).times ((hu.times hu).times hu)
 
-theorem normalized_trace_allows (specializes : UnprovedShiftedOrdinateSpecialization)
+private theorem cast_good_of_row {p order : ℕ} [Fact p.Prime] {r kmod : ℤ}
+    {ys : Array ℤ} (htable : ordinateTable order p r = some (kmod,ys)) :
+    seedCoefficient order (r : ZMod p) = (kmod : ZMod p) ∧ (kmod : ZMod p) ≠ 0 := by
+  let t := (if order = 2 then r^3 else r*r-1) % (p : ℤ)
+  let k := (t*t*(t+1)^3) % (p : ℤ)
+  change (if k = 0 then none else some (k,_)) = some (kmod,ys) at htable
+  have ⟨hk,hmod⟩ : k ≠ 0 ∧ k = kmod := by
+    split at htable
+    · cases htable
+    · exact ⟨by assumption,(Prod.mk.inj (Option.some.inj htable)).1⟩
+  have hp : (0 : ℤ) < p := by exact_mod_cast (Fact.out : p.Prime).pos
+  subst kmod
+  constructor
+  · by_cases h : order = 2 <;>
+      simp [k,t,h,seedCoefficient,seedParameter,ZMod.intCast_mod,pow_two]
+  · intro hz
+    have hz' := Int.dvd_iff_emod_eq_zero.mp ((ZMod.intCast_zmod_eq_zero_iff_dvd _ _).mp hz)
+    exact hk (by simpa only [k,Int.emod_emod] using hz')
+
+theorem shifted_ordinates_specialize
     {p : ℕ} [Fact p.Prime] (hp : 3 < p) {order : ℕ} (ho : order=2 ∨ order=3)
     {L : Line} {P : CyclicPresentation L} (N : ShiftedNormalization order P)
+    (hw : P.word ∈ certifiedWords)
+    {r kmod : ℤ} {ys : Array ℤ} (hq : HasResidue N.q (r : ZMod p))
+    (hrow : ordinateTable order p r = some (kmod,ys)) :
+    SelectedOrdinatesSpecialize p (normalizedY N) (chosenOrdinates order p ys (normalizedKey N)) := by
+  obtain ⟨hk,hkn⟩ := cast_good_of_row hrow
+  have hn {n : ℤ} (h₀ : 0 < n) (hl : n < p) : (n : ZMod p) ≠ 0 := by
+    intro hz
+    have hz' := Int.dvd_iff_emod_eq_zero.mp ((ZMod.intCast_zmod_eq_zero_iff_dvd _ _).mp hz)
+    rw [Int.emod_eq_of_lt (by omega) hl] at hz'
+    omega
+  have hkq := (coefficient_residue hq hrow).rational_ne_zero hkn
+  have hc : seedCoefficient order N.q = (coefficient order).eval N.q := by
+    rw [SmallShifted.eval_coefficient]
+    by_cases h : order = 2 <;>
+      simp [seedCoefficient,seedParameter,parameterValue,h,pow_two]
+  let G := ShiftedSeeds.of_good ho (by norm_num : (2 : ℚ) ≠ 0) (by norm_num) (by rwa [hc])
+  let g := ShiftedSeeds.of_good (q := (r : ZMod p)) ho
+    (by simpa using hn (n := 2) (by omega) (by omega))
+    (by simpa using hn (n := 3) (by omega) (by omega)) (by rwa [hk])
+  obtain ⟨hκ,hG,hT⟩ := seed_residues hq G g
+  have h₀ : HasResidue (0 : ℚ) (0 : ZMod p) := by simpa using residue_int (ZMod p) 0
+  have hg : g.generator ≠ 0 := WeierstrassCurve.Affine.Point.some_ne_zero g.generatorSmooth
+  have h₂ : (2 : ZMod p) ≠ 0 := by simpa using hn (n := 2) (by omega) (by omega)
+  have hk' : seedCoefficient order (r : ZMod p) ≠ 0 := by rwa [hk]
+  intro _ i a hi
+  let v := shiftedY order p ys (P.word.entry i,N.offsetIndex i)
+  have hread : chosenOrdinates order p ys (normalizedKey N) i =
+      (if v = -1 then none else some v) := by
+    fin_cases i <;> rfl
+  rw [hread] at hi
+  have hv : v ≠ -1 := by
+    intro hz
+    simp [hz] at hi
+  have hval : v = a := by simpa [hv] using hi
+  have hindex : wordIndex P.word ≤ 34 :=
+    of_decide_eq_true (List.all_eq_true.mp word_certificate_stats.2.2.2.2.1 _ hw)
+  have hbound : (P.word.entry i).natAbs ≤ 34 := by
+    rcases (max_le_iff.mp hindex).imp_right max_le_iff.mp with ⟨h0,h1,h2⟩
+    fin_cases i <;> assumption
+  have hv' := shiftedY_ordinate ho g h₂ hk' hrow (SmallShifted.index_ne_zero P i) hbound
+    (N.offsetIndex_lt i) hv
+  change affineOrdinate (P.word.entry i • g.generator + N.offsetIndex i • g.torsion) =
+    some (v : ZMod p) at hv'
+  rw [hval] at hv'
+  exact anchored_word_ordinate_specializes h₀ hκ hG hg hT
+    (normalized_rational_ordinate ho N G i) hv'
+
+theorem normalized_trace_allows
+    {p : ℕ} [Fact p.Prime] (hp : 3 < p) {order : ℕ} (ho : order=2 ∨ order=3)
+    {L : Line} {P : CyclicPresentation L} (N : ShiftedNormalization order P)
+    (hw : P.word ∈ certifiedWords)
     (r : ℤ) (hq : HasResidue N.q (r : ZMod p)) :
     allows order p (ordinateTable order p r) (normalizedKey N) = true := by
   rcases htable : ordinateTable order p r with _ | ⟨k,ys⟩
   · rfl
   · obtain ⟨κ,hval,hden,hk⟩ := coefficient_residue hq htable
     exact allows_of_specialization order k ys _ κ (normalizedY N) hden hk
-      (specializes p hp order ho L P N r k ys hq htable) (by rw [hval]; exact N.trace)
+      (shifted_ordinates_specialize hp ho N hw hq htable) (by rw [hval]; exact N.trace)
 
 set_option maxRecDepth 8192 in
 theorem normalized_key_mem {order : ℕ} {L : Line} {P : CyclicPresentation L}
@@ -152,9 +213,10 @@ private theorem residue_of_num_den {p : ℕ} [Fact p.Prime] (q : ℚ) (hp : 2 �
     rw [← Int.cast_natCast (R := ZMod p), Int.toNat_of_nonneg hr, ZMod.intCast_mod]
     simp [Fraction.val,hi,div_eq_mul_inv]
 
-private theorem selected_bit (specializes : UnprovedShiftedOrdinateSpecialization)
+private theorem selected_bit
     {order : ℕ} (ho : order=2 ∨ order=3)
     {L : Line} {P : CyclicPresentation L} (N : ShiftedNormalization order P)
+    (hw : P.word ∈ certifiedWords)
     {stage : PackedStage} [Fact stage.1.Prime] (hp : 3 < stage.1)
     {i b : ℕ} (hkey : (cases order)[i]? = some (normalizedKey N))
     (hcheck : ∀ r b, stage.2[r]?.join = some b → directMaskRowMatches order stage r = true)
@@ -165,14 +227,14 @@ private theorem selected_bit (specializes : UnprovedShiftedOrdinateSpecializatio
   let r := ((N.q.num * ((N.q.den % stage.1 : ℕ) : ℤ) ^ (stage.1-2)) % (stage.1 : ℤ)).toNat
   have hrow : stage.2[r]?.join = some b := by simpa [selectedMask,hden,r] using hmask
   rw [direct_mask_bit hrow (hcheck r b hrow) hkey]
-  exact normalized_trace_allows specializes hp ho N (r : ℤ)
+  exact normalized_trace_allows hp ho N hw (r : ℤ)
     (by
       rw [Int.cast_natCast]
       exact residue_of_num_den N.q (by omega : 2 ≤ stage.1) hden)
 
 private theorem candidate_no_packed {order height count : ℕ} {stages : Array PackedStage}
-    (ho : order=2 ∨ order=3) (lift : UnprovedShiftedOrdinateSpecialization)
-    (maskChecks : UnprovedMaskChecks order stages)
+    (ho : order=2 ∨ order=3)
+    (maskChecks : MaskChecks order stages)
     (hprimes : stages.toList.all (fun s => decide (3 < s.1 ∧ s.1.Prime)) = true)
     (hcount : (cases order).length = count)
     (empty : ∀ q ∈ parameters order height, packedAfter stages count q = 0)
@@ -188,27 +250,28 @@ private theorem candidate_no_packed {order height count : ℕ} {stages : Array P
     intro stage hs b hb
     have ⟨hp,hprime⟩ := of_decide_eq_true (List.all_eq_true.mp hprimes _ hs)
     let : Fact stage.1.Prime := ⟨hprime⟩
-    exact selected_bit lift ho N hp hkey (maskChecks stage hs) hb
+    exact selected_bit ho N hw hp hkey (maskChecks stage hs) hb
   have hbit := packedAfter_sound hi' keep
   rw [empty _ hbox] at hbit
   simp at hbit
 
-theorem large_two_by_sieve (specializes : UnprovedShiftedOrdinateSpecialization)
-    (maskChecks : UnprovedMaskChecks 2 packedTwo)
+theorem large_two_by_sieve
+    (maskChecks : MaskChecks 2 packedTwo)
     {L : Line} {P : CyclicPresentation L} (N : ShiftedNormalization 2 P)
     (hw : P.word ∈ certifiedWords) (hi : 7 ≤ wordIndex P.word)
     (hbox : (N.q.num,N.q.den) ∈ parameters 2 8) : False :=
-  candidate_no_packed (Or.inl rfl) specializes maskChecks two_good_primes
+  candidate_no_packed (Or.inl rfl) maskChecks two_good_primes
     cases_two_count (fun _ => packed_two_empty_at) N hw hi hbox
 
-theorem large_three_by_sieve (specializes : UnprovedShiftedOrdinateSpecialization)
-    (maskChecks : UnprovedMaskChecks 3 packedThree)
+theorem large_three_by_sieve
+    (maskChecks : MaskChecks 3 packedThree)
     {L : Line} {P : CyclicPresentation L} (N : ShiftedNormalization 3 P)
     (hw : P.word ∈ certifiedWords) (hi : 7 ≤ wordIndex P.word)
     (hbox : (N.q.num,N.q.den) ∈ parameters 3 38) : False :=
-  candidate_no_packed (Or.inr rfl) specializes maskChecks three_good_primes
+  candidate_no_packed (Or.inr rfl) maskChecks three_good_primes
     cases_three_count (fun _ => packed_three_empty_at) N hw hi hbox
 
+#print axioms shifted_ordinates_specialize
 #print axioms normalized_trace_allows
 #print axioms normalized_key_mem
 #print axioms parameter_mem

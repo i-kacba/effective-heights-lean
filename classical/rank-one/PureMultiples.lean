@@ -131,12 +131,13 @@ private theorem scaled_secant {x y u v : ℚ} :
   rw [show y*v-y = y*(v-1) by ring, show x*u-x = x*(u-1) by ring]
   exact mul_div_mul_comm ..
 
-theorem multiple_coordinates {k x y : ℚ} (hk : k ≠ 0) (h : (curve k).Nonsingular x y)
-    (hG : InfiniteOrder (Point.some x y h)) (n : ℕ) :
+private theorem multiple_coordinates_of_regular {k x y : ℚ} (hk : k ≠ 0) (h : (curve k).Nonsingular x y)
+    (hx : x ≠ 0) (hy : y ≠ 0)
+    (hreg : InfiniteOrder (Point.some x y h) ∨ ∀ i, 0 < i → (ratios (x^3/k) i).1 ≠ 1)
+    (n : ℕ) :
     let t := x^3/k
     let R := ratios t n
     coordinates ((n+1) • Point.some x y h) = some (x*R.1,y*R.2) := by
-  have ⟨hx,hy⟩ := affine_nonzero h hG
   have hcurve : y^2 = x^3+k := by
     simpa [curve, equation_iff] using h.1
   have hsquare := scaled_square hx hk hcurve
@@ -174,9 +175,32 @@ theorem multiple_coordinates {k x y : ℚ} (hk : k ≠ 0) (h : (curve k).Nonsing
         rw [hP] at hr
         simp only [coordinates, Option.some.injEq, Prod.mk.injEq] at hr
         obtain ⟨rfl,rfl⟩ := hr
-        have hne := multiple_abscissa_ne (by omega : 2 ≤ m+1+1) hG hP
+        have hne : x ≠ x*R.1 := by
+          rcases hreg with hG | hr
+          · exact multiple_abscissa_ne (by omega : 2 ≤ m+1+1) hG hP
+          · intro he
+            apply hr (m+1) (by omega)
+            exact mul_left_cancel₀ hx (by simpa only [mul_one,R,t] using he.symm)
         rw [secant_coordinates hne h H, scaled_secant]
         simpa [ratios, G, R] using congrArg some (scale R.1 ((R.2-1)/(R.1-1)))
+
+theorem multiple_coordinates {k x y : ℚ} (hk : k ≠ 0) (h : (curve k).Nonsingular x y)
+    (hG : InfiniteOrder (Point.some x y h)) (n : ℕ) :
+    let t := x^3/k
+    let R := ratios t n
+    coordinates ((n+1) • Point.some x y h) = some (x*R.1,y*R.2) := by
+  obtain ⟨hx,hy⟩ := affine_nonzero h hG
+  exact multiple_coordinates_of_regular hk h hx hy (Or.inl hG) n
+
+theorem infiniteOrder_of_regular_ratios {k x y : ℚ} (hk : k ≠ 0)
+    (h : (curve k).Nonsingular x y) (hx : x ≠ 0) (hy : y ≠ 0)
+    (hr : ∀ i, 0 < i → (ratios (x^3/k) i).1 ≠ 1) :
+    InfiniteOrder (Point.some x y h) := by
+  intro n hn hz
+  have H := multiple_coordinates_of_regular hk h hx hy (Or.inr hr) (n-1)
+  dsimp only at H
+  rw [show n-1+1=n by omega,hz] at H
+  cases H
 
 theorem ratio_abscissa_ne_one {k x y : ℚ} (hk : k ≠ 0) (h : (curve k).Nonsingular x y)
     (hG : InfiniteOrder (Point.some x y h)) (n : ℕ) :
