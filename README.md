@@ -143,6 +143,11 @@ Target: in any such square both axial triples of marks are independent (marked r
 
 **What remains open for squares of squares.**
 
+The state of the open sector on one page (what is proved there, the explicit residual family of relation
+profiles, and for each known mechanism what it achieves and exactly why it does not close the sector):
+[`squares/OBSTRUCTION.md`](squares/OBSTRUCTION.md). It is a synthesis of the reports listed above and carries
+their evidence labels; several of those reports are not yet refereed.
+
 - Whether a 3×3 magic square of nine distinct squares exists. Nothing here decides it.
 - The sector with one axis of rank at most two and the other of rank three. Known there: the opposite
   common pole depth exceeds `0.23·log e` (refereed); the boards number `O_η(H^η)` for every `η > 0` (refereed);

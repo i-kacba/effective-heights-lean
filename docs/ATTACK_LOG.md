@@ -403,6 +403,7 @@ Dead ends get one sentence and stay in the log.
 - MILESTONE: second, slower referee pass on squares/THEOREM.md (independent rewrite of the whole proof): complete and correct; three one-line wording repairs applied. The theorem is now refereed twice inside the project.
 - Programme B, part 6 refereed (no clear defect): the rectangle exclusion (12a) holds on every real additive grid with distinct entries along rows and columns; no input from the earlier attack.
 - Squares, division covers refereed: local points at every completion and irregularity zero (negative results); orbifold fibrations over the line not excluded (open).
+- Squares, sector (2,3): the obstruction page (squares/OBSTRUCTION.md). First layer: three explicit profile curves; 14,663 bounded survivors; an infinite Pell tail (0,n,1) with local boards at every completion. Local sieves, scalar heights, division covers and ordinary Chabauty are shown not to close the sector; the exact sign test of the Gram formula, arguments coupling all places and rational-parameter Chabauty remain live.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
