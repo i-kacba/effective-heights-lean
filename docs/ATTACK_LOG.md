@@ -416,6 +416,7 @@ Dead ends get one sentence and stay in the log.
 - Cubes, rank two, third uniform report (unrefereed): a global charge from coherent rectangles gives h/mu < 31,000 on a named sector (charged mass at least h/10); one determinant-six record excluded over Q_5.
 - Cubes, rank two, uniform model refereed (no defect; scope repairs): the 1 - omega depth identity holds at places above p >= 5 (not at 2 or 3) and is a correct local ingredient, not a cross-axis identity; the feasible family stands and also passes the rectangle exclusion.
 - Squares, the profile (0,5,1) excluded at every height (unrefereed): Chabauty at 3 on a genus-five quotient of Jacobian rank four. The first Pell profile is gone; the next one, q = 29, has no quotient of positive genus below 209.
+- Squares, sector (2,3), part 3 (unrefereed): (0,q,1) excluded at every height for eight of the fourteen odd classes of q modulo 28; on exact relation curves the signed Gram equation forces all nine cells to be squares, so the remaining question is one of rational points.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
