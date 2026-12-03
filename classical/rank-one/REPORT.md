@@ -1,13 +1,12 @@
 # Rank-one standalone handoff
 
-`rankOne_scalene_line` takes `RankOneDeepInputs` and one fixed-curve fact, `MordellOneAbscissa`. The latter states that a rational affine point with both coordinates nonzero on \(y^2=x^3+1\) has \(x=2\). Cremona curve 36a1 has rank zero and torsion order six, which gives this fact from its six displayed rational points. It is an explicit Lean premise. [Dependencies](PROOF.md#classification-dependencies) · [Fixed-curve argument and references](TORSION.md)
+`rankOne_scalene_line` takes `RankOneDeepInputs` for a primitive scalene line with nontorsion marks and cyclic span modulo torsion. The fixed-curve result and all three torsion offset alternatives are Lean theorems. [Exact dependencies](PROOF.md#classification-dependencies)
 
-## Torsion verification
+## Fixed-curve verification
 
-- `MordellPrimeReduction.lean` preserves the order of the given cyclic subgroup at all sufficiently large primes. `MordellPrimeCount.lean` counts \(p+1\) points at primes \(p\equiv2\pmod3\). `MordellOrderArithmetic.lean` applies Mathlib's Dirichlet theorem, and `MordellTorsionOrder.lean` proves that every rational torsion point is killed by six. These are Lean-verified.
-- `MordellSmallOrders.lean` checks the affine equations for orders two and three. `MordellNonflexThree.lean` checks the exclusion of nonflex three-torsion using Mathlib's exponent-three Fermat theorem. `MordellTorsionFamily.lean` checks the three offset alternatives modulo `MordellOneAbscissa`.
-- `TORSION.md` gives the argument and the remaining work for a Lean proof of the fixed-curve fact. The two-isogeny descent there is a written route.
-- The new headline and every audited torsion declaration report `[propext, Classical.choice, Quot.sound]`. The focused replay reused the existing sieve imports. The heavy Mathlib imports exceeded the resident-memory target. The last two checks ran in a scope capped at 2,450 MiB of charged memory and the headline’s process RSS peaked at 2.75 GiB. [Measured costs](PROOF.md#rational-torsion-and-headline-replay)
+- `MordellOne.lean` reduces the rational abscissa statement to three integer cubes in arithmetic progression with nonzero middle term. `EisensteinCubeNorm.lean` proves the cube-norm factorization and `CubeProgressionDescent.lean` proves the integer statement by descent on the absolute value of the middle cube root. [Mathematical proof](TORSION.md#the-curve-of-coefficient-one)
+- `RankOne.lean` applies the resulting abscissa theorem to construct `mordellTorsionFamily_proved`. For the positive sixth-power class the classification uses only that the generator would be torsion. The negative class of coefficient −432 was already handled using Mathlib’s exponent-three Fermat theorem.
+- The focused replay reused the existing sieve imports. The new declarations and both headline audits report `[propext, Classical.choice, Quot.sound]`. The final headline peaked at 2.84 GiB RSS under a 2,450 MiB scope limit on charged memory. [Measured costs](PROOF.md#rational-torsion-and-headline-replay)
 
 From the repository root, with the pinned Mathlib cache available, replay the standalone files and print their dependency order with
 
@@ -16,11 +15,12 @@ python3 -B classical/rank-one/check_standalone.py --plan RankOne
 python3 -B classical/rank-one/check_standalone.py RankOne
 ```
 
-Existing files edited in this round:
+The new source files are `EisensteinCubeNorm.lean`, `CubeProgressionDescent.lean`, and `MordellOne.lean`. Existing files edited in this round are
 
-- `RankOne.lean` imports `MordellTorsionFamily`, takes `MordellOneAbscissa` in both headline declarations and constructs `MordellTorsionFamily` from `mordellTorsionFamily_of_one` before entering the elimination branches.
-- `PROOF.md` updates the equal-index explanation, §7, the outstanding statement list, the declaration index, the axiom audit, the checking costs, the replay order, and the final input table.
-- `REPORT.md` adds the torsion handoff and retains the earlier sieve measurements below.
+- `RankOne.lean` adds the `MordellOne` import, defines and audits `mordellTorsionFamily_proved`, and replaces the abscissa premise in both headline declarations with that theorem.
+- `PROOF.md` updates the equal-index explanation, §7, the outstanding statement list, the declaration index, axiom audit, checking costs, replay order, and classification dependencies.
+- `TORSION.md` replaces the fixed-curve premise and proposed two-isogeny route with the coordinate reduction and the completed descent.
+- `REPORT.md` updates the handoff above the earlier sieve verification.
 
 ## Earlier sieve verification
 

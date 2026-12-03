@@ -21,17 +21,27 @@ In the second case the point's ordinate gives a nonzero \(s=y/(3x)\) with \(k=-4
 \]
 and the rational form of Mathlib's `fermatLastTheoremThree` force \(Y=\pm36\) and \(X^3=1728\). The original rational point is then killed by three. The presentation's nontorsion generator rules out this coefficient class.
 
-If there is a nonzero \(U\) and a nonzero \(V\) among the offsets, \(k\) is both a cube and a square. Thus \(k=s^6\) with \(s\ne0\). The one remaining classical input is `MordellOneAbscissa`:
+If both a nonzero two-part and a nonzero three-part occur among the offsets, \(k\) is both a cube and a square. Thus \(k=s^6\) with \(s\ne0\). On the model of coefficient one, `mordell_one_abscissa` gives \(x=2\) for every affine rational point with \(xy\ne0\). Scaling back and applying the tangent formula shows that each such point doubles to an abscissa-zero point and is therefore killed by six. The zero-coordinate cases are killed by two or three directly. The offset argument only needs that the presentation's generator is torsion in this class. Uniqueness of the rational cube root and the two signs of a rational square root give exactly the three alternatives in `OffsetFamily`.
+
+## The curve of coefficient one
+
+On \(y^2=x^3+1\) with \(xy\ne0\), set
 \[
-  \forall x,y\in\mathbb Q,\qquad
-  y^2=x^3+1\ \land\ x\ne0\ \land\ y\ne0\quad\Longrightarrow\quad x=2.
+  X=\frac{x^3+4}{x^2},\qquad Y=\frac{y(x^3-8)}{x^3}.
 \]
-The data accompanying J. E. Cremona’s *Algorithms for Modular Elliptic Curves* (2nd ed., 1997) give rank zero and torsion order six for curve 36a1 with model \([0,0,0,0,1]\). The six points \(O,(-1,0),(0,\pm1),(2,\pm3)\) exhibit the whole group and imply the input. The Cremona and LMFDB records are external evidence for this fixed curve. [Cremona’s elliptic curve data, row 36a1](https://github.com/JohnCremona/ecdata/blob/master/allcurves/allcurves.00000-09999) · [LMFDB 36.a4](https://www.lmfdb.org/EllipticCurve/Q/36/a/4)
+The coordinate equations give \(Y^2=X^3-27\) and \(X\ne0\). The two rational numbers \((9+Y)/(3X)\) and \((9-Y)/(3X)\) have cubes summing to two. Clearing denominators puts their cubes at the ends of an integer arithmetic progression with nonzero middle term. Legendre's theorem makes them equal. Then \(Y=0\), so \(x^3=8\) and \(x=2\). The reduction checks the coordinate identities directly. [González-Jiménez, *Three cubes in arithmetic progression over quadratic fields*, §1 for Legendre and §2 for the parametrization](https://arxiv.org/abs/0909.0227)
 
-On the scaled model of coefficient \(s^6\), the input and the tangent formula show that every rational affine point with both coordinates nonzero doubles to an abscissa-zero point and is therefore killed by six. The zero-coordinate cases are killed by two or three directly. This excludes simultaneous nonzero two- and three-parts in the presentation. Uniqueness of the rational cube root and the two signs of a rational square root give exactly the three alternatives in `OffsetFamily`.
+## Descent on the middle cube root
 
-## Formalizing the fixed-curve fact
+For \(a^3+b^3=2c^3\), both endpoints have the same parity. Put \(u=(a+b)/2\) and \(v=(a-b)/2\), giving \(u(u^2+3v^2)=c^3\). If \(c v\ne0\), choose a solution with least \(|c|\). Dividing out the common divisor of \(u,v\) and \(c\) gives \(\gcd(u,v)=1\). The primitive pair has opposite parity. If both were odd, the norm product would be four modulo eight, which is impossible for a cube.
 
-Mathlib 4.33.1 has division polynomials and the affine group law. Its `Reduction.lean` addresses integral and minimal models and good reduction. The order proof here specializes a single finite cyclic group and counts this particular reduced curve. The pinned library has no Nagell–Lutz theorem or rank computation for this curve. Nagell–Lutz would restrict torsion and the remaining abscissa assertion concerns all rational points.
+`eisenstein_cube_norm` checks Euler's cube calculation. For coprime \(u,v\) of opposite parity with \(3\nmid u\), if \(u^2+3v^2=w^3\), then
+\[
+  u=e(e^2-9f^2),\qquad v=3f(e^2-f^2),\qquad w=e^2+3f^2.
+\]
+In Mathlib's PID of Eisenstein integers, the two conjugate factors are coprime. A common prime would divide \(2\), \(\sqrt{-3}\), or both \(u\) and \(v\), all excluded by the hypotheses. A factor is a cube times a unit. Multiplying its cube root by a power of the third root of unity puts the root in \(\mathbb Z[\sqrt{-3}]\). The coordinate parity test excludes the units other than \(\pm1\), and the minus sign can be absorbed in the cube root. Expanding the cube gives the displayed equations.
 
-A two-isogeny descent can start with the shift `X = x + 1`, which gives `y² = X³ − 3X² + 3X`, with dual `v² = u³ + 6u² − 3u`. The possible dual abscissa squareclasses are `1`, `−1`, `3`, and `−3`. For `u = −z²` or `u = 3z²`, the respective cleared equations with `z = a/b` in lowest terms require `−a⁴ + 6a²b² + 3b⁴` or `3a⁴ + 6a²b² − b⁴` to be integral squares. The first is impossible modulo three if `3 ∤ a` and modulo nine otherwise. The second is impossible modulo three if `3 ∤ b` and modulo nine otherwise. To finish the descent, translate by the order-two point to choose the square abscissa class on each curve. On the first curve that gives a lift along the dual isogeny. Translating this lift by the dual curve’s order-two point preserves its image and makes the lift itself an image of the forward isogeny. The composition is duplication. Consequently each rational point is twice a rational point up to the rational two-torsion. Within `RankOneDeepInputs`, repeated halving would divide canonical height by four at each step and contradict the positive floor for any nontorsion point. A standalone `MordellTorsionFamily` proof also needs the descent to finish without those height inputs. These squareclass bounds, lifting formulas, and height arguments have written outlines only.
+- If \(3\nmid u\), coprimality gives \(u=t^3\), \(u^2+3v^2=w^3\) and \(c=tw\). The cube calculation gives three pairwise coprime factors \(e-3f,e,e+3f\) with product \(t^3\). Each is a cube. The resulting nonconstant progression has nonzero middle term \(e\), whose cube root has absolute value at most \(|e|<w\le |c|\).
+- If \(3\mid u\), the norm equation gives \(c=3d\) and \(u=9s\). Then \(s(v^2+27s^2)=d^3\), with coprime factors. Write \(s=t^3\), \(v^2+3(3t^3)^2=w^3\) and \(d=tw\). Apply the cube calculation to \(v,3t^3\). The three pairwise coprime factors \(f-e,f,f+e\) have product \((-t)^3\). This progression has middle root of absolute value at most \(|f|<w\le |c|\), again nonzero.
+
+In each case the smaller progression gives a smaller solution of the norm equation. `cube_arithmetic_progression` closes the descent by strong induction on \(|c|\).
