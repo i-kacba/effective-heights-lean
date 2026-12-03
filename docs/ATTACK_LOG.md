@@ -383,6 +383,8 @@ Dead ends get one sentence and stay in the log.
 - Coupled packets, part 3 (`classical/coupled-packets/PART3.md`, unrefereed): with no opposite marks as input the exact sieve decides `Δ = 6, 7` (word bound two) and torsion at `Δ ≤ 2`.
 - Dead end for the exact sieve as a route to the uniform rank-two theorem: without a bound on `q/μ` the pair determinant is unbounded (explicit lattice data with `Δ = 8N − 1` satisfy every scalar constraint known), so no finite run can finish; the missing piece is a ratio bound or a structural obstruction.
 - REFEREED (adversarial): the sub-power count in the sector (2,3) of magic squares of squares (`reviews/squares-sector23/REVIEW.md`): no defect. Emptiness of the sector remains the target.
+- The three rank-two classes 68, 181, 199 (`classical/rank2-classes/REPORT.md`, unrefereed): excluded for lattice coordinates up to 1,728 by an exact search; not decided at every height.
+- Common finding of two independent lines for cubes at rank two (the exact sieve by pair determinant, and the per-class lattice search): every known scalar and residue constraint admits unbounded lattice configurations; the uniform theorem is reduced to an upper bound for one axial diameter `q` in terms of the lattice minimum, or to a structural exclusion that needs no such bound.
 - Dead end (prior attack, recorded here): the Gram route alone gave no height cap at rank 2; what is
   missing is a certificate that a leading-order model on a 16-dimensional configuration space has no
   solution. Next attempt: an exact certificate, or additional inequalities (`classical/gram-cone/`).
