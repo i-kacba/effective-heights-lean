@@ -1,0 +1,6 @@
+PASS: nine cell marks on y^2 = x^3 + 16D with D = E2^2 - 4 S E3
+PASS: y_a y_b + y_a y_c + y_b y_c = -16D and y_a + y_b = -8 c^3 on all six transversals
+PASS: row abscissa law u^3 = R^3 (A+x)(A+y)/A and its coincidence criterion AB = xy
+PASS: A_i B_j / v_ij = T^2 c_ij^2 / s^10
+PASS: phase map I + J(x)I + I(x)J is invertible mod 3 (N nilpotent, N^2 != 0, N^3 = 0)
+PASS: 200 random distinct positive real grids, completion and inverse to 2.01e-58

@@ -1,0 +1,7 @@
+PASS: floor constant recomposed: 0.35308 <= 0.354 (D > 0); (log 2)/3 = 0.23105 (D < 0)
+PASS: K=14 with floor 0.354: a=0.63763, b=0.21925, 10a^2+11b^2=4.59450 < 14/3
+threshold with floor K_fg-0.354 : K >= 13.429
+threshold with floor K_fg-0.5216 (the prior report's PROVEN floor): K >= 14.060
+NOTE: K=14 needs the referee's 0.354; with 0.5216 the criterion first holds near K=14.06
+PASS: strict diagonal dominance for K > 5.5911, so K >= 6 suffices
+PASS: 1228480 distinct positive additive grids (shifts <= 30): 16192 with an equal-abscissa same-axis pair (98 with both a row and a column pair); always at most one per rows and one per columns, only in the smallest row/column, and a seven-cell selection with 10 axis and 11 transversal pairs exists

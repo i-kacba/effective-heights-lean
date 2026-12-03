@@ -1,0 +1,9 @@
+PASS record A (p=73): v(D)=6, all depths 1, no excess, no axis bonus -> I_9, K_fg = 1
+PASS record B (p=31): v(D)=6, single depth 1 at any chosen cell, excess 1 exactly on the two disjoint opposite pairs (6 same-axis pairs carry a positive bonus)
+PASS record C (p=13): unit D, depths 0, bonus 1 on same-row pairs only (transpose: columns)
+PASS rank-2 witness: all 45 entries reproduced by A + sum_c (G_cc - 1) B_c + axis C-records
+PASS rank-3 witness: all 45 entries reproduced
+PASS: nine distinct vectors up to sign in both witnesses; consecutive row differences give the unit vectors, so the span is Z^r and every nonzero combination has q >= 1 = K_fg
+rank-2: overlap cut violated at 6 cells [((0, 0), 399, 330, 336, 1, 934)]
+rank-3: overlap cut violated at 0 cells []
+sibling witness: the overlap word is identically zero at 9/9 cells (identity branch, excluded from the cut by hypothesis)
