@@ -92,7 +92,9 @@ the exact statements, conditions and files.
   Cilleruelo and Granville (2006); what is given here is an independent proof from the height inequalities,
   with a quantitative bound. In terms of the two steps of the square: both have squarefree part a
   congruent number whose curve has rank at least two (Heard), and one of them rank at least three, hence
-  squarefree part at least 1254 (refereed here; no earlier statement of this half was found). This does not decide whether a magic square of squares
+  squarefree part at least 1254 (refereed here in one pass; no earlier statement of the rank-three half for the
+  steps of a square was found, while the fact that 1254 is the least squarefree `n` whose curve has rank three is in
+  the literature: Bremner, Silverman and Tzanakis quote it from the tables of Wada and Taira). This does not decide whether a magic square of squares
   exists: a board with one axis of rank two and the other of rank three, or with both of rank three, is not
   excluded. Proof: [`squares/THEOREM.md`](squares/THEOREM.md);
   reviews: [first](reviews/squares-theorem/REVIEW.md), [second, slower pass](reviews/squares-theorem-second/REVIEW.md).
