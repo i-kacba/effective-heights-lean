@@ -94,6 +94,9 @@ the exact statements, conditions and files.
   exists: a board with one axis of rank two and the other of rank three, or with both of rank three, is not
   excluded. Proof: [`squares/THEOREM.md`](squares/THEOREM.md);
   reviews: [first](reviews/squares-theorem/REVIEW.md), [second, slower pass](reviews/squares-theorem-second/REVIEW.md).
+  A draft preprint written from these reports, *The Marked Ranks of Magic Squares of Squares*, is in
+  [`papers/marked-ranks/`](papers/marked-ranks/main.pdf): a draft, not posted anywhere; its text has not yet been
+  read by a referee.
 - **Not achieved.** No explicit height bound for all squares of cubes of rank 2 or 3. In ranks 4–6 only
   counting and sector statements. The exceptional sectors of Programme B are open for nine distinct entries.
   For magic squares of squares the sector with exactly one axis of rank two is open.
@@ -594,6 +597,7 @@ verdict per claim. In short:
 | `squares/` | Second test case |
 | `exotic/` | Unconventional approaches; each subfolder reports concrete, checkable statements |
 | `reviews/` | Independent referee reports |
+| `papers/` | Preprints written from the results (`marked-ranks/`: the rank theorem for magic squares of squares; draft) |
 | `docs/ATTACK_LOG.md` | Chronological log, including dead ends |
 
 Each track folder has a `REPORT.md` and the scripts that reproduce its computations.
