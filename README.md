@@ -99,8 +99,11 @@ the exact statements, conditions and files.
   excluded. Proof: [`squares/THEOREM.md`](squares/THEOREM.md);
   reviews: [first](reviews/squares-theorem/REVIEW.md), [second, slower pass](reviews/squares-theorem-second/REVIEW.md).
   A draft preprint written from these reports, *The Marked Ranks of Magic Squares of Squares*, is in
-  [`papers/marked-ranks/`](papers/marked-ranks/main.pdf): a draft, not posted anywhere; its text has not yet been
-  read by a referee.
+  [`papers/marked-ranks/`](papers/marked-ranks/main.pdf) (33 pages; tag `ranks-preprint-draft-1`): a draft, not posted
+  anywhere. Its text had two readings by an AI referee of a model family other than its author's
+  ([first](reviews/ranks-paper/REPORT.md), [second](reviews/ranks-paper/SECOND-READ.md)) and a
+  [citation audit](literature/PREPRINT-CITATION-AUDIT.md); the corrections of all three are applied, the last five
+  without a further reading. Nothing in it has been refereed by a human.
 - **Not achieved.** No explicit height bound for all squares of cubes of rank 2 or 3. In ranks 4–6 only
   counting and sector statements. The exceptional sectors of Programme B are open for nine distinct entries.
   For magic squares of squares the sector with exactly one axis of rank two is open.

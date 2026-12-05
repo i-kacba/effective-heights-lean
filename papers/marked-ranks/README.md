@@ -3,8 +3,8 @@
 Preprint by Kacper Bąk (version of 5 December 2026). Source: `main.tex`; compiled: `main.pdf` (33 pages).
 This is a draft: it has not been posted anywhere. The state of the repository corresponding to this version is
 tagged `ranks-preprint-draft-1`. The text was written from the reports and referee reports as they are at commit
-`e2048a5d2c2c2d3e58ccafe228f57f439cce897a`, and then corrected after a referee reading and a citation audit (see
-"Status").
+`e2048a5d2c2c2d3e58ccafe228f57f439cce897a`, and then corrected after two referee readings and a citation audit
+(see "Status").
 
 ## What the paper is
 
@@ -30,9 +30,9 @@ every smaller class has rank at most two.
 
 Heights are canonical heights in Silverman's normalisation (`ĥ ~ ½·h(x)`), with the pairing normalised by
 `⟨P, P⟩ = ĥ(P)`. The key step is an exact identity which couples the two curves (Proposition 5.2): at every odd
-prime `p`, the absolute difference between the pole depths of `P_i + P_i'` and `P_i − P_i'` is twice the common
-pole depth of the opposite triple `Q_j`. The corresponding summand `A_p` in the decomposition of `2⟨P_i, P_i'⟩`
-satisfies `|A_p| = min_j δ_p(Q_j)·log p`.
+prime `p`, the absolute difference between the pole depths of `P_i + P_i'` and `P_i − P_i'` is twice the minimum
+of the three pole depths on the other curve, those of the `Q_j`. The corresponding summand `A_p` in the
+decomposition of `2⟨P_i, P_i'⟩` satisfies `|A_p| = min_j δ_p(Q_j)·log p`.
 
 The paper does not decide whether a magic square of nine distinct squares exists. The rank patterns (2,3), (3,2)
 and (3,3) remain.
@@ -55,9 +55,17 @@ independent AI systems of a different model family; nothing in it has been refer
   corrections, all of which are applied. Two of the errors were mathematical slips: in Lemma 2.1 (the nine values
   of a magic square need not be distinct, so "each occurring in exactly one cell" was wrong) and in the proof of
   Lemma 8.3 (a strict inequality that is only non-strict). Neither affected a later step.
+- The same referee system read the corrected text a second time (`reviews/ranks-paper/SECOND-READ.md`). It found
+  all fifteen corrections applied, re-checked the four points of the review of the whole project and the exact
+  cutoff of Remark 10.8(ii), and listed five further minor corrections: one slip of coordinates in Section 3.1
+  (the parametrisation of the kernel of reduction was written in affine coordinates, which are not defined at the
+  origin) and four of wording. All five are applied. They were not followed by a further referee reading.
 - The citations were audited against the sources by a further AI system
   (`literature/PREPRINT-CITATION-AUDIT.md`): 77 items, 13 corrections. Twelve are applied; the thirteenth, the
-  missing tag, was met by creating the tag. The audit found the earlier statement on 1254 quoted above.
+  missing tag, was met by creating the tag. The audit found the earlier statement on 1254 quoted above. The
+  auditor then checked the applied corrections (last section of the same file): eleven were applied faithfully,
+  and for the twelfth, the citation of Robertson, the speaker of a quotation in Section 1.2 had to be named; this
+  is done.
 - Silverman's book (the source of the three external inputs E1 to E3) was not available to the AI systems which
   wrote and refereed the proofs; they quoted its statements as cited in the literature. The citation audit then
   checked these statements in the second edition of the book. Section 12 of the paper says so.
@@ -112,7 +120,7 @@ tectonic main.tex        # or: pdflatex main && bibtex main && pdflatex main && 
 | Theorem C (Section 10) | `squares/sector23/PART2.md`, Sections 2 and 3; `squares/THEOREM.md`, Sections 3 and 5 | the same two pairs of reports as for Theorems A and B |
 | Corollary 1.2, Proposition 11.1, Corollary 11.2 (Section 11) | `squares/classes/PART2.md`, Sections 1 and 2 | `reviews/squares-classes/REVIEW-PART2.md` (one pass); the bound 1254 is used again in `reviews/squares-classes/REVIEW-PART3.md`; the cutoff recomputed in `reviews/ranks-paper/REPORT.md` |
 | earlier forms of Theorem A (with a centre search and a sieve; not used) | `squares/effective/PART2.md`, `squares/effective/PART3.md` | `reviews/squares-22/`, `reviews/squares-effective/REVIEW.md` |
-| the text of the paper | `papers/marked-ranks/main.tex` | `reviews/ranks-paper/REPORT.md` (first reading: five errors and ten wording corrections, all applied) |
-| citations | `papers/marked-ranks/refs.bib` (each entry names the source against which it was checked) | `literature/PREPRINT-CITATION-AUDIT.md` (77 items, 13 corrections; twelve applied, the thirteenth met by creating the tag) |
+| the text of the paper | `papers/marked-ranks/main.tex` | `reviews/ranks-paper/REPORT.md` (first reading: five errors and ten wording corrections, all applied); `reviews/ranks-paper/SECOND-READ.md` (second reading of the corrected text: five further minor corrections, all applied and not read again) |
+| citations | `papers/marked-ranks/refs.bib` (each entry names the source against which it was checked) | `literature/PREPRINT-CITATION-AUDIT.md` (77 items, 13 corrections; twelve applied, the thirteenth met by creating the tag; its last section checks the applied corrections) |
 | literature and novelty | `literature/novelty-squares/REPORT.md`, `literature/novelty-squares/ADDENDUM.md`, `docs/prior-work-squares.md` | — |
 | Lean | `EffectiveHeights/SquaresRankTwo/` (audited library, Lean 4.36.0), `squares/lean/` (standalone assembly, Lean 4.33.1, not in the library), `docs/LEAN-STATE.md` | statements and axioms of the cited library declarations checked in `reviews/squares-theorem-second/REVIEW.md`, Section 5; no independent referee report covers the standalone assembly |

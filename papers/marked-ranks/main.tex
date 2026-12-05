@@ -57,7 +57,7 @@ the congruent number curve $y^2=x^3-D^2x$, and exchanging the two steps gives th
 $m+D$ on $y^2=x^3-S^2x$. We prove that these two triples cannot both be linearly dependent: at least one of the
 two subgroups which they generate has rank three. The proof couples the two curves through an exact identity: at
 every odd prime $p$, the absolute difference between the pole depths at $p$ of the sum and of the difference of
-two of the points on one curve is twice the common pole depth of the three points on the other curve. This
+two of the points on one curve is twice the minimum of the three pole depths on the other curve. This
 controls the local terms of the canonical height pairing. If both triples were dependent, this identity and
 elementary estimates for the heights would force a linear relation with coefficients at most $2$ in absolute
 value, which is excluded by a $2$-adic and a $3$-adic argument; no computer search is used. From the same inequalities we obtain a new proof, with a
@@ -107,7 +107,7 @@ Throughout this paper a \emph{magic square of squares} is a $3\times3$ magic squ
 distinct squares of integers. We do not decide whether one exists. We prove restrictions on the ranks of two
 subgroups of Mordell--Weil groups which such a square would define.
 
-\subsection{The two congruent number curves}
+\subsection{The two congruent number curves}\label{ssec:marks}
 For a non-zero integer $N$ let
 \[
 E_N:\quad y^2=x^3-N^2x .
@@ -133,10 +133,10 @@ nor linear independence. The abscissae of the marks on each curve are in arithme
 the double of a rational point (Lemma~\ref{lem:doubles}). Bremner \cite[p.~290]{Bremner1999} states the
 correspondence in the form: the existence of a magic square of squares is equivalent to the existence of three
 points in $2E(\Q)$, on a curve $E=E_c$, with abscissae in arithmetic progression; he attributes the observation to
-Robertson, who states it for one triple of doubles \cite[formulation~P3, p.~289]{Robertson1996}, and remarks that
-the condition ``seems to be a very restrictive condition, certainly when the rank of $E(\Q)$ is small''. The
-second triple is obtained by exchanging the two steps. The present paper makes one form of this remark precise, for the two curves
-together.
+Robertson, who states it for one triple of doubles \cite[formulation~P3, p.~289]{Robertson1996}. The second
+triple is obtained by exchanging the two steps. Bremner remarks that the condition ``seems to be a very
+restrictive condition, certainly when the rank of $E(\Q)$ is small'' \cite[p.~290]{Bremner1999}. The present
+paper makes one form of this remark precise, for the two curves together.
 
 \subsection{Results}\label{ssec:results}
 \begin{mainthm}\label{thm:A}
@@ -188,7 +188,7 @@ Let $D$ and $S$ be as in Theorem~\textup{\ref{thm:A}}, and put $n_D=\sqf(D)$, $n
 \]
 \end{corollary}
 
-The least squarefree $n\ge1$ with $\rank E_n(\Q)\ge2$ is $34$ \cite[Corollary~1.2]{Heard}. For rank three,
+The least positive squarefree $n$ with $\rank E_n(\Q)\ge2$ is $34$ \cite[Corollary~1.2]{Heard}. For rank three,
 Bremner, Silverman and Tzanakis state, citing tables of Wada and Taira, that $1254$ is the smallest positive
 squarefree $n$ for which $E_n$ has rank $3$ \cite[remark following Theorem~1.1]{BremnerSilvermanTzanakis}; that
 $E_{1254}$ has rank $3$ goes back to Wiman \cite{Wiman1945}. We use in addition a machine computation, whose
@@ -247,7 +247,7 @@ We found no earlier exclusion, outside the project from which this paper comes, 
 marked ranks are at most two (Theorem~\ref{thm:A}). Nor did we find an earlier statement of the determinant bound
 in Theorem~\ref{thm:B}, of Theorem~\ref{thm:C}, of the third inequality of Corollary~\ref{cor:classes}, or of its
 consequence that the step class of an axis of marked rank three of a magic square of squares is at least $1254$.
-That $1254$ is the least $n$ with $\rank E_n(\Q)=3$ is in the literature, as recalled in
+That $1254$ is the least positive squarefree $n$ with $\rank E_n(\Q)=3$ is in the literature, as recalled in
 Section~\ref{ssec:results}. Earlier reports of the same project had excluded the case in which both marked ranks
 are exactly two, by an argument which used a computer search and a sieve (Section~\ref{sec:provenance}). These
 are statements about the literature which was consulted, recorded in the reports
@@ -673,8 +673,9 @@ For \ref{E2} see \cite[Chapter~IV, \S\S1--3, and Proposition~VII.2.2]{Silverman}
 \cite[Proposition~VII.2.1]{Silverman}. Silverman states Proposition~VII.2.2 for a minimal Weierstrass equation, but
 its proof uses only that the coefficients are integral: the universal series $w(z)$ of
 \cite[Proposition~IV.1.1]{Silverman} then has coefficients in $R$; the proof of Proposition~VII.2.2 shows that
-it converges on $\fm$ and that the points $(z/w(z),-1/w(z))$, $z\in\fm$, are the points of $E^1(K)$; and $F$ is
-derived from the chord construction. The statement for an arbitrary Weierstrass equation with
+it converges on $\fm$ and that the points $(z:-1:w(z))$, $z\in\fm$, in projective coordinates $(x:y:1)$, are
+the points of $E^1(K)$; here $z=0$ gives $O=(0:1:0)$, and $z\ne0$ gives the affine point $(z/w(z),-1/w(z))$. And
+$F$ is derived from the chord construction. The statement for an arbitrary Weierstrass equation with
 coefficients in the ring of integers of a finite extension of $\Q_p$, minimal or not, is recorded by Pannekoek
 \cite[Section~2.1, formula~(2) and Proposition~4]{Pannekoek}. The ring $R$ is a complete discrete valuation ring
 whether or not $K/\Q_p$ is ramified, which is all that is needed.
@@ -1926,7 +1927,7 @@ $1254$. The other step class is at least $34$.
 \begin{proof}
 By Theorem~\ref{thm:A} one axis has marked rank three, so by the proof of Corollary~\ref{cor:classes} the curve of
 its step class has rank at least $3$, and Proposition~\ref{prop:ranktable} applies. The last statement is
-\cite[Corollary~1.2]{Heard}: the least squarefree $n$ with $\rank E_n(\Q)\ge2$ is $34$.
+\cite[Corollary~1.2]{Heard}: the least positive squarefree $n$ with $\rank E_n(\Q)\ge2$ is $34$.
 \end{proof}
 
 The number $1254$ cannot be improved by considerations of rank alone, since the curve $E_{1254}$ has rank $3$.
@@ -2016,6 +2017,18 @@ of the repository tag. A citation audit by a further AI system is in
 draft and 57 attributions in the text, and listed 13 corrections. Twelve of them are applied in this version;
 the thirteenth, that the tag named below did not yet exist, was met by creating the tag. The audit found the
 earlier statement on the number $1254$ which is recalled in Sections~\ref{ssec:results} and~\ref{sec:classes}.
+The referee system of the first reading then read the corrected text a second time
+(\repo{reviews/ranks-paper/SECOND-READ.md}). It found all fifteen corrections applied, checked again the four
+points raised by a review of the whole project (the scope of the claims when the two step classes coincide, the
+absence of any claim that Theorem~\ref{thm:A} is formally verified, the status of results refereed once, and the
+credit to Heard together with the form of the bound for the primitive generator), confirmed the exact cutoff of
+Remark~\ref{rem:1525}(ii) by a comparison of integers, and listed five further
+minor corrections: a slip of coordinates in Section~\ref{ssec:formal}, where the parametrisation of $E^1(K)$ had
+been written in affine coordinates which are not defined at $z=0$, and four corrections of wording. The auditor
+of the citations checked the applied corrections in the last section of
+\repo{literature/PREPRINT-CITATION-AUDIT.md}: eleven were applied faithfully, and for the twelfth, the citation of
+Robertson, it asked that the speaker of the quotation in Section~\ref{ssec:marks} be named. All these last
+corrections are applied in this version. They were not followed by a further referee reading.
 The text itself was written by a single AI system from the reports named above; while writing, that system
 re-derived the steps of the proofs and recomputed every constant of Sections~\ref{sec:gram}, \ref{sec:floor}
 and~\ref{sec:ranktwo} in exact arithmetic with a new script, \repo{papers/marked-ranks/constants.py}. That script
@@ -2032,7 +2045,10 @@ to the one which wrote this text; they quoted the statements \ref{E1}, \ref{E2} 
 in the literature (\cite{Pannekoek}, and a paper of Silverman, arXiv:2402.14771). The citation audit then checked
 them in the second edition of the book itself: Proposition~IV.1.1 (pp.~116--117), Chapter~IV, \S\S2--3,
 Propositions~VII.2.1 and~VII.2.2 (pp.~188--191), and Proposition~VIII.9.1 and Theorem~VIII.9.3(a)--(c)
-(pp.~247--249). The page numbers given here are those of the audit.
+(pp.~247--249). The page numbers given here are those of the audit; so are the locators
+\cite[Theorem~VIII.9.3(d) and Proposition~VIII.9.6]{Silverman} of Section~\ref{ssec:inputs} and the locator of
+Robertson's formulation in Section~\ref{ssec:marks}. The system which wrote this text could open neither source;
+the audit confirmed all of them at the sources a second time when it checked the applied corrections.
 
 Only parts of the proof of Theorem~\ref{thm:A} are formalised in a proof assistant, and Theorems~\ref{thm:B}
 and~\ref{thm:C} and the results of Section~\ref{sec:classes} are not formalised at all. There are two bodies of
