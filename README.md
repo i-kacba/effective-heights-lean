@@ -99,8 +99,8 @@ the exact statements, conditions and files.
   excluded. Proof: [`squares/THEOREM.md`](squares/THEOREM.md);
   reviews: [first](reviews/squares-theorem/REVIEW.md), [second, slower pass](reviews/squares-theorem-second/REVIEW.md).
   A draft preprint written from these reports, *The Marked Ranks of Magic Squares of Squares*, is in
-  [`papers/marked-ranks/`](papers/marked-ranks/main.pdf) (33 pages; tag `ranks-preprint-draft-1`): a draft, not posted
-  anywhere. Its text had two readings by an AI referee of a model family other than its author's
+  [`papers/marked-ranks/`](papers/marked-ranks/main.pdf) (33 pages; tag `ranks-preprint-aixiv-1`): prepared for
+  posting on aiXiv, not posted yet. Its text had two readings by an AI referee of a model family other than its author's
   ([first](reviews/ranks-paper/REPORT.md), [second](reviews/ranks-paper/SECOND-READ.md)) and a
   [citation audit](literature/PREPRINT-CITATION-AUDIT.md); the corrections of all three are applied, the last five
   without a further reading. Nothing in it has been refereed by a human.
@@ -604,7 +604,7 @@ verdict per claim. In short:
 | `squares/` | Second test case |
 | `exotic/` | Unconventional approaches; each subfolder reports concrete, checkable statements |
 | `reviews/` | Independent referee reports |
-| `papers/` | Preprints written from the results (`marked-ranks/`: the rank theorem for magic squares of squares; draft) |
+| `papers/` | Preprints written from the results (`marked-ranks/`: the rank theorem for magic squares of squares) |
 | `docs/ATTACK_LOG.md` | Chronological log, including dead ends |
 
 Each track folder has a `REPORT.md` and the scripts that reproduce its computations.

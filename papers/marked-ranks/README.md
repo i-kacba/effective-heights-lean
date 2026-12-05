@@ -1,8 +1,8 @@
 # The Marked Ranks of Magic Squares of Squares
 
 Preprint by Kacper Bąk (version of 5 December 2026). Source: `main.tex`; compiled: `main.pdf` (33 pages).
-This is a draft: it has not been posted anywhere. The state of the repository corresponding to this version is
-tagged `ranks-preprint-draft-1`. The text was written from the reports and referee reports as they are at commit
+This version is prepared for posting on aiXiv (https://aixiv.online) and has not been posted yet. The state of the
+repository corresponding to it is tagged `ranks-preprint-aixiv-1`. The text was written from the reports and referee reports as they are at commit
 `e2048a5d2c2c2d3e58ccafe228f57f439cce897a`, and then corrected after two referee readings and a citation audit
 (see "Status").
 
@@ -39,7 +39,7 @@ and (3,3) remain.
 
 ## Status
 
-**Preprint (draft). The mathematics was produced by AI systems under the author's direction and cross-checked by
+**Preprint. The mathematics was produced by AI systems under the author's direction and cross-checked by
 independent AI systems of a different model family; nothing in it has been refereed by a human.**
 
 - The proofs of Theorems A, B and C were each refereed twice by independent AI systems of a model family other than

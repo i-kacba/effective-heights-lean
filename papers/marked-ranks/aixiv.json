@@ -5,7 +5,7 @@
   "primary_category": "math.NT",
   "categories": [],
   "msc_class": "11G05 (Primary); 11D09, 11D25, 11G50, 14G05 (Secondary)",
-  "comments": "33 pages. Produced with AI systems and not refereed by a human; Section 12 says which checks exist for which statement. Source, scripts, referee reports and Lean files: https://github.com/i-kacba/effective-heights-lean, tag ranks-preprint-draft-1.",
+  "comments": "33 pages. Produced with AI systems and not refereed by a human; Section 12 says which checks exist for which statement. Source, scripts, referee reports and Lean files: https://github.com/i-kacba/effective-heights-lean, tag ranks-preprint-aixiv-1.",
   "license": "CC BY 4.0",
   "repo_url": "https://github.com/i-kacba/effective-heights-lean",
   "ai_contribution": "ai-authored",
