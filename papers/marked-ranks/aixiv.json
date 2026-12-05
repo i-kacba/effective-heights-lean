@@ -9,7 +9,7 @@
   "license": "CC BY 4.0",
   "repo_url": "https://github.com/i-kacba/effective-heights-lean",
   "ai_contribution": "ai-authored",
-  "ai_models": "Claude Fable 5.2, Claude Opus 5.5 (Anthropic); GPT-6.2 Sol, GPT-6.2 Astra (OpenAI); Lean 4 with Mathlib; PARI/GP, Python, FLINT (Arb), mpmath, SymPy",
+  "ai_models": "Claude Fable 5.2, Claude Opus 5.5 (Anthropic); GPT-6.2 Sol, GPT-6.2 Astra (OpenAI); Lean 4 with Mathlib and Tau Ceti; PARI/GP, FLINT, SymPy, mpmath",
   "ai_statement": "file:aixiv/ai-statement.md",
   "process_summary": "file:aixiv/process-summary.md",
   "prompts_harness": "file:aixiv/harness.md",
