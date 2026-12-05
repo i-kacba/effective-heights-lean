@@ -1,8 +1,11 @@
 # The Marked Ranks of Magic Squares of Squares
 
 Preprint by Kacper Bąk (version of 5 December 2026). Source: `main.tex`; compiled: `main.pdf` (33 pages).
-This version is prepared for posting on aiXiv (https://aixiv.online) and has not been posted yet. The state of the
-repository corresponding to it is tagged `ranks-preprint-aixiv-1`. The text was written from the reports and referee reports as they are at commit
+Posted as [aiXiv:2612.02222](https://aixiv.online/abs/2612.02222), version 1, received 2026-12-05 11:49:56 UTC.
+The state of the repository corresponding to this version is tagged `ranks-preprint-aixiv-1`. The PDF on aiXiv is
+`main.pdf` at that tag, and the source archive there (SHA-256
+`66c18004fedec7ff828f89e2a3e3f5455153ff7b5e693ff35872d8376b998d43`, the content hash of the aiXiv record) holds
+`main.tex` and `refs.bib` as they are at that tag. The text was written from the reports and referee reports as they are at commit
 `e2048a5d2c2c2d3e58ccafe228f57f439cce897a`, and then corrected after two referee readings and a citation audit
 (see "Status").
 
@@ -88,7 +91,7 @@ Section 12 of the paper ("Provenance and verification") says exactly which check
 | `main.tex`, `refs.bib` | source (class `amsart`, standard packages) |
 | `main.pdf` | compiled paper |
 | `constants.py` | recomputes every numerical constant of Sections 6, 9 and 10 of the paper (and the elementary facts of Lemmas 2.8 and 2.9) in exact arithmetic: comparisons of integers and of rational numbers, with rational enclosures of `log 2`, `log 1201` and `√3`. Python 3, standard library only. |
-| `aixiv.json`, `aixiv/` | metadata prepared for posting the paper on aiXiv (https://aixiv.online): category, licence, the AI-use declaration with the models used, and the process, harness, verification and negative-results notes. Nothing has been submitted. The abstract in `aixiv/abstract.txt` is the abstract of the paper with its macros expanded. |
+| `aixiv.json`, `aixiv/` | metadata for posting the paper on aiXiv (https://aixiv.online): category, licence, the AI-use declaration with the models used, and the process, harness, verification and negative-results notes shown next to the paper there. No agent sessions were attached (`aixiv/harness.md` says why). The abstract in `aixiv/abstract.txt` is the abstract of the paper with its macros expanded. |
 
 The assertions in `constants.py` check the stated values; they do not compare them with the typeset text.
 

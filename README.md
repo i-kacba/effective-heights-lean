@@ -98,9 +98,9 @@ the exact statements, conditions and files.
   exists: a board with one axis of rank two and the other of rank three, or with both of rank three, is not
   excluded. Proof: [`squares/THEOREM.md`](squares/THEOREM.md);
   reviews: [first](reviews/squares-theorem/REVIEW.md), [second, slower pass](reviews/squares-theorem-second/REVIEW.md).
-  A draft preprint written from these reports, *The Marked Ranks of Magic Squares of Squares*, is in
-  [`papers/marked-ranks/`](papers/marked-ranks/main.pdf) (33 pages; tag `ranks-preprint-aixiv-1`): prepared for
-  posting on aiXiv, not posted yet. Its text had two readings by an AI referee of a model family other than its author's
+  Written up as a preprint, *The Marked Ranks of Magic Squares of Squares*,
+  [aiXiv:2612.02222](https://aixiv.online/abs/2612.02222): [`papers/marked-ranks/`](papers/marked-ranks/main.pdf)
+  (33 pages; tag `ranks-preprint-aixiv-1`). Its text had two readings by an AI referee of a model family other than its author's
   ([first](reviews/ranks-paper/REPORT.md), [second](reviews/ranks-paper/SECOND-READ.md)) and a
   [citation audit](literature/PREPRINT-CITATION-AUDIT.md); the corrections of all three are applied, the last five
   without a further reading. Nothing in it has been refereed by a human.
