@@ -1,0 +1,17 @@
+squarefree n below 1254 762 Selmer upper bounds {0: 207, 1: 373, 2: 169, 3: 13}
+derivative intervals, rounded outwards to 1/100
+205 1119 1135 (units of 0.01)
+221 752 768 (units of 0.01)
+438 1629 1646 (units of 0.01)
+445 948 964 (units of 0.01)
+582 1932 1949 (units of 0.01)
+646 954 971 (units of 0.01)
+791 748 766 (units of 0.01)
+799 625 643 (units of 0.01)
+901 1121 1139 (units of 0.01)
+943 1434 1452 (units of 0.01)
+959 1190 1208 (units of 0.01)
+1158 2148 2165 (units of 0.01)
+1205 855 872 (units of 0.01)
+rank 2 at 34 and rank 3 at 1254; independent Kummer images modulo torsion
+all archived Selmer values through 1254 and all 13 derivative enclosures agree

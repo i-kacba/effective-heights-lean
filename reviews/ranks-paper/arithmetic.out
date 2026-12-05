@@ -1,0 +1,6 @@
+Gram margins 22269801/10000000000 109214991/5000000000 165617313/2000000000000 rank-two slack 16623/100000000
+opposite-axis shift and margin 1/200 7039161/1000000000
+opposite-axis shift and margin 109/10000 378776639/9000000000000
+B determinant 5/48; C rounded bounds and centre floors certified
+sign tests plus excluded short shapes, bound 4 survivors []
+sign tests plus excluded short shapes, bound 5 survivors [(0, 1, 5), (1, 2, 5), (1, 4, 5), (2, 3, 5), (2, 5, 5), (3, 4, 5), (4, 5, 5)]

@@ -1,0 +1,4 @@
+centre roots checked 65000 progressions 100463
+Bremner and the two Parker progressions included
+checks {'aligned secants and formal multiples': 378, 'cusp': 3798, 'dyadic parity': 500, 'labelled': 325, 'pairs': 125, 'real/finite pairing bound': 216}
+prime incidences by case {'a': 476, 'b1': 1119, 'b2': 109, 'b3': 157, 'c1': 1037, 'c2': 10, 'c3': 49, 'd': 342, 'dyadic': 325}
