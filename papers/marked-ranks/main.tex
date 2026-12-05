@@ -52,20 +52,24 @@
 
 \begin{abstract}
 A $3\times 3$ magic square of nine distinct integer squares, if one exists, has entries $m+iS+jD$ with
-$i,j\in\{-1,0,1\}$, and by an observation of Robertson it yields three rational points with abscissae $m-S$, $m$,
-$m+S$ on the congruent number curve $y^2=x^3-D^2x$ and three with abscissae $m-D$, $m$, $m+D$ on $y^2=x^3-S^2x$.
-We prove that these two triples cannot both be linearly dependent: at least one of the two subgroups which they
-generate has rank three. The proof couples the two curves through an exact identity: at every odd prime, the local
-term of the canonical height pairing of two of the points on one curve equals, in absolute value, the common pole
-depth of the three points on the other curve. Together with elementary estimates this forces a linear relation with
-coefficients at most $2$ in absolute value, which is excluded by a $2$-adic and a $3$-adic argument; no computer
-search is used. From the same inequalities we obtain a new proof, with a quantitative lower bound for a Gram
-determinant, that each of the two subgroups has rank at least two, a statement due to Heard; hence the pair of ranks is
-$(2,3)$, $(3,2)$ or $(3,3)$. Consequently both congruent number curves have Mordell--Weil rank at least two and one
-of them has rank at least three; by a machine computation of ranks, the squarefree part of $D$ or of $S$ is then at
-least $1254$. For a square in which one triple has rank two we bound the coefficients $c$ of its linear relation,
-$5\le\|c\|_\infty<0.652\log e+0.226$ where $e^2$ is the central entry of the primitive square, and we bound the
-Gram matrix of the other triple from below. Whether such a magic square exists remains open.
+$i,j\in\{-1,0,1\}$. Robertson's correspondence yields three rational points with abscissae $m-S$, $m$, $m+S$ on
+the congruent number curve $y^2=x^3-D^2x$, and exchanging the two steps gives three with abscissae $m-D$, $m$,
+$m+D$ on $y^2=x^3-S^2x$. We prove that these two triples cannot both be linearly dependent: at least one of the
+two subgroups which they generate has rank three. The proof couples the two curves through an exact identity: at
+every odd prime $p$, the absolute difference between the pole depths at $p$ of the sum and of the difference of
+two of the points on one curve is twice the common pole depth of the three points on the other curve. This
+controls the local terms of the canonical height pairing. If both triples were dependent, this identity and
+elementary estimates for the heights would force a linear relation with coefficients at most $2$ in absolute
+value, which is excluded by a $2$-adic and a $3$-adic argument; no computer search is used. From the same inequalities we obtain a new proof, with a
+quantitative lower bound for a Gram determinant, that each of the two subgroups has rank at least two, a statement
+due to Heard; hence the pair of ranks is $(2,3)$, $(3,2)$ or $(3,3)$. Consequently both congruent number curves
+have Mordell--Weil rank at least two and one of them has rank at least three. Bremner, Silverman and Tzanakis
+state, from tables of Wada and Taira, that $1254$ is the least positive squarefree $n$ for which
+$y^2=x^3-n^2x$ has rank three; with a separate machine check that every smaller class has rank at most two, it
+follows that the squarefree part of $D$ or of $S$ is at least $1254$. For a square in which one triple has rank
+two we bound the primitive generator $c$ of its group of relations, $5\le\|c\|_\infty<0.652\log e+0.226$ where
+$e^2$ is the central entry of the primitive square, and we bound the Gram matrix of the other triple from below.
+Whether such a magic square exists remains open.
 The results were obtained with AI systems and have not been refereed by a human; a section of the paper describes
 how they were produced and checked.
 \end{abstract}
@@ -86,9 +90,11 @@ m-D & m+S+D & m-S
 \end{equation}
 for unique $m,S,D$ (Lemma~\ref{lem:normal}); its nine entries are the numbers $m+iS+jD$ with
 $i,j\in\{-1,0,1\}$. It is an open problem whether there is a $3\times 3$ magic square whose nine entries are distinct
-perfect squares. According to Bremner \cite{Bremner1999} the problem seems first to have been raised by LaBar, and
-Gardner offered a prize for an example or a proof that there is none; see Boyer \cite{Boyer2005} for the history.
-One example with seven square entries is known. It was exhibited by Bremner \cite[p.~290]{Bremner1999} and is
+perfect squares. An early published formulation of this problem is due to LaBar (1984); see Boyer
+\cite{Boyer2005} for the history. According to Bremner \cite[p.~289]{Bremner1999}, Gardner offered \$100 for an
+example or a proof that there is none. Up to symmetry and scaling, one example with seven square entries and
+nine distinct entries is known \cite[p.~289]{Bremner2001}. It was exhibited by Bremner
+\cite[p.~290]{Bremner1999} and is
 \eqref{eq:lucas} with $(m,S,D)=(425^2,\,-41496,\,138600)$:
 \begin{equation}\label{eq:bremner}
 \begin{array}{ccc}
@@ -127,11 +133,12 @@ nor linear independence. The abscissae of the marks on each curve are in arithme
 the double of a rational point (Lemma~\ref{lem:doubles}). Bremner \cite[p.~290]{Bremner1999} states the
 correspondence in the form: the existence of a magic square of squares is equivalent to the existence of three
 points in $2E(\Q)$, on a curve $E=E_c$, with abscissae in arithmetic progression; he attributes the observation to
-Robertson \cite{Robertson1996}, and remarks that the condition ``seems to be a very restrictive condition, certainly
-when the rank of $E(\Q)$ is small''. The present paper makes one form of this remark precise, for the two curves
+Robertson, who states it for one triple of doubles \cite[formulation~P3, p.~289]{Robertson1996}, and remarks that
+the condition ``seems to be a very restrictive condition, certainly when the rank of $E(\Q)$ is small''. The
+second triple is obtained by exchanging the two steps. The present paper makes one form of this remark precise, for the two curves
 together.
 
-\subsection{Results}
+\subsection{Results}\label{ssec:results}
 \begin{mainthm}\label{thm:A}
 Let nine pairwise distinct squares of integers form a $3\times3$ magic square, written as $m+iS+jD$ with
 $i,j\in\{-1,0,1\}$ as in \eqref{eq:lucas}, and let $P_i\in E_D(\Q)$ and $Q_j\in E_S(\Q)$ be the points
@@ -171,7 +178,7 @@ $(2,3)$, $(3,2)$ and $(3,3)$.
 For a non-zero integer $N$ let $\sqf(N)$ denote the squarefree part of $|N|$, that is, the squarefree integer
 $n\ge1$ with $|N|=nk^2$ for an integer $k$. The curve $E_N$ is isomorphic over $\Q$ to $E_{\sqf(N)}$, and the
 marked subgroups are subgroups of the Mordell--Weil groups, so Theorems~\ref{thm:A} and~\ref{thm:B} have the
-following consequence. Its first part is due to Heard \cite[Corollary~1.2]{Heard}.
+following consequence. Its first two inequalities are due to Heard \cite[Corollary~1.2]{Heard}.
 
 \begin{corollary}[step classes]\label{cor:classes}
 Let $D$ and $S$ be as in Theorem~\textup{\ref{thm:A}}, and put $n_D=\sqf(D)$, $n_S=\sqf(S)$. Then
@@ -181,12 +188,15 @@ Let $D$ and $S$ be as in Theorem~\textup{\ref{thm:A}}, and put $n_D=\sqf(D)$, $n
 \]
 \end{corollary}
 
-The least squarefree $n$ with $\rank E_n(\Q)\ge2$ is $34$ \cite[Corollary~1.2]{Heard}. For rank three we rely on a
-machine computation, whose status differs from that of the theorems above and is described in
-Section~\ref{sec:classes}: every squarefree $n<1254$ has $\rank E_n(\Q)\le2$
-(Proposition~\ref{prop:ranktable}). Granting it, Corollary~\ref{cor:classes} shows that \emph{one of $n_D$, $n_S$ is
-at least $1254$} (Corollary~\ref{cor:1254}); the curve $E_{1254}$ has rank $3$ by a result of Wiman, as reported
-in \cite{DujellaJanfadaSalami}.
+The least squarefree $n\ge1$ with $\rank E_n(\Q)\ge2$ is $34$ \cite[Corollary~1.2]{Heard}. For rank three,
+Bremner, Silverman and Tzanakis state, citing tables of Wada and Taira, that $1254$ is the smallest positive
+squarefree $n$ for which $E_n$ has rank $3$ \cite[remark following Theorem~1.1]{BremnerSilvermanTzanakis}; that
+$E_{1254}$ has rank $3$ goes back to Wiman \cite{Wiman1945}. We use in addition a machine computation, whose
+status differs from that of the theorems above and is described in Section~\ref{sec:classes}: every squarefree
+$n$ with $1\le n<1254$ has $\rank E_n(\Q)\le2$ (Proposition~\ref{prop:ranktable}). Granting it,
+Corollary~\ref{cor:classes} shows that \emph{one of the two step classes $n_D$, $n_S$ of a magic square of squares
+is at least $1254$} (Corollary~\ref{cor:1254}). Thus the number $1254$ is not new; what is added here is its
+application to the steps of a magic square, and a separate check that every smaller class has rank at most two.
 
 Our last theorem concerns a magic square of squares in which one marked rank is two. By
 Corollary~\ref{cor:patterns} the other marked rank is then three. For a primitive square with $D,S>0$ put
@@ -224,32 +234,42 @@ exclude a marked rank equal to two.
 \emph{Ranks.} Cilleruelo and Granville \cite[Section~8]{CillerueloGranville} describe the same correspondence for
 $3\times3$ generalised arithmetic progressions of squares and write that by \cite{BremnerSilvermanTzanakis} the
 rank of the curve must then be at least $2$. The theorem of Bremner, Silverman and Tzanakis
-\cite{BremnerSilvermanTzanakis} concerns arithmetic progressions of \emph{integral} points in a subgroup of rank
-one; as Heard \cite{Heard} points out, it does not apply to the points of a magic square of squares, which are
-not integral on the model to which that theorem refers. Heard \cite[Theorem~1.1 and Corollary~1.2]{Heard} proves,
+\cite[Theorem~1.1]{BremnerSilvermanTzanakis} rules out non-trivial \emph{integral} arithmetic progressions in a
+subgroup of rank one on the squarefree model $E_n$. On that model the marks of a primitive magic square of
+squares have non-integral abscissae \cite[Remark~5.1]{Heard}, so the theorem does not apply to them.
+Heard \cite[Theorem~1.1 and Corollary~1.2]{Heard} proves,
 in a working paper of November 2026, that each of the two triples generates a subgroup of rank at least two, and
 hence that $\sqf(D)$ and $\sqf(S)$ are congruent numbers whose curves have rank at least two; his proof uses a
 primitive divisor theorem for elliptic divisibility sequences, and his Remark~5.4 says that he does not know how
 to extend the theorem to rank two. In Heard's theorem the two triples are treated separately.
 
-We are not aware of an earlier statement of Theorem~\ref{thm:A}, of any restriction which involves the ranks of both
-triples together, of the determinant bound in Theorem~\ref{thm:B}, of Theorem~\ref{thm:C}, or of the third
-inequality of Corollary~\ref{cor:classes} and the resulting bound $1254$. This is a statement about the literature
-which was consulted, recorded in the reports \repo{literature/novelty-squares/REPORT.md} and
-\repo{literature/novelty-squares/ADDENDUM.md} of the repository; it is not a claim of priority.
+We found no earlier exclusion, outside the project from which this paper comes, of the case in which both
+marked ranks are at most two (Theorem~\ref{thm:A}). Nor did we find an earlier statement of the determinant bound
+in Theorem~\ref{thm:B}, of Theorem~\ref{thm:C}, of the third inequality of Corollary~\ref{cor:classes}, or of its
+consequence that the step class of an axis of marked rank three of a magic square of squares is at least $1254$.
+That $1254$ is the least $n$ with $\rank E_n(\Q)=3$ is in the literature, as recalled in
+Section~\ref{ssec:results}. Earlier reports of the same project had excluded the case in which both marked ranks
+are exactly two, by an argument which used a computer search and a sieve (Section~\ref{sec:provenance}). These
+are statements about the literature which was consulted, recorded in the reports
+\repo{literature/novelty-squares/REPORT.md} and \repo{literature/novelty-squares/ADDENDUM.md} of the repository
+and in the citation audit \repo{literature/PREPRINT-CITATION-AUDIT.md}; they are not claims of priority.
 
 \emph{Short relations.} The proof of Theorem~\ref{thm:A} ends by excluding linear relations with small
 coefficients among three marks of one axis. One of the two exclusions needed, that no three such points $A,B,C$ satisfy
-$A+C=2B$ in any order (Lemma~\ref{lem:progression}), is contained in public research notes of the MagicNumbers
-project \cite{MagicNumbers}, with a $3$-adic proof of the same kind as the one we give; the same notes show that the three points are never collinear. The parity statement of
-Lemma~\ref{lem:parity} contains the latter as a special case.
+$A+C=2B$ in any order (Lemma~\ref{lem:progression}), is contained in a public research note of the MagicNumbers
+project of O.~Tiber \cite{MagicNumbers}, with a $3$-adic proof of the same kind as the one we give. Another note
+of that project shows that three such points are never collinear
+\cite[section ``Collinear triples'']{MagicNumbersCollinear}. The parity statement of Lemma~\ref{lem:parity}
+contains the latter as a special case.
 
 \emph{Geometry and searches.} Up to scaling, the magic squares of squares correspond to rational points of a
 surface in $\mathbb{P}^8$, whose coordinates are the nine roots. Bruin, Thomas and V\'arilly-Alvarado
-\cite{BruinThomasVarillyAlvarado} proved that this surface is algebraically quasi-hyperbolic, that is, that it
-contains only finitely many curves of geometric genus $0$ or $1$, and Auel and Singer \cite{AuelSinger} studied
-its geometry in detail; see also \cite{BakPicard}. Bremner
-\cite{Bremner1999,Bremner2001} studied squares with fewer square entries. We do not use these results. Nor do we use
+\cite[Theorem~1.5]{BruinThomasVarillyAlvarado} showed that this complex projective surface is algebraically
+quasi-hyperbolic, that is, that it contains only finitely many curves of geometric genus $0$ or $1$, and Auel
+and Singer \cite{AuelSinger} studied its geometry in detail; see also \cite{BakPicard}. Bremner exhibited the
+example \eqref{eq:bremner} and studied arrays of nine squares in which one of the eight line sums fails
+\cite{Bremner1999}; his sequel treats magic squares with fewer square entries, in particular those with six
+\cite{Bremner2001}. We do not use these results. Nor do we use
 any of the computer searches for magic squares of squares: the only lower bound for the central entry which enters
 our proofs is the elementary bound $e\ge65$ of Lemma~\ref{lem:centre}, where $e^2$ is the central entry of a
 primitive square. That bound is far weaker than what has been reported from searches and is not offered as a result.
@@ -306,15 +326,16 @@ formal groups at $2$ and at $3$.
 The theorems do not decide whether a magic square of squares exists. They leave the three rank patterns of
 Corollary~\ref{cor:patterns}. Theorem~\ref{thm:A} does not say which of the two axes has rank three. In the
 patterns $(2,3)$ and $(3,2)$ Theorem~\ref{thm:C} gives necessary conditions, but the upper bound for the relation
-in part~(i) grows with $\log e$, so the problem is not reduced to a finite list of relations. In the pattern $(3,3)$,
-which is the one to be expected for a square in general position, the methods of this paper say nothing beyond
-the inequalities \eqref{eq:four-intro}. The bound $1254$ is a lower bound for a squarefree part and does not assert
-that any such square exists.
+in part~(i) grows with $\log e$, so the problem is not reduced to a finite list of relations. For a square on
+which each of the two axial triples is independent, that is, for the pattern $(3,3)$, which is the one to be
+expected in general position, the methods of this paper give no further exclusion; the identities of
+Section~\ref{sec:pairing} and the inequalities \eqref{eq:four-intro} still hold. The bound $1254$ is a lower bound
+for a squarefree part and does not assert that any such square exists.
 
 \subsection{Status}
 The mathematics of this paper was produced by AI systems under the author's direction and checked by
-independent AI systems; it has not been refereed by a human, and the text of the paper itself has not yet been read
-by a referee. Section~\ref{sec:provenance} says precisely what was done by whom and which checks exist. The
+independent AI systems, one of which also read the text of the paper; it has not been refereed by a human.
+Section~\ref{sec:provenance} says precisely what was done by whom and which checks exist. The
 reader should treat the paper accordingly.
 
 \subsection{Organisation}
@@ -367,8 +388,10 @@ elliptic curve $E$ over $\Q$ given by a Weierstrass equation the limit \eqref{eq
 $P\in E(\Q)$; one has $\hh(P+Q)+\hh(P-Q)=2\hh(P)+2\hh(Q)$ and $\hh([n]P)=n^2\hh(P)$; and the pairing
 \eqref{eq:pairing} is symmetric and $\Z$-bilinear. Clearly $\hh\ge0$. Consequently $\hh$ vanishes on torsion
 points, $\hh(P+Q)-\hh(P-Q)=4\pair{P}{Q}$, and $\hh(\sum_ic_iP_i)=\sum_{i,i'}c_ic_{i'}\pair{P_i}{P_{i'}}$ for
-integers $c_i$. We do \emph{not} use that $\hh(P)=0$ only for torsion points, nor that $\hh$ is positive definite on
-$E(\Q)\otimes\R$: the cases needed are proved directly (Lemmas~\ref{lem:doubleheight} and~\ref{lem:definite}).
+integers $c_i$. We do \emph{not} use that $\hh(P)=0$ only for torsion points
+\cite[Theorem~VIII.9.3(d)]{Silverman}, nor that $\hh$ is positive definite on $E(\Q)\otimes\R$
+\cite[Proposition~VIII.9.6]{Silverman}: the cases needed are proved directly (Lemmas~\ref{lem:doubleheight}
+and~\ref{lem:definite}).
 \item\label{E2} \emph{The formal group of an integral Weierstrass equation}; see Section~\ref{ssec:formal}.
 \item\label{E3} \emph{Reduction at a prime of good reduction}; see Section~\ref{ssec:formal}.
 \end{enumerate}
@@ -383,8 +406,8 @@ their short proofs are included (Lemmas~\ref{lem:centre} and~\ref{lem:definite})
 \begin{lemma}[normal form]\label{lem:normal}
 Let $(a_{rc})_{1\le r,c\le3}$ be a magic square of real numbers with common line sum $\sigma$. Put $m=a_{22}$,
 $S=a_{11}-m$ and $D=a_{13}-m$. Then $\sigma=3m$ and the square is \eqref{eq:lucas}. In particular its nine entries
-are the numbers $m+iS+jD$, $i,j\in\{-1,0,1\}$, each occurring in exactly one cell. Conversely every array
-\eqref{eq:lucas} is magic.
+are the numbers $m+iS+jD$, $i,j\in\{-1,0,1\}$, with each ordered pair $(i,j)$ indexing exactly one cell.
+Conversely every array \eqref{eq:lucas} is magic.
 \end{lemma}
 
 \begin{proof}
@@ -590,9 +613,9 @@ $e\ge5^4=625$, a contradiction.
 \end{proof}
 
 The number $65$ has exactly the four representations $(63,16)$, $(60,25)$, $(56,33)$, $(52,39)$. The argument of
-the lemma is elementary and its conclusion is very weak compared with what computer searches have reported; an
-earlier form of it, with the conclusion that the central root is not prime, is recorded in the literature report
-\repo{literature/novelty-squares/ADDENDUM.md}. We need the lemma only to make the numerical comparisons of
+the lemma is elementary and its conclusion is very weak compared with what computer searches have reported. A
+weaker form of the argument, with the conclusion that the central root is composite, appears in a report of
+P.~H.~Li \cite[Property~8, p.~207]{Li2010}. We need the lemma only to make the numerical comparisons of
 Sections~\ref{sec:gram}, \ref{sec:floor} and~\ref{sec:ranktwo} valid for every board.
 
 \begin{lemma}[step bound]\label{lem:step}
@@ -646,11 +669,12 @@ $F(z_1,z_2)=z_1+z_2+z_1z_2A(z_1,z_2)$ with $A\in R[[z_1,z_2]]$.
 homomorphism of groups from $E(K)$ to the group of points of the reduced curve over the residue field, and its
 kernel is $E^1(K)$.}
 \end{enumerate}
-For \ref{E2} see \cite[Chapter~IV, \S\S1--2, and Proposition~VII.2.2]{Silverman}, and for \ref{E3} see
+For \ref{E2} see \cite[Chapter~IV, \S\S1--3, and Proposition~VII.2.2]{Silverman}, and for \ref{E3} see
 \cite[Proposition~VII.2.1]{Silverman}. Silverman states Proposition~VII.2.2 for a minimal Weierstrass equation, but
-its proof uses only that the coefficients are integral: the series $w(z)\in R[[z]]$ of
-\cite[Proposition~IV.1.1]{Silverman} converges on $\fm$, the point $(z/w(z),-1/w(z))$ lies on the curve and in
-$E^1(K)$, and $F$ is derived from the chord construction. The statement for an arbitrary Weierstrass equation with
+its proof uses only that the coefficients are integral: the universal series $w(z)$ of
+\cite[Proposition~IV.1.1]{Silverman} then has coefficients in $R$; the proof of Proposition~VII.2.2 shows that
+it converges on $\fm$ and that the points $(z/w(z),-1/w(z))$, $z\in\fm$, are the points of $E^1(K)$; and $F$ is
+derived from the chord construction. The statement for an arbitrary Weierstrass equation with
 coefficients in the ring of integers of a finite extension of $\Q_p$, minimal or not, is recorded by Pannekoek
 \cite[Section~2.1, formula~(2) and Proposition~4]{Pannekoek}. The ring $R$ is a complete discrete valuation ring
 whether or not $K/\Q_p$ is ramified, which is all that is needed.
@@ -715,8 +739,9 @@ and call $X(P)$ the \emph{normalised abscissa} of $P$.
 For $R\in E_D(\Q)$ with $R\ne O$ put $\delta_p(R)=\tfrac12\bigl(-v_p(X(R))\bigr)^+$, and put $\delta_p(O)=\infty$.
 \end{definition}
 
-By \eqref{eq:xyz}, $\delta_p(R)>0$ if and only if $\iota(R)\in\cE^1(K)$, and then $\delta_p(R)=v(\tau(R))$ is the
-depth of $\iota(R)$ in the sense of Section~\ref{ssec:formal}. Note that
+We put $\tau(O)=0$. By \eqref{eq:xyz}, $\delta_p(R)>0$ if and only if $\iota(R)\in\cE^1(K)$, and then
+$\delta_p(R)=v(\tau(R))$ is the depth of $\iota(R)$ in the sense of Section~\ref{ssec:formal}; for $R=O$ both are
+infinite. For $R\ne O$,
 \begin{equation}\label{eq:depthlog}
 \tfrac12\log^+|X(R)|_p=\delta_p(R)\log p .
 \end{equation}
@@ -898,7 +923,7 @@ part~(1),
 By Lemma~\ref{lem:markheights},
 $\sum_ih_i\ge\tfrac12\log\frac{M_{-1}M_0M_1}{g_{-1}g_0g_1}=K_D+\tfrac12\log\frac{M_{-1}M_0M_1}{D}$, and
 $M_{-1}=m-S>D$, $M_0=m$, $M_1>m$ give $M_{-1}M_0M_1/D>m^2=e^4$. By Lemma~\ref{lem:contents}(3),
-$g_i^3\,g'_{-1}g'_0g'_1\le M_i(M_i^2-D^2)<M_i^3$, so $(M_i/g_i)^3>g'_{-1}g'_0g'_1=S\,e^{-2K_S}$ and
+$g_i^3\,g'_{-1}g'_0g'_1\le M_i(M_i^2-D^2)<M_i^3$, so $(M_i/g_i)^3>g'_{-1}g'_0g'_1=S\exp(-2K_S)$ and
 $h_i\ge\tfrac12\log(M_i/g_i)>\tfrac16(\log S-2K_S)$. Lemma~\ref{lem:step} gives $\log S\ge\tfrac32L$.
 \end{proof}
 
@@ -1073,10 +1098,13 @@ By Lemma~\ref{lem:decomposition}, Corollary~\ref{cor:finitemass} and Proposition
 \begin{remark}\label{rem:tests}
 No board is known, so the statements of this section cannot be tested on a board. Two full $D$-lines with
 distinct odd coprime middles, however, already define two marks $P$, $Q$ and, through the greatest common divisors
-$\gcd(m+jD,S)$, the quantities on the right-hand sides; the referee reports cited in Section~\ref{sec:provenance}
-tested Propositions~\ref{prop:oddprimes}, \ref{prop:two} and~\ref{prop:real} and Lemma~\ref{lem:decomposition}
-exactly on several hundred such configurations, among them the two full lines of difference $138600$ in
-Bremner's square \eqref{eq:bremner}.
+$\gcd(m+jD,S)$, the quantities on the right-hand sides. The referee reports cited in
+Section~\ref{sec:provenance} tested the valuation identities of Propositions~\ref{prop:oddprimes}
+and~\ref{prop:two} and the rational chord identities behind Proposition~\ref{prop:real} in exact arithmetic on
+several hundred such configurations, among them the two full lines of difference $138600$ in Bremner's square
+\eqref{eq:bremner}. The height formula of Lemma~\ref{lem:doubleheight} and the decomposition of
+Lemma~\ref{lem:decomposition} involve real numbers; these were compared with the canonical heights computed by
+PARI/GP to a finite precision.
 \end{remark}
 
 \section{The Gram test}\label{sec:gram}
@@ -1349,7 +1377,7 @@ $[\tfrac jn,\tfrac{j+1}n)$, and $b$ is the difference of the two indices. Then $
 \[
 c_0\alpha\le\alpha\,q(a,b)<\frac{\alpha^2}{n^2}+(\alpha\gamma-\beta^2)b^2 .
 \]
-If $\alpha\gamma-\beta^2\le0$, the right-hand side is less than $\alpha^2/n^2$, which is less than $c_0\alpha$ for
+If $\alpha\gamma-\beta^2\le0$, the right-hand side is at most $\alpha^2/n^2$, which is less than $c_0\alpha$ for
 large $n$; a contradiction.
 \end{proof}
 
@@ -1423,8 +1451,9 @@ Let a board have roots with greatest common divisor $k$, and let the primitive b
 it by dividing the roots by $k$ and reflecting as in Lemma~\textup{\ref{lem:positive}(3)}.
 \begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2.5em]
 \item The isomorphism $(x,y)\mapsto(x/k^2,y/k^3)$, $E_D\to E_{D/k^2}$, maps the marks to the marks, preserves
-canonical heights and pairings, and maps $\LD$ isomorphically onto the marked subgroup of the primitive board.
-Hence the ranks, the groups of relations and the Gram matrices coincide.
+canonical heights and pairings, and maps $\LD$ isomorphically onto the marked subgroup of the board obtained by
+dividing the roots by $k$. Hence the ranks coincide, and so do the groups of relations and the Gram matrices,
+in the same indexing of the marks, before any reflection.
 \item The reflection $S\mapsto-S$ exchanges $P_{-1}$ and $P_1$: the rank is unchanged, the Gram matrix is
 conjugated by a permutation matrix and the relations are reversed. Likewise for $D\mapsto-D$ and the $S$-axis.
 \item Changing the sign of an ordinate replaces a mark by its negative: the rank is unchanged, one coordinate of
@@ -1439,9 +1468,10 @@ rational $x$, so the limits \eqref{eq:hhat} agree, and pairings are differences 
 from Lemma~\ref{lem:positive}(3).
 \end{proof}
 
-Only $L=\log e$ depends on the scaling: for a board whose central root is $ke$ the Gram matrices are those of the
-primitive board, whose central root is $e$. The determinant bound of Theorem~\ref{thm:B} is stated with the
-primitive $e$; with $\log(ke)$ in place of $\log e$ it can fail.
+Of the quantities compared in the determinant bound of Theorem~\ref{thm:B}, only $L=\log e$ depends on the
+scaling: for a board whose central root is $ke$ the Gram matrices are, up to the reflections of (2), those of the
+primitive board, whose central root is $e$, and the determinants and eigenvalues which we use are the same. The
+bound is stated with the primitive $e$; with $\log(ke)$ in place of $\log e$ it can fail.
 
 \begin{proof}[Proof of Theorem~\textup{\ref{thm:B}}]
 By Lemma~\ref{lem:reductions} and by the symmetry between the two axes it suffices to prove the determinant bound
@@ -1822,7 +1852,8 @@ through $H/L<\tfrac{13}{12}$ and $\beta(e)<\tfrac{19}{125}$ in Step~3.
 (ii) Together, $5\le\|c\|_\infty<8H/(\sqrt3\log1201)$ forces
 $L>\tfrac{5\sqrt3}{8}\log1201-\tfrac12\log2=7.3295\ldots$, that is, $e\ge1525$: \emph{an axis of rank two needs
 $e\ge1525$}. In the same way a relation with an entry equal to zero needs
-$L>\tfrac{25}4\log1201-\tfrac12\log2=43.97\ldots$, that is, $e>1.2\cdot10^{19}$.
+$L>\tfrac{25}4\log1201-\tfrac12\log2=43.97\ldots$, that is, $e>1201^{25/4}/\sqrt2=1.249190861\ldots\cdot10^{19}$;
+in particular $e>1.2\cdot10^{19}$.
 (iii) The shift $\tfrac1{200}$ in part~(iv) is not the best that these inequalities give; the same vertex test
 remains positive for a shift of $\tfrac{109}{10000}$.
 (iv) Lemma~\ref{lem:normfive} cannot be improved by the tests (T3), (T2) and (S) alone: an enumeration in the
@@ -1864,23 +1895,26 @@ Every squarefree integer $n$ with $1\le n<1254$ satisfies $\rank E_n(\Q)\le2$.
 \noindent\emph{Evidence and status.} This statement is not proved in the present paper in the sense in which the
 theorems above are: it rests on machine computations, which are in the repository
 (\repo{squares/classes/PART2.md}, Section~2, with the scripts and data named there) and were replayed and
-independently recomputed by one AI referee (\repo{reviews/squares-classes/REVIEW-PART2.md}); unlike
-Theorems~\ref{thm:A}, \ref{thm:B} and~\ref{thm:C} it has had one referee pass and not two. The computation is as
-follows. For every squarefree $n<1254$ the rank of $E_n(\Q)$ is bounded above by the bound which a complete
-$2$-descent gives from the $2$-Selmer group; this bound was computed with the function \texttt{ellrank} of
-PARI/GP \cite{PARI}, before the correction by the Cassels--Tate pairing which that function also computes. Since
-$x^3-n^2x$ splits into linear factors over $\Q$, the descent involves no class group computation and is
-unconditional. The bound so obtained is at most $2$ except for the thirteen values
+independently recomputed by one AI referee (\repo{reviews/squares-classes/REVIEW-PART2.md}). Unlike
+Theorems~\ref{thm:A}, \ref{thm:B} and~\ref{thm:C} it had one referee pass and not two before this paper was
+written; the referee of the present text recomputed it once more (Section~\ref{sec:provenance}). The computation
+is as follows. For every squarefree $n$ with $1\le n<1254$ the rank of $E_n(\Q)$ is bounded above by the bound
+which a complete $2$-descent gives from the $2$-Selmer group. This bound, before the correction by the
+Cassels--Tate pairing, is the sum of the second and third components of the output of the function
+\texttt{ellrank} of PARI/GP \cite{PARI} (version 2.17.4 in the computation of the report); it was checked against
+the nullity in Monsky's formula \cite[\S3]{DujellaJanfadaSalami} for every $n$. Since $x^3-n^2x$ splits into
+linear factors over $\Q$, the descent involves no class group computation and is unconditional. The bound so
+obtained is at most $2$ except for the thirteen values
 \[
 n=205,\ 221,\ 438,\ 445,\ 582,\ 646,\ 791,\ 799,\ 901,\ 943,\ 959,\ 1158,\ 1205,
 \]
 for which it is $3$ and the root number of $E_n$ is $-1$. For these thirteen curves an enclosure of $L'(E_n,1)$
-by ball arithmetic shows that $L'(E_n,1)\ne0$, so that $\rank E_n(\Q)=1$ by the theorems of Gross and Zagier
-\cite{GrossZagier} and Kolyvagin \cite{Kolyvagin}, which apply because every elliptic curve over $\Q$ is modular
-\cite{BCDT}. The system which wrote the report also checked, for every $n$, the bound of \texttt{ellrank} against
-its own implementation of Monsky's formula for the $2$-Selmer rank (for this formula see
-\cite{DujellaJanfadaSalami}); the referee recomputed the bounds, obtained the same list of thirteen exceptions,
-and recomputed the thirteen values of $L'(E_n,1)$ with independent code and a different library.
+by ball arithmetic shows that $L'(E_n,1)\ne0$. Every elliptic curve over $\Q$ is modular
+\cite[Theorem~A]{BCDT}, and $L(E_n,1)=0$ because the root number is $-1$; so $E_n(\Q)$ contains a point of
+infinite order by the theorem of Gross and Zagier \cite[Theorem~(7.3)]{GrossZagier}, and $\rank E_n(\Q)=1$ by
+the theorem of Kolyvagin \cite{Kolyvagin}, which is stated in this form in \cite[Theorem~1]{KolyvaginMW}. The
+earlier referee recomputed the bounds, obtained the same list of thirteen exceptions, and recomputed the thirteen
+values of $L'(E_n,1)$ with independent code and a different library.
 The proposition depends on the correctness of these programs and of the libraries on which they rest.
 
 \begin{corollary}\label{cor:1254}
@@ -1895,12 +1929,18 @@ its step class has rank at least $3$, and Proposition~\ref{prop:ranktable} appli
 \cite[Corollary~1.2]{Heard}: the least squarefree $n$ with $\rank E_n(\Q)\ge2$ is $34$.
 \end{proof}
 
-The number $1254$ cannot be improved by considerations of rank alone, since the curve $E_{1254}$ has rank $3$:
-this is a result of Wiman, as reported by Dujella, Janfada and Salami \cite[p.~2]{DujellaJanfadaSalami}, and
-three independent points are also given in the repository. Corollary~\ref{cor:1254} is a necessary condition and does
-not assert that a board with these step classes exists. The curve $y^2=x(x^2-1254^2)$ already appears in
-\cite[p.~291]{Bremner1999}, as the only curve on which Bremner's search found three points of infinite order with
-abscissae in arithmetic progression; those three points are not doubles.
+The number $1254$ cannot be improved by considerations of rank alone, since the curve $E_{1254}$ has rank $3$.
+This goes back to Wiman \cite[\S4 and \S15, pp.~287--288, 309--310]{Wiman1945}, who counts the two dimensions
+which come from the rational points of order two and therefore speaks of rank five; see also
+\cite[p.~2]{DujellaJanfadaSalami}. Three independent points are also given in the repository. Bremner, Silverman
+and Tzanakis state that $1254$ is the smallest positive squarefree $n$ with $\rank E_n(\Q)=3$, citing the tables
+of Wada and Taira \cite[remark following Theorem~1.1]{BremnerSilvermanTzanakis}.
+Proposition~\ref{prop:ranktable} gives a separate check that every smaller squarefree class has rank at most two.
+What Corollary~\ref{cor:1254} adds to these statements is the application to the step classes of a board. It is a
+necessary condition and does not assert that a board with these step classes exists. The curve
+$y^2=x(x^2-1254^2)$ already appears in \cite[pp.~290--291]{Bremner1999}, as the only curve on which Bremner's
+search found three points of infinite order with abscissae in arithmetic progression; those three points are not
+doubles.
 
 \section{Provenance and verification}\label{sec:provenance}
 
@@ -1920,7 +1960,8 @@ second referee filled 16 gaps of one to four lines each and listed seven points 
 hypothesis of the source had to be changed. The present text was written by an AI system from the reports and
 from the two rewritten proofs; it follows the rewritten proofs, which contain the gaps so filled, and it takes
 the points of wording into account. It keeps the statements and the constants of the refereed texts. Where it rearranges
-an argument this is noted in the list below.
+an argument this is noted in the list below. Since the paper rearranges the proofs of the reports, its text was
+itself submitted to an AI referee reading and to a citation audit; see the last item of the list.
 
 \emph{Which checks exist for which statement.}
 \begin{itemize}[leftmargin=2em]
@@ -1928,9 +1969,13 @@ an argument this is noted in the list below.
 Sections~1 and~2; first referee report \repo{reviews/squares-theorem/REVIEW.md}, with a comparison of the
 reordered text in \repo{reviews/squares-theorem/REVIEW-REORDERED.md}; second referee report
 \repo{reviews/squares-theorem-second/REVIEW.md} with the rewritten proof
-\repo{reviews/squares-theorem-second/PROOF-REWRITTEN.md}. Both referees tested the height formula of
-Lemma~\ref{lem:doubleheight} and the identities of Section~\ref{sec:pairing} exactly on pairs of full lines of
-squares (170 pairs in the first report, 271 in the second), and recomputed all constants in exact arithmetic.
+\repo{reviews/squares-theorem-second/PROOF-REWRITTEN.md}. Both referees tested the valuation identities and the
+rational chord identities of Section~\ref{sec:pairing} in exact arithmetic on pairs of full lines of squares (170
+pairs in the first report, 271 in the second). They compared the height formula of Lemma~\ref{lem:doubleheight}
+and the decomposition of Lemma~\ref{lem:decomposition} with the canonical heights of PARI/GP to a finite
+precision: the first report gives agreement to $2.6\cdot10^{-68}$ on the heights of 155 doubles and to
+$1.3\cdot10^{-68}$ on the pairings, the second gives agreement to $10^{-25}$, with a separate sample of 618
+doubles for the height formula. Both recomputed all constants in exact arithmetic.
 Earlier and weaker forms of the theorem, which used a computer search for small central entries and a sieve, were
 audited separately (\repo{reviews/squares-22/}, \repo{reviews/squares-effective/}); the present proof does not
 depend on them. In one place the text departs from both sources: in Proposition~\ref{prop:real} the positivity
@@ -1952,17 +1997,29 @@ $E_D$ and apply it to $E_U$.
 rank bounds and the central derivatives with its own code. The corrections asked for by that referee (the credit to
 Heard for the first two inequalities of Corollary~\ref{cor:classes} and for the bound $34$, and the scope of the
 rank table) are applied here. The bound $1254$ is used again, and its inputs are listed again, in the referee
-report \repo{reviews/squares-classes/REVIEW-PART3.md}.
+report \repo{reviews/squares-classes/REVIEW-PART3.md}. The referee reading of the present text recomputed the
+cutoff of Proposition~\ref{prop:ranktable} with a third implementation: the bounds from Monsky's formula, and the
+thirteen derivatives with rational enclosures.
 \item The statements about earlier work (Section~\ref{ssec:earlier}): literature reports
-\repo{literature/novelty-squares/REPORT.md} and \repo{literature/novelty-squares/ADDENDUM.md}. For this paper the
-passages of \cite{Heard}, \cite{CillerueloGranville}, \cite{BremnerSilvermanTzanakis}, \cite{Bremner1999},
-\cite{MagicNumbers}, \cite{Pannekoek} and \cite{DujellaJanfadaSalami} which are cited were read again at the
-sources by the AI system which wrote the text.
-\item The text of this paper: at the time of this version the text has not been read by any referee, neither by a
-human nor by an AI system. It was written by a single AI system, which re-derived the steps of the proofs while
-writing and recomputed every constant of Sections~\ref{sec:gram}, \ref{sec:floor} and~\ref{sec:ranktwo} in exact
-arithmetic with a new script, \repo{papers/marked-ranks/constants.py}. That script checks the stated values; it
-does not compare them with the typeset text.
+\repo{literature/novelty-squares/REPORT.md} and \repo{literature/novelty-squares/ADDENDUM.md}, and the citation
+audit named in the next item.
+\item The text of this paper: a first referee reading, by an independent AI system of another model family, is in
+\repo{reviews/ranks-paper/REPORT.md}. It confirmed Theorems~\ref{thm:A}, \ref{thm:B} and~\ref{thm:C} and
+Corollaries~\ref{cor:patterns} and~\ref{cor:classes} as stated, recomputed the constants and the rank cutoff of
+Proposition~\ref{prop:ranktable} with its own code, and listed five errors and ten corrections of wording, all of
+which are applied in this version. Two of the errors were mathematical slips: Lemma~\ref{lem:normal} had said
+that each of the nine numbers $m+iS+jD$ occurs in exactly one cell, which is false when values repeat, and the
+proof of Lemma~\ref{lem:definite} had a strict inequality where only a non-strict one holds; neither affected a
+later step. The other three concerned the description of the earlier numerical tests, of the Lean statements and
+of the repository tag. A citation audit by a further AI system is in
+\repo{literature/PREPRINT-CITATION-AUDIT.md}: it checked 77 items, the 20 entries of the bibliography of the
+draft and 57 attributions in the text, and listed 13 corrections. Twelve of them are applied in this version;
+the thirteenth, that the tag named below did not yet exist, was met by creating the tag. The audit found the
+earlier statement on the number $1254$ which is recalled in Sections~\ref{ssec:results} and~\ref{sec:classes}.
+The text itself was written by a single AI system from the reports named above; while writing, that system
+re-derived the steps of the proofs and recomputed every constant of Sections~\ref{sec:gram}, \ref{sec:floor}
+and~\ref{sec:ranktwo} in exact arithmetic with a new script, \repo{papers/marked-ranks/constants.py}. That script
+checks the stated values; it does not compare them with the typeset text.
 \end{itemize}
 
 \emph{What has not been done.} Nothing in this paper has been refereed by a human. The independent checks
@@ -1970,18 +2027,21 @@ described above were made by AI systems, which can share blind spots even when t
 families. No board is known, so no statement about three marks of one axis could be tested on an example; the
 numerical tests concern configurations with two full lines.
 
-Silverman's book \cite{Silverman} was not available to the AI systems which wrote and refereed the proofs, nor to
-the one which wrote this text. The statements \ref{E1}, \ref{E2} and \ref{E3} are quoted as they are cited in the
-literature: the numbering and content of Propositions~IV.1.1, VII.2.1 and VII.2.2 as in \cite{Pannekoek}, which
-also states \ref{E2} for equations which need not be minimal, and Theorem~VIII.9.3 as it is cited for the
-parallelogram law in a recent paper of Silverman (arXiv:2402.14771). The theorems of this paper depend on these statements being as
-quoted.
+Silverman's book \cite{Silverman} was not available to the AI systems which wrote and refereed the proofs, nor
+to the one which wrote this text; they quoted the statements \ref{E1}, \ref{E2} and \ref{E3} as these are cited
+in the literature (\cite{Pannekoek}, and a paper of Silverman, arXiv:2402.14771). The citation audit then checked
+them in the second edition of the book itself: Proposition~IV.1.1 (pp.~116--117), Chapter~IV, \S\S2--3,
+Propositions~VII.2.1 and~VII.2.2 (pp.~188--191), and Proposition~VIII.9.1 and Theorem~VIII.9.3(a)--(c)
+(pp.~247--249). The page numbers given here are those of the audit.
 
 Only parts of the proof of Theorem~\ref{thm:A} are formalised in a proof assistant, and Theorems~\ref{thm:B}
-and~\ref{thm:C} and the results of Section~\ref{sec:classes} are not formalised at all. In Lean~4 \cite{Lean4} with
-Mathlib \cite{Mathlib}, in the library of the repository (directory \repo{EffectiveHeights/SquaresRankTwo/},
-built by the continuous integration of the repository, with no axioms beyond the three standard ones), the
-following is proved:
+and~\ref{thm:C} and the results of Section~\ref{sec:classes} are not formalised at all. There are two bodies of
+Lean code, written for two versions of Lean.
+
+The first is the audited library of the repository (directory \repo{EffectiveHeights/SquaresRankTwo/}), in
+Lean~4 v4.36.0 \cite{Lean4} with Mathlib v4.36.0 \cite{Mathlib}; the exact versions are fixed in the files
+\repo{lean-toolchain} and \repo{lake-manifest.json}. It is built by the continuous integration of the
+repository and uses no axioms beyond the three standard ones. In it the following is proved:
 the coprimality and divisibility statements of Lemma~\ref{lem:contents}(1) and~(2)
 (\texttt{contents\_pairwise}, \texttt{crossing\_content});
 the bound $e>64$ for every board, by a finite search checked by the kernel and not by the argument of
@@ -1995,20 +2055,29 @@ exclusion (\texttt{no\_unit\_pair\_axis}, \texttt{no\_progression\_axis}).
 From these the library derives that no primitive board with $D,S>0$ has both marked ranks at most two
 (\texttt{no\_board\_rank\_at\_most\_two\_short\_kernel}), under one named hypothesis,
 \texttt{ShortRowHeightInput}: that every primitive board with both marked ranks at most two and with $e\ge24$ has
-a primitive relation on the $D$-axis with coefficients of absolute value at most $2$. This hypothesis is the whole analytic half of the proof, that is,
-Sections~\ref{sec:heights} to~\ref{sec:gram} and Section~\ref{sec:proofA}; it is not proved in the library. The
-library also contains a proof that on the curves $E_N$ the canonical height formalised in the Tau Ceti
-library\footnote{\url{https://github.com/TauCetiProject/TauCeti}, a Lean library downstream of Mathlib.} is, after
-division by $2$, the limit \eqref{eq:hhat}, is a quadratic form and vanishes exactly on torsion points
-(\texttt{congruent\_canonical\_height}). Further Lean files in \repo{squares/lean/}, written for an earlier
-version of Lean and not yet part of the library or of its continuous integration, are reported by the AI system
-which wrote them to derive the same conclusion from two hypotheses only: a specification of the canonical height
-with these properties, and the statement that for every prime $p$ and every $k\ge1$ the points whose normalised
-abscissa has a pole of order at least $k$ at $p$ form, with $O$, a subgroup (\repo{squares/lean/README.md},
-theorem \texttt{no\_board\_rank\_at\_most\_two\_of\_pole\_filtration}). No referee report in the repository
-covers these files. In all cases the Lean statements concern primitive boards in normal form with $D,S>0$; the passage
-from an arbitrary magic square of squares to such a board (Lemmas~\ref{lem:normal} to~\ref{lem:primitive}) is in
-the text only. Thus Theorem~\ref{thm:A} is not formally verified.
+a primitive relation on the $D$-axis with coefficients of absolute value at most $2$. This hypothesis is the
+whole analytic half of the proof, that is, Sections~\ref{sec:heights} to~\ref{sec:gram} and
+Section~\ref{sec:proofA}; it is not proved in the library. The library also proves, using the Tau Ceti
+library\footnote{\url{https://github.com/TauCetiProject/TauCeti}, a Lean library downstream of Mathlib.}, the
+theorem \texttt{congruent\_canonical\_height}: for every non-zero rational $N$, on the curve $E_N$ the canonical
+height formalised in Tau Ceti is, after division by $2$, the limit \eqref{eq:hhat}, is a quadratic form and
+vanishes exactly on torsion points.
+
+The second is a standalone assembly in \repo{squares/lean/} (the file \repo{AssemblyPoleHeight.lean} and the
+files which it imports), which is not part of the library or of its continuous integration. According to the
+record of the AI system which wrote it (\repo{squares/lean/README.md}), it was kernel-checked with Lean 4.33.1
+and proves the same conclusion, theorem \texttt{no\_board\_rank\_at\_most\_two\_of\_pole\_filtration}, under two
+named hypotheses: \texttt{CongruentHeightSpec}, a specification of the canonical height with the properties
+just listed, and \texttt{CongruentPoleFiltration}, the statement that for every prime $p$ and every $k\ge1$ the
+points whose normalised abscissa has a pole of order at least $k$ at $p$ form, with $O$, a subgroup. No
+independent referee report covers the standalone assembly. The theorem \texttt{congruent\_canonical\_height} of
+the library is meant to supply the first hypothesis, but the bridge and the standalone assembly have never been
+compiled together, and the second hypothesis is not proved in either body of code.
+
+The final board exclusions in both Lean assemblies assume a primitive board in oriented normal form, that is,
+with $D,S>0$; the passage from an arbitrary magic square of squares to such a board
+(Lemmas~\ref{lem:normal} to~\ref{lem:primitive}) is in the text only. Thus Theorem~\ref{thm:A} is not formally
+verified.
 
 \emph{Reproducibility.} The reports, the referee reports and all scripts are in the public repository
 \url{https://github.com/i-kacba/effective-heights-lean}. The text of this paper was written from the state of
@@ -2018,9 +2087,10 @@ that repository at the commit
 \]
 and the state of the repository which contains this version of the paper is tagged
 \texttt{ranks-preprint-draft-1}. The script
-\repo{papers/marked-ranks/constants.py} needs only Python~3 and runs in under a second. The scripts of the two
-second referee reports need Python~3 and PARI/GP; they are documented in those reports, each of which ends with
-the commands to repeat its checks. The computation behind Proposition~\ref{prop:ranktable} is documented in
+\repo{papers/marked-ranks/constants.py} needs only Python~3 and runs in under a second. The three scripts of
+the referee reading of this text (\repo{reviews/ranks-paper/}) also need only Python~3. The scripts of the two
+second referee reports need Python~3 and PARI/GP; they are documented in those reports, each
+of which ends with the commands to repeat its checks. The computation behind Proposition~\ref{prop:ranktable} is documented in
 \repo{squares/classes/PART2.md} and in its referee report.
 
 \section{Open questions}\label{sec:open}
@@ -2034,9 +2104,10 @@ $5\le\|c\|_\infty<0.652\,L+0.226$; what is missing is a bound for $\|c\|_\infty$
 an argument which treats all $c$ at once. The identity of Proposition~\ref{prop:oddprimes} is not exhausted by the
 inequality of Corollary~\ref{cor:pairing}: it determines the local terms $A_p$ up to sign, and the relation $c$
 imposes the linear conditions $G_Dc=0$ on the resulting signed sums. We do not know how to use this for all $c$.
-\item \emph{The generic pattern.} For the pattern $(3,3)$ the present methods give only the inequalities
-\eqref{eq:four}. Is there any restriction on a board with six independent marks which comes from the coupling of
-the two axes?
+\item \emph{The generic pattern.} For the pattern $(3,3)$ the present methods give no further exclusion of this
+rank pattern; the identities of Section~\ref{sec:pairing} and the inequalities \eqref{eq:four} still hold. Is
+there any restriction, coming from the coupling of the two axes, on a board on which each axial triple is
+independent?
 \item \emph{The other marks.} A board has two further arithmetic progressions through the centre, the middle
 column and the middle row of \eqref{eq:lucas}, with common differences $S+D$ and $S-D$, and hence one further
 mark with abscissa $m$ on each of the curves $E_{S+D}$ and $E_{S-D}$. Is there a coupling identity which involves
@@ -2047,9 +2118,9 @@ instance $n=1254$, be excluded?
 (Remark~\ref{rem:24}). The proof of Theorem~\ref{thm:A} would be more robust with the caps $\tfrac{13}{12}$ and
 $\tfrac{85}{576}$, valid for $e\ge65$, and constants $x_0,x_1$ chosen for them; we have kept the constants of the
 refereed text.
-\item \emph{Verification.} A verification of the results by human readers; a reading of \ref{E1} to \ref{E3}
-against the book \cite{Silverman}; and a formalisation of the analytic half of the proof of Theorem~\ref{thm:A}
-in a proof assistant, so that the theorem is checked from the definition of a magic square.
+\item \emph{Verification.} A verification of the results by human readers; and a formalisation of the analytic
+half of the proof of Theorem~\ref{thm:A} in a proof assistant, in one version of Lean and together with the
+elementary half, so that the theorem is checked from the definition of a magic square.
 \end{enumerate}
 
 \bibliographystyle{amsplain}

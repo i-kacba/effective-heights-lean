@@ -180,5 +180,8 @@ bound2_lo = Fr(25, 4) * LOG1201_LO - LOG2_HI / 2
 log_12e18_hi = 63 * LOG2_HI + log_enclosure(Fr(12 * 10 ** 18, 2 ** 63))[1]
 check("Remark 10.8(ii): (25/4) log 1201 - (1/2) log 2 = 43.97... > log(1.2e19)",
       Fr(4397, 100) < bound2_lo < Fr(4398, 100) and log_12e18_hi < bound2_lo)
+# the exact cutoff e0 = 1201^(25/4)/sqrt(2) satisfies 4*e0^4 = 1201^25
+check("Remark 10.8(ii): 1201^(25/4)/sqrt(2) = 1.249190861...e19",
+      4 * (1249190861 * 10 ** 10) ** 4 < 1201 ** 25 < 4 * (1249190862 * 10 ** 10) ** 4)
 
 print("all %d checks passed" % CHECKS)
