@@ -469,6 +469,8 @@ model family inside the project; nothing here has been peer reviewed outside it.
 To check everything locally, install [elan](https://github.com/leanprover/elan), run `lake exe cache get`
 for the prebuilt Mathlib and then `scripts/check.sh`. It builds the library without warnings, rejects
 `sorry` and `native_decide` and compares the axioms of every indexed result with the recorded audit.
+After changing the index or the axioms a result depends on, run `scripts/check.sh --update` to record
+the new audit.
 
 The library `EffectiveHeights` has 249 declarations under the axiom audit
 ([index](EffectiveHeights/INDEX.md), [audit](EffectiveHeights/AXIOMS.md)), on Lean and Mathlib v4.36.0 with
