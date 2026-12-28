@@ -609,6 +609,7 @@ verdict per claim. In short:
 | `exotic/` | Unconventional approaches; each subfolder reports concrete, checkable statements |
 | `reviews/` | Independent referee reports |
 | `papers/` | Preprints written from the results (`marked-ranks/`: the rank theorem for magic squares of squares) |
+| `scripts/` | `check.sh`, the full check that CI runs, and the generator of the wedge certificates |
 | `docs/ATTACK_LOG.md` | Chronological log, including dead ends |
 
 Each track folder has a `REPORT.md` and the scripts that reproduce its computations.
