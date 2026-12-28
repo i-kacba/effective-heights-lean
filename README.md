@@ -613,6 +613,7 @@ verdict per claim. In short:
 | `papers/` | Preprints written from the results (`marked-ranks/`: the rank theorem for magic squares of squares) |
 | `scripts/` | `check.sh`, the full check that CI runs, and the generator of the wedge certificates |
 | `docs/ATTACK_LOG.md` | Chronological log, including dead ends |
+| `docs/LEAN-STATE.md` | State of the Lean library at the pause and where to resume |
 
 Each track folder has a `REPORT.md` and the scripts that reproduce its computations.
 
