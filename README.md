@@ -466,6 +466,10 @@ model family inside the project; nothing here has been peer reviewed outside it.
 
 ## Formal results (Lean)
 
+To check everything locally, install [elan](https://github.com/leanprover/elan), run `lake exe cache get`
+for the prebuilt Mathlib and then `scripts/check.sh`. It builds the library without warnings, rejects
+`sorry` and `native_decide` and compares the axioms of every indexed result with the recorded audit.
+
 The library `EffectiveHeights` has 249 declarations under the axiom audit
 ([index](EffectiveHeights/INDEX.md), [audit](EffectiveHeights/AXIOMS.md)), on Lean and Mathlib v4.36.0 with
 the Tau Ceti library pinned at its `v4.36.0` tag (migrated on 3 Dec 2026 after a full green build of the
